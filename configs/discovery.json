@@ -1,0 +1,6 @@
+{
+  "terms": ["skull","cranium","crania","cranial","schädel","crâne","cráneo","crânio","schedel","kranium","kranie","tengkorak","頭骨","头骨","череп","czaszka","neurocranium","mandible"],
+  "max_per_institution_term": 6000,
+  "skip": ["usnm"],
+  "min_hits": 1
+}

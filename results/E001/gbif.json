@@ -1,0 +1,32 @@
+{
+  "counts": {
+    "explicit_open_urls": 3700,
+    "human_omitted": 5,
+    "image_links": 97653,
+    "multi_provider_species": 44,
+    "multiple_view_terms": 984,
+    "named_unambiguous_urls": 3608,
+    "providers": 88,
+    "records": 31679,
+    "species_ge_10": 13,
+    "species_ge_20": 3,
+    "species_ge_5": 45,
+    "species_ge_50": 1,
+    "species_labels": 538,
+    "voucher_proxies": 1143
+  },
+  "groups": {
+    "Aves": {
+      "species": 131,
+      "urls": 385
+    },
+    "Mammalia": {
+      "species": 402,
+      "urls": 3217
+    },
+    "unknown": {
+      "species": 5,
+      "urls": 6
+    }
+  }
+}

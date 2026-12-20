@@ -1,0 +1,16 @@
+# Decisions
+
+**D001 · Global collection discovery, mammal-first validation** — [E001](../experiments/E001-global-audit.md).
+The paired source includes both European and non-European mammals. Retain all
+candidate metadata and choose validation targets by independent evidence.
+Revisit when another group has stronger paired or field data.
+
+**D002 · Local metadata and selective image caching** — E001 suggests roughly
+50 GB for one source at its large delivery size. Cache the small source archive
+and stream selected files into reviewed crops. Revisit external storage if
+re-fetching or preserving raw material becomes costly. No cloud deployment.
+
+**D003 · Tooling follows the work.** Python 3.12, Make and a pinned development
+environment cover the audit. Keep heavyweight model dependencies out of this
+environment. Revisit a platform-aware lock such as Pixi when Apple Silicon and
+Linux training requirements are known.

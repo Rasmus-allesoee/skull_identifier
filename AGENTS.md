@@ -1,0 +1,65 @@
+# AGENTS.md
+
+This file is the mandatory entrypoint for every coding agent or maintainer working in this repository. Read it before editing. Keep it current whenever important new information/rules are added or changed.
+
+The only instruction file for coding agents. Claude Code reads it through `CLAUDE.md`; Codex reads it directly. Edit it here only.
+
+When you add a rule, merge or remove another so we avoid stacking up old or contradicting rules. Facts about the project belong in `docs/`, and the current situation belongs in `STATE.md`. This file is never a running log.
+
+## Start here
+
+Read STATE.md and check Git status. Follow links relevant to the question.
+Before changing direction, check the experiment index and decisions. Respect
+uncommitted work. Leave the website and other projects untouched unless in scope.
+
+The aim is the strongest honestly evaluated identifier for unfamiliar skulls.
+Explain biological and ML tradeoffs in plain language. Challenge assumptions,
+including the current plan. A default is a starting point, never a veto on ideas.
+
+## Fast research loop
+
+- Ask a question, run the cheapest informative test, inspect errors, decide.
+  Sketches can live in ignored scratch/. No paperwork for throwaway probes.
+- For a result worth remembering, take the next E### in experiments/INDEX.md.
+  Record the question, evidence, limitations and decision once. Link the small
+  outputs in results/E###/. Negative results count. For costly work, first say
+  what evidence would change the decision and what budget stops the run.
+- Try distant ideas in experiments/E###-slug/ or a short branch when useful.
+  Combine coherent changes. Isolate causes only when it affects the decision.
+  Reuse one evaluator and frozen splits for comparisons. Promote useful code,
+  remove obsolete switches and keep discarded ideas recoverable in Git.
+- Put durable changes of direction in docs/decisions.md. Keep the plan editable.
+  Update STATE.md at handoff with the current best evidence, live jobs, blockers
+  and a concrete next step. Avoid repeating full experiment narratives.
+
+## Evidence and stewardship
+
+- Distinguish search hits, media links, verified photographs, physical individuals
+  and validated predictions. Record provenance, rights and uncertain labels.
+  Keep uploads private. Never silently treat website submissions as training data.
+- Split by physical individual and duplicate group before augmentation. Screens,
+  crops, scans and alternate views of one skull travel together. Keep labels,
+  accession text, file names and evaluation metadata out of model inputs.
+- Explore on development data. Use a reserved test only for milestone estimates.
+  Log the reason and version in that experiment. If test evidence guides design,
+  reclassify it as development data and obtain a fresh test before final claims.
+- Prefer local work. Estimate disk and compute before scaling. Keep Google Cloud
+  credits for work that needs them, with a cost bound, automatic shutdown,
+  failure cleanup and a check for billable disks. Confirm actual paid spend first.
+- Raw records, images, user notes, credentials, weights and generated runs stay
+  local. Review staged paths and contents before publishing.
+
+## Implementation and Git
+
+- src/skullaudit/ owns discovery. Add src/skullid/ for inference and a separate
+  research harness when there is working code to put there. Inference must work
+  without benchmark keys, truth tables or a network connection to the harness.
+- Keep source-specific assumptions in adapters and reusable behavior in tested
+  modules. Prefer a simple file interface over a new service. Document inputs,
+  outputs and failure modes when adding stages. See docs/workflow.md.
+- Use make check before verified checkpoints. Add a regression test when fixing
+  a consequential failure. CI uses synthetic fixtures and small aggregates.
+- Commit coherent verified work locally with a short prefixed subject such as
+  feat:, fix:, exp:, docs: or ops:. Keep main usable. Use an exp/E###-slug branch
+  when disruptive work needs isolation. Push when requested. Never publish raw
+  assets, change visibility or contact third parties without authorization.

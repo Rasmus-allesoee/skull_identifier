@@ -1,0 +1,35 @@
+{
+  "aves": {
+    "stats": {
+      "media": 175051,
+      "cc0": 175051,
+      "occurrences": 283029,
+      "with_cc0": 83778,
+      "skull_with_cc0": 3
+    },
+    "paired": 0,
+    "sha256": "d39475511f6be5188afe4b866f3b78b789cdcaca510af862b7a9d03b23947064"
+  },
+  "pisces": {
+    "stats": {
+      "media": 8797,
+      "cc0": 8797,
+      "occurrences": 101105,
+      "with_cc0": 2485,
+      "skull_with_cc0": 2
+    },
+    "paired": 0,
+    "sha256": "37145c1850d021508b69b9cf0d249220eecb784251408abd991db071b3926107"
+  },
+  "amphibia-and-reptilia": {
+    "stats": {
+      "media": 9032,
+      "cc0": 9032,
+      "occurrences": 57836,
+      "with_cc0": 3170,
+      "skull_with_cc0": 17
+    },
+    "paired": 0,
+    "sha256": "8ca33c5593e265f14714fc6d857cd3f70e1adf9c66be997b2824f41d1c2e8dde"
+  }
+}

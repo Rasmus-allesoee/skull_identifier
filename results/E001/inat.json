@@ -1,0 +1,107 @@
+{
+  "project_rows": {
+    "488": 5456,
+    "185480": 5999
+  },
+  "union": 7810,
+  "species_rank_observations": 6863,
+  "photos": 20484,
+  "observers": 2088,
+  "species": 770,
+  "depth": {
+    "5": 167,
+    "10": 97,
+    "20": 60,
+    "50": 21
+  },
+  "groups": {
+    "Mammalia": 5212,
+    "Reptilia": 442,
+    "Aves": 793,
+    "Actinopterygii": 381,
+    "Animalia": 12,
+    "Amphibia": 23
+  },
+  "top": [
+    [
+      "Odocoileus virginianus",
+      1001
+    ],
+    [
+      "Procyon lotor",
+      676
+    ],
+    [
+      "Didelphis virginiana",
+      353
+    ],
+    [
+      "Sus scrofa",
+      276
+    ],
+    [
+      "Odocoileus hemionus",
+      185
+    ],
+    [
+      "Felis catus",
+      170
+    ],
+    [
+      "Canis familiaris",
+      140
+    ],
+    [
+      "Vulpes vulpes",
+      118
+    ],
+    [
+      "Canis latrans",
+      107
+    ],
+    [
+      "Alces alces",
+      94
+    ],
+    [
+      "Castor canadensis",
+      90
+    ],
+    [
+      "Capreolus capreolus",
+      75
+    ],
+    [
+      "Cervus canadensis",
+      67
+    ],
+    [
+      "Dasypus mexicanus",
+      66
+    ],
+    [
+      "Bos taurus",
+      61
+    ],
+    [
+      "Chelydra serpentina",
+      60
+    ],
+    [
+      "Mephitis mephitis",
+      54
+    ],
+    [
+      "Microtus californicus",
+      53
+    ],
+    [
+      "Sciurus carolinensis",
+      53
+    ],
+    [
+      "Megascapheus bottae",
+      51
+    ]
+  ]
+}

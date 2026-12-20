@@ -1,0 +1,72 @@
+{
+  "pages": 35,
+  "specimens": 1824,
+  "labels": 333,
+  "depth": {
+    "5": 70,
+    "10": 29,
+    "20": 16
+  },
+  "top": [
+    [
+      "Saimiri sciureus",
+      159
+    ],
+    [
+      "Canis familiaris",
+      130
+    ],
+    [
+      "Nyctereutes procyonoides",
+      110
+    ],
+    [
+      "Vulpes vulpes",
+      92
+    ],
+    [
+      "Martes melampus",
+      76
+    ],
+    [
+      "Macaca fascicularis",
+      61
+    ],
+    [
+      "Macaca mulatta",
+      57
+    ],
+    [
+      "Mustela itatsi",
+      57
+    ],
+    [
+      "Mustela vison",
+      50
+    ],
+    [
+      "Callithrix jacchus",
+      33
+    ],
+    [
+      "Erinaceus sp.",
+      32
+    ],
+    [
+      "Sciurus lis",
+      27
+    ],
+    [
+      "Cercopithecus aethiops",
+      26
+    ],
+    [
+      "Tupaia glis",
+      23
+    ],
+    [
+      "Macaca fuscata",
+      20
+    ]
+  ]
+}
