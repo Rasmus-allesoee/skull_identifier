@@ -1,0 +1,41 @@
+id,call,reason
+01l,accept,clear
+01p,accept,clear
+02l,reject,label
+02p,hold,tiny with possible damage
+03l,accept,soft but outline intact
+03p,accept,soft but outline intact
+04l,hold,number
+04p,accept,clear
+05l,accept,associated jaw
+05p,accept,clear
+06l,hold,number and broken bone
+06p,hold,possible structural damage
+07l,hold,small number
+07p,accept,clear
+08l,accept,local arch damage
+08p,accept,clear
+09l,hold,possible inscription on top
+09p,reject,major damage and arch cut off
+10l,reject,logo
+10p,accept,clear
+11l,reject,barcode
+11p,accept,blank edge only
+12l,hold,number on jaw
+12p,accept,clear
+13l,hold,number on jaw
+13p,accept,clear
+14l,hold,number on jaw
+14p,accept,clear
+15l,hold,number
+15p,accept,clear
+16l,reject,label and possible ink
+16p,reject,major damage
+17l,accept,oblique but clear
+17p,accept,clear
+18l,reject,labelled box
+18p,reject,labelled box
+19l,hold,possible structural damage
+19p,reject,major damage
+20l,hold,number
+20p,accept,clear

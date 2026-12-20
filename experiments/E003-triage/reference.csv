@@ -1,0 +1,41 @@
+id,hazards,mark,salvage,comment
+01l,none,none,-,intact
+01p,none,none,-,intact
+02l,card,none,recrop,taxon abbreviation on tag and source has tiny tied skull
+02p,none,none,-,small but resolves individual teeth and outline
+03l,none,none,-,oblique and soft but outline retained
+03p,none,none,-,soft but upper teeth visible
+04l,ink,number,hold,large number extends across much of braincase
+04p,none,none,-,clear
+05l,none,none,-,associated jaw
+05p,none,none,-,clear
+06l,ink|other,number,hold,hole and fracture through marked braincase
+06p,other,none,hold,substantial structural loss behind tooth row
+07l,ink,number,mask,small number on braincase away from teeth
+07p,none,none,-,clear
+08l,none,none,-,local arch damage but skull retained
+08p,none,none,-,clear
+09l,ink,possible,hold,partial dark strokes near outline and damaged source
+09p,other,none,hold,missing posterior anatomy and clipped arch
+10l,card,none,recrop,logo only and actual skull elsewhere on sheet
+10p,none,none,-,clear
+11l,card,none,recrop,barcode at lower edge
+11p,none,none,-,blank paper edge
+12l,ink,number,mask,local mandibular number below teeth
+12p,none,none,-,clear
+13l,ink,number,mask,local mandibular number below teeth
+13p,none,none,-,clear
+14l,ink,number,mask,local mandibular number below teeth
+14p,none,none,-,clear
+15l,ink,number,mask,number on cranial vault
+15p,none,none,-,clear
+16l,card|ink|other,number,hold,species label plus number and damaged cranium
+16p,other,none,hold,major loss
+17l,none,none,-,oblique and teeth intact
+17p,none,none,-,blank corner
+18l,card,none,recrop,box with species label instead of skull
+18p,card,none,recrop,box with species label instead of skull
+19l,other,none,hold,large break over rostrum and damaged posterior skull
+19p,other,none,hold,posterior loss
+20l,ink,number,mask,small number away from teeth
+20p,none,none,-,clear

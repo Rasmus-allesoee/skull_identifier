@@ -1,0 +1,5 @@
+scenario,views,specimens,pairs
+discard_marked_specimens,13,8,5
+clean_views,20,15,5
+if_local_masks_work,26,15,11
+if_all_ink_only_cleared,28,16,12

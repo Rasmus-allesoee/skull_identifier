@@ -1,0 +1,16 @@
+group,method,proposals,unsafe_pool,useful_pool,accepted,unsafe,useful,lost,specimens,pairs,reviews,card,ink,jaw,other
+all,unfiltered,40,20,20,40,20,20,0,15,5,0,6,10,0,7
+all,pixel,40,20,20,28,12,16,4,13,3,0,2,8,0,4
+all,conservative,40,20,20,15,2,13,7,13,0,0,0,0,0,2
+all,assisted,40,20,20,19,0,19,1,14,5,40,0,0,0,0
+all,hybrid,40,20,20,21,2,19,1,14,5,25,0,0,0,2
+RMNH,unfiltered,20,8,12,20,8,12,0,8,4,0,1,4,0,3
+RMNH,pixel,20,8,12,15,6,9,3,7,2,0,0,4,0,2
+RMNH,conservative,20,8,12,8,1,7,5,7,0,0,0,0,0,1
+RMNH,assisted,20,8,12,12,0,12,0,8,4,20,0,0,0,0
+RMNH,hybrid,20,8,12,13,1,12,0,8,4,12,0,0,0,1
+ZMA,unfiltered,20,12,8,20,12,8,0,7,1,0,5,6,0,4
+ZMA,pixel,20,12,8,13,6,7,1,6,1,0,2,4,0,2
+ZMA,conservative,20,12,8,7,1,6,2,6,0,0,0,0,0,1
+ZMA,assisted,20,12,8,7,0,7,1,6,1,20,0,0,0,0
+ZMA,hybrid,20,12,8,8,1,7,1,6,1,13,0,0,0,1

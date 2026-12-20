@@ -20,3 +20,8 @@ Keep clean single views eligible even if their partner is unusable. Group both
 in one split. Require visual review for now because colour cropping can select
 an identification card or leave writing on bone. Revisit after independent
 screening for residual identifiers and non-cranial material.
+
+**D005 · Hold the marked view and preserve its clean partner** — [E003](../experiments/E003-triage/README.md).
+Keep visual review for all proposals. Store numeric marks separately from
+taxonomic text and preserve possible salvage cases. Require independent checks
+of masked derivatives and new jaw-only examples before relaxing review.
