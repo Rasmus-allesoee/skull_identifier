@@ -9,7 +9,7 @@ When you add a rule, merge or remove another so we avoid stacking up old or cont
 ## Start here
 
 Read STATE.md and check Git status. Follow links relevant to the question.
-Before changing direction, check the experiment index and decisions. Respect
+Before changing direction, check the experiment index, decisions and docs/lessons.md. Respect
 uncommitted work. Leave the website and other projects untouched unless in scope.
 
 The aim is the strongest honestly evaluated identifier for unfamiliar skulls.
@@ -60,6 +60,8 @@ including the current plan. A default is a starting point, never a veto on ideas
 - Use make check before verified checkpoints. Add a regression test when fixing
   a consequential failure. CI uses synthetic fixtures and small aggregates.
 - Commit coherent verified work locally with a short prefixed subject such as
-  feat:, fix:, exp:, docs: or ops:. Keep main usable. Use an exp/E###-slug branch
+  feat:, fix:, exp:, docs: or ops:. Follow the binner body format with lowercase
+  headings `what changed` and `why` in that order, separated by a blank line.
+  Give each heading unwrapped bullets, one per line. Keep main usable. Use an exp/E###-slug branch
   when disruptive work needs isolation. Push when requested. Never publish raw
   assets, change visibility or contact third parties without authorization.
