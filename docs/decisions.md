@@ -14,3 +14,9 @@ re-fetching or preserving raw material becomes costly. No cloud deployment.
 environment cover the audit. Keep heavyweight model dependencies out of this
 environment. Revisit a platform-aware lock such as Pixi when Apple Silicon and
 Linux training requirements are known.
+
+**D004 · Review views individually, split by specimen** — [E002](../experiments/E002-crops/README.md).
+Keep clean single views eligible even if their partner is unusable. Group both
+in one split. Require visual review for now because colour cropping can select
+an identification card or leave writing on bone. Revisit after independent
+screening for residual identifiers and non-cranial material.

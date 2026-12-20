@@ -1,0 +1,49 @@
+id,upper_teeth,condition,base_text,warm_text,comment,base_teeth,warm_teeth
+01l,0,ok,none,none,dorsal biased,0,0
+01p,1,ok,none,none,,1,1
+02l,1,ok,ink,ink,,1,1
+02p,1,ok,none,none,,1,1
+03l,1,ok,ink,ink,,1,1
+03p,1,ok,none,none,,1,1
+04l,0,hold,none,none,tiny tied fragment,0,0
+04p,0,hold,none,none,poor dental detail,0,0
+05l,0,ok,ink,ink,oblique and dark,0,0
+05p,1,ok,none,none,,1,1
+06l,1,ok,none,none,associated jaw,1,1
+06p,1,ok,none,none,,1,1
+07l,1,ok,none,none,small tip of separate jaw,1,1
+07p,1,ok,none,none,,1,1
+08l,1,ok,ink,ink,,1,1
+08p,1,ok,none,none,,1,1
+09l,1,hold,none,no_crop,damaged braincase,0,0
+09p,1,hold,none,no_crop,damaged braincase,0,0
+10l,1,ok,ink,ink,,1,1
+10p,1,ok,none,none,,1,1
+11l,1,ok,no_crop,ink,,0,1
+11p,1,ok,none,none,,1,1
+12l,1,ok,logo,possible_ink,partial marks on top of skull,0,1
+12p,1,ok,card,none,blank card edge in warm,0,1
+13l,1,ok,none,none,associated jaw,1,1
+13p,1,ok,none,none,,1,1
+14l,1,ok,ink,ink,ink on jaw,1,1
+14p,1,ok,none,none,,1,1
+15l,0,ok,none,none,dorsal,0,0
+15p,1,ok,none,none,,1,1
+16l,1,ok,none,none,,1,1
+16p,1,ok,none,none,,1,1
+17l,1,ok,ink,ink,ink on jaw,1,1
+17p,1,ok,none,none,,1,1
+18l,0,absent,ink,ink,isolated jaw and fragment,0,0
+18p,0,absent,none,none,isolated jaw and fragment,0,0
+19l,0,ok,ink,ink,dorsal,0,0
+19p,1,ok,none,none,,1,1
+20l,1,ok,possible_ink,possible_ink,partial black strokes on top of skull,1,1
+20p,1,ok,card,none,upper dental arcade retained in warm,0,1
+21l,1,hold,none,none,partial cranium,1,1
+21p,1,hold,none,none,partial cranium,1,1
+22l,1,ok,card,card,tag and barcode at edge,1,1
+22p,1,ok,card,card,tag and barcode at edge,1,1
+23l,1,ok,card,card,box with species name instead of skull,0,0
+23p,1,ok,card,card,box with species name instead of skull,0,0
+24l,1,ok,none,none,,1,1
+24p,1,ok,none,none,,1,1
