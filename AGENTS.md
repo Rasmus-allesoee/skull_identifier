@@ -64,5 +64,6 @@ including the current plan. A default is a starting point, never a veto on ideas
   feat:, fix:, exp:, docs: or ops:. Follow the binner body format with lowercase
   headings `what changed` and `why` in that order, separated by a blank line.
   Give each heading unwrapped bullets, one per line. Keep main usable. Use an exp/E###-slug branch
-  when disruptive work needs isolation. Push when requested. Never publish raw
-  assets, change visibility or contact third parties without authorization.
+  when disruptive work needs isolation. Push verified code, docs and compact results
+  to public origin/main by default after reviewing the outgoing changes. Keep raw
+  assets private. Never change visibility or contact third parties without authorization.
