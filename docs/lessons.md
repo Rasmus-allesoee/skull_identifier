@@ -33,3 +33,7 @@ Keep only findings that change how we work. Revise when stronger evidence arrive
   U²-NetP cleared every sampled corner yet broke arches and retained some
   orbital background. A silhouette can carry useful shape and preparation
   artifacts together. [E008](../experiments/E008-background/README.md)
+- **Keep the same possible predictions when target coverage differs.**
+  RMNH had no fresh common pipistrelles, yet that species was the most
+  frequent wrong answer for both RMNH whiskered bats with fusion.
+  Dropping the class would hide the failure. [E009](../experiments/E009-replication/README.md)

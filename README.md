@@ -2,7 +2,7 @@
 
 An animal skull identifier for [Skull Collection](https://github.com/Rasmus-allesoee/skull_website). The research goal is to identify a previously unseen specimen from one or more photographs and know when the evidence supports only a broader taxon.
 
-**Status** · [Background removal study](experiments/E008-background/README.md) on 64 museum specimens across ten labels. Field performance and confidence remain untested.
+**Status** · [Fresh silhouette comparison](experiments/E009-replication/README.md) on 42 new museum skulls. Adding shape improved average transfer at two training examples per species but hurt whiskered bats. Field performance and confidence remain untested.
 
 [Current state](STATE.md) · [Research plan](docs/plan.md) · [Experiments](experiments/INDEX.md) · [Source inventory](datasets/README.md) · [Working agreement](AGENTS.md)
 

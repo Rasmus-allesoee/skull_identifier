@@ -31,12 +31,15 @@ def winners(draws):
     return result
 
 
-def compare(train, test, features, depth, methods=METHODS):
+def compare(train, test, features, depth, methods=METHODS, *, candidates=None):
     if {r["key"] for r in train} & {r["key"] for r in test} or {
         r["collection"] for r in train
     } & {r["collection"] for r in test}:
         raise ValueError("Overlapping train and test")
-    labels = sorted({r["label"] for r in test})
+    observed = {r["label"] for r in test}
+    labels = sorted(observed if candidates is None else candidates)
+    if not observed or not observed.issubset(labels) or len(labels) != len(set(labels)):
+        raise ValueError("Invalid target or candidate labels")
     counts = Counter(r["label"] for r in train)
     if set(counts) != set(labels) or (depth and min(counts.values()) < depth):
         raise ValueError("Unmatched classes")

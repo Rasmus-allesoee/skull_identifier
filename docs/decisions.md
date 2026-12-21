@@ -43,3 +43,9 @@ Revisit the encoder when alternatives can be compared on matched samples.
 lost accuracy at matched depth. Retain the silhouettes for paired research.
 Require replication on fresh specimens before promoting the exploratory
 combination. Reconsider higher resolution segmentation when hardware permits.
+
+**D009 · Carry original plus silhouette as a challenger** —
+[E009](../experiments/E009-replication/README.md). The fresh two-example
+test improved in both directions. Keep D008's original RGB reference.
+Reconsider the default after testing other views and photographic styles,
+with particular attention to the repeated whiskered bat regression.
