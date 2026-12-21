@@ -46,7 +46,7 @@ def base(c):
     return c.removesuffix(".a").casefold()
 
 
-def select():
+def select(quotas_by_label=QUOTA, *, experiment=7, exclude=()):
     archive = Path("data/raw/naturalis.zip")
     if (
         digest(archive.read_bytes())
@@ -69,6 +69,7 @@ def select():
         for c, (_, lat, pal) in pairs.items()
         if any(digest(url.encode()) in prior for url in (lat, pal))
     }
+    used.update(base(r["catalog"]) for r in exclude)
     for r in old:
         c = r["catalog"]
         if (
@@ -79,7 +80,7 @@ def select():
             raise ValueError("E006 linkage changed")
     selected = []
     depth = []
-    for label, quotas in QUOTA.items():
+    for label, quotas in quotas_by_label.items():
         for src, q in zip(("RMNH", "ZMA"), quotas, strict=True):
             pool = [
                 c
@@ -87,7 +88,7 @@ def select():
                 if name == label and c.startswith(src + ".")
             ]
             fresh = {}
-            for c in sorted(pool, key=lambda k: digest(("E007:" + k).encode())):
+            for c in sorted(pool, key=lambda k: digest((f"E{experiment:03}:" + k).encode())):
                 if base(c) not in used:
                     fresh.setdefault(base(c), c)
             eligible = sum(r["label"] == label and r["collection"] == src for r in old)
@@ -123,7 +124,7 @@ def select():
                     raise ValueError("Verify source")
                 selected.append(
                     dict(
-                        key=f"7-{len(selected) + 1:02}",
+                        key=f"{experiment}-{len(selected) + 1:02}",
                         label=label,
                         collection=src,
                         catalog=c,
@@ -147,7 +148,8 @@ def select():
                         },
                     )
                 )
-    if len(selected) != 34 or len({base(r["catalog"]) for r in selected}) != 34:
+    expected = sum(map(sum, quotas_by_label.values()))
+    if len(selected) != expected or len({base(r["catalog"]) for r in selected}) != expected:
         raise ValueError("Unexpected panel")
     return selected, depth
 
@@ -156,7 +158,7 @@ def source(r):
     return CACHE / digest(r["media"]["identifier"].encode())
 
 
-def acquire(panel, fetch):
+def acquire(panel, fetch, out=OUT):
     for i, r in enumerate(panel):
         path = source(r)
         if not path.exists():
@@ -193,9 +195,9 @@ def acquire(panel, fetch):
                 (x, y + 505), r["key"] + " " + r["label"] + " " + r["collection"]
             )
         if i % 8 == 7 or i == len(panel) - 1:
-            sheet.save(OUT / f"sheet{i // 8}.jpg", quality=95)
+            sheet.save(out / f"sheet{i // 8}.jpg", quality=95)
         print(r["key"], path.stat().st_size, flush=True)
-    (OUT / "audit.json").write_text(json.dumps(panel, indent=2))
+    (out / "audit.json").write_text(json.dumps(panel, indent=2))
 
 
 if __name__ == "__main__":
