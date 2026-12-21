@@ -25,7 +25,8 @@ including the current plan. A default is a starting point, never a veto on ideas
   outputs in results/E###/. Negative results count. For costly work, first say
   what evidence would change the decision and what budget stops the run.
 - Try distant ideas in experiments/E###-slug/ or a short branch when useful.
-  Combine coherent changes. Isolate causes only when it affects the decision.
+  Run connected experiments together when efficient, without waiting for another
+  prompt. Isolate causes when it affects the decision.
   Reuse one evaluator and frozen splits for comparisons. Promote useful code,
   remove obsolete switches and keep discarded ideas recoverable in Git.
 - Put durable changes of direction in docs/decisions.md. Keep the plan editable.
