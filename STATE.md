@@ -1,54 +1,48 @@
 # State · 21 December 2026
 
-**E006 complete · Next priority is specimen depth across collections.**
-We have a working local species classifier for reviewed palatal crops.
-The product goal remains reliable identification of unfamiliar skulls from
-user photos with ranked suggestions, calibrated confidence and taxonomic fallback.
+**E007 complete · Next priority is a paired background removal test.**
+Goal: reliable identification of unfamiliar skulls from user photographs,
+ranked species suggestions and a calibrated higher-taxon fallback.
 
 ## Current evidence
 
-- [E006 report and replay](experiments/E006-baseline/README.md) ·
-  [Predictions](results/E006/predictions.csv) · [Collection counts](results/E006/sources.csv).
-  DINOv2-S/14 plus cosine class prototypes scored 29/36 correct, 78.3% macro
-  recall across ten labels. Background alone reached 39.8% macro recall.
-- Nine shared labels fell from 79.6% to 57.4% macro recall across collections.
-  The gap persisted at one training example per class. Bats and martens
-  deserve targeted review. All foxes were on grids.
-- These are development results on 3–5 specimens per label. No sealed test,
-  independent phone photos, calibrated probabilities or website deployment.
-  Treat source labels as provisional. See D004–D007 and docs/lessons.md.
+- [E007 report](experiments/E007-depth/README.md) · [Results](results/E007/summary.csv)
+  · [Remaining depth](results/E007/availability.csv). The 64 development
+  specimens cover ten labels in both RMNH and ZMA. At one → two training
+  specimens per label, mean cross-collection macro recall rose 51.5% → 59.1%.
+  The same background corners rose 42.6% → 44.9%. Direction matters.
+- Eight labels support three specimens per source. A third gave a smaller
+  gain than corners. On E006's original 33 transfer targets, expanding training
+  still produced 20 correct. Keep E006 replayable and E007 groups frozen.
+- Pay particular attention to whiskered bats and common pipistrelles.
+  With all training individuals, common pipistrelles scored 0/6. There
+  are no remaining RMNH common pipistrelle pairs in the index.
+- Same provider, small samples, provisional names, potential imaging
+  shortcuts. No independent field benchmark or confidence calibration.
+  Keep prior ink masks on hold. Do not feed review panels to models.
 
-## Local setup and constraints
+## Reuse and constraints
 
-- No live jobs. Intel Mac, about 21 GiB free before E006. No cloud spend.
-  The isolated encoder environment .local/e006 and runs/E006 total ~345 MiB.
-  Two CPU threads extracted 72 vectors in 12–14 seconds per run.
-- Run make check with .venv. Use PYTHONPATH=src and the E006 replay commands
-  for research. src/skullid owns offline features and prototypes. The local
-  audit.json maps review keys to sources. vectors.json supports cheap replays.
-  Inspect runs/E006/review.html for the mistakes and runs/E006/corners.png
-  for the control. Keep the original locks and results intact.
-- Use assisted review. Keep masked derivatives and marked originals on hold.
-  Group all related views and reshoots before splitting. No training on sheets.
-  Keep data, model weights and generated runs private.
-
-## Sampling constraints
-
-The local pairs index lists only two RMNH Pipistrellus pipistrellus candidates,
-both already included, versus 26 total in ZMA. Martes martes has just 8 per
-collection. Callosciurus notatus has 11 ZMA candidates despite zero ZMA in
-E006. These are counts before exclusions, deduplication and crop review.
-Report scarce cells separately when comparing training depths.
+- No live research jobs or cloud spend. Intel Mac, about 20 GiB free before
+  E007. The pilot added 82 MB of photos and ~10 MiB of local products.
+  No additional model dependencies. Run make check with .venv and use
+  .local/e006 for ONNX. See E007 report for replay commands.
+- experiments/E007-depth/freeze.py reviewed() reconstructs all 64 native
+  inputs. Check groups.sha256 before scoring. compare.py integrates over
+  training subsets. Use new output paths for future experiments. Keep
+  runs/E006 and runs/E007 caches and original data intact.
+- GitHub main is public. The user explicitly authorized pushing verified
+  code, docs and compact results by default. Keep all media and private
+  records local and leave unrelated changes alone.
 
 ## Next prompt
 
-Start E007. Test whether more independent specimens improve cross-collection
-identification. Use the local Naturalis pair index to measure remaining depth
-for the E006 species by collection. Prioritize underrepresented collection
-cells and bat and marten confusions. Bound any selective pilot acquisition
-before fetching, stay local and avoid bulk downloads. Recheck rights, labels,
-duplicate groups and visual eligibility. Freeze the expanded development
-groups before scoring. Reuse E006 features and controls where compatible.
-Compare matched training depths on identical held-out specimens and report
-collection-specific errors and background performance. Keep the E006 panel
-replayable. Defer fine-tuning, confidence claims and website integration.
+Start E008. Test whether removing background helps cross-collection
+identification on E007's frozen panel. Consider BiRefNet given prior success
+on skull photos. Check model access, terms, disk, RAM and CPU cost before
+downloading. Start with a small local feasibility check. Inspect preservation
+of teeth, thin arches and openings, including bats. Compare original and
+segmented crops at identical scale and training depths, keep failures in
+the denominator and include a silhouette control. Separate developmental
+mask choices from evaluation. No new specimen acquisition, fine-tuning,
+confidence claims or website work.

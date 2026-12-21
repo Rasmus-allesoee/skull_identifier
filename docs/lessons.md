@@ -25,3 +25,7 @@ Keep only findings that change how we work. Revise when stronger evidence arrive
   Corners alone identified 13/36 specimens. Crop macro accuracy on nine shared
   labels fell from 79.6% to 57.4% when training on the opposite collection.
   A gap remained with training depth matched. [E006](../experiments/E006-baseline/README.md)
+- **Measure added depth on matched targets.** The second training individual
+  improved both transfer directions on average. Adding all available examples
+  on the original targets exchanged four correct and four wrong predictions.
+  Check which species gain or lose. [E007](../experiments/E007-depth/README.md)

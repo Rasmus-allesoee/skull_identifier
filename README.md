@@ -2,7 +2,7 @@
 
 An animal skull identifier for [Skull Collection](https://github.com/Rasmus-allesoee/skull_website). The research goal is to identify a previously unseen specimen from one or more photographs and know when the evidence supports only a broader taxon.
 
-**Status** · [First local classification baseline](experiments/E006-baseline/README.md) on 36 museum specimens across ten labels. Field performance and confidence remain untested.
+**Status** · [Cross-collection baseline](experiments/E007-depth/README.md) on 64 museum specimens across ten labels. Field performance and confidence remain untested.
 
 [Current state](STATE.md) · [Research plan](docs/plan.md) · [Experiments](experiments/INDEX.md) · [Source inventory](datasets/README.md) · [Working agreement](AGENTS.md)
 

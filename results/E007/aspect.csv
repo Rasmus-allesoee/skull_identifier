@@ -1,0 +1,17 @@
+panel,depth,target,method,n,classes,train,accuracy,macro
+ten,1,RMNH,aspect,31,10,10,0.185484,0.192535
+ten,1,ZMA,aspect,33,10,10,0.195777,0.186696
+ten,2,RMNH,aspect,31,10,20,0.179709,0.189403
+ten,2,ZMA,aspect,33,10,20,0.173837,0.171159
+ten,all,RMNH,aspect,31,10,33,0.16129,0.175
+ten,all,ZMA,aspect,33,10,31,0.121212,0.116667
+eight,1,RMNH,aspect,26,8,8,0.213408,0.212384
+eight,1,ZMA,aspect,27,8,8,0.21845,0.218043
+eight,2,RMNH,aspect,26,8,16,0.212369,0.216242
+eight,2,ZMA,aspect,27,8,16,0.215211,0.216264
+eight,3,RMNH,aspect,26,8,24,0.192308,0.197917
+eight,3,ZMA,aspect,27,8,24,0.194444,0.197917
+original,all,RMNH,aspect,19,9,14,0.263158,0.222222
+original,all,ZMA,aspect,14,9,19,0.071429,0.111111
+expanded,all,RMNH,aspect,19,9,30,0.105263,0.083333
+expanded,all,ZMA,aspect,14,9,28,0.071429,0.055556
