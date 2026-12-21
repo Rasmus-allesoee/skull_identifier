@@ -1,23 +1,22 @@
 # State · 21 December 2026
 
-**E004 complete.** Local development only. No jobs, model training, network
-acquisition, cloud spending or changes to the website.
+**E005 complete.** Local only. No live jobs, new downloads, training, cloud
+spending or website changes. No masked derivatives released.
 
-- [E004](experiments/E004-masks/README.md) provisionally recovered six second
-  views after one revision. E003 reference coverage would go from 5 to 11
-  complete pairs while remaining at 15 specimens. No training clearance.
-- Compare runs/E004/reviewed.png, controls.png, jaws.png and extra.png.
-  Inspect 12l especially. No changes were detected in 37 source files.
-  Keep all originals, masks and derivatives grouped for development.
-- The E003 conservative filter accepted both isolated jaw halves from one
-  squirrel and rejected seven V-shaped arrangements. Continue assisted review.
-- [E003](experiments/E003-triage/README.md) defines triage. See D005–D006
-  and docs/lessons.md for evidence and pending checks.
+- [E005](experiments/E005-jaws/README.md) rejected the added symmetry gate.
+  Both filters let isolated mandibles from the same three specimens through.
+  Keep assisted review and D005–D006. No further filter tuning planned.
+- 52 candidate palatal catalogues across 25 nominal labels from E002/E003/E005.
+  Ten labels have at least three candidates each. These are development
+  records with differing review standards. Check them before using them.
+- [E004](experiments/E004-masks/README.md) masks remain review only.
+  Neither mask nor ink effects on predictions are known.
 
 ## Next prompt
 
-Start E005. Test a targeted way to distinguish compact detached jaws from
-crania while retaining the clean palatal controls. Compare with E003 and
-report false acceptance and useful views lost by specimen. Separate follow-up
-development from fresh evidence. Keep it small and local. No training on review
-sheets or release of masked derivatives.
+Start E006. Build the smallest informative species classification baseline
+from clean reviewed palatal crops. Recheck labels, rights and duplicate
+groups, then compare frozen pretrained features with majority and background
+controls on identical specimen-grouped folds. Report per-specimen predictions,
+macro accuracy, confusion and source imbalance. Keep local, bound dependencies
+and compute first. No review sheets, identifiers or masked derivatives as inputs.

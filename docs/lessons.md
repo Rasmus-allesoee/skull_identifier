@@ -17,3 +17,7 @@ Keep only findings that change how we work. Revise when stronger evidence arrive
   A tight mask can leave ink even with zero overlap on protected areas.
   Compact detached squirrel jaws passed the same filter that rejected open
   V-shaped jaws. [E004](../experiments/E004-masks/README.md)
+- **Count affected individuals before adopting a filter.** A symmetry check
+  halved false passes on isolated jaw halves while still passing one half
+  from every affected specimen. All three new useful losses were from ZMA.
+  [E005](../experiments/E005-jaws/README.md)

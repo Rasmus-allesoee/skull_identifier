@@ -26,11 +26,12 @@ def select():
     old = [r for n in (2, 3) for r in rows(Path(f"runs/E00{n}/manifest.csv"))]
     used = {r["catalog"] for r in old}
     seen = {r["sha256"] for r in old}
+    selected = set((HERE / "urls.sha256").read_text().split())
     for r in rows(Path("runs/pairs.csv")):
         if r["catalogNumber"] in used:
             continue
         path = Path("data/previews") / sha(r["pal"].encode())
-        if path.exists():
+        if path.name in selected:
             digest = sha(path.read_bytes())
             if digest in seen:
                 raise ValueError("Duplicate file")
