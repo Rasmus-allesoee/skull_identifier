@@ -1,0 +1,5 @@
+method,completed,mean_seconds,peak_mib,teeth_kept,arch_kept,bone_kept,clear_removed,decision
+colour,6,0.0031,34.7,18/18,7/7,17/18,18/18,dark surface holes
+u2netp,6,0.5144,339.5,18/18,7/7,18/18,17/18,selected
+u2net,6,1.1411,548.0,18/18,7/7,18/18,17/18,posterior rim cut
+lite,1,45.4872,4779.2,,,,,stopped for resource overrun
