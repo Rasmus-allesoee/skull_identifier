@@ -1,21 +1,23 @@
 # State · 21 December 2026
 
-**E003 complete.** Local research only. No model training, bulk acquisition,
-uploads, cloud work or live jobs. Website unchanged.
+**E004 complete.** Local development only. No jobs, model training, network
+acquisition, cloud spending or changes to the website.
 
-- [E003](experiments/E003-triage/README.md) froze sampling and rules at eff2181.
-  In 20 fresh pairs, assisted review kept 19 of 20 useful views. Conservative
-  filtering passed two damaged crops. No new isolated jaws appeared.
-- Keep the 20 specimens in development. The second pass is a same-reviewer
-  reference. See [lessons](docs/lessons.md) and D005 in docs/decisions.md.
-- [E001](experiments/E001-global-audit.md) and [E002](experiments/E002-crops/README.md)
-  describe the archive, candidate selection and cropper. The private image
-  cache and runs/E003/examples.png are local. Never train on review sheets.
+- [E004](experiments/E004-masks/README.md) provisionally recovered six second
+  views after one revision. E003 reference coverage would go from 5 to 11
+  complete pairs while remaining at 15 specimens. No training clearance.
+- Compare runs/E004/reviewed.png, controls.png, jaws.png and extra.png.
+  Inspect 12l especially. No changes were detected in 37 source files.
+  Keep all originals, masks and derivatives grouped for development.
+- The E003 conservative filter accepted both isolated jaw halves from one
+  squirrel and rejected seven V-shaped arrangements. Continue assisted review.
+- [E003](experiments/E003-triage/README.md) defines triage. See D005–D006
+  and docs/lessons.md for evidence and pending checks.
 
 ## Next prompt
 
-Start E004. Test whether localized accession numbers can be masked without
-losing diagnostic anatomy using E003's six plausible cases. Preserve originals,
-compare against clean controls, inspect masks at native resolution and quantify
-recovered pairs separately from additional specimens. Include difficult
-jaw-only controls as a separate rejection check. Keep it local and small.
+Start E005. Test a targeted way to distinguish compact detached jaws from
+crania while retaining the clean palatal controls. Compare with E003 and
+report false acceptance and useful views lost by specimen. Separate follow-up
+development from fresh evidence. Keep it small and local. No training on review
+sheets or release of masked derivatives.

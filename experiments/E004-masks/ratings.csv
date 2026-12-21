@@ -1,0 +1,18 @@
+id,variant,residual,visible_loss,uncertain,comment
+07l,polygon,0,0,0,number hidden above visible suture
+07l,box,0,0,0,more surface hidden
+12l,polygon,1,0,1,small dark remnant near upper boundary seen at magnification
+12l,box,0,1,0,crosses lower tooth region and outer edge
+12l,revision,0,0,0,clean after adjustment but very little clearance at lower border
+13l,polygon,0,0,0,below lower teeth
+13l,box,0,0,0,close to lower border
+14l,polygon,0,0,0,clear of visible tooth margin
+14l,box,0,1,0,overlaps tooth margin
+15l,polygon,0,0,0,local vault surface hidden
+15l,box,0,0,0,local vault surface hidden
+20l,polygon,0,0,0,clear of contour and arch
+20l,box,0,0,0,more surface hidden
+07l,sham,na,0,0,texture lost above suture
+13l,sham,na,0,0,blanked patch below teeth and away from mental foramina
+15l,sham,na,0,0,discoloration and surface texture hidden
+24l,sham,na,0,0,subtle tonal gradient hidden

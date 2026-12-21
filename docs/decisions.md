@@ -25,3 +25,9 @@ screening for residual identifiers and non-cranial material.
 Keep visual review for all proposals. Store numeric marks separately from
 taxonomic text and preserve possible salvage cases. Require independent checks
 of masked derivatives and new jaw-only examples before relaxing review.
+
+**D006 · Retain manually masked candidates for review only** — [E004](../experiments/E004-masks/README.md).
+Keep a separate lossless derivative and mask linked to the source specimen.
+Count additional angles separately from new specimens. Require independent
+anatomical review and a check for mask-based shortcuts before training use.
+Retain compact detached jaws in rejection tests.

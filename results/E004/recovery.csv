@@ -1,0 +1,5 @@
+policy,masked_px,views,specimens,pairs,added_views,added_specimens,added_pairs
+baseline,0,20,15,5,0,0,0
+box,34603,24,15,9,4,0,4
+polygon,21600,25,15,10,5,0,5
+after_review,21921,26,15,11,6,0,6

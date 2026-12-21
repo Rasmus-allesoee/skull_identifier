@@ -13,3 +13,7 @@ Keep only findings that change how we work. Revise when stronger evidence arrive
   both views when one had ink would have lost seven clean partners in E003.
   A palatal-only rule avoided marked crops but still passed damaged material.
   Test leakage and anatomical failure separately. [E003](../experiments/E003-triage/README.md)
+- **Check the edges of a mask and the shape of the negative controls.**
+  A tight mask can leave ink even with zero overlap on protected areas.
+  Compact detached squirrel jaws passed the same filter that rejected open
+  V-shaped jaws. [E004](../experiments/E004-masks/README.md)
