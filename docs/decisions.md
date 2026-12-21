@@ -37,3 +37,9 @@ Retain compact detached jaws in rejection tests.
 folds and compare against training majority and background on the same groups.
 Prioritize more individuals per collection and independent photographic styles.
 Revisit the encoder when alternatives can be compared on matched samples.
+
+**D008 · Keep original palatal crops as the reference input** —
+[E008](../experiments/E008-background/README.md). U²-NetP replacement
+lost accuracy at matched depth. Retain the silhouettes for paired research.
+Require replication on fresh specimens before promoting the exploratory
+combination. Reconsider higher resolution segmentation when hardware permits.

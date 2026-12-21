@@ -9,3 +9,4 @@
 | [E005](E005-jaws/README.md) | Does palatal symmetry reject compact jaws? | Drop the gate. Same three specimens slipped through and three more clean crania were lost. |
 | [E006](E006-baseline/README.md) | Do frozen features beat background cues on unseen individuals? | Yes on this pilot. Increase depth across collections before model tuning. |
 | [E007](E007-depth/README.md) | Does balanced training depth help across collections? | A second specimen gained 7.6 points. Keep balanced sampling and test background removal on fixed groups. |
+| [E008](E008-background/README.md) | Does foreground segmentation improve transfer? | Retain original crops. Test the exploratory original + silhouette combination on fresh groups. |

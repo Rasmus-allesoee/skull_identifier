@@ -29,3 +29,7 @@ Keep only findings that change how we work. Revise when stronger evidence arrive
   improved both transfer directions on average. Adding all available examples
   on the original targets exchanged four correct and four wrong predictions.
   Check which species gain or lose. [E007](../experiments/E007-depth/README.md)
+- **Check interior openings and thin bone after removing backgrounds.**
+  U²-NetP cleared every sampled corner yet broke arches and retained some
+  orbital background. A silhouette can carry useful shape and preparation
+  artifacts together. [E008](../experiments/E008-background/README.md)
