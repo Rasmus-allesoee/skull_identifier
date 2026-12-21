@@ -49,3 +49,9 @@ combination. Reconsider higher resolution segmentation when hardware permits.
 test improved in both directions. Keep D008's original RGB reference.
 Reconsider the default after testing other views and photographic styles,
 with particular attention to the repeated whiskered bat regression.
+
+**D010 · Preserve view identity and accept single views** —
+[E010](../experiments/E010-views/README.md). Use separate palatal and lateral
+references for known views. Preserve palatal RGB as the common comparison.
+Revisit a second-view requirement only with gains over both single views
+across independent styles, relevant relatives and varied jaw positions.

@@ -37,3 +37,7 @@ Keep only findings that change how we work. Revise when stronger evidence arrive
   RMNH had no fresh common pipistrelles, yet that species was the most
   frequent wrong answer for both RMNH whiskered bats with fusion.
   Dropping the class would hide the failure. [E009](../experiments/E009-replication/README.md)
+- **Check actual pose and jaw position before interpreting side views.**
+  Some lateral files showed the palate again. Every retained RMNH whiskered
+  bat had separate jaws while each ZMA animal had associated jaws. A view
+  effect can also reflect preparation. [E010](../experiments/E010-views/README.md)

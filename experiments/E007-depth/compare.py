@@ -32,10 +32,16 @@ def winners(draws):
 
 
 def compare(train, test, features, depth, methods=METHODS, *, candidates=None):
-    if {r["key"] for r in train} & {r["key"] for r in test} or {
-        r["collection"] for r in train
-    } & {r["collection"] for r in test}:
+    if {r["collection"] for r in train} & {r["collection"] for r in test}:
         raise ValueError("Overlapping train and test")
+    yield from compare_groups(train, test, features, depth, methods, candidates=candidates)
+
+
+def compare_groups(train, test, features, depth, methods, *, candidates):
+    """Allow mixed collections only for an explicitly group-held-out protocol."""
+    keys = [r["key"] for r in train + test]
+    if len(set(keys)) != len(keys):
+        raise ValueError("Overlapping train and test or repeated specimen")
     observed = {r["label"] for r in test}
     labels = sorted(observed if candidates is None else candidates)
     if not observed or not observed.issubset(labels) or len(labels) != len(set(labels)):

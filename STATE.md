@@ -1,48 +1,46 @@
-# State · 21 December 2026
+# State · 22 December 2026
 
-**E009 complete · Keep the RGB reference and carry the combined features
-as a challenger.** Next, test what a second view adds. The goal remains
-reliable identification of unfamiliar skulls from user photographs with
-ranked species and a calibrated higher-taxon fallback.
+**E010 complete · Retain palatal RGB and keep view identity explicit.**
+The biggest outstanding question is transfer beyond Naturalis. The goal
+is reliable identification of unfamiliar skulls in user photographs, ranked
+species suggestions and a calibrated higher-taxon fallback.
 
 ## Current evidence
 
-- [E009 report](experiments/E009-replication/README.md) · [Paired cases](results/E009/paired.csv)
-  · [Species](results/E009/species.csv). Train on E007's opposite collection
-  only. At two individuals per species, original → original plus silhouette
-  gave 58.0 → 60.7% mean recall on 39 fresh targets across nine shared
-  species, all ten competitors retained. Both directions gained 2.7 points.
-  Three more ZMA common pipistrelles enter the all-target results.
-- Whiskered bats regressed again. Fusion missed all three at depth two.
-  At full training depth the shared-species ZMA average fell. See D007–D009.
-  Only palatal museum views from one provider so far. No field, calibration
-  or unknown-species evaluation.
-- [Coverage](results/E009/coverage.csv) · 2,042 unused candidate groups.
-  No fresh RMNH common pipistrelle, ZMA pine marten or ZMA slender squirrel.
-  Exclude all 57 E009 selections including holds from future fresh samples.
+- [E010](experiments/E010-views/README.md) · [Coverage](results/E010/coverage.csv)
+  · [Paired cases](results/E010/paired.csv). Of 106 reviewed palates, 81 side
+  partners reviewed, 23 usable pairs, 25 unchecked. No new individuals.
+  Only four species with pairs in both collections (19 targets). At depth
+  one, RGB palate 86.6%, side 76.7%, both 81.1%. Mismatched views lost
+  21–29 points. Known views throughout. Preparation differs across sources.
+- [E009](experiments/E009-replication/README.md) remains the ten-label
+  development comparison. E008's silhouette challenger improved the mean
+  at depth two but missed all three whiskered bats. See D007–D010.
+  No independent phone, novel species or calibration evidence.
+- Keep all views, duplicates and derivatives of one physical specimen
+  together. Reuse earlier development groups only as such. Exclude prior
+  selections including rejected views from fresh acquisition.
 
 ## Local setup and replays
 
-- No live jobs, blockers or cloud spend. Intel Mac 16 GiB, ~18 GiB free
-  before E009. Added 139 MB of photos and ~10 MiB private runs.
-- E009 protocol and groups frozen at 3c243ea. Keep E006–E009 caches
-  replayable. Use .venv for make check and .local/e006 for ONNX. Follow
-  E009 replay commands. See runs/E009/masks0.jpg through masks2.jpg locally.
-- All 36 E006 individuals have lateral files in the preview cache.
-  Their usability needs review. The 28 E007 additions and 42 E009 targets
-  have no cached lateral partners. Check review history first. Keep views
-  together and hold marked material. Use new run paths.
-- Push verified code, docs and compact results to public main by default.
-  Keep images, weights, raw records and notes private.
+- No live jobs, blockers or cloud spend. Intel Mac 16 GiB and ~17 GiB free
+  before E010. Added 99 MB in the private preview cache and ~9 MiB in runs.
+- Group freeze eec2d1f. Use .venv for make check and .local/e006 for ONNX.
+  See E010 report for replay and runs/E010/pairs.jpg and shapes.jpg for
+  local review. Keep earlier runs intact. No review sheets or ink derivatives
+  in model inputs. Push verified code, docs and compact results to public main.
+- [Source register](datasets/README.md) · [E001 overlap](results/E001/overlap.csv).
+  Existing links and nominal matches need photo, label, rights and duplicate
+  checks. The two collection codes so far share the same provider.
 
 ## Next prompt
 
-Start E010. Test how much a change of view hurts identification and whether
-a second view helps. Audit cached lateral partners first. Check rights,
-labels, jaw visibility, markings and usable paired depth. Bound any selective
-fetch of missing partners before downloading. Keep specimen groups intact.
-Freeze the feasible comparison before scoring. Compare palatal only, lateral
-only and both on matched individuals and training depths. Report coverage,
-collection effects and bat, marten and squirrel errors. Keep RGB as reference
-and test the frozen silhouette challenger where feasible. Stay local.
-No tuning on evaluation targets, cloud, confidence claims or website work.
+Start E011. Audit whether we can build a small independent development
+benchmark outside Naturalis for the current species. Check cached E001
+museum and field leads first. Prioritize actual skull photographs with
+credible labels, known views and independent specimens. Bound any selective
+retrieval before fetching and verify rights, duplicates and identifiers.
+Freeze eligible targets and competitors before scoring. Where feasible,
+compare the existing RGB reference and silhouette challenger on matched
+views. Report coverage gaps, preparation effects and species errors. Keep
+the work local. No outreach, cloud, fine-tuning, confidence claims or website work.
