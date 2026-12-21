@@ -1,0 +1,5 @@
+protocol,method,expected_accuracy,expected_macro
+shared,crop,0.71803,0.70419
+shared,background,0.3728,0.40818
+transfer,crop,0.59848,0.57685
+transfer,background,0.36458,0.37899

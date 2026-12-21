@@ -14,8 +14,10 @@ HERE = Path(__file__).resolve().parent
 OUT = Path("runs/E006")
 ARCHIVE = Path("data/raw/naturalis.zip")
 sys.path.insert(0, str(HERE.parent / "E005-jaws"))
-from crop import crop  # noqa: E402
 from panel import locked, rows  # noqa: E402
+
+sys.path.insert(0, str(HERE.parent / "E002-crops"))
+from crop import crop  # noqa: E402
 
 
 def digest(data):

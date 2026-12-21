@@ -31,3 +31,9 @@ Keep a separate lossless derivative and mask linked to the source specimen.
 Count additional angles separately from new specimens. Require independent
 anatomical review and a check for mask-based shortcuts before training use.
 Retain compact detached jaws in rejection tests.
+
+**D007 · Use frozen DINOv2-S/14 and cosine class prototypes as the reference**
+— [E006](../experiments/E006-baseline/README.md). Preserve the development
+folds and compare against training majority and background on the same groups.
+Prioritize more individuals per collection and independent photographic styles.
+Revisit the encoder when alternatives can be compared on matched samples.

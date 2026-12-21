@@ -7,3 +7,4 @@
 | [E003](E003-triage/README.md) | Can conservative filtering safely replace crop review? | Keep assisted review. Hold marked views individually. |
 | [E004](E004-masks/README.md) | Can local masks preserve anatomy, and do compact jaws fool rejection? | Six candidate pairs recovered after one revision, zero new specimens. Keep jaw review. |
 | [E005](E005-jaws/README.md) | Does palatal symmetry reject compact jaws? | Drop the gate. Same three specimens slipped through and three more clean crania were lost. |
+| [E006](E006-baseline/README.md) | Do frozen features beat background cues on unseen individuals? | Yes on this pilot. Increase depth across collections before model tuning. |

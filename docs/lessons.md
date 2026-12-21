@@ -21,3 +21,7 @@ Keep only findings that change how we work. Revise when stronger evidence arrive
   halved false passes on isolated jaw halves while still passing one half
   from every affected specimen. All three new useful losses were from ZMA.
   [E005](../experiments/E005-jaws/README.md)
+- **Keep background and collection controls in species comparisons.**
+  Corners alone identified 13/36 specimens. Crop macro accuracy on nine shared
+  labels fell from 79.6% to 57.4% when training on the opposite collection.
+  A gap remained with training depth matched. [E006](../experiments/E006-baseline/README.md)
