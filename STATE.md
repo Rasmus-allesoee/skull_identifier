@@ -1,43 +1,42 @@
 # State · 22 December 2026
 
-**E011 complete · The reference roughly halves outside Naturalis.**
-The bottleneck is now robustness to new photographic styles. The goal is reliable
-identification of unfamiliar skulls in user photographs, ranked species
+**E012 complete · BioCLIP 2 with style suppression is the challenger to beat.**
+The bottleneck is now species that look alike and species we cannot test outside Naturalis.
+The goal is reliable identification of unfamiliar skulls in user photographs, ranked species
 suggestions and a calibrated higher-taxon fallback.
 
 ## Current evidence
 
-- [E011](experiments/E011-independent/README.md) · 51 independent skulls.
-  Mean recall over four species is 88% within Naturalis and 45% in other museums.
-  Finder foxes 8/17. The silhouette challenger got 49% and 9/17 but lost both
-  slender squirrels RGB had right, so RGB stays the reference. See D011.
-- All eight Naturalis foxes lie on blue grid paper. Blacking out the background
-  lifted museum foxes from 2/10 to 8/10 but helped neither squirrels nor finder
-  foxes. Post hoc lead, not a chosen method.
-- No bats outside Naturalis. Pine marten and weasel have one skull each. No
-  independent phone set, novel species or calibration evidence.
-- Inside Naturalis, [E009](experiments/E009-replication/README.md) is the ten-label
-  comparison and [E010](experiments/E010-views/README.md) covers views.
+- [E012](experiments/E012-transfer/README.md) · One frozen change, one confirmation on 49
+  unseen skulls. Finder foxes 4/29 to 23/29, plantain squirrels 3/20 to 18/20, no false foxes.
+  The squirrel gain is not proof, since slender squirrels are called plantain too. See D012.
+- Exploratory on the same skulls: BioCLIP 2 on the RGB crop, suppressed, Naturalis references
+  only, gets 27/29 foxes. It scores 91% inside Naturalis and the right family for 50 of
+  51 panel skulls. Simplest strong recipe so far.
+- Skull length splits slender (34–39 mm) from plantain squirrels (44–56 mm) for 36 of 37
+  skulls. No encoder sees size.
+- Outside Naturalis we still have one or two skulls each of pine marten, stone marten and
+  weasel, and no bats. No phone set, novel species or calibration evidence.
 
 ## Setup and data
 
-- No live jobs or cloud spend. About 17 GiB free on the Intel Mac.
-- src/skullbench/ holds the shared evaluator, masks and locked 106-skull bank.
-  E007, E009 and E010 replay to identical tables with it.
-- Use .venv for make check and .local/e006 with PYTHONPATH=src for models.
+- No live jobs or cloud spend. About 17 GiB free. runs/E012 holds 2.8 GB of weights.
+- src/skullid/ has the pinned encoders and whitening. src/skullbench/sets.py loads the three
+  locked image sets: 106 references, 51 panel skulls and 49 former confirmation skulls.
+- Use .venv for make check and .local/e006 with PYTHONPATH=src for models. The Mac has 16 GB,
+  so run one large encoder at a time.
 - Cards with confounds: [references](datasets/naturalis-palatal.md) ·
-  [independent panel](datasets/independent-palatal.md).
-- Unscored, for confirming one chosen change: 20 Smithsonian plantain squirrels
-  (runs/E011/reserve.json) and 102 finder fox observations.
-- E011 is committed locally and not pushed, as its brief asked for local work.
+  [panel](datasets/independent-palatal.md) · [confirmation](datasets/confirm-fox-squirrel.md).
+- **No reserve is left.** Any new claim needs fresh skulls. iNaturalist shows about 74 pine
+  marten, 24 stone marten, 24 red squirrel and 1,000 fox bone observations under noncommercial
+  licences, against 9, 2, 1 and 167 open ones. Using them needs the owner's decision.
 
 ## Next prompt
 
-Start E012. Find out what best closes the gap outside Naturalis, on the E011
-panel as development data. Compare two levers with the same evaluator: a stronger
-frozen image encoder, and references from several photographic styles with one
-source left out at a time. Run RGB and skull-on-black for each. State download
-sizes and licences before fetching any weights. Report every species, not only
-the mean, and check that fox gains do not turn squirrels into foxes. Freeze one
-change, then confirm it once on the unscored squirrels and finder foxes.
-Keep it local. No cloud, fine-tuning, outreach or website work.
+Start E013 on BioCLIP 2 with style suppression. First, add optional skull length as a second
+input and measure what it gains for squirrels, martens and weasels when the length is exact,
+rough or missing. Naturalis lengths need a scale on the original photographs, so check that
+first. Second, build a fresh finder test covering martens, weasels and squirrels as well as
+foxes, from open licences and any others the owner approves, with whole observers kept
+together. Compare the RGB and skull-on-black recipes there and freeze one. Report species and
+family, and test every added source both left in and left out.

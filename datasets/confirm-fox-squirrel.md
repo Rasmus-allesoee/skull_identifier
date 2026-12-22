@@ -1,7 +1,7 @@
 # Fox and squirrel confirmation set v1
 
-**Role.** One confirmation of one frozen change. Status is in the
-[E012 report](../experiments/E012-transfer/README.md). Development data after its first use.
+**Role.** Confirmed one frozen change on 22 December 2026, see the
+[E012 report](../experiments/E012-transfer/README.md). **Development data since then.**
 **Source.** 20 plantain squirrels from the Smithsonian through GBIF (CC0) and 29 red foxes
 from research-grade iNaturalist observations annotated as bone (CC0 or CC BY).
 Credits and links are in runs/bank/confirm-fox-squirrel-v1/records.json.

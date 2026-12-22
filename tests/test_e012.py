@@ -150,3 +150,34 @@ def test_guards_catch_a_style_that_becomes_a_species(script):
     assert not found["better", "other sources"]["eligible"]
     assert found["safe", "other sources"]["eligible"]
     assert not found["safe", "same source"]["eligible"]  # Never a transfer result.
+
+
+def test_frozen_setting_follows_the_written_rule():
+    settings = read(RESULTS / "settings.csv")
+    fields = ("lever", "encoder", "input", "references")
+    eligible = [r for r in settings if r["eligible"] == "True"]
+    assert [tuple(r[f] for f in fields) for r in eligible] == [
+        ("plain", "dinov2-s", "rgb", "naturalis")
+    ]
+    tested = [
+        r for r in settings if r["fails"] == "species" and r["references"] != "same source"
+    ]
+    best = max(tested, key=lambda r: float(r["score"]))
+    frozen = json.loads((HERE / "frozen.json").read_text())
+    assert all(best[f] == frozen[f] for f in fields)
+
+
+def test_reported_confirmation_matches_its_table():
+    rows = read(RESULTS / "confirmation.csv")
+    review = {r["key"] for r in read(HERE / "review.csv") if r["status"] == "keep"}
+    assert {r["key"] for r in rows} == review
+
+    def hits(label, arm):
+        return sum(float(r[arm]) for r in rows if r["truth"] == label)
+
+    fox, squirrel = "Vulpes vulpes", "Callosciurus notatus"
+    assert (hits(fox, "reference"), hits(fox, "change")) == (4, 23)
+    assert (hits(squirrel, "reference"), hits(squirrel, "change")) == (3, 18)
+    assert not any(r["change_guess"] == fox != r["truth"] for r in rows)
+    late = [r for r in rows if r["after_snapshot"] == "True"]
+    assert len(late) == 15 and sum(float(r["change"]) for r in late) == 11

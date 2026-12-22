@@ -62,3 +62,11 @@ as the main development comparison beside any Naturalis score. Keep RGB as the
 reference, since the silhouette lost both slender squirrels it had right. Report
 a skull-on-black arm next to it. Fox recall inside Naturalis is not evidence of
 fox anatomy. Revisit once each label has references from several photographic styles.
+
+**D012 · Build on BioCLIP 2 with style suppression** —
+[E012](../experiments/E012-transfer/README.md). It is the challenger to beat in every new
+comparison, on both the RGB crop and skull-on-black. Keep DINOv2-S RGB as the fixed yardstick
+until a setting also recovers slender squirrels. Do not scale DINOv2 further. Add references
+from a new source only when the source covers several species, and always test with that
+source left in as well as out. Revisit when size is an input or balanced second-style
+references exist.

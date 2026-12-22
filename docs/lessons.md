@@ -51,3 +51,16 @@ Keep only findings that change how we work. Revise when stronger evidence arrive
   long-eared bat from Brazil proved to be another genus, found only after scoring.
   Check locality against range before the freeze.
   [E011](../experiments/E011-independent/README.md)
+- **Test with a new source left in, not only out.** Finder references that were nearly all
+  foxes looked harmless with the source held out, then turned every other finder skull into a
+  fox when they stayed in. [E012](../experiments/E012-transfer/README.md)
+- **Ask whether species or source decides similarity before buying a bigger model.** In DINOv2
+  two species from one museum were more alike than one species from two museums, and larger
+  versions did not fix it. An encoder trained on species did.
+  [E012](../experiments/E012-transfer/README.md)
+- **A confirmation set must contain the confusable species.** 20 plantain squirrels alone could
+  not show that a setting called every small Asian squirrel plantain.
+  [E012](../experiments/E012-transfer/README.md)
+- **Rehearse a single-use test on skulls with known answers.** Running the confirmation code on
+  the development panel first showed it reproduced every score before the one real run.
+  [E012](../experiments/E012-transfer/README.md)

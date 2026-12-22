@@ -43,7 +43,8 @@ including the current plan. A default is a starting point, never a veto on ideas
   accession text, file names and evaluation metadata out of model inputs.
 - For every new source, tabulate label against backdrop, provider and preparation
   before scoring. Record confounds on its card in datasets/, not only in a report.
-  Check that the pictured animal and its locality match the name.
+  Check that the pictured animal and its locality match the name. Before using it as
+  references, test with that source left in as well as out.
 - Explore on development data. Use a reserved test only for milestone estimates.
   Log the reason and version in that experiment. If test evidence guides design,
   reclassify it as development data and obtain a fresh test before final claims.

@@ -1,0 +1,17 @@
+lever,encoder,input,references,fox,foxes,plantain,squirrels,squirrel_as_fox
+plain,dinov2-s,rgb,naturalis,4.0,29,3.0,20,0
+plain,dinov2-s,rgb,other sources,19.0,29,2.0,20,0
+suppressed,dinov2-s,rgb,naturalis,14.0,29,3.0,20,0
+suppressed,dinov2-s,rgb,other sources,27.0,29,3.0,20,0
+plain,dinov2-s,black,naturalis,9.0,29,9.0,20,5
+plain,dinov2-s,black,other sources,15.0,29,8.0,20,1
+suppressed,dinov2-s,black,naturalis,13.0,29,0.0,20,0
+suppressed,dinov2-s,black,other sources,20.0,29,0.0,20,0
+plain,bioclip2,rgb,naturalis,17.0,29,2.0,20,0
+plain,bioclip2,rgb,other sources,28.0,29,1.0,20,0
+suppressed,bioclip2,rgb,naturalis,27.0,29,6.0,20,0
+suppressed,bioclip2,rgb,other sources,28.0,29,3.0,20,0
+plain,bioclip2,black,naturalis,25.0,29,0.0,20,0
+plain,bioclip2,black,other sources,25.0,29,0.0,20,0
+suppressed,bioclip2,black,naturalis,22.0,29,19.0,20,0
+suppressed,bioclip2,black,other sources,23.0,29,18.0,20,0

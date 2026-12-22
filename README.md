@@ -2,7 +2,7 @@
 
 An animal skull identifier for [Skull Collection](https://github.com/Rasmus-allesoee/skull_website). The research goal is to identify a previously unseen specimen from one or more photographs and know when the evidence supports only a broader taxon.
 
-**Status** · [First test outside Naturalis](experiments/E011-independent/README.md) on 51 independent skulls. The reference that gets 88% of four species right within Naturalis gets 45% in other museums and 8 of 17 foxes photographed by finders. Not ready for real use. Confidence remains untested.
+**Status** · [Second round outside Naturalis](experiments/E012-transfer/README.md). An encoder trained on species, with photographic style suppressed, found 23 of 29 foxes in finder photographs it had never seen. The previous reference found 4. Similar squirrels are still confused, and martens, weasels and bats are barely tested outside one museum. Not ready for real use. Confidence remains untested.
 
 [Current state](STATE.md) · [Research plan](docs/plan.md) · [Experiments](experiments/INDEX.md) · [Source inventory](datasets/README.md) · [Working agreement](AGENTS.md)
 

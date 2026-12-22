@@ -1,6 +1,6 @@
 """Would skull length separate the squirrels? Read it from Smithsonian 1 cm scale bars.
 
-Exploratory, on development skulls only. The bar is the longest thin white line below or
+Exploratory. The bar is the longest thin white line below or
 beside the skull. Length is the crop width, since every one of these skulls lies level.
 """
 
@@ -41,7 +41,8 @@ def bar(im):
 
 if __name__ == "__main__":
     out = []
-    for r in sets.load("independent-palatal-v1")[0]:
+    panel = sets.load("independent-palatal-v1")[0]
+    for r in panel + sets.load("confirm-fox-squirrel-v1")[0]:
         if r["source"] != "USNM" or "sciurus" not in r["label"].lower():
             continue
         with Image.open(source(r)) as im:

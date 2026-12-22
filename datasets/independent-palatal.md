@@ -11,7 +11,7 @@ if any are ever shown.
 Lock in groups.sha256 there, decisions in review.csv.
 **Images.** `skullbench.sets.load("independent-palatal-v1")` returns records, crops and
 masks, checked against the lock beside this card.
-**Held back.** See the [confirmation set](confirm-fox-squirrel.md).
+**Held back.** Nothing. The former reserve became the [confirmation set](confirm-fox-squirrel.md).
 
 ## Known confounds
 
