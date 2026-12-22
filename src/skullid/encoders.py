@@ -1,0 +1,74 @@
+"""Frozen image encoders exported to ONNX. No automatic weight downloads.
+
+Every encoder gets the whole crop, letterboxed on black to 224 px, so teeth and
+rostrum are never cut off. Only the channel statistics and output token differ.
+"""
+
+import hashlib
+from dataclasses import dataclass
+from pathlib import Path
+
+import numpy as np
+import onnxruntime as ort
+from PIL import Image, ImageOps
+
+IMAGENET = ((0.485, 0.456, 0.406), (0.229, 0.224, 0.225))
+CLIP = ((0.48145466, 0.4578275, 0.40821073), (0.26862954, 0.26130258, 0.27577711))
+
+
+@dataclass(frozen=True)
+class Spec:
+    sha: str
+    size: int
+    stats: tuple
+    tokens: bool  # True when the model returns all tokens and the first is the summary
+
+
+SPECS = {
+    "dinov2-s": Spec(
+        "f22797eabf810a75e41de68d378541ebea372122b25c4ce3ef25ff618250c20a", 384, IMAGENET, True
+    ),
+    "dinov2-b": Spec(
+        "320d1012a6fc65b101fc85ca30ee7a47b2e4f6a2e8bd78fb9d7036def0e30cb0", 768, IMAGENET, True
+    ),
+    "dinov2-l": Spec(
+        "305351060a1939d944e2dbe97dd64e4937ce5a220dce254e4cd74c7e4777d6ac", 1024, IMAGENET, True
+    ),
+    "bioclip2": Spec(
+        "b64acb14f867d54770a9adbbaa763c0fc7499d627768f08225d645f5a3c596c1", 768, CLIP, False
+    ),
+}
+
+
+def tensor(im, stats=IMAGENET):
+    square = ImageOps.pad(
+        im.convert("RGB"), (224, 224), method=Image.Resampling.BICUBIC, color="black"
+    )
+    pixels = np.array(square, dtype=np.float32) / 255
+    pixels -= np.array(stats[0], dtype=np.float32)
+    pixels /= np.array(stats[1], dtype=np.float32)
+    return np.ascontiguousarray(pixels.transpose(2, 0, 1)[None])
+
+
+class Encoder:
+    """One image in, one feature list out. Refuses weights that differ from the pin."""
+
+    def __init__(self, name, path, threads=2):
+        self.spec = SPECS[name]
+        with Path(path).open("rb") as f:
+            if hashlib.file_digest(f, "sha256").hexdigest() != self.spec.sha:
+                raise ValueError("Unexpected ONNX model")
+        options = ort.SessionOptions()
+        options.intra_op_num_threads = threads
+        options.inter_op_num_threads = 1
+        self.session = ort.InferenceSession(
+            str(path), options, providers=["CPUExecutionProvider"]
+        )
+        self.input = self.session.get_inputs()[0].name
+
+    def __call__(self, im):
+        out = self.session.run(None, {self.input: tensor(im, self.spec.stats)})[0]
+        shape = (1, 257, self.spec.size) if self.spec.tokens else (1, self.spec.size)
+        if out.shape != shape or not np.isfinite(out).all():
+            raise ValueError("Invalid image features")
+        return (out[0, 0] if self.spec.tokens else out[0]).tolist()

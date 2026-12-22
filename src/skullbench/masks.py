@@ -41,5 +41,14 @@ class Masker:
         )
 
 
+def binary(alpha):
+    return alpha.convert("L").point(lambda x: 255 if x >= 128 else 0)
+
+
 def silhouette(alpha):
-    return alpha.point(lambda x: 255 if x >= 128 else 0).convert("RGB")
+    return binary(alpha).convert("RGB")
+
+
+def on_black(im, mask):
+    """Keep the photographed skull and replace everything outside its mask."""
+    return Image.composite(im, Image.new("RGB", im.size), binary(mask))
