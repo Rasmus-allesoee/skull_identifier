@@ -1,0 +1,32 @@
+Lepus europaeus
+  keep 1
+  hard 1
+Sus scrofa
+  keep 4 7 9-11 28
+  hard 4 7 9-11 28
+Ovis aries
+  keep 1 5 12
+  hard 5 12
+Muntiacus reevesi
+  hard 1 2
+Myocastor coypus
+  keep 1 5
+  hard 1 5
+Mephitis mephitis
+  keep 1
+  hard 1
+Lontra canadensis
+  keep 1 2
+  hard 1 2
+Vombatus ursinus
+  keep 1
+  hard 1
+Microtus arvalis
+  keep 3
+  hard 3
+Microtus agrestis
+  keep 2
+  hard 2
+Tamiasciurus hudsonicus
+  keep 2 3
+  hard 2 3

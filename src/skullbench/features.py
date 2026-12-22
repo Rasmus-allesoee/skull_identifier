@@ -29,6 +29,11 @@ NORTH = "north-references-v1"
 NORTH_TEST = "north-confirmation-v1"
 STRANGERS = "strangers-tuning-v1"
 STRANGERS_TEST = "strangers-confirmation-v1"
+# Many finds per species, and mammals that teach what is not on the list.
+DEEP = "deep-references-v1"
+DEEP_TEST = "deep-confirmation-v1"
+OUTSIDE = "outside-references-v1"
+OUTSIDE_TEST = "outside-confirmation-v1"
 
 
 def lock_of(name):
@@ -69,7 +74,7 @@ if __name__ == "__main__":
         for r in records:
             k = r["key"]
             if k not in done:
-                images = pictures(crops[k], masks[k], wanted)
+                images = pictures(crops[k], masks.get(k), wanted)
                 row = dict(key=k) | {m: encode(im) for m, im in images.items()}
                 f.write(json.dumps(row) + "\n")
                 f.flush()

@@ -1,11 +1,13 @@
-"""Locked image sets: one reviewed crop and one skull mask per physical specimen.
+"""Locked image sets: one reviewed crop per physical specimen, with a skull mask when needed.
 
 A set lives in runs/bank/<name>/ and stays local. Its fingerprint in
-datasets/<name>.sha256 covers every record, crop pixel and mask pixel, so an
-experiment can load it without replaying the acquisition that produced it.
+datasets/<name>.sha256 covers every record and image, so an experiment can load it
+without replaying the acquisition that produced it. Images open when they are asked for,
+because thousands of crops do not fit in memory.
 """
 
 import json
+from collections.abc import Mapping
 from pathlib import Path
 
 from PIL import Image
@@ -14,37 +16,89 @@ from skullbench.common import digest, lock
 
 ROOT = Path("runs/bank")
 LOCKS = Path("datasets")
+QUALITY = 92
+
+
+class Images(Mapping):
+    """Images by key, read from disk on demand."""
+
+    def __init__(self, paths, mode="RGB"):
+        self.paths, self.mode = paths, mode
+
+    def __getitem__(self, key):
+        with Image.open(self.paths[key]) as im:
+            return im.convert(self.mode)
+
+    def __iter__(self):
+        return iter(self.paths)
+
+    def __len__(self):
+        return len(self.paths)
 
 
 def fingerprint(records, crops, masks):
     keys = [r["key"] for r in records]
     if len(set(keys)) != len(keys) or not set(keys) == set(crops) == set(masks):
         raise ValueError("Records, crops and masks differ")
-    if any(crops[k].size != masks[k].size for k in keys):
-        raise ValueError("Mask size differs from its crop")
-    pixels = {k: [digest(x[k].tobytes()) for x in (crops, masks)] for k in keys}
+    pixels = {}
+    for k in keys:
+        crop, mask = crops[k], masks[k]
+        if crop.size != mask.size:
+            raise ValueError("Mask size differs from its crop")
+        pixels[k] = [digest(crop.tobytes()), digest(mask.tobytes())]
     return lock([records, pixels])
 
 
-def save(name, records, crops, masks, root=ROOT, locks=LOCKS):
-    found = fingerprint(records, crops, masks)
-    for folder, images in (("crops", crops), ("masks", masks)):
-        (root / name / folder).mkdir(parents=True, exist_ok=True)
-        for k, im in images.items():
-            im.save(root / name / folder / (k + ".png"))
+def photo_fingerprint(records, paths):
+    """For sets without masks. The files themselves are hashed, so nothing is decoded."""
+    keys = [r["key"] for r in records]
+    if len(set(keys)) != len(keys) or set(keys) != set(paths):
+        raise ValueError("Records and crops differ")
+    return lock([records, {k: digest(paths[k].read_bytes()) for k in keys}])
+
+
+def seal(name, records, found, root, locks):
     (root / name / "records.json").write_text(json.dumps(records, indent=1))
     (locks / (name + ".sha256")).write_text(found + "\n")
     return found
 
 
+def save(name, records, crops, masks, root=ROOT, locks=LOCKS):
+    """Crops and masks as lossless files."""
+    found = fingerprint(records, crops, masks)
+    for folder, images in (("crops", crops), ("masks", masks)):
+        (root / name / folder).mkdir(parents=True, exist_ok=True)
+        for k, im in images.items():
+            im.save(root / name / folder / (k + ".png"))
+    return seal(name, records, found, root, locks)
+
+
+def save_photos(name, records, crops, root=ROOT, locks=LOCKS):
+    """Crops alone as JPEG, for large sets that never need a mask."""
+    folder = root / name / "crops"
+    folder.mkdir(parents=True, exist_ok=True)
+    paths = {}
+    for k in crops:
+        paths[k] = folder / (k + ".jpg")
+        crops[k].convert("RGB").save(paths[k], quality=QUALITY)
+    return seal(name, records, photo_fingerprint(records, paths), root, locks)
+
+
+def records_of(name, root=ROOT):
+    """Records alone, unchecked. Use load, or features that carry the lock, before scoring."""
+    return json.loads((root / name / "records.json").read_text())
+
+
 def load(name, root=ROOT, locks=LOCKS):
-    """Return records, crops and binary masks, or fail on any drift."""
-    records = json.loads((root / name / "records.json").read_text())
-    crops, masks = {}, {}
-    for r in records:
-        for folder, images, mode in (("crops", crops, "RGB"), ("masks", masks, "L")):
-            with Image.open(root / name / folder / (r["key"] + ".png")) as im:
-                images[r["key"]] = im.convert(mode)
-    if fingerprint(records, crops, masks) != (locks / (name + ".sha256")).read_text().strip():
+    """Return records, crops and masks, or fail on any drift. Masks are empty for photo sets."""
+    records, folder = records_of(name, root), root / name
+    photos = {r["key"]: folder / "crops" / (r["key"] + ".jpg") for r in records}
+    if photos and all(p.exists() for p in photos.values()):
+        crops, masks, found = Images(photos), {}, photo_fingerprint(records, photos)
+    else:
+        paths = lambda kind: {r["key"]: folder / kind / (r["key"] + ".png") for r in records}  # noqa: E731
+        crops, masks = Images(paths("crops")), Images(paths("masks"), "L")
+        found = fingerprint(records, crops, masks)
+    if found != (locks / (name + ".sha256")).read_text().strip():
         raise ValueError("Set drift: " + name)
     return records, crops, masks

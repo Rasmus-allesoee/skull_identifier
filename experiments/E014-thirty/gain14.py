@@ -10,9 +10,10 @@ from collections import defaultdict
 from statistics import NormalDist
 
 import numpy as np
-from mix14 import FOLDS, RESULTS, Data, chosen
+from mix14 import RESULTS, Data, chosen
 
 from skullbench.common import digest, rows, write
+from skullbench.north import FOLDS
 from skullid import worlds
 from skullid.evidence import ERROR, fit_lengths, length_terms
 from skullid.species import SPECIES, TYPICAL, family

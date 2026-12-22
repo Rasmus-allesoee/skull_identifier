@@ -1,0 +1,68 @@
+Martes foina
+  keep 1 2
+Martes martes
+  keep 1 2
+Mustela nivalis
+  keep 1
+  hard 1
+Mustela putorius
+  keep 1
+Nyctereutes procyonoides
+  keep 1-4
+  hard 1 2 4
+Urocyon cinereoargenteus
+  keep 1-6
+  hard 1 2 5 6
+Ursus americanus
+  keep 1-3 5
+  hard 2 3 5
+Taxidea taxus
+  keep 1-12 15
+  hard 1 3 5 9 11 15
+Trichosurus vulpecula
+  keep 1-10 12-19
+  hard 3-7 9 12 14 16-19
+Aplodontia rufa
+  keep 1-13 15 17 19
+  hard 2 4-7 9-13 15 17 19
+Enhydra lutris
+  keep 1-3 5 8
+  hard 1 2 5 8
+Puma concolor
+  keep 1-8
+  hard 3 5-8
+Antilocapra americana
+  keep 1 3
+  hard 1 3
+Arvicola amphibius
+  keep 1-3 5 6
+  hard 1-3 5 6
+Procavia capensis
+  keep 1-11 13
+  hard 4 7-9 11 13
+Nasua narica
+  keep 1-11 15
+  hard 2 4 7 8-10 15
+Hydrochoerus hydrochaeris
+  keep 1-5 7 9 11
+  hard 1 2 5 7 11
+Glis glis
+  keep 1
+Otospermophilus beecheyi
+  keep 1-11 15-18 20
+  hard 3-5 7-11 15-18 20
+Phascolarctos cinereus
+  keep 1 3 5 7 10
+  hard 5 7 10
+Wallabia bicolor
+  keep 1-8 11 12 14 16
+  hard 2 3 6-8 12 14 16
+Lepus timidus
+  keep 1 3 5
+  hard 1 3 5
+Canis lupus
+  keep 1-3 5 6
+  hard 2 3 5 6
+Canis aureus
+  keep 1-9
+  hard 2-4 6 7 9
