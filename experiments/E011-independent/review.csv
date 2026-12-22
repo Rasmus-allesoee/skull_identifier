@@ -1,0 +1,59 @@
+key,status,quality,snout,box,note
+11-01,keep,clear,left,"[55, 150, 1955, 1278]",
+11-02,keep,clear,left,"[40, 255, 1950, 1384]",
+11-03,keep,clear,left,"[80, 220, 1924, 1264]",
+11-04,keep,clear,left,"[80, 207, 1629, 1041]",
+11-05,keep,clear,left,"[55, 175, 1955, 1303]",
+11-06,keep,clear,left,"[50, 185, 1945, 1254]",
+11-07,keep,clear,left,"[70, 220, 1945, 1369]",
+11-08,keep,clear,left,"[55, 210, 1944, 1384]",
+11-09,keep,clear,left,"[60, 240, 1950, 1393]",
+11-10,keep,clear,left,"[45, 260, 1945, 1371]",
+11-11,keep,clear,left,"[45, 235, 1945, 1328]",
+11-12,hold,,,,media titled Tupaia tana
+11-13,keep,clear,up,"[131, 353, 422, 870]",
+11-14,keep,clear,right,"[143, 258, 840, 642]",
+11-15,keep,clear,down,"[146, 143, 614, 932]",
+11-16,keep,hard,up,"[358, 207, 640, 668]",dirt and fingers
+11-17,keep,clear,left,"[9, 6, 288, 171]",
+11-18,keep,clear,left,"[100, 210, 1910, 1314]",
+11-19,keep,clear,left,"[60, 165, 1895, 1274]",
+11-20,keep,hard,down,"[410, 215, 655, 568]","oblique, debris"
+11-21,keep,clear,left,"[50, 230, 1950, 1385]",
+11-22,keep,clear,left,"[65, 125, 1940, 1257]",
+11-23,keep,clear,left,"[55, 270, 1950, 1418]",
+11-24,keep,clear,left,"[83, 162, 1755, 1126]",
+11-25,keep,clear,left,"[65, 160, 1930, 1269]",
+11-26,keep,clear,left,"[65, 135, 1935, 1265]",
+11-27,hold,,,,media titled Rattus norvegicus
+11-28,keep,clear,left,"[35, 35, 1950, 1019]",
+11-29,keep,clear,left,"[30, 40, 1970, 1044]",
+11-30,keep,clear,left,"[25, 100, 1975, 1034]",
+11-31,keep,clear,left,"[10, 65, 1970, 1059]",
+11-32,keep,clear,left,"[25, 100, 1970, 1069]",
+11-33,keep,clear,left,"[30, 40, 1960, 1079]",
+11-34,keep,clear,left,"[38, 77, 243, 176]",
+11-35,hold,,,,"handwritten tag inside crop, thumbnail only"
+11-36,keep,clear,left,"[340, 473, 3200, 2027]",
+11-37,keep,hard,right,"[3, 2, 300, 153]",braincase and arch broken
+11-38,hold,,,,readable species card touches crop
+11-39,keep,clear,left,"[39, 19, 624, 337]",
+11-40,hold,,,,palate and rostrum missing
+11-41,keep,clear,left,"[102, 200, 922, 607]",
+11-42,keep,hard,down,"[287, 192, 512, 660]","oblique, one side hidden"
+11-43,keep,hard,up,"[328, 100, 727, 768]","cut by frame, grass"
+11-44,keep,clear,left,"[195, 46, 829, 392]",
+11-45,keep,hard,right,"[184, 192, 809, 513]",grass across rostrum
+11-46,keep,clear,left,"[195, 150, 809, 478]",
+11-47,keep,clear,left,"[215, 269, 922, 630]",
+11-48,keep,clear,right,"[77, 461, 637, 799]",
+11-49,keep,hard,left,"[164, 40, 963, 501]",foil or paint on rostrum
+11-50,keep,clear,right,"[143, 177, 870, 584]",
+11-51,keep,clear,down,"[230, 92, 668, 850]",
+11-52,keep,hard,left,"[143, 154, 1024, 622]",cut by frame
+11-53,keep,clear,left,"[164, 348, 819, 717]",
+11-54,keep,clear,right,"[82, 154, 963, 601]",
+11-55,keep,hard,up,"[573, 238, 973, 768]","oblique, cut by frame"
+11-56,hold,,,,side view dominates
+11-57,keep,clear,up,"[150, 102, 490, 922]",
+11-58,keep,clear,down,"[86, 184, 449, 860]",

@@ -1,76 +1,17 @@
 """Exact balanced depth curves and fixed-target expansion checks."""
 
 import json
-import math
 from collections import Counter, defaultdict
-from itertools import combinations
 from statistics import mean
 
 from freeze import HERE, OUT, RESULTS, load_features, lock, reviewed, write
 
-from skullid.prototypes import fit, unit
+from skullbench.evaluate import compare, compare_groups, winners
+
+__all__ = ["compare", "compare_groups", "winners"]
 
 SOURCES = ("RMNH", "ZMA")
 METHODS = ("crop", "background", "majority")
-
-
-def winners(draws):
-    """Integrate over independent uniform subset draws, with lexical ties."""
-    result = {}
-    for label, values in draws.items():
-        result[label] = mean(
-            math.prod(
-                sum((-s, label) < (-v, other) for v in rivals) / len(rivals)
-                for other, rivals in draws.items()
-                if other != label
-            )
-            for s in values
-        )
-    if not math.isclose(sum(result.values()), 1):
-        raise ValueError("Invalid winner mass")
-    return result
-
-
-def compare(train, test, features, depth, methods=METHODS, *, candidates=None):
-    if {r["collection"] for r in train} & {r["collection"] for r in test}:
-        raise ValueError("Overlapping train and test")
-    yield from compare_groups(train, test, features, depth, methods, candidates=candidates)
-
-
-def compare_groups(train, test, features, depth, methods, *, candidates):
-    """Allow mixed collections only for an explicitly group-held-out protocol."""
-    keys = [r["key"] for r in train + test]
-    if len(set(keys)) != len(keys):
-        raise ValueError("Overlapping train and test or repeated specimen")
-    observed = {r["label"] for r in test}
-    labels = sorted(observed if candidates is None else candidates)
-    if not observed or not observed.issubset(labels) or len(labels) != len(set(labels)):
-        raise ValueError("Invalid target or candidate labels")
-    counts = Counter(r["label"] for r in train)
-    if set(counts) != set(labels) or (depth and min(counts.values()) < depth):
-        raise ValueError("Unmatched classes")
-    majority = labels[0] if depth else min(labels, key=lambda k: (-counts[k], k))
-    for method in methods:
-        prototypes = {}
-        if method != "majority":
-            for label in labels:
-                pool = [r["key"] for r in train if r["label"] == label]
-                prototypes[label] = [
-                    fit((label, features[k][method]) for k in subset)[label]
-                    for subset in combinations(pool, depth or len(pool))
-                ]
-        for r in test:
-            if method == "majority":
-                dist = {label: float(label == majority) for label in labels}
-            else:
-                q = unit(features[r["key"]][method])
-                dist = winners(
-                    {
-                        k: [math.sumprod(q, p) for p in choices]
-                        for k, choices in prototypes.items()
-                    }
-                )
-            yield method, r, dist
 
 
 def plans(records):
