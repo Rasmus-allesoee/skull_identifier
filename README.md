@@ -2,7 +2,7 @@
 
 An animal skull identifier for [Skull Collection](https://github.com/Rasmus-allesoee/skull_website). The research goal is to identify a previously unseen specimen from one or more photographs and know when the evidence supports only a broader taxon.
 
-**Status** · [Second round outside Naturalis](experiments/E012-transfer/README.md). An encoder trained on species, with photographic style suppressed, found 23 of 29 foxes in finder photographs it had never seen. The previous reference found 4. Similar squirrels are still confused, and martens, weasels and bats are barely tested outside one museum. Not ready for real use. Confidence remains untested.
+**Status** · [First test on many finders](experiments/E013-size-finders/README.md). With other people's finds as references, it names 80% of foxes, martens and red squirrels photographed by finders, and the right family for 98%. The setting was chosen on those skulls, so expect nearer 70% on new ones. Pine and stone martens are still often swapped, and it only knows ten species. Not ready for real use. Confidence remains untested.
 
 [Current state](STATE.md) · [Research plan](docs/plan.md) · [Experiments](experiments/INDEX.md) · [Source inventory](datasets/README.md) · [Working agreement](AGENTS.md)
 

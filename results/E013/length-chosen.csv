@@ -1,0 +1,121 @@
+where,truth,length,n,species,family
+"Naturalis, left out",Callosciurus notatus,missing,11,9.0,11.0
+"Naturalis, left out",Callosciurus notatus,exact,11,9.0,11.0
+"Naturalis, left out",Callosciurus notatus,rough,11,9.07317073,11.0
+"Naturalis, left out",Callosciurus notatus,wrong,11,8.0,11.0
+"Naturalis, left out",Martes foina,missing,11,10.0,11.0
+"Naturalis, left out",Martes foina,exact,11,10.0,11.0
+"Naturalis, left out",Martes foina,rough,11,10.0,11.0
+"Naturalis, left out",Martes foina,wrong,11,10.0,11.0
+"Naturalis, left out",Martes martes,missing,11,8.0,11.0
+"Naturalis, left out",Martes martes,exact,11,9.0,11.0
+"Naturalis, left out",Martes martes,rough,11,8.29268293,10.97560976
+"Naturalis, left out",Martes martes,wrong,11,6.0,9.0
+"Naturalis, left out",Mustela nivalis,missing,12,12.0,12.0
+"Naturalis, left out",Mustela nivalis,exact,12,12.0,12.0
+"Naturalis, left out",Mustela nivalis,rough,12,12.0,12.0
+"Naturalis, left out",Mustela nivalis,wrong,12,11.5,12.0
+"Naturalis, left out",Myotis mystacinus,missing,11,10.0,11.0
+"Naturalis, left out",Myotis mystacinus,exact,11,10.0,11.0
+"Naturalis, left out",Myotis mystacinus,rough,11,9.87804878,11.0
+"Naturalis, left out",Myotis mystacinus,wrong,11,8.0,11.0
+"Naturalis, left out",Pipistrellus pipistrellus,missing,9,4.0,8.0
+"Naturalis, left out",Pipistrellus pipistrellus,exact,9,5.0,9.0
+"Naturalis, left out",Pipistrellus pipistrellus,rough,9,4.97560976,9.0
+"Naturalis, left out",Pipistrellus pipistrellus,wrong,9,2.0,8.5
+"Naturalis, left out",Plecotus auritus,missing,12,12.0,12.0
+"Naturalis, left out",Plecotus auritus,exact,12,12.0,12.0
+"Naturalis, left out",Plecotus auritus,rough,12,11.80487805,12.0
+"Naturalis, left out",Plecotus auritus,wrong,12,8.0,12.0
+"Naturalis, left out",Sciurus vulgaris,missing,10,9.0,10.0
+"Naturalis, left out",Sciurus vulgaris,exact,10,9.0,10.0
+"Naturalis, left out",Sciurus vulgaris,rough,10,8.90243902,10.0
+"Naturalis, left out",Sciurus vulgaris,wrong,10,7.0,10.0
+"Naturalis, left out",Sundasciurus tenuis,missing,11,11.0,11.0
+"Naturalis, left out",Sundasciurus tenuis,exact,11,11.0,11.0
+"Naturalis, left out",Sundasciurus tenuis,rough,11,11.0,11.0
+"Naturalis, left out",Sundasciurus tenuis,wrong,11,10.0,11.0
+"Naturalis, left out",Vulpes vulpes,missing,8,7.0,7.0
+"Naturalis, left out",Vulpes vulpes,exact,8,7.0,7.0
+"Naturalis, left out",Vulpes vulpes,rough,8,7.29268293,7.29268293
+"Naturalis, left out",Vulpes vulpes,wrong,8,7.5,7.5
+"museums, source in",Callosciurus notatus,missing,31,29.0,31.0
+"museums, source in",Callosciurus notatus,exact,31,30.0,31.0
+"museums, source in",Callosciurus notatus,rough,31,29.53658537,31.0
+"museums, source in",Callosciurus notatus,wrong,31,23.5,31.0
+"museums, source in",Martes martes,missing,1,1.0,1.0
+"museums, source in",Martes martes,exact,1,1.0,1.0
+"museums, source in",Martes martes,rough,1,1.0,1.0
+"museums, source in",Martes martes,wrong,1,1.0,1.0
+"museums, source in",Mustela nivalis,missing,11,11.0,11.0
+"museums, source in",Mustela nivalis,exact,11,11.0,11.0
+"museums, source in",Mustela nivalis,rough,11,11.0,11.0
+"museums, source in",Mustela nivalis,wrong,11,11.0,11.0
+"museums, source in",Sciurus vulgaris,missing,3,0,3.0
+"museums, source in",Sciurus vulgaris,exact,3,1.0,3.0
+"museums, source in",Sciurus vulgaris,rough,3,0.6097561,3.0
+"museums, source in",Sciurus vulgaris,wrong,3,0.5,3.0
+"museums, source in",Sundasciurus tenuis,missing,6,5.0,6.0
+"museums, source in",Sundasciurus tenuis,exact,6,5.0,6.0
+"museums, source in",Sundasciurus tenuis,rough,6,4.56097561,6.0
+"museums, source in",Sundasciurus tenuis,wrong,6,2.5,6.0
+"museums, source out",Callosciurus notatus,missing,31,27.0,31.0
+"museums, source out",Callosciurus notatus,exact,31,25.0,31.0
+"museums, source out",Callosciurus notatus,rough,31,24.73170732,31.0
+"museums, source out",Callosciurus notatus,wrong,31,22.5,31.0
+"museums, source out",Martes martes,missing,1,1.0,1.0
+"museums, source out",Martes martes,exact,1,1.0,1.0
+"museums, source out",Martes martes,rough,1,1.0,1.0
+"museums, source out",Martes martes,wrong,1,1.0,1.0
+"museums, source out",Mustela nivalis,missing,11,6.0,6.0
+"museums, source out",Mustela nivalis,exact,11,9.0,9.0
+"museums, source out",Mustela nivalis,rough,11,8.7804878,8.7804878
+"museums, source out",Mustela nivalis,wrong,11,6.5,6.5
+"museums, source out",Sciurus vulgaris,missing,3,0,3.0
+"museums, source out",Sciurus vulgaris,exact,3,3.0,3.0
+"museums, source out",Sciurus vulgaris,rough,3,1.07317073,3.0
+"museums, source out",Sciurus vulgaris,wrong,3,0.5,3.0
+"museums, source out",Sundasciurus tenuis,missing,6,0,6.0
+"museums, source out",Sundasciurus tenuis,exact,6,1.0,6.0
+"museums, source out",Sundasciurus tenuis,rough,6,0,6.0
+"museums, source out",Sundasciurus tenuis,wrong,6,0,6.0
+"finds, simulated length",Martes foina,missing,24,17.0,23.0
+"finds, simulated length",Martes foina,exact,24,18.36363636,23.68181818
+"finds, simulated length",Martes foina,rough,24,17.27605322,22.89135255
+"finds, simulated length",Martes foina,wrong,24,15.13636364,20.09090909
+"finds, simulated length",Martes martes,missing,14,8.0,14.0
+"finds, simulated length",Martes martes,exact,14,6.95454545,14.0
+"finds, simulated length",Martes martes,rough,14,7.31263858,13.96008869
+"finds, simulated length",Martes martes,wrong,14,5.56818182,11.95454545
+"finds, simulated length",Mustela nivalis,missing,2,1.0,2.0
+"finds, simulated length",Mustela nivalis,exact,2,2.0,2.0
+"finds, simulated length",Mustela nivalis,rough,2,1.96544715,2.0
+"finds, simulated length",Mustela nivalis,wrong,2,1.41666667,2.0
+"finds, simulated length",Sciurus vulgaris,missing,16,15.0,16.0
+"finds, simulated length",Sciurus vulgaris,exact,16,15.1,16.0
+"finds, simulated length",Sciurus vulgaris,rough,16,14.90121951,16.0
+"finds, simulated length",Sciurus vulgaris,wrong,16,12.775,15.775
+"finds, simulated length",Vulpes vulpes,missing,84,82.0,82.0
+"finds, simulated length",Vulpes vulpes,exact,84,83.5,83.5
+"finds, simulated length",Vulpes vulpes,rough,84,83.54878049,83.54878049
+"finds, simulated length",Vulpes vulpes,wrong,84,78.96875,78.96875
+"finds, no finds as references",Martes foina,missing,24,8.0,17.0
+"finds, no finds as references",Martes foina,exact,24,11.45454545,24.0
+"finds, no finds as references",Martes foina,rough,24,10.61640798,22.19955654
+"finds, no finds as references",Martes foina,wrong,24,6.65909091,14.81818182
+"finds, no finds as references",Martes martes,missing,14,4.0,7.0
+"finds, no finds as references",Martes martes,exact,14,9.04545455,14.0
+"finds, no finds as references",Martes martes,rough,14,8.05654102,12.77050998
+"finds, no finds as references",Martes martes,wrong,14,3.0,7.06818182
+"finds, no finds as references",Mustela nivalis,missing,2,2.0,2.0
+"finds, no finds as references",Mustela nivalis,exact,2,2.0,2.0
+"finds, no finds as references",Mustela nivalis,rough,2,1.98678862,2.0
+"finds, no finds as references",Mustela nivalis,wrong,2,1.58333333,2.0
+"finds, no finds as references",Sciurus vulgaris,missing,16,5.0,15.0
+"finds, no finds as references",Sciurus vulgaris,exact,16,8.3,16.0
+"finds, no finds as references",Sciurus vulgaris,rough,16,7.61463415,15.94878049
+"finds, no finds as references",Sciurus vulgaris,wrong,16,4.5,14.5
+"finds, no finds as references",Vulpes vulpes,missing,84,83.0,83.0
+"finds, no finds as references",Vulpes vulpes,exact,84,83.6875,83.6875
+"finds, no finds as references",Vulpes vulpes,rough,84,83.66158537,83.66158537
+"finds, no finds as references",Vulpes vulpes,wrong,84,80.6875,80.6875

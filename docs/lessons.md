@@ -64,3 +64,13 @@ Keep only findings that change how we work. Revise when stronger evidence arrive
 - **Rehearse a single-use test on skulls with known answers.** Running the confirmation code on
   the development panel first showed it reproduced every score before the one real run.
   [E012](../experiments/E012-transfer/README.md)
+- **A test of one species cannot tell recognition from bias.** E012 found 27 of 29 finder foxes
+  with a recipe that also called half of the finder martens foxes. No other animal was in the
+  test. Include every likely mistake, and count false alarms. [E013](../experiments/E013-size-finders/README.md)
+- **Matching photographs beat more technique.** Four to eight finds per species gained more than
+  the encoder, the mask or skull length did. Cover all competing species in the same photographic
+  style, or the covered ones absorb the rest. [E013](../experiments/E013-size-finders/README.md)
+- **Report a chosen setting next to its nested score.** The best of 27 settings scored 82%. Choosing
+  on one half and testing on the other gave 71%. [E013](../experiments/E013-size-finders/README.md)
+- **Try the licences and small museums skipped earlier before calling a species unavailable.**
+  Weasels went from one skull to twelve in an afternoon. [E013](../experiments/E013-size-finders/README.md)

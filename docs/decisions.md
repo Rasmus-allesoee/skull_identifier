@@ -70,3 +70,11 @@ until a setting also recovers slender squirrels. Do not scale DINOv2 further. Ad
 from a new source only when the source covers several species, and always test with that
 source left in as well as out. Revisit when size is an input or balanced second-style
 references exist.
+
+**D013 · Use RGB with real finds of every likely species as references** —
+[E013](../experiments/E013-size-finders/README.md). Replaces D007, D008 and D012 as the
+reference: BioCLIP 2 on the RGB crop, style learned from real photographs and renderings, and
+Naturalis, museums and finds counted equally. Skull-on-black and the silhouette are dropped.
+Never add finds of one species without finds of the animals it is confused with. Aim for five
+to eight finds per species. Length stays optional and off. Keep DINOv2-S in the same recipe as
+the small-model candidate for phones. Revisit after a locked confirmation on new finders.

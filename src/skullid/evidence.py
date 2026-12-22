@@ -7,7 +7,7 @@ length is the first measurement. Others, such as find location, can join as furt
 import math
 from statistics import mean
 
-SPAN = (5.0, 1000.0)  # mm, from the smallest bats to whales in spirit
+SPAN = (5.0, 1000.0)  # mm, from the smallest bats to large hoofed mammals
 OUTLIER = 0.05  # chance that a stated length is wrong altogether
 ERROR = dict(exact=0.03, rough=0.15)  # relative, one standard deviation
 SHARPNESS = tuple(2.0**k for k in range(0, 9))
@@ -24,17 +24,22 @@ def fit_lengths(lengths, labels):
     if freedom < 1:
         raise ValueError("Need repeated species")
     centres = {k: mean(v) for k, v in groups.items()}
-    spread = math.sqrt(sum((x - centres[k]) ** 2 for k, v in groups.items() for x in v) / freedom)
+    spread = math.sqrt(
+        sum((x - centres[k]) ** 2 for k, v in groups.items() for x in v) / freedom
+    )
     return dict(centres=centres, spread=spread)
 
 
 def length_terms(model, mm, how="exact"):
-    """Likelihood of a stated length for each species. None when there is no length."""
+    """Likelihood of a stated length for each species. None when there is no length.
+
+    An optional regional spread covers species whose size differs between populations.
+    """
     if mm is None:
         return None
     if not SPAN[0] <= mm <= SPAN[1]:
         raise ValueError("Length out of range")
-    x, wide = math.log(mm), math.hypot(model["spread"], ERROR[how])
+    x, wide = math.log(mm), math.hypot(model["spread"], model.get("regional", 0), ERROR[how])
     flat = OUTLIER / math.log(SPAN[1] / SPAN[0])
     scale = (1 - OUTLIER) / (wide * math.sqrt(2 * math.pi))
     return {

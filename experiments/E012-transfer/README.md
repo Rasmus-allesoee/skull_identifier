@@ -5,6 +5,11 @@ encoder had seen, the frozen change got 23 of 29 finder foxes against 4, and won
 skulls while losing 1.** No squirrel became a fox. It still cannot separate slender
 from plantain squirrels, so it is the new challenger and not yet the reference.
 
+> **Correction from [E013](../E013-size-finders/README.md).** The finds here were nearly all foxes,
+> so this test could not count false alarms. With martens in the test and Naturalis references, the
+> skull-on-black input called 7 of 64 other skulls foxes, and the RGB input praised below called 18.
+> Read the fox gain as part recognition, part bias.
+
 [Protocol and amendments](protocol.md) · [All settings](../../results/E012/settings.csv)
 · [Species](../../results/E012/species.csv) · [Confirmation](../../results/E012/confirmation.csv)
 · [Ingredients](../../results/E012/exploratory.csv) · [Depth](../../results/E012/depth.csv)

@@ -16,6 +16,7 @@ like a palate and seven of those were held. Decisions are in
 
 - Species and source coincide. It can confirm a change for these two species in these two
   styles and says nothing about other species.
+- **All finds are foxes.** As references without other finds they turn martens into foxes (E013).
 - 13 of 29 foxes are hard: broken, oblique, dirty or partly hidden.
 - 15 foxes were uploaded after 1 May 2024 and cannot be in the BioCLIP 2 training images.
 - The skull mask is almost empty for fox 12-40. It stays, since a user would meet the same.

@@ -1,0 +1,15 @@
+{
+  "encoder": "bioclip2",
+  "input": "rgb",
+  "style": "real",
+  "balanced": true,
+  "borrowed": false,
+  "shrinkage": 0.6,
+  "references": [
+    "naturalis-palatal-images-v1",
+    "independent-palatal-v1",
+    "confirm-fox-squirrel-v1",
+    "fresh-palatal-v1"
+  ],
+  "length": "off"
+}

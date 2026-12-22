@@ -1,0 +1,94 @@
+part,truth,n,species,family,low,high
+all outside,Callosciurus notatus,31,29,31,0.79281012,0.98212559
+all outside,Martes foina,24,17,23,0.50831936,0.8508554
+all outside,Martes martes,15,9,15,0.35746443,0.80175772
+all outside,Mustela nivalis,13,12,13,0.66685466,0.98628993
+all outside,Sciurus vulgaris,19,15,19,0.56665286,0.91492462
+all outside,Sundasciurus tenuis,6,5,6,0.43649056,0.96994741
+all outside,Vulpes vulpes,94,92,92,0.92570835,0.99414579
+fresh skulls,Martes foina,22,15,21,0.47318223,0.83639613
+fresh skulls,Martes martes,14,9,14,0.38764005,0.83655509
+fresh skulls,Mustela nivalis,12,12,12,0.75749924,1.0
+fresh skulls,Sciurus vulgaris,16,14,16,0.63976669,0.96502325
+fresh skulls,Vulpes vulpes,38,37,37,0.86504822,0.99533953
+fresh clear,Martes foina,12,10,12,0.55196364,0.95303585
+fresh clear,Martes martes,9,5,9,0.26664735,0.81122457
+fresh clear,Mustela nivalis,12,12,12,0.75749924,1.0
+fresh clear,Sciurus vulgaris,9,7,9,0.45258334,0.93677624
+fresh clear,Vulpes vulpes,24,24,24,0.86201942,1.0
+fresh hard,Martes foina,10,5,9,0.23658959,0.76341041
+fresh hard,Martes martes,5,4,5,0.37552826,0.96377684
+fresh hard,Sciurus vulgaris,7,7,7,0.64566116,1.0
+fresh hard,Vulpes vulpes,14,13,13,0.6853073,0.98727811
+fresh research grade,Martes foina,18,12,17,0.43749069,0.83721446
+fresh research grade,Martes martes,11,6,11,0.28008776,0.78729042
+fresh research grade,Sciurus vulgaris,9,8,9,0.56499379,0.98010963
+fresh research grade,Vulpes vulpes,36,35,35,0.85829966,0.99507972
+finds after snapshot,Martes foina,14,11,14,0.52410276,0.92428752
+finds after snapshot,Martes martes,9,7,9,0.45258334,0.93677624
+finds after snapshot,Mustela nivalis,1,1,1,0.20654329,1.0
+finds after snapshot,Sciurus vulgaris,5,5,5,0.56550851,1.0
+finds after snapshot,Vulpes vulpes,35,33,33,0.81392619,0.98418717
+"Smithsonian, source in",Callosciurus notatus,31,29,31,0.79281012,0.98212559
+"Smithsonian, source in",Sciurus vulgaris,2,0,2,0.0,0.65762805
+"Smithsonian, source in",Sundasciurus tenuis,6,5,6,0.43649056,0.96994741
+"Smithsonian, source in",Vulpes vulpes,6,6,6,0.60965697,1.0
+"Smithsonian, source out",Callosciurus notatus,31,27,31,0.71147243,0.94865799
+"Smithsonian, source out",Sciurus vulgaris,2,0,2,0.0,0.65762805
+"Smithsonian, source out",Sundasciurus tenuis,6,0,6,0.0,0.39034303
+"Smithsonian, source out",Vulpes vulpes,6,6,6,0.60965697,1.0
+"older museums, source in",Vulpes vulpes,4,4,4,0.51009998,1.0
+"older museums, source out",Vulpes vulpes,4,4,4,0.51009998,1.0
+"older finds, source in",Martes foina,2,2,2,0.34237195,1.0
+"older finds, source in",Martes martes,1,0,1,0.0,0.79345671
+"older finds, source in",Mustela nivalis,1,0,1,0.0,0.79345671
+"older finds, source in",Sciurus vulgaris,1,1,1,0.20654329,1.0
+"older finds, source in",Vulpes vulpes,46,45,45,0.88664446,0.99615224
+"older finds, source out",Martes foina,2,2,2,0.34237195,1.0
+"older finds, source out",Martes martes,1,0,1,0.0,0.79345671
+"older finds, source out",Mustela nivalis,1,1,1,0.20654329,1.0
+"older finds, source out",Sciurus vulgaris,1,1,1,0.20654329,1.0
+"older finds, source out",Vulpes vulpes,46,45,45,0.88664446,0.99615224
+"fresh finds, source in",Martes foina,22,15,21,0.47318223,0.83639613
+"fresh finds, source in",Martes martes,13,8,13,0.35522481,0.82290553
+"fresh finds, source in",Mustela nivalis,1,1,1,0.20654329,1.0
+"fresh finds, source in",Sciurus vulgaris,15,14,15,0.70182922,0.98813341
+"fresh finds, source in",Vulpes vulpes,38,37,37,0.86504822,0.99533953
+"fresh finds, source out",Martes foina,22,7,17,0.16360387,0.52681777
+"fresh finds, source out",Martes martes,13,4,12,0.12680497,0.57631112
+"fresh finds, source out",Mustela nivalis,1,0,1,0.0,0.79345671
+"fresh finds, source out",Sciurus vulgaris,15,13,14,0.62117501,0.96263953
+"fresh finds, source out",Vulpes vulpes,38,38,38,0.90818707,1.0
+"fresh museums, source in",Martes martes,1,1,1,0.20654329,1.0
+"fresh museums, source in",Mustela nivalis,11,11,11,0.74115998,1.0
+"fresh museums, source in",Sciurus vulgaris,1,0,1,0.0,0.79345671
+"fresh museums, source out",Martes martes,1,1,1,0.20654329,1.0
+"fresh museums, source out",Mustela nivalis,11,6,6,0.28008776,0.78729042
+"fresh museums, source out",Sciurus vulgaris,1,0,1,0.0,0.79345671
+"all finds, all finds out",Martes foina,24,8,17,0.17971979,0.53294041
+"all finds, all finds out",Martes martes,14,4,7,0.11721188,0.54649541
+"all finds, all finds out",Mustela nivalis,2,2,2,0.34237195,1.0
+"all finds, all finds out",Sciurus vulgaris,16,5,15,0.14164435,0.55596068
+"all finds, all finds out",Vulpes vulpes,84,83,83,0.93560301,0.99789547
+"all finds, all finds in",Martes foina,24,17,23,0.50831936,0.8508554
+"all finds, all finds in",Martes martes,14,8,14,0.32590267,0.7861949
+"all finds, all finds in",Mustela nivalis,2,1,2,0.09452865,0.90547135
+"all finds, all finds in",Sciurus vulgaris,16,15,16,0.71670732,0.98888094
+"all finds, all finds in",Vulpes vulpes,84,82,82,0.91728399,0.99344623
+only licensed references,Callosciurus notatus,31,29,31,0.79281012,0.98212559
+only licensed references,Martes foina,24,21,23,0.68995712,0.95655745
+only licensed references,Martes martes,15,8,15,0.3011663,0.75190775
+only licensed references,Mustela nivalis,13,8,9,0.35522481,0.82290553
+only licensed references,Sciurus vulgaris,19,14,19,0.51208032,0.88193762
+only licensed references,Sundasciurus tenuis,6,4,6,0.29998832,0.90323067
+only licensed references,Vulpes vulpes,94,92,92,0.92570835,0.99414579
+"Naturalis, left out",Callosciurus notatus,11,9,11,0.52301386,0.9486334
+"Naturalis, left out",Martes foina,11,10,11,0.62263537,0.98376825
+"Naturalis, left out",Martes martes,11,8,11,0.43434971,0.90254119
+"Naturalis, left out",Mustela nivalis,12,12,12,0.75749924,1.0
+"Naturalis, left out",Myotis mystacinus,11,10,11,0.62263537,0.98376825
+"Naturalis, left out",Pipistrellus pipistrellus,9,4,8,0.18877543,0.73335265
+"Naturalis, left out",Plecotus auritus,12,12,12,0.75749924,1.0
+"Naturalis, left out",Sciurus vulgaris,10,9,10,0.59584361,0.98212425
+"Naturalis, left out",Sundasciurus tenuis,11,11,11,0.74115998,1.0
+"Naturalis, left out",Vulpes vulpes,8,7,7,0.52910519,0.97758309

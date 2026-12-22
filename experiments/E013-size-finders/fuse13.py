@@ -14,7 +14,7 @@ from inputs13 import RESULTS
 from recipes13 import FAMILY, RECIPES, cosines, features, records, shrinkage, top
 
 from skullbench.common import rows, write
-from skullbench.features import FRESH, vectors, BANK
+from skullbench.features import BANK, FRESH, vectors
 from skullbench.style import stacks
 from skullid import whiten
 from skullid.evidence import ERROR, fit_lengths, fit_sharpness, length_terms, posterior

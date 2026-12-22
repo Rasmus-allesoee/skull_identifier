@@ -1,0 +1,203 @@
+key,kind,source,quality,truth,guess
+11-01,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+11-02,collection,Smithsonian,clear,Callosciurus notatus,Sundasciurus tenuis
+11-03,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+11-04,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+11-05,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+11-06,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+11-07,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+11-08,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+11-09,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+11-10,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+11-11,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+11-13,field,older finds,clear,Martes foina,Martes foina
+11-14,field,older finds,clear,Martes foina,Martes foina
+11-15,field,older finds,clear,Martes martes,Martes foina
+11-16,field,older finds,hard,Mustela nivalis,Martes foina
+11-18,collection,Smithsonian,clear,Sciurus vulgaris,Callosciurus notatus
+11-19,collection,Smithsonian,clear,Sciurus vulgaris,Callosciurus notatus
+11-20,field,older finds,hard,Sciurus vulgaris,Sciurus vulgaris
+11-21,collection,Smithsonian,clear,Sundasciurus tenuis,Sundasciurus tenuis
+11-22,collection,Smithsonian,clear,Sundasciurus tenuis,Sundasciurus tenuis
+11-23,collection,Smithsonian,clear,Sundasciurus tenuis,Callosciurus notatus
+11-24,collection,Smithsonian,clear,Sundasciurus tenuis,Sundasciurus tenuis
+11-25,collection,Smithsonian,clear,Sundasciurus tenuis,Sundasciurus tenuis
+11-26,collection,Smithsonian,clear,Sundasciurus tenuis,Sundasciurus tenuis
+11-28,collection,Smithsonian,clear,Vulpes vulpes,Vulpes vulpes
+11-29,collection,Smithsonian,clear,Vulpes vulpes,Vulpes vulpes
+11-30,collection,Smithsonian,clear,Vulpes vulpes,Vulpes vulpes
+11-31,collection,Smithsonian,clear,Vulpes vulpes,Vulpes vulpes
+11-32,collection,Smithsonian,clear,Vulpes vulpes,Vulpes vulpes
+11-33,collection,Smithsonian,clear,Vulpes vulpes,Vulpes vulpes
+11-34,collection,older museums,clear,Vulpes vulpes,Vulpes vulpes
+11-36,collection,older museums,clear,Vulpes vulpes,Vulpes vulpes
+11-37,collection,older museums,hard,Vulpes vulpes,Vulpes vulpes
+11-39,collection,older museums,clear,Vulpes vulpes,Vulpes vulpes
+11-41,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+11-42,field,older finds,hard,Vulpes vulpes,Vulpes vulpes
+11-43,field,older finds,hard,Vulpes vulpes,Vulpes vulpes
+11-44,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+11-45,field,older finds,hard,Vulpes vulpes,Vulpes vulpes
+11-46,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+11-47,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+11-48,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+11-49,field,older finds,hard,Vulpes vulpes,Vulpes vulpes
+11-50,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+11-51,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+11-52,field,older finds,hard,Vulpes vulpes,Vulpes vulpes
+11-53,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+11-54,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+11-55,field,older finds,hard,Vulpes vulpes,Vulpes vulpes
+11-57,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+11-58,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+12-01,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+12-02,collection,Smithsonian,hard,Callosciurus notatus,Callosciurus notatus
+12-03,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+12-04,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+12-05,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+12-06,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+12-07,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+12-08,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+12-09,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+12-10,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+12-11,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+12-12,collection,Smithsonian,clear,Callosciurus notatus,Sundasciurus tenuis
+12-13,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+12-14,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+12-15,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+12-16,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+12-17,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+12-18,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+12-19,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+12-20,collection,Smithsonian,clear,Callosciurus notatus,Callosciurus notatus
+12-21,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+12-22,field,older finds,hard,Vulpes vulpes,Vulpes vulpes
+12-23,field,older finds,hard,Vulpes vulpes,Vulpes vulpes
+12-28,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+12-29,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+12-30,field,older finds,hard,Vulpes vulpes,Martes foina
+12-31,field,older finds,hard,Vulpes vulpes,Vulpes vulpes
+12-32,field,older finds,hard,Vulpes vulpes,Vulpes vulpes
+12-33,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+12-34,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+12-35,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+12-36,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+12-38,field,older finds,hard,Vulpes vulpes,Vulpes vulpes
+12-40,field,older finds,hard,Vulpes vulpes,Vulpes vulpes
+12-41,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+12-42,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+12-43,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+12-44,field,older finds,hard,Vulpes vulpes,Vulpes vulpes
+12-45,field,older finds,hard,Vulpes vulpes,Vulpes vulpes
+12-46,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+12-47,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+12-49,field,older finds,hard,Vulpes vulpes,Vulpes vulpes
+12-50,field,older finds,hard,Vulpes vulpes,Vulpes vulpes
+12-51,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+12-52,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+12-53,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+12-54,field,older finds,clear,Vulpes vulpes,Vulpes vulpes
+12-55,field,older finds,hard,Vulpes vulpes,Vulpes vulpes
+12-56,field,older finds,hard,Vulpes vulpes,Vulpes vulpes
+13-001,field,fresh finds,hard,Martes foina,Martes martes
+13-002,field,fresh finds,clear,Martes foina,Martes foina
+13-003,field,fresh finds,clear,Martes foina,Martes foina
+13-004,field,fresh finds,clear,Martes foina,Martes martes
+13-005,field,fresh finds,clear,Martes foina,Martes martes
+13-006,field,fresh finds,clear,Martes foina,Martes foina
+13-007,field,fresh finds,hard,Martes foina,Martes foina
+13-008,field,fresh finds,clear,Martes foina,Martes foina
+13-009,field,fresh finds,hard,Martes foina,Martes foina
+13-010,field,fresh finds,clear,Martes foina,Martes foina
+13-011,field,fresh finds,hard,Martes foina,Martes foina
+13-012,field,fresh finds,hard,Martes foina,Martes martes
+13-013,field,fresh finds,hard,Martes foina,Martes foina
+13-014,field,fresh finds,hard,Martes foina,Martes martes
+13-015,field,fresh finds,clear,Martes foina,Martes foina
+13-016,field,fresh finds,hard,Martes foina,Martes foina
+13-017,field,fresh finds,clear,Martes foina,Martes foina
+13-018,field,fresh finds,clear,Martes foina,Martes foina
+13-019,field,fresh finds,hard,Martes foina,Martes martes
+13-020,field,fresh finds,clear,Martes foina,Martes foina
+13-021,field,fresh finds,clear,Martes foina,Martes foina
+13-022,field,fresh finds,hard,Martes foina,Vulpes vulpes
+13-023,field,fresh finds,hard,Martes martes,Martes foina
+13-024,field,fresh finds,clear,Martes martes,Martes foina
+13-025,field,fresh finds,clear,Martes martes,Martes foina
+13-026,field,fresh finds,hard,Martes martes,Martes martes
+13-027,field,fresh finds,clear,Martes martes,Martes martes
+13-028,field,fresh finds,clear,Martes martes,Martes martes
+13-029,field,fresh finds,hard,Martes martes,Martes martes
+13-030,field,fresh finds,clear,Martes martes,Martes foina
+13-031,field,fresh finds,clear,Martes martes,Martes martes
+13-032,field,fresh finds,hard,Martes martes,Martes martes
+13-033,field,fresh finds,clear,Martes martes,Martes foina
+13-034,field,fresh finds,clear,Martes martes,Martes martes
+13-035,field,fresh finds,hard,Martes martes,Martes martes
+13-037,field,fresh finds,clear,Mustela nivalis,Mustela nivalis
+13-039,field,fresh finds,clear,Sciurus vulgaris,Sciurus vulgaris
+13-040,field,fresh finds,hard,Sciurus vulgaris,Sciurus vulgaris
+13-041,field,fresh finds,hard,Sciurus vulgaris,Sciurus vulgaris
+13-042,field,fresh finds,clear,Sciurus vulgaris,Sciurus vulgaris
+13-044,field,fresh finds,hard,Sciurus vulgaris,Sciurus vulgaris
+13-045,field,fresh finds,hard,Sciurus vulgaris,Sciurus vulgaris
+13-046,field,fresh finds,hard,Sciurus vulgaris,Sciurus vulgaris
+13-047,field,fresh finds,clear,Sciurus vulgaris,Sciurus vulgaris
+13-049,field,fresh finds,clear,Sciurus vulgaris,Sciurus vulgaris
+13-050,field,fresh finds,clear,Sciurus vulgaris,Sciurus vulgaris
+13-051,field,fresh finds,clear,Sciurus vulgaris,Sciurus vulgaris
+13-052,field,fresh finds,hard,Sciurus vulgaris,Sciurus vulgaris
+13-053,field,fresh finds,hard,Sciurus vulgaris,Sciurus vulgaris
+13-054,field,fresh finds,clear,Sciurus vulgaris,Sciurus vulgaris
+13-055,field,fresh finds,clear,Sciurus vulgaris,Callosciurus notatus
+13-056,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-057,field,fresh finds,hard,Vulpes vulpes,Vulpes vulpes
+13-058,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-059,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-061,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-062,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-063,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-064,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-065,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-066,field,fresh finds,hard,Vulpes vulpes,Vulpes vulpes
+13-067,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-068,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-069,field,fresh finds,hard,Vulpes vulpes,Vulpes vulpes
+13-070,field,fresh finds,hard,Vulpes vulpes,Vulpes vulpes
+13-071,field,fresh finds,hard,Vulpes vulpes,Vulpes vulpes
+13-072,field,fresh finds,hard,Vulpes vulpes,Vulpes vulpes
+13-073,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-074,field,fresh finds,hard,Vulpes vulpes,Vulpes vulpes
+13-075,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-076,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-077,field,fresh finds,hard,Vulpes vulpes,Vulpes vulpes
+13-078,field,fresh finds,hard,Vulpes vulpes,Vulpes vulpes
+13-079,field,fresh finds,hard,Vulpes vulpes,Vulpes vulpes
+13-080,field,fresh finds,hard,Vulpes vulpes,Martes foina
+13-081,field,fresh finds,hard,Vulpes vulpes,Vulpes vulpes
+13-082,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-083,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-084,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-085,field,fresh finds,hard,Vulpes vulpes,Vulpes vulpes
+13-087,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-088,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-089,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-090,field,fresh finds,hard,Vulpes vulpes,Vulpes vulpes
+13-091,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-092,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-093,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-094,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-095,field,fresh finds,clear,Vulpes vulpes,Vulpes vulpes
+13-096,collection,fresh museums,clear,Martes martes,Martes martes
+13-097,collection,fresh museums,clear,Mustela nivalis,Mustela nivalis
+13-098,collection,fresh museums,clear,Mustela nivalis,Mustela nivalis
+13-099,collection,fresh museums,clear,Mustela nivalis,Mustela nivalis
+13-100,collection,fresh museums,clear,Mustela nivalis,Mustela nivalis
+13-101,collection,fresh museums,clear,Mustela nivalis,Mustela nivalis
+13-102,collection,fresh museums,clear,Mustela nivalis,Mustela nivalis
+13-103,collection,fresh museums,clear,Mustela nivalis,Mustela nivalis
+13-104,collection,fresh museums,clear,Mustela nivalis,Mustela nivalis
+13-105,collection,fresh museums,clear,Mustela nivalis,Mustela nivalis
+13-106,collection,fresh museums,clear,Mustela nivalis,Mustela nivalis
+13-107,collection,fresh museums,clear,Mustela nivalis,Mustela nivalis
+13-108,collection,fresh museums,clear,Sciurus vulgaris,Sundasciurus tenuis
