@@ -4,13 +4,12 @@ from collections import defaultdict
 
 import numpy as np
 from confirm12 import NAME, OUT
-from encode12 import BANK, INPUTS, PANEL, vectors
 from score12 import RESULTS, predict, top
-from suppress12 import choose, suppressed
-from synth12 import stacks
 
 from skullbench import sets
 from skullbench.common import write
+from skullbench.features import BANK, INPUTS, PANEL, vectors
+from skullbench.style import choose, stacks, suppressed
 
 if __name__ == "__main__":
     if not OUT.exists():

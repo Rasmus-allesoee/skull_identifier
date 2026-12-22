@@ -10,11 +10,11 @@ from statistics import mean
 
 import numpy as np
 from constant12 import PAIR
-from encode12 import BANK, PANEL
 from PIL import Image
 
 from skullbench import sets
 from skullbench.common import write
+from skullbench.features import BANK, PANEL
 
 
 def cues(im, mask):

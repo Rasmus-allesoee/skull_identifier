@@ -6,14 +6,13 @@ from pathlib import Path
 from statistics import mean
 
 import numpy as np
-from encode12 import BANK, PANEL, cache, vectors
 from freeze12 import NAME
 from score12 import FOX, REFERENCE, RESULTS, predict, top
-from suppress12 import suppressed
-from synth12 import stacks
 
 from skullbench import sets
 from skullbench.common import lock, write
+from skullbench.features import BANK, PANEL, cache, vectors
+from skullbench.style import stacks, suppressed
 
 HERE = Path(__file__).resolve().parent
 OUT = RESULTS / "confirmation.csv"

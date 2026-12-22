@@ -3,11 +3,11 @@
 from collections import defaultdict
 from multiprocessing import Pool
 
-from encode12 import BANK, PANEL, vectors
 from score12 import RESULTS, cells, predict, top
 
 from skullbench import sets
 from skullbench.common import write
+from skullbench.features import BANK, PANEL, vectors
 from skullid.encoders import SPECS
 
 

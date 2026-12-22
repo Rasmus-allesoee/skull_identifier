@@ -10,10 +10,10 @@ from itertools import combinations
 from statistics import mean
 
 import numpy as np
-from encode12 import BANK, INPUTS, PANEL, cache, vectors
 
 from skullbench import sets
 from skullbench.common import write
+from skullbench.features import BANK, INPUTS, PANEL, cache, vectors
 from skullid.encoders import SPECS
 
 PAIR = ("Callosciurus notatus", "Sundasciurus tenuis")

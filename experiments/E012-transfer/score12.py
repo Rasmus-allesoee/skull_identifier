@@ -10,13 +10,12 @@ from pathlib import Path
 from statistics import mean
 
 import numpy as np
-from encode12 import BANK, INPUTS, PANEL, vectors
-from suppress12 import choose, leave_one_out, suppressed
-from synth12 import path, stacks
 
 from skullbench import sets
 from skullbench.common import write
 from skullbench.evaluate import compare_groups
+from skullbench.features import BANK, INPUTS, PANEL, vectors
+from skullbench.style import choose, leave_one_out, path, stacks, suppressed
 from skullid.encoders import SPECS
 
 RESULTS = Path("results/E012")

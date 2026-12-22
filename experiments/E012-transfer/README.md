@@ -117,14 +117,14 @@ references. It beats the frozen setting on foxes and stone martens, not on squir
 
 ## Replay
 
-Weights go in runs/E012/weights. Pins are in src/skullid/encoders.py.
+Weights go in runs/weights. Pins are in src/skullid/encoders.py.
 
 ```sh
 export PYTHONPATH=src
 E=experiments/E012-transfer
 P=.local/e006/bin/python
-$P $E/encode12.py bioclip2 naturalis-palatal-images-v1   # each encoder and set
-$P $E/synth12.py bioclip2                                # 25 min, DINOv2-S about 5
+$P -m skullbench.features bioclip2 naturalis-palatal-images-v1  # each encoder and set
+$P -m skullbench.style bioclip2                          # 25 min, DINOv2-S about 5
 $P $E/score12.py && $P $E/depth12.py                     # 90 s and 25 s
 $P $E/explore12.py                                       # confirm12.py refuses a second run
 $P $E/constant12.py --write && $P $E/cues12.py --write && $P $E/size12.py --write
