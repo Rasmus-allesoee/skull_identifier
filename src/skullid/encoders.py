@@ -2,14 +2,13 @@
 
 Every encoder gets the whole crop, letterboxed on black to 224 px, so teeth and
 rostrum are never cut off. Only the channel statistics and output token differ.
+NumPy and ONNX Runtime load on first use, so pins stay readable without them.
 """
 
 import hashlib
 from dataclasses import dataclass
 from pathlib import Path
 
-import numpy as np
-import onnxruntime as ort
 from PIL import Image, ImageOps
 
 IMAGENET = ((0.485, 0.456, 0.406), (0.229, 0.224, 0.225))
@@ -41,6 +40,8 @@ SPECS = {
 
 
 def tensor(im, stats=IMAGENET):
+    import numpy as np
+
     square = ImageOps.pad(
         im.convert("RGB"), (224, 224), method=Image.Resampling.BICUBIC, color="black"
     )
@@ -54,6 +55,8 @@ class Encoder:
     """One image in, one feature list out. Refuses weights that differ from the pin."""
 
     def __init__(self, name, path, threads=2):
+        import onnxruntime as ort
+
         self.spec = SPECS[name]
         with Path(path).open("rb") as f:
             if hashlib.file_digest(f, "sha256").hexdigest() != self.spec.sha:
@@ -67,6 +70,8 @@ class Encoder:
         self.input = self.session.get_inputs()[0].name
 
     def __call__(self, im):
+        import numpy as np
+
         out = self.session.run(None, {self.input: tensor(im, self.spec.stats)})[0]
         shape = (1, 257, self.spec.size) if self.spec.tokens else (1, self.spec.size)
         if out.shape != shape or not np.isfinite(out).all():

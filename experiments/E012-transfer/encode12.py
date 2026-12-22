@@ -15,6 +15,7 @@ OUT = Path("runs/E012")
 WEIGHTS = {k: OUT / "weights" / (k + ".onnx") for k in SPECS}
 WEIGHTS["dinov2-s"] = Path("runs/E006/dinov2.onnx")
 INPUTS = ("rgb", "black")
+BANK, PANEL = "naturalis-palatal-images-v1", "independent-palatal-v1"
 
 
 def lock_of(name):

@@ -2,7 +2,6 @@
 
 from pathlib import Path
 
-import numpy as np
 from PIL import Image
 
 from skullbench.common import digest
@@ -26,6 +25,8 @@ class Masker:
 
     def __call__(self, im):
         """Soft mask at input size. An empty response stays empty."""
+        import numpy as np
+
         a = np.asarray(im.resize((320, 320), Image.Resampling.LANCZOS), dtype=np.float32)
         a /= max(float(a.max()), 1)
         a -= [0.485, 0.456, 0.406]

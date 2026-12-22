@@ -77,3 +77,23 @@ optimistic, which is why the confirmation exists.
 
 Local CPU only, about 45 minutes of encoding in total. At most 400 more thumbnails and
 80 photographs (12 MB each), one worker per host. No fine-tuning, outreach or cloud.
+
+## Amendment 1
+
+Written after scoring DINOv2-S and B, before DINOv2-L, BioCLIP 2, any synthetic arm or any
+confirmation skull was scored. It makes the rule stricter and adds one lever.
+
+- **Why.** With a skull's own source among the references, all 19 Smithsonian squirrels
+  become plantain squirrels and all five finder non-foxes become foxes. Leaving the source
+  out hides this, yet it is what users would meet. In DINOv2-S, different species from one
+  source are more alike (cosine 0.71) than one species from two sources (0.64).
+- **Guard 4, as deployed.** A setting that adds real references must also call at most one
+  more non-fox a fox than the reference when only the tested skull itself is left out.
+- **Third lever, style suppression.** Use the synthetic renderings as repeated photographs
+  of one skull. Pool the scatter between renderings of a skull and between skulls of a
+  species, both from Naturalis only, and whiten every embedding with its shrunken inverse
+  square root before the same cosine prototypes. Species balanced by construction and no
+  outside skull or label is used. Shrinkage is chosen by RMNH to ZMA and ZMA to RMNH macro
+  recall inside Naturalis, never on the panel.
+- The choice rule and the single confirmation are unchanged. Naturalis leave-one-out for
+  this lever refits the whitening without the tested skull.
