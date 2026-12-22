@@ -13,7 +13,11 @@ def arguments(argv=None):
     p.add_argument(
         "--box", help="skull as left,top,right,bottom in pixels, found automatically"
     )
-    p.add_argument("--length", type=float, help="skull length in mm, if you measured it")
+    p.add_argument(
+        "--length",
+        type=float,
+        help="skull length in mm from the front teeth to the back. Leave it out when unsure",
+    )
     p.add_argument("--rough", action="store_true", help="the length is only a guess")
     p.add_argument("--top", type=int, default=3, help="how many species to list")
     p.add_argument("--save-crop", type=Path, help="write the part of the photo that was used")
@@ -39,6 +43,7 @@ def main(argv=None):
     how = "rough" if args.rough else "exact"
     found, box = identifier(args.photo, args.box, args.length, how)
     print(found.text(args.top))
+    print("Only 30 northern mammals are known. Others usually get the closest name.")
     if args.length is not None and not found.used_length:
         print("Length was not used. This model works from the photograph alone.")
     if args.box is None:

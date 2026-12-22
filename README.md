@@ -2,7 +2,7 @@
 
 An animal skull identifier for [Skull Collection](https://github.com/Rasmus-allesoee/skull_website). The research goal is to identify a previously unseen specimen from one or more photographs and know when the evidence supports only a broader taxon.
 
-**Status** · [First test on many finders](experiments/E013-size-finders/README.md). With other people's finds as references, it names 80% of foxes, martens and red squirrels photographed by finders, and the right family for 98%. The setting was chosen on those skulls, so expect nearer 70% on new ones. Pine and stone martens are still often swapped, and it only knows ten species. Not ready for real use. Confidence remains untested.
+**Status** · [Thirty northern European mammals](experiments/E014-thirty/README.md). On 147 finder photographs it had never seen, it named the right species for 67%, the right family for 88%, and had the right species among its first two for 90%. Measuring the skull helps. Hares and rabbits, raccoon dogs and grey squirrels are still often mixed up with relatives, and an animal that is not on the list usually gets the name of the closest one. A research prototype, not ready for real use.
 
 [Current state](STATE.md) · [Research plan](docs/plan.md) · [Experiments](experiments/INDEX.md) · [Source inventory](datasets/README.md) · [Working agreement](AGENTS.md)
 
@@ -11,6 +11,16 @@ An animal skull identifier for [Skull Collection](https://github.com/Rasmus-alle
 [The global audit](experiments/E001-global-audit.md) identified 10,676 candidate pairs from Naturalis across 539 mammal species labels. These sheets contain identification text. Training candidates require individual review for identifiers and usable anatomy.
 
 Browse the [species counts](results/E001/naturalis-species.csv), [museum and field overlap](results/E001/overlap.csv) and [institution survey](results/E001/providers.csv). Each column counts a different kind of evidence. Do not add them together.
+
+## Name one photograph
+
+Photograph the skull from below, then run
+
+```sh
+PYTHONPATH=src .local/e006/bin/python -m skullid photo.jpg --length 82
+```
+
+It finds the skull in the photograph, ignores the length if you leave it out, and prints the best species with its family. A length that is badly wrong does more harm than none. This needs the encoder and the fitted model, which stay local because they build on photographs we may not share. See [E014](experiments/E014-thirty/README.md) for how to rebuild them.
 
 ## Get started
 

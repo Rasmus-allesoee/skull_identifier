@@ -161,3 +161,55 @@ def test_every_photograph_was_decided_and_no_species_is_missing_references():
     assert not away["tuning"] & away["strangers"]
     assert not (away["tuning"] | away["strangers"]) & set(SPECIES)
     assert all(len(json.loads(r["box"])) == 4 for r in kept)
+
+
+def test_frozen_setting_follows_the_amended_rule():
+    table = read(RESULTS / "mixtures.csv")
+    frozen = json.loads((HERE / "frozen.json").read_text())
+    base = table[0]
+    assert (base["close"], base["mode"], base["limit"]) == ("False", "frozen", "all")
+    fair = [r for r in table if float(r["family"]) >= float(base["family"])]
+    best = max(fair, key=lambda r: float(r["species"]))
+    assert (best["close"], best["mode"]) == (str(frozen["close"]), frozen["mode"])
+    assert float(best["shrinkage"]) == frozen["shrinkage"] and best["limit"] == "all"
+
+
+def test_reported_confirmation_matches_its_table():
+    rows = [r for r in read(RESULTS / "confirmation.csv") if r["kind"] == "field"]
+    listed = [r for r in rows if r["truth"] in SPECIES]
+
+    def macro(arm, column):
+        hits = {}
+        for r in listed:
+            if r["arm"] == arm:
+                hits.setdefault(r["truth"], []).append(int(r[column]))
+        big = [sum(v) / len(v) for v in hits.values() if len(v) >= 5]
+        return len(big), round(100 * sum(big) / len(big))
+
+    assert macro("E014", "hit") == (17, 67) and macro("E014", "family") == (17, 88)
+    assert macro("E013", "hit") == (17, 60) and macro("E013", "family") == (17, 82)
+    mine = [r for r in listed if r["arm"] == "E014"]
+    assert len(mine) == 147 and sum(int(r["hit"]) for r in mine) == 98
+    assert sum(r["truth"] in (r["guess"], r["second"]) for r in mine) == 132
+    away = [r for r in rows if r["truth"] not in SPECIES and r["arm"] == "E014"]
+    assert (sum(int(r["accepted"]) for r in away), len(away)) == (25, 26)
+
+
+def test_reported_lengths_and_own_skulls_match_their_tables():
+    small = ("Mustela nivalis", "Mustela erminea", "Mustela putorius")
+    gain = [r for r in read(RESULTS / "length-gain.csv") if r["truth"] in small]
+    right = {
+        how: sum(float(r["species"]) for r in gain if r["length"] == how)
+        for how in ("none", "exact", "rough")
+    }
+    assert right["none"] == 40 and right["exact"] == 45 and round(right["rough"]) == 41
+    own = [
+        r for r in read(RESULTS / "own.csv") if r["listed"] == "1" and r["input"] == "cutout"
+    ]
+    for how, hits in (("none", 8), ("exact", 12)):
+        mine = [r for r in own if r["length"] == how]
+        assert len(mine) == 13 and sum(int(r["hit"]) for r in mine) == hits
+    birds = [
+        r for r in read(RESULTS / "own.csv") if r["listed"] == "0" and r["length"] == "none"
+    ]
+    assert [r["truth"] for r in birds if r["accepted"] == "1"] == ["Phocoena phocoena"]

@@ -78,3 +78,11 @@ Naturalis, museums and finds counted equally. Skull-on-black and the silhouette 
 Never add finds of one species without finds of the animals it is confused with. Aim for five
 to eight finds per species. Length stays optional and off. Keep DINOv2-S in the same recipe as
 the small-model candidate for phones. Revisit after a locked confirmation on new finders.
+
+**D014 · Thirty northern species with close-ups, borrowed worlds and optional length** —
+[E014](../experiments/E014-thirty/README.md). Extends D013 and is the reference to beat, confirmed at
+67% of species and 88% of families on unseen finds. The encoder sees the whole skull and a
+close-up of each end. A species without museum skulls gets an estimated museum style. Length is
+optional, and a missing one changes nothing. Show the two or three best species, since the right one is
+among the first two in 90%. Do not claim that unknown mammals are recognised. Collect more finds per
+species before a larger encoder or fine-tuning. Revisit the small model once references are deeper.

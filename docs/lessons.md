@@ -74,3 +74,17 @@ Keep only findings that change how we work. Revise when stronger evidence arrive
   on one half and testing on the other gave 71%. [E013](../experiments/E013-size-finders/README.md)
 - **Try the licences and small museums skipped earlier before calling a species unavailable.**
   Weasels went from one skull to twelve in an afternoon. [E013](../experiments/E013-size-finders/README.md)
+- **Every added species taxes the old ones.** Going from ten to thirty names cost finder foxes 22 of 84.
+  Rescore the old species on every expansion and report both. [E014](../experiments/E014-thirty/README.md)
+- **A species seen in only one world attracts photographs from that world.** Dog had finds but no
+  museum skulls and collected foxes. Estimating the missing style removed a third of that.
+  [E014](../experiments/E014-thirty/README.md)
+- **Look closer before looking for a bigger model.** Two close-ups of the same photograph gained more
+  on the small encoder than rotations did, and carried over to the large one.
+  [E014](../experiments/E014-thirty/README.md)
+- **Pilot an expensive idea on the small encoder.** Six variants took a quarter of an hour on DINOv2-S and
+  picked the one worth twenty minutes on BioCLIP 2. [E014](../experiments/E014-thirty/README.md)
+- **Judge a side input again when the competitors change.** Length added little among ten species and
+  passed its rule once weasel, stoat and polecat competed. [E014](../experiments/E014-thirty/README.md)
+- **Assert freshness in code, not by care.** The freeze script refused a skull whose finder sat on the
+  right side but whose upload was too old. [E014](../experiments/E014-thirty/README.md)

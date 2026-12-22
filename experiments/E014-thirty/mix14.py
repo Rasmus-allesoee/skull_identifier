@@ -63,21 +63,23 @@ def world(r):
 class Data:
     """Every reference skull on the list, and the strangers used to tune refusal."""
 
-    def __init__(self, encoder="bioclip2", close=False):
+    def __init__(self, encoder="bioclip2", close=False, spent=()):
         old = [r | dict(kind="naturalis", set=BANK) for r in sets.load(BANK)[0]]
         new = [r | dict(set=NORTH) for r in sets.load(NORTH)[0]]
         views = [stacks(encoder, old, inputs=("rgb",))["rgb"]]
         views.append(stacks(encoder, museum(new), NORTH, ("rgb",))["rgb"])
         bank = old + museum(new)
         others = [r for r in new if r["kind"] != "naturalis"]
-        for name in (PANEL, CONFIRM, FRESH):
-            others += [r | dict(set=name) for r in sets.load(name)[0]]
+        for name in (PANEL, CONFIRM, FRESH, *spent):
+            # Confirmation skulls may join only once they are spent. Museum ones lack renderings.
+            fresh = [r | dict(set=name) for r in sets.load(name)[0]]
+            others += [r for r in fresh if r["kind"] != "naturalis"]
         listed = np.array([r["label"] in SPECIES for r in bank])
         self.views = np.concatenate(views)[listed]
         self.rows = [r for r in bank + others if r["label"] in SPECIES]
         self.strangers = [r for r in others if r["label"] not in SPECIES]
         self.strangers += [r | dict(set=STRANGERS) for r in sets.load(STRANGERS)[0]]
-        names = (BANK, NORTH, PANEL, CONFIRM, FRESH, STRANGERS)
+        names = (BANK, NORTH, PANEL, CONFIRM, FRESH, STRANGERS, *spent)
         found = {(s, k): v["rgb"] for s in names for k, v in vectors(encoder, s).items()}
         if close:
             near = {(s, k): v for s in names for k, v in vectors(encoder, s, True).items()}

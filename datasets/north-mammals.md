@@ -1,7 +1,7 @@
 # Thirty northern mammals v1
 
 **Role.** `north-references-v1` holds references and development skulls. `north-confirmation-v1` was
-scored once in E014. `strangers-tuning-v1` set the refusal threshold, `strangers-confirmation-v1` tested it.
+scored once in E014 and is now spent. `strangers-tuning-v1` set the refusal threshold, `strangers-confirmation-v1` tested it.
 **Source.** iNaturalist observations of bone, in the Skulls and Bones project or with "skull" in the
 text (344 skulls), Naturalis (87) and Vancouver's Beaty museum through GBIF (7).
 **Rights.** 238 noncommercial finds, 65 all rights reserved, 30 CC BY, 5 share-alike or
