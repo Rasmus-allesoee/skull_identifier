@@ -1,0 +1,465 @@
+key,world,truth,length,mm,species,family,named
+2-13p,naturalis,Martes foina,none,77.63837646,1.0,1.0,Martes foina
+2-13p,naturalis,Martes foina,exact,77.63837646,1.0,1.0,Martes foina
+2-13p,naturalis,Martes foina,rough,77.63837646,0.95121951,1.0,
+2-13p,naturalis,Martes foina,wrong,77.63837646,1.0,1.0,Martes foina
+2-17p,naturalis,Martes foina,none,78.58366699,1.0,1.0,Martes foina
+2-17p,naturalis,Martes foina,exact,78.58366699,1.0,1.0,Martes foina
+2-17p,naturalis,Martes foina,rough,78.58366699,1.0,1.0,
+2-17p,naturalis,Martes foina,wrong,78.58366699,1.0,1.0,Martes foina
+3-11p,naturalis,Martes foina,none,79.14744415,1.0,1.0,Martes foina
+3-11p,naturalis,Martes foina,exact,79.14744415,1.0,1.0,Martes foina
+3-11p,naturalis,Martes foina,rough,79.14744415,0.92682927,1.0,
+3-11p,naturalis,Martes foina,wrong,79.14744415,1.0,1.0,Martes foina
+3-12p,naturalis,Martes foina,none,80.56621094,1.0,1.0,Martes foina
+3-12p,naturalis,Martes foina,exact,80.56621094,1.0,1.0,Martes foina
+3-12p,naturalis,Martes foina,rough,80.56621094,1.0,1.0,
+3-12p,naturalis,Martes foina,wrong,80.56621094,1.0,1.0,Martes foina
+2-14p,naturalis,Martes martes,none,84.60301758,1.0,1.0,Martes martes
+2-14p,naturalis,Martes martes,exact,84.60301758,1.0,1.0,Martes martes
+2-14p,naturalis,Martes martes,rough,84.60301758,1.0,1.0,
+2-14p,naturalis,Martes martes,wrong,84.60301758,0.0,0.0,Vulpes vulpes
+3-13p,naturalis,Martes martes,none,82.85373688,1.0,1.0,Martes martes
+3-13p,naturalis,Martes martes,exact,82.85373688,1.0,1.0,Martes martes
+3-13p,naturalis,Martes martes,rough,82.85373688,0.95121951,1.0,
+3-13p,naturalis,Martes martes,wrong,82.85373688,0.0,1.0,Meles meles
+3-14p,naturalis,Martes martes,none,82.67201614,1.0,1.0,Martes martes
+3-14p,naturalis,Martes martes,exact,82.67201614,1.0,1.0,Martes martes
+3-14p,naturalis,Martes martes,rough,82.67201614,0.97560976,1.0,
+3-14p,naturalis,Martes martes,wrong,82.67201614,0.0,1.0,Lutra lutra
+2-15p,naturalis,Mustela nivalis,none,40.96422729,1.0,1.0,Mustela nivalis
+2-15p,naturalis,Mustela nivalis,exact,40.96422729,1.0,1.0,Mustela nivalis
+2-15p,naturalis,Mustela nivalis,rough,40.96422729,0.92682927,1.0,
+2-15p,naturalis,Mustela nivalis,wrong,40.96422729,0.0,1.0,Neogale vison
+2-19p,naturalis,Mustela nivalis,none,37.12447266,1.0,1.0,Mustela nivalis
+2-19p,naturalis,Mustela nivalis,exact,37.12447266,1.0,1.0,Mustela nivalis
+2-19p,naturalis,Mustela nivalis,rough,37.12447266,0.82926829,1.0,
+2-19p,naturalis,Mustela nivalis,wrong,37.12447266,0.0,1.0,Mustela putorius
+3-15p,naturalis,Mustela nivalis,none,40.14464111,1.0,1.0,Mustela nivalis
+3-15p,naturalis,Mustela nivalis,exact,40.14464111,0.0,1.0,Mustela erminea
+3-15p,naturalis,Mustela nivalis,rough,40.14464111,0.63414634,1.0,
+3-15p,naturalis,Mustela nivalis,wrong,40.14464111,0.0,1.0,Mustela putorius
+5-16,naturalis,Mustela nivalis,none,40.26380859,1.0,1.0,Mustela nivalis
+5-16,naturalis,Mustela nivalis,exact,40.26380859,1.0,1.0,Mustela nivalis
+5-16,naturalis,Mustela nivalis,rough,40.26380859,0.87804878,1.0,
+5-16,naturalis,Mustela nivalis,wrong,40.26380859,0.0,1.0,Neogale vison
+5-17,naturalis,Mustela nivalis,none,38.19825371,1.0,1.0,Mustela nivalis
+5-17,naturalis,Mustela nivalis,exact,38.19825371,1.0,1.0,Mustela nivalis
+5-17,naturalis,Mustela nivalis,rough,38.19825371,0.82926829,1.0,
+5-17,naturalis,Mustela nivalis,wrong,38.19825371,0.0,1.0,Neogale vison
+2-07p,naturalis,Sciurus vulgaris,none,49.09402325,1.0,1.0,Sciurus vulgaris
+2-07p,naturalis,Sciurus vulgaris,exact,49.09402325,1.0,1.0,Sciurus vulgaris
+2-07p,naturalis,Sciurus vulgaris,rough,49.09402325,1.0,1.0,
+2-07p,naturalis,Sciurus vulgaris,wrong,49.09402325,1.0,1.0,Sciurus vulgaris
+2-10p,naturalis,Sciurus vulgaris,none,49.04690918,1.0,1.0,Sciurus vulgaris
+2-10p,naturalis,Sciurus vulgaris,exact,49.04690918,1.0,1.0,Sciurus vulgaris
+2-10p,naturalis,Sciurus vulgaris,rough,49.04690918,1.0,1.0,
+2-10p,naturalis,Sciurus vulgaris,wrong,49.04690918,1.0,1.0,Sciurus vulgaris
+3-07p,naturalis,Sciurus vulgaris,none,49.00267029,0.0,1.0,Sciurus carolinensis
+3-07p,naturalis,Sciurus vulgaris,exact,49.00267029,0.0,1.0,Sciurus carolinensis
+3-07p,naturalis,Sciurus vulgaris,rough,49.00267029,0.0,1.0,
+3-07p,naturalis,Sciurus vulgaris,wrong,49.00267029,0.0,1.0,Sciurus carolinensis
+3-08p,naturalis,Sciurus vulgaris,none,50.87095078,1.0,1.0,Sciurus vulgaris
+3-08p,naturalis,Sciurus vulgaris,exact,50.87095078,1.0,1.0,Sciurus vulgaris
+3-08p,naturalis,Sciurus vulgaris,rough,50.87095078,0.97560976,1.0,
+3-08p,naturalis,Sciurus vulgaris,wrong,50.87095078,0.0,1.0,Sciurus carolinensis
+5-29,naturalis,Sciurus vulgaris,none,49.52090698,1.0,1.0,Sciurus vulgaris
+5-29,naturalis,Sciurus vulgaris,exact,49.52090698,1.0,1.0,Sciurus vulgaris
+5-29,naturalis,Sciurus vulgaris,rough,49.52090698,1.0,1.0,
+5-29,naturalis,Sciurus vulgaris,wrong,49.52090698,1.0,1.0,Sciurus vulgaris
+7-06,naturalis,Martes foina,none,74.99379684,1.0,1.0,Martes foina
+7-06,naturalis,Martes foina,exact,74.99379684,1.0,1.0,Martes foina
+7-06,naturalis,Martes foina,rough,74.99379684,1.0,1.0,
+7-06,naturalis,Martes foina,wrong,74.99379684,1.0,1.0,Martes foina
+7-07,naturalis,Martes foina,none,85.09817505,1.0,1.0,Martes foina
+7-07,naturalis,Martes foina,exact,85.09817505,1.0,1.0,Martes foina
+7-07,naturalis,Martes foina,rough,85.09817505,1.0,1.0,
+7-07,naturalis,Martes foina,wrong,85.09817505,1.0,1.0,Martes foina
+7-08,naturalis,Martes foina,none,77.17174072,1.0,1.0,Martes foina
+7-08,naturalis,Martes foina,exact,77.17174072,1.0,1.0,Martes foina
+7-08,naturalis,Martes foina,rough,77.17174072,1.0,1.0,
+7-08,naturalis,Martes foina,wrong,77.17174072,1.0,1.0,Martes foina
+7-09,naturalis,Martes martes,none,84.64368744,1.0,1.0,Martes martes
+7-09,naturalis,Martes martes,exact,84.64368744,1.0,1.0,Martes martes
+7-09,naturalis,Martes martes,rough,84.64368744,1.0,1.0,
+7-09,naturalis,Martes martes,wrong,84.64368744,0.0,1.0,Meles meles
+7-11,naturalis,Martes martes,none,77.53214379,1.0,1.0,Martes martes
+7-11,naturalis,Martes martes,exact,77.53214379,1.0,1.0,Martes martes
+7-11,naturalis,Martes martes,rough,77.53214379,0.97560976,1.0,
+7-11,naturalis,Martes martes,wrong,77.53214379,0.0,1.0,Lutra lutra
+7-12,naturalis,Martes martes,none,83.66606445,1.0,1.0,Martes martes
+7-12,naturalis,Martes martes,exact,83.66606445,1.0,1.0,Martes martes
+7-12,naturalis,Martes martes,rough,83.66606445,1.0,1.0,
+7-12,naturalis,Martes martes,wrong,83.66606445,0.0,0.0,Vulpes vulpes
+7-13,naturalis,Martes martes,none,77.4338269,1.0,1.0,Martes martes
+7-13,naturalis,Martes martes,exact,77.4338269,1.0,1.0,Martes martes
+7-13,naturalis,Martes martes,rough,77.4338269,1.0,1.0,
+7-13,naturalis,Martes martes,wrong,77.4338269,1.0,1.0,Martes martes
+7-14,naturalis,Mustela nivalis,none,32.84145432,1.0,1.0,Mustela nivalis
+7-14,naturalis,Mustela nivalis,exact,32.84145432,1.0,1.0,Mustela nivalis
+7-14,naturalis,Mustela nivalis,rough,32.84145432,1.0,1.0,
+7-14,naturalis,Mustela nivalis,wrong,32.84145432,0.0,1.0,Mustela erminea
+7-15,naturalis,Mustela nivalis,none,34.31537018,1.0,1.0,Mustela nivalis
+7-15,naturalis,Mustela nivalis,exact,34.31537018,1.0,1.0,Mustela nivalis
+7-15,naturalis,Mustela nivalis,rough,34.31537018,0.90243902,1.0,
+7-15,naturalis,Mustela nivalis,wrong,34.31537018,0.0,1.0,Mustela erminea
+7-28,naturalis,Sciurus vulgaris,none,49.90063156,1.0,1.0,Sciurus vulgaris
+7-28,naturalis,Sciurus vulgaris,exact,49.90063156,1.0,1.0,Sciurus vulgaris
+7-28,naturalis,Sciurus vulgaris,rough,49.90063156,1.0,1.0,
+7-28,naturalis,Sciurus vulgaris,wrong,49.90063156,1.0,1.0,Sciurus vulgaris
+9-07,naturalis,Martes foina,none,73.89956482,1.0,1.0,Martes foina
+9-07,naturalis,Martes foina,exact,73.89956482,1.0,1.0,Martes foina
+9-07,naturalis,Martes foina,rough,73.89956482,0.97560976,1.0,
+9-07,naturalis,Martes foina,wrong,73.89956482,1.0,1.0,Martes foina
+9-09,naturalis,Martes foina,none,77.00703209,1.0,1.0,Martes foina
+9-09,naturalis,Martes foina,exact,77.00703209,1.0,1.0,Martes foina
+9-09,naturalis,Martes foina,rough,77.00703209,1.0,1.0,
+9-09,naturalis,Martes foina,wrong,77.00703209,1.0,1.0,Martes foina
+9-10,naturalis,Martes foina,none,78.38795593,1.0,1.0,Martes foina
+9-10,naturalis,Martes foina,exact,78.38795593,1.0,1.0,Martes foina
+9-10,naturalis,Martes foina,rough,78.38795593,0.97560976,1.0,
+9-10,naturalis,Martes foina,wrong,78.38795593,1.0,1.0,Martes foina
+9-11,naturalis,Martes foina,none,82.39855957,1.0,1.0,Martes foina
+9-11,naturalis,Martes foina,exact,82.39855957,1.0,1.0,Martes foina
+9-11,naturalis,Martes foina,rough,82.39855957,1.0,1.0,
+9-11,naturalis,Martes foina,wrong,82.39855957,1.0,1.0,Martes foina
+9-13,naturalis,Martes martes,none,86.77988892,0.0,1.0,Martes foina
+9-13,naturalis,Martes martes,exact,86.77988892,0.0,1.0,Martes foina
+9-13,naturalis,Martes martes,rough,86.77988892,0.02439024,1.0,
+9-13,naturalis,Martes martes,wrong,86.77988892,0.0,0.0,Vulpes vulpes
+9-14,naturalis,Martes martes,none,83.92733459,0.0,1.0,Martes foina
+9-14,naturalis,Martes martes,exact,83.92733459,0.0,1.0,Martes foina
+9-14,naturalis,Martes martes,rough,83.92733459,0.0,1.0,
+9-14,naturalis,Martes martes,wrong,83.92733459,0.0,1.0,Meles meles
+9-15,naturalis,Martes martes,none,82.46206467,1.0,1.0,Martes martes
+9-15,naturalis,Martes martes,exact,82.46206467,1.0,1.0,Martes martes
+9-15,naturalis,Martes martes,rough,82.46206467,1.0,1.0,
+9-15,naturalis,Martes martes,wrong,82.46206467,0.0,1.0,Lutra lutra
+9-17,naturalis,Martes martes,none,76.55339218,1.0,1.0,Martes martes
+9-17,naturalis,Martes martes,exact,76.55339218,0.0,1.0,Martes foina
+9-17,naturalis,Martes martes,rough,76.55339218,0.46341463,1.0,
+9-17,naturalis,Martes martes,wrong,76.55339218,1.0,1.0,Martes martes
+9-19,naturalis,Mustela nivalis,none,39.02596664,1.0,1.0,Mustela nivalis
+9-19,naturalis,Mustela nivalis,exact,39.02596664,1.0,1.0,Mustela nivalis
+9-19,naturalis,Mustela nivalis,rough,39.02596664,0.65853659,1.0,
+9-19,naturalis,Mustela nivalis,wrong,39.02596664,0.0,1.0,Mustela putorius
+9-20,naturalis,Mustela nivalis,none,39.90432388,1.0,1.0,Mustela nivalis
+9-20,naturalis,Mustela nivalis,exact,39.90432388,1.0,1.0,Mustela nivalis
+9-20,naturalis,Mustela nivalis,rough,39.90432388,0.85365854,1.0,
+9-20,naturalis,Mustela nivalis,wrong,39.90432388,0.0,1.0,Neogale vison
+9-21,naturalis,Mustela nivalis,none,37.88524086,1.0,1.0,Mustela nivalis
+9-21,naturalis,Mustela nivalis,exact,37.88524086,1.0,1.0,Mustela nivalis
+9-21,naturalis,Mustela nivalis,rough,37.88524086,0.7804878,1.0,
+9-21,naturalis,Mustela nivalis,wrong,37.88524086,0.0,1.0,Neogale vison
+9-22,naturalis,Mustela nivalis,none,39.44413147,1.0,1.0,Mustela nivalis
+9-22,naturalis,Mustela nivalis,exact,39.44413147,1.0,1.0,Mustela nivalis
+9-22,naturalis,Mustela nivalis,rough,39.44413147,0.92682927,1.0,
+9-22,naturalis,Mustela nivalis,wrong,39.44413147,0.0,1.0,Mustela putorius
+9-24,naturalis,Mustela nivalis,none,32.07506561,1.0,1.0,Mustela nivalis
+9-24,naturalis,Mustela nivalis,exact,32.07506561,1.0,1.0,Mustela nivalis
+9-24,naturalis,Mustela nivalis,rough,32.07506561,0.97560976,1.0,
+9-24,naturalis,Mustela nivalis,wrong,32.07506561,0.0,1.0,Mustela erminea
+9-40,naturalis,Sciurus vulgaris,none,48.06445587,1.0,1.0,Sciurus vulgaris
+9-40,naturalis,Sciurus vulgaris,exact,48.06445587,1.0,1.0,Sciurus vulgaris
+9-40,naturalis,Sciurus vulgaris,rough,48.06445587,1.0,1.0,
+9-40,naturalis,Sciurus vulgaris,wrong,48.06445587,1.0,1.0,Sciurus vulgaris
+9-41,naturalis,Sciurus vulgaris,none,51.55963303,1.0,1.0,Sciurus vulgaris
+9-41,naturalis,Sciurus vulgaris,exact,51.55963303,1.0,1.0,Sciurus vulgaris
+9-41,naturalis,Sciurus vulgaris,rough,51.55963303,1.0,1.0,
+9-41,naturalis,Sciurus vulgaris,wrong,51.55963303,1.0,1.0,Sciurus vulgaris
+9-42,naturalis,Sciurus vulgaris,none,50.62961426,1.0,1.0,Sciurus vulgaris
+9-42,naturalis,Sciurus vulgaris,exact,50.62961426,1.0,1.0,Sciurus vulgaris
+9-42,naturalis,Sciurus vulgaris,rough,50.62961426,1.0,1.0,
+9-42,naturalis,Sciurus vulgaris,wrong,50.62961426,1.0,1.0,Sciurus vulgaris
+9-44,naturalis,Sciurus vulgaris,none,50.7368288,1.0,1.0,Sciurus vulgaris
+9-44,naturalis,Sciurus vulgaris,exact,50.7368288,1.0,1.0,Sciurus vulgaris
+9-44,naturalis,Sciurus vulgaris,rough,50.7368288,1.0,1.0,
+9-44,naturalis,Sciurus vulgaris,wrong,50.7368288,1.0,1.0,Sciurus vulgaris
+14-n01,naturalis,Erinaceus europaeus,none,40.12899117,1.0,1.0,Erinaceus europaeus
+14-n01,naturalis,Erinaceus europaeus,exact,40.12899117,1.0,1.0,Erinaceus europaeus
+14-n01,naturalis,Erinaceus europaeus,rough,40.12899117,1.0,1.0,
+14-n01,naturalis,Erinaceus europaeus,wrong,40.12899117,1.0,1.0,Erinaceus europaeus
+14-n02,naturalis,Erinaceus europaeus,none,57.37901688,1.0,1.0,Erinaceus europaeus
+14-n02,naturalis,Erinaceus europaeus,exact,57.37901688,1.0,1.0,Erinaceus europaeus
+14-n02,naturalis,Erinaceus europaeus,rough,57.37901688,1.0,1.0,
+14-n02,naturalis,Erinaceus europaeus,wrong,57.37901688,1.0,1.0,Erinaceus europaeus
+14-n03,naturalis,Erinaceus europaeus,none,46.28855621,1.0,1.0,Erinaceus europaeus
+14-n03,naturalis,Erinaceus europaeus,exact,46.28855621,1.0,1.0,Erinaceus europaeus
+14-n03,naturalis,Erinaceus europaeus,rough,46.28855621,1.0,1.0,
+14-n03,naturalis,Erinaceus europaeus,wrong,46.28855621,1.0,1.0,Erinaceus europaeus
+14-n04,naturalis,Erinaceus europaeus,none,41.86445328,1.0,1.0,Erinaceus europaeus
+14-n04,naturalis,Erinaceus europaeus,exact,41.86445328,1.0,1.0,Erinaceus europaeus
+14-n04,naturalis,Erinaceus europaeus,rough,41.86445328,1.0,1.0,
+14-n04,naturalis,Erinaceus europaeus,wrong,41.86445328,1.0,1.0,Erinaceus europaeus
+14-n05,naturalis,Erinaceus europaeus,none,53.25462585,1.0,1.0,Erinaceus europaeus
+14-n05,naturalis,Erinaceus europaeus,exact,53.25462585,1.0,1.0,Erinaceus europaeus
+14-n05,naturalis,Erinaceus europaeus,rough,53.25462585,1.0,1.0,
+14-n05,naturalis,Erinaceus europaeus,wrong,53.25462585,1.0,1.0,Erinaceus europaeus
+14-n06,naturalis,Erinaceus europaeus,none,54.23702454,1.0,1.0,Erinaceus europaeus
+14-n06,naturalis,Erinaceus europaeus,exact,54.23702454,1.0,1.0,Erinaceus europaeus
+14-n06,naturalis,Erinaceus europaeus,rough,54.23702454,1.0,1.0,
+14-n06,naturalis,Erinaceus europaeus,wrong,54.23702454,1.0,1.0,Erinaceus europaeus
+14-n07,naturalis,Erinaceus europaeus,none,59.22803719,1.0,1.0,Erinaceus europaeus
+14-n07,naturalis,Erinaceus europaeus,exact,59.22803719,1.0,1.0,Erinaceus europaeus
+14-n07,naturalis,Erinaceus europaeus,rough,59.22803719,1.0,1.0,
+14-n07,naturalis,Erinaceus europaeus,wrong,59.22803719,1.0,1.0,Erinaceus europaeus
+14-n08,naturalis,Erinaceus europaeus,none,56.38685165,1.0,1.0,Erinaceus europaeus
+14-n08,naturalis,Erinaceus europaeus,exact,56.38685165,1.0,1.0,Erinaceus europaeus
+14-n08,naturalis,Erinaceus europaeus,rough,56.38685165,1.0,1.0,
+14-n08,naturalis,Erinaceus europaeus,wrong,56.38685165,1.0,1.0,Erinaceus europaeus
+14-n09,naturalis,Erinaceus europaeus,none,59.55530243,1.0,1.0,Erinaceus europaeus
+14-n09,naturalis,Erinaceus europaeus,exact,59.55530243,1.0,1.0,Erinaceus europaeus
+14-n09,naturalis,Erinaceus europaeus,rough,59.55530243,1.0,1.0,
+14-n09,naturalis,Erinaceus europaeus,wrong,59.55530243,1.0,1.0,Erinaceus europaeus
+14-n10,naturalis,Erinaceus europaeus,none,59.21315384,1.0,1.0,Erinaceus europaeus
+14-n10,naturalis,Erinaceus europaeus,exact,59.21315384,1.0,1.0,Erinaceus europaeus
+14-n10,naturalis,Erinaceus europaeus,rough,59.21315384,1.0,1.0,
+14-n10,naturalis,Erinaceus europaeus,wrong,59.21315384,1.0,1.0,Erinaceus europaeus
+14-n32,naturalis,Mustela erminea,none,38.31375538,1.0,1.0,Mustela erminea
+14-n32,naturalis,Mustela erminea,exact,38.31375538,1.0,1.0,Mustela erminea
+14-n32,naturalis,Mustela erminea,rough,38.31375538,0.85365854,1.0,
+14-n32,naturalis,Mustela erminea,wrong,38.31375538,0.0,1.0,Neogale vison
+14-n33,naturalis,Mustela erminea,none,45.66458336,0.0,1.0,Mustela nivalis
+14-n33,naturalis,Mustela erminea,exact,45.66458336,1.0,1.0,Mustela erminea
+14-n33,naturalis,Mustela erminea,rough,45.66458336,0.87804878,1.0,
+14-n33,naturalis,Mustela erminea,wrong,45.66458336,0.0,1.0,Neogale vison
+14-n35,naturalis,Mustela erminea,none,49.12605286,1.0,1.0,Mustela erminea
+14-n35,naturalis,Mustela erminea,exact,49.12605286,1.0,1.0,Mustela erminea
+14-n35,naturalis,Mustela erminea,rough,49.12605286,0.97560976,1.0,
+14-n35,naturalis,Mustela erminea,wrong,49.12605286,0.0,1.0,Martes foina
+14-n36,naturalis,Mustela erminea,none,44.43540161,1.0,1.0,Mustela erminea
+14-n36,naturalis,Mustela erminea,exact,44.43540161,1.0,1.0,Mustela erminea
+14-n36,naturalis,Mustela erminea,rough,44.43540161,1.0,1.0,
+14-n36,naturalis,Mustela erminea,wrong,44.43540161,0.0,1.0,Neogale vison
+14-n37,naturalis,Mustela erminea,none,50.6311882,1.0,1.0,Mustela erminea
+14-n37,naturalis,Mustela erminea,exact,50.6311882,1.0,1.0,Mustela erminea
+14-n37,naturalis,Mustela erminea,rough,50.6311882,0.80487805,1.0,
+14-n37,naturalis,Mustela erminea,wrong,50.6311882,0.0,1.0,Martes foina
+14-n38,naturalis,Mustela erminea,none,44.97276764,1.0,1.0,Mustela erminea
+14-n38,naturalis,Mustela erminea,exact,44.97276764,1.0,1.0,Mustela erminea
+14-n38,naturalis,Mustela erminea,rough,44.97276764,1.0,1.0,
+14-n38,naturalis,Mustela erminea,wrong,44.97276764,0.0,1.0,Neogale vison
+14-n39,naturalis,Mustela erminea,none,44.66009399,0.0,1.0,Mustela nivalis
+14-n39,naturalis,Mustela erminea,exact,44.66009399,1.0,1.0,Mustela erminea
+14-n39,naturalis,Mustela erminea,rough,44.66009399,0.58536585,1.0,
+14-n39,naturalis,Mustela erminea,wrong,44.66009399,0.0,1.0,Neogale vison
+14-n40,naturalis,Mustela erminea,none,48.43010193,1.0,1.0,Mustela erminea
+14-n40,naturalis,Mustela erminea,exact,48.43010193,1.0,1.0,Mustela erminea
+14-n40,naturalis,Mustela erminea,rough,48.43010193,0.87804878,1.0,
+14-n40,naturalis,Mustela erminea,wrong,48.43010193,0.0,1.0,Martes foina
+14-n41,naturalis,Mustela erminea,none,28.1726532,0.0,0.0,Plecotus auritus
+14-n41,naturalis,Mustela erminea,exact,28.1726532,0.0,1.0,Mustela nivalis
+14-n41,naturalis,Mustela erminea,rough,28.1726532,0.0,0.58536585,
+14-n41,naturalis,Mustela erminea,wrong,28.1726532,1.0,1.0,Mustela erminea
+14-n42,naturalis,Mustela putorius,none,68.19257812,1.0,1.0,Mustela putorius
+14-n42,naturalis,Mustela putorius,exact,68.19257812,1.0,1.0,Mustela putorius
+14-n42,naturalis,Mustela putorius,rough,68.19257812,1.0,1.0,
+14-n42,naturalis,Mustela putorius,wrong,68.19257812,1.0,1.0,Mustela putorius
+14-n43,naturalis,Mustela putorius,none,66.6688126,1.0,1.0,Mustela putorius
+14-n43,naturalis,Mustela putorius,exact,66.6688126,1.0,1.0,Mustela putorius
+14-n43,naturalis,Mustela putorius,rough,66.6688126,1.0,1.0,
+14-n43,naturalis,Mustela putorius,wrong,66.6688126,1.0,1.0,Mustela putorius
+14-n44,naturalis,Mustela putorius,none,69.75085144,1.0,1.0,Mustela putorius
+14-n44,naturalis,Mustela putorius,exact,69.75085144,1.0,1.0,Mustela putorius
+14-n44,naturalis,Mustela putorius,rough,69.75085144,1.0,1.0,
+14-n44,naturalis,Mustela putorius,wrong,69.75085144,1.0,1.0,Mustela putorius
+14-n45,naturalis,Mustela putorius,none,56.0621212,1.0,1.0,Mustela putorius
+14-n45,naturalis,Mustela putorius,exact,56.0621212,1.0,1.0,Mustela putorius
+14-n45,naturalis,Mustela putorius,rough,56.0621212,0.97560976,1.0,
+14-n45,naturalis,Mustela putorius,wrong,56.0621212,0.0,1.0,Martes foina
+14-n46,naturalis,Mustela putorius,none,68.77112305,1.0,1.0,Mustela putorius
+14-n46,naturalis,Mustela putorius,exact,68.77112305,1.0,1.0,Mustela putorius
+14-n46,naturalis,Mustela putorius,rough,68.77112305,1.0,1.0,
+14-n46,naturalis,Mustela putorius,wrong,68.77112305,0.0,0.0,Felis catus
+14-n48,naturalis,Mustela putorius,none,65.29342632,1.0,1.0,Mustela putorius
+14-n48,naturalis,Mustela putorius,exact,65.29342632,1.0,1.0,Mustela putorius
+14-n48,naturalis,Mustela putorius,rough,65.29342632,0.90243902,1.0,
+14-n48,naturalis,Mustela putorius,wrong,65.29342632,0.0,1.0,Martes foina
+14-n49,naturalis,Mustela putorius,none,58.89613678,1.0,1.0,Mustela putorius
+14-n49,naturalis,Mustela putorius,exact,58.89613678,1.0,1.0,Mustela putorius
+14-n49,naturalis,Mustela putorius,rough,58.89613678,0.80487805,1.0,
+14-n49,naturalis,Mustela putorius,wrong,58.89613678,1.0,1.0,Mustela putorius
+14-n50,naturalis,Mustela putorius,none,64.44777466,1.0,1.0,Mustela putorius
+14-n50,naturalis,Mustela putorius,exact,64.44777466,1.0,1.0,Mustela putorius
+14-n50,naturalis,Mustela putorius,rough,64.44777466,1.0,1.0,
+14-n50,naturalis,Mustela putorius,wrong,64.44777466,0.0,1.0,Martes foina
+14-n51,naturalis,Mustela putorius,none,60.12036667,0.0,1.0,Neogale vison
+14-n51,naturalis,Mustela putorius,exact,60.12036667,0.0,1.0,Neogale vison
+14-n51,naturalis,Mustela putorius,rough,60.12036667,0.19512195,1.0,
+14-n51,naturalis,Mustela putorius,wrong,60.12036667,0.0,1.0,Martes martes
+14-n52,naturalis,Neogale vison,none,61.65720425,1.0,1.0,Neogale vison
+14-n52,naturalis,Neogale vison,exact,61.65720425,1.0,1.0,Neogale vison
+14-n52,naturalis,Neogale vison,rough,61.65720425,1.0,1.0,
+14-n52,naturalis,Neogale vison,wrong,61.65720425,0.0,1.0,Martes foina
+14-n53,naturalis,Neogale vison,none,59.37093258,1.0,1.0,Neogale vison
+14-n53,naturalis,Neogale vison,exact,59.37093258,1.0,1.0,Neogale vison
+14-n53,naturalis,Neogale vison,rough,59.37093258,1.0,1.0,
+14-n53,naturalis,Neogale vison,wrong,59.37093258,0.0,1.0,Martes foina
+14-n54,naturalis,Neogale vison,none,61.43825539,1.0,1.0,Neogale vison
+14-n54,naturalis,Neogale vison,exact,61.43825539,1.0,1.0,Neogale vison
+14-n54,naturalis,Neogale vison,rough,61.43825539,0.87804878,1.0,
+14-n54,naturalis,Neogale vison,wrong,61.43825539,0.0,1.0,Martes foina
+14-n55,naturalis,Neogale vison,none,58.1198745,1.0,1.0,Neogale vison
+14-n55,naturalis,Neogale vison,exact,58.1198745,1.0,1.0,Neogale vison
+14-n55,naturalis,Neogale vison,rough,58.1198745,1.0,1.0,
+14-n55,naturalis,Neogale vison,wrong,58.1198745,0.0,1.0,Martes foina
+14-n56,naturalis,Neogale vison,none,65.47079086,0.0,1.0,Martes foina
+14-n56,naturalis,Neogale vison,exact,65.47079086,1.0,1.0,Neogale vison
+14-n56,naturalis,Neogale vison,rough,65.47079086,0.48780488,1.0,
+14-n56,naturalis,Neogale vison,wrong,65.47079086,0.0,1.0,Martes foina
+14-n68,naturalis,Sciurus carolinensis,none,65.36352539,1.0,1.0,Sciurus carolinensis
+14-n68,naturalis,Sciurus carolinensis,exact,65.36352539,1.0,1.0,Sciurus carolinensis
+14-n68,naturalis,Sciurus carolinensis,rough,65.36352539,1.0,1.0,
+14-n68,naturalis,Sciurus carolinensis,wrong,65.36352539,0.0,0.0,Lepus europaeus
+14-n69,naturalis,Sciurus carolinensis,none,47.44129181,1.0,1.0,Sciurus carolinensis
+14-n69,naturalis,Sciurus carolinensis,exact,47.44129181,1.0,1.0,Sciurus carolinensis
+14-n69,naturalis,Sciurus carolinensis,rough,47.44129181,1.0,1.0,
+14-n69,naturalis,Sciurus carolinensis,wrong,47.44129181,1.0,1.0,Sciurus carolinensis
+14-n72,naturalis,Sciurus carolinensis,none,60.28444031,1.0,1.0,Sciurus carolinensis
+14-n72,naturalis,Sciurus carolinensis,exact,60.28444031,1.0,1.0,Sciurus carolinensis
+14-n72,naturalis,Sciurus carolinensis,rough,60.28444031,1.0,1.0,
+14-n72,naturalis,Sciurus carolinensis,wrong,60.28444031,1.0,1.0,Sciurus carolinensis
+14-n73,naturalis,Sciurus carolinensis,none,57.33120586,1.0,1.0,Sciurus carolinensis
+14-n73,naturalis,Sciurus carolinensis,exact,57.33120586,1.0,1.0,Sciurus carolinensis
+14-n73,naturalis,Sciurus carolinensis,rough,57.33120586,1.0,1.0,
+14-n73,naturalis,Sciurus carolinensis,wrong,57.33120586,1.0,1.0,Sciurus carolinensis
+14-n74,naturalis,Sciurus carolinensis,none,56.42815453,1.0,1.0,Sciurus carolinensis
+14-n74,naturalis,Sciurus carolinensis,exact,56.42815453,1.0,1.0,Sciurus carolinensis
+14-n74,naturalis,Sciurus carolinensis,rough,56.42815453,1.0,1.0,
+14-n74,naturalis,Sciurus carolinensis,wrong,56.42815453,1.0,1.0,Sciurus carolinensis
+14-n75,naturalis,Sciurus carolinensis,none,50.21950562,1.0,1.0,Sciurus carolinensis
+14-n75,naturalis,Sciurus carolinensis,exact,50.21950562,1.0,1.0,Sciurus carolinensis
+14-n75,naturalis,Sciurus carolinensis,rough,50.21950562,1.0,1.0,
+14-n75,naturalis,Sciurus carolinensis,wrong,50.21950562,1.0,1.0,Sciurus carolinensis
+14-n76,naturalis,Sciurus carolinensis,none,51.93491135,1.0,1.0,Sciurus carolinensis
+14-n76,naturalis,Sciurus carolinensis,exact,51.93491135,1.0,1.0,Sciurus carolinensis
+14-n76,naturalis,Sciurus carolinensis,rough,51.93491135,1.0,1.0,
+14-n76,naturalis,Sciurus carolinensis,wrong,51.93491135,1.0,1.0,Sciurus carolinensis
+14-n77,naturalis,Sciurus carolinensis,none,51.72002792,0.0,1.0,Sciurus vulgaris
+14-n77,naturalis,Sciurus carolinensis,exact,51.72002792,0.0,1.0,Sciurus vulgaris
+14-n77,naturalis,Sciurus carolinensis,rough,51.72002792,0.0,1.0,
+14-n77,naturalis,Sciurus carolinensis,wrong,51.72002792,1.0,1.0,Sciurus carolinensis
+14-n84,naturalis,Talpa europaea,none,33.47097329,1.0,1.0,Talpa europaea
+14-n84,naturalis,Talpa europaea,exact,33.47097329,1.0,1.0,Talpa europaea
+14-n84,naturalis,Talpa europaea,rough,33.47097329,1.0,1.0,
+14-n84,naturalis,Talpa europaea,wrong,33.47097329,1.0,1.0,Talpa europaea
+14-n85,naturalis,Talpa europaea,none,36.17927551,1.0,1.0,Talpa europaea
+14-n85,naturalis,Talpa europaea,exact,36.17927551,1.0,1.0,Talpa europaea
+14-n85,naturalis,Talpa europaea,rough,36.17927551,1.0,1.0,
+14-n85,naturalis,Talpa europaea,wrong,36.17927551,1.0,1.0,Talpa europaea
+14-n86,naturalis,Talpa europaea,none,36.70394897,1.0,1.0,Talpa europaea
+14-n86,naturalis,Talpa europaea,exact,36.70394897,1.0,1.0,Talpa europaea
+14-n86,naturalis,Talpa europaea,rough,36.70394897,1.0,1.0,
+14-n86,naturalis,Talpa europaea,wrong,36.70394897,1.0,1.0,Talpa europaea
+14-n87,naturalis,Talpa europaea,none,35.87976074,1.0,1.0,Talpa europaea
+14-n87,naturalis,Talpa europaea,exact,35.87976074,1.0,1.0,Talpa europaea
+14-n87,naturalis,Talpa europaea,rough,35.87976074,1.0,1.0,
+14-n87,naturalis,Talpa europaea,wrong,35.87976074,1.0,1.0,Talpa europaea
+14-n88,naturalis,Talpa europaea,none,37.99664307,1.0,1.0,Talpa europaea
+14-n88,naturalis,Talpa europaea,exact,37.99664307,1.0,1.0,Talpa europaea
+14-n88,naturalis,Talpa europaea,rough,37.99664307,1.0,1.0,
+14-n88,naturalis,Talpa europaea,wrong,37.99664307,1.0,1.0,Talpa europaea
+14-n89,naturalis,Talpa europaea,none,37.00643921,1.0,1.0,Talpa europaea
+14-n89,naturalis,Talpa europaea,exact,37.00643921,1.0,1.0,Talpa europaea
+14-n89,naturalis,Talpa europaea,rough,37.00643921,1.0,1.0,
+14-n89,naturalis,Talpa europaea,wrong,37.00643921,1.0,1.0,Talpa europaea
+14-n90,naturalis,Talpa europaea,none,38.78924561,1.0,1.0,Talpa europaea
+14-n90,naturalis,Talpa europaea,exact,38.78924561,1.0,1.0,Talpa europaea
+14-n90,naturalis,Talpa europaea,rough,38.78924561,1.0,1.0,
+14-n90,naturalis,Talpa europaea,wrong,38.78924561,1.0,1.0,Talpa europaea
+14-n91,naturalis,Talpa europaea,none,36.40045166,1.0,1.0,Talpa europaea
+14-n91,naturalis,Talpa europaea,exact,36.40045166,1.0,1.0,Talpa europaea
+14-n91,naturalis,Talpa europaea,rough,36.40045166,1.0,1.0,
+14-n91,naturalis,Talpa europaea,wrong,36.40045166,1.0,1.0,Talpa europaea
+14-n92,naturalis,Talpa europaea,none,36.30114746,1.0,1.0,Talpa europaea
+14-n92,naturalis,Talpa europaea,exact,36.30114746,1.0,1.0,Talpa europaea
+14-n92,naturalis,Talpa europaea,rough,36.30114746,1.0,1.0,
+14-n92,naturalis,Talpa europaea,wrong,36.30114746,1.0,1.0,Talpa europaea
+14-m1,museums,Mustela erminea,none,38.73399578,1.0,1.0,Mustela erminea
+14-m1,museums,Mustela erminea,exact,38.73399578,1.0,1.0,Mustela erminea
+14-m1,museums,Mustela erminea,rough,38.73399578,0.80487805,1.0,
+14-m1,museums,Mustela erminea,wrong,38.73399578,1.0,1.0,Mustela erminea
+14-m2,museums,Mustela erminea,none,39.18507285,1.0,1.0,Mustela erminea
+14-m2,museums,Mustela erminea,exact,39.18507285,1.0,1.0,Mustela erminea
+14-m2,museums,Mustela erminea,rough,39.18507285,1.0,1.0,
+14-m2,museums,Mustela erminea,wrong,39.18507285,1.0,1.0,Mustela erminea
+14-m3,museums,Mustela erminea,none,37.24967116,1.0,1.0,Mustela erminea
+14-m3,museums,Mustela erminea,exact,37.24967116,1.0,1.0,Mustela erminea
+14-m3,museums,Mustela erminea,rough,37.24967116,0.95121951,1.0,
+14-m3,museums,Mustela erminea,wrong,37.24967116,0.0,1.0,Mustela putorius
+14-m4,museums,Mustela erminea,none,40.8077358,0.0,1.0,Mustela nivalis
+14-m4,museums,Mustela erminea,exact,40.8077358,1.0,1.0,Mustela erminea
+14-m4,museums,Mustela erminea,rough,40.8077358,0.48780488,1.0,
+14-m4,museums,Mustela erminea,wrong,40.8077358,0.0,1.0,Neogale vison
+14-m5,museums,Mustela putorius,none,70.02604331,1.0,1.0,Mustela putorius
+14-m5,museums,Mustela putorius,exact,70.02604331,1.0,1.0,Mustela putorius
+14-m5,museums,Mustela putorius,rough,70.02604331,1.0,1.0,
+14-m5,museums,Mustela putorius,wrong,70.02604331,0.0,1.0,Lutra lutra
+14-m6,museums,Mustela putorius,none,60.92903137,1.0,1.0,Mustela putorius
+14-m6,museums,Mustela putorius,exact,60.92903137,1.0,1.0,Mustela putorius
+14-m6,museums,Mustela putorius,rough,60.92903137,1.0,1.0,
+14-m6,museums,Mustela putorius,wrong,60.92903137,1.0,1.0,Mustela putorius
+14-m7,museums,Mustela putorius,none,64.26441718,1.0,1.0,Mustela putorius
+14-m7,museums,Mustela putorius,exact,64.26441718,1.0,1.0,Mustela putorius
+14-m7,museums,Mustela putorius,rough,64.26441718,1.0,1.0,
+14-m7,museums,Mustela putorius,wrong,64.26441718,1.0,1.0,Mustela putorius
+11-18,museums,Sciurus vulgaris,none,59.1503268,1.0,1.0,Sciurus vulgaris
+11-18,museums,Sciurus vulgaris,exact,59.1503268,1.0,1.0,Sciurus vulgaris
+11-18,museums,Sciurus vulgaris,rough,59.1503268,1.0,1.0,
+11-18,museums,Sciurus vulgaris,wrong,59.1503268,0.0,0.0,Felis catus
+11-19,museums,Sciurus vulgaris,none,54.94011976,1.0,1.0,Sciurus vulgaris
+11-19,museums,Sciurus vulgaris,exact,54.94011976,0.0,1.0,Sciurus carolinensis
+11-19,museums,Sciurus vulgaris,rough,54.94011976,0.51219512,1.0,
+11-19,museums,Sciurus vulgaris,wrong,54.94011976,0.0,0.0,Oryctolagus cuniculus
+13-096,museums,Martes martes,none,83.81655762,0.0,1.0,Martes foina
+13-096,museums,Martes martes,exact,83.81655762,0.0,1.0,Martes foina
+13-096,museums,Martes martes,rough,83.81655762,0.26829268,1.0,
+13-096,museums,Martes martes,wrong,83.81655762,0.0,1.0,Lutra lutra
+13-097,museums,Mustela nivalis,none,29.59394775,1.0,1.0,Mustela nivalis
+13-097,museums,Mustela nivalis,exact,29.59394775,1.0,1.0,Mustela nivalis
+13-097,museums,Mustela nivalis,rough,29.59394775,1.0,1.0,
+13-097,museums,Mustela nivalis,wrong,29.59394775,0.0,1.0,Mustela erminea
+13-098,museums,Mustela nivalis,none,29.85863703,1.0,1.0,Mustela nivalis
+13-098,museums,Mustela nivalis,exact,29.85863703,1.0,1.0,Mustela nivalis
+13-098,museums,Mustela nivalis,rough,29.85863703,1.0,1.0,
+13-098,museums,Mustela nivalis,wrong,29.85863703,0.0,1.0,Mustela erminea
+13-099,museums,Mustela nivalis,none,30.48325755,0.0,1.0,Mustela erminea
+13-099,museums,Mustela nivalis,exact,30.48325755,1.0,1.0,Mustela nivalis
+13-099,museums,Mustela nivalis,rough,30.48325755,0.87804878,1.0,
+13-099,museums,Mustela nivalis,wrong,30.48325755,0.0,1.0,Mustela erminea
+13-100,museums,Mustela nivalis,none,34.28627014,1.0,1.0,Mustela nivalis
+13-100,museums,Mustela nivalis,exact,34.28627014,1.0,1.0,Mustela nivalis
+13-100,museums,Mustela nivalis,rough,34.28627014,1.0,1.0,
+13-100,museums,Mustela nivalis,wrong,34.28627014,0.0,1.0,Mustela erminea
+13-101,museums,Mustela nivalis,none,31.86457316,0.0,1.0,Mustela erminea
+13-101,museums,Mustela nivalis,exact,31.86457316,1.0,1.0,Mustela nivalis
+13-101,museums,Mustela nivalis,rough,31.86457316,0.43902439,1.0,
+13-101,museums,Mustela nivalis,wrong,31.86457316,0.0,1.0,Mustela erminea
+13-102,museums,Mustela nivalis,none,32.79889232,1.0,1.0,Mustela nivalis
+13-102,museums,Mustela nivalis,exact,32.79889232,1.0,1.0,Mustela nivalis
+13-102,museums,Mustela nivalis,rough,32.79889232,0.92682927,1.0,
+13-102,museums,Mustela nivalis,wrong,32.79889232,0.0,1.0,Mustela erminea
+13-103,museums,Mustela nivalis,none,30.52897644,1.0,1.0,Mustela nivalis
+13-103,museums,Mustela nivalis,exact,30.52897644,1.0,1.0,Mustela nivalis
+13-103,museums,Mustela nivalis,rough,30.52897644,1.0,1.0,
+13-103,museums,Mustela nivalis,wrong,30.52897644,0.0,1.0,Mustela erminea
+13-104,museums,Mustela nivalis,none,32.81320755,1.0,1.0,Mustela nivalis
+13-104,museums,Mustela nivalis,exact,32.81320755,1.0,1.0,Mustela nivalis
+13-104,museums,Mustela nivalis,rough,32.81320755,0.97560976,1.0,
+13-104,museums,Mustela nivalis,wrong,32.81320755,0.0,1.0,Mustela erminea
+13-105,museums,Mustela nivalis,none,31.25006104,1.0,1.0,Mustela nivalis
+13-105,museums,Mustela nivalis,exact,31.25006104,1.0,1.0,Mustela nivalis
+13-105,museums,Mustela nivalis,rough,31.25006104,1.0,1.0,
+13-105,museums,Mustela nivalis,wrong,31.25006104,0.0,1.0,Mustela erminea
+13-106,museums,Mustela nivalis,none,35.89793376,1.0,1.0,Mustela nivalis
+13-106,museums,Mustela nivalis,exact,35.89793376,1.0,1.0,Mustela nivalis
+13-106,museums,Mustela nivalis,rough,35.89793376,0.80487805,1.0,
+13-106,museums,Mustela nivalis,wrong,35.89793376,0.0,1.0,Mustela erminea
+13-107,museums,Mustela nivalis,none,35.40523256,0.0,1.0,Martes foina
+13-107,museums,Mustela nivalis,exact,35.40523256,1.0,1.0,Mustela nivalis
+13-107,museums,Mustela nivalis,rough,35.40523256,0.7804878,1.0,
+13-107,museums,Mustela nivalis,wrong,35.40523256,0.0,1.0,Neogale vison
+13-108,museums,Sciurus vulgaris,none,46.55818176,1.0,1.0,Sciurus vulgaris
+13-108,museums,Sciurus vulgaris,exact,46.55818176,1.0,1.0,Sciurus vulgaris
+13-108,museums,Sciurus vulgaris,rough,46.55818176,1.0,1.0,
+13-108,museums,Sciurus vulgaris,wrong,46.55818176,0.0,0.0,Martes martes

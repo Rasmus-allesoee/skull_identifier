@@ -13,6 +13,12 @@ from skullid.whiten import unit
 MODES = ("frozen", "finds only", "borrowed")
 ENOUGH = 5  # finds that can stand for a species on their own
 SHARED = 3  # skulls per world before a species helps to estimate the shift between worlds
+CLOSE = 0.5  # weight of a close-up next to the whole skull
+
+
+def blend(whole, ends):
+    """One vector per skull from the whole crop and its two close-ups."""
+    return unit(unit(np.asarray(whole)) + CLOSE * sum(unit(np.asarray(e)) for e in ends))
 
 
 def scatter(x, labels, rendered, views):

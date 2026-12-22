@@ -34,18 +34,21 @@ def length_terms(model, mm, how="exact"):
     """Likelihood of a stated length for each species. None when there is no length.
 
     An optional regional spread covers species whose size differs between populations.
+    An optional own spread replaces the shared one for species known only roughly.
     """
     if mm is None:
         return None
     if not SPAN[0] <= mm <= SPAN[1]:
         raise ValueError("Length out of range")
-    x, wide = math.log(mm), math.hypot(model["spread"], model.get("regional", 0), ERROR[how])
+    x, own = math.log(mm), model.get("own", {})
     flat = OUTLIER / math.log(SPAN[1] / SPAN[0])
-    scale = (1 - OUTLIER) / (wide * math.sqrt(2 * math.pi))
-    return {
-        k: flat + scale * math.exp(-(((x - c) / wide) ** 2) / 2)
-        for k, c in model["centres"].items()
-    }
+    terms = {}
+    for k, c in model["centres"].items():
+        spread = own.get(k, model["spread"])
+        wide = math.hypot(spread, model.get("regional", 0), ERROR[how])
+        scale = (1 - OUTLIER) / (wide * math.sqrt(2 * math.pi))
+        terms[k] = flat + scale * math.exp(-(((x - c) / wide) ** 2) / 2)
+    return terms
 
 
 def posterior(scores, sharpness, *terms):

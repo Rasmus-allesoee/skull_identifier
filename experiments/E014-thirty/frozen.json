@@ -1,0 +1,19 @@
+{
+  "encoder": "bioclip2",
+  "input": "rgb",
+  "close": true,
+  "mode": "borrowed",
+  "limit": null,
+  "shrinkage": 0.6,
+  "sharpness": 16.0,
+  "refusal": "similarity",
+  "threshold": 0.26765814,
+  "length": "optional",
+  "references": [
+    "naturalis-palatal-images-v1",
+    "independent-palatal-v1",
+    "confirm-fox-squirrel-v1",
+    "fresh-palatal-v1",
+    "north-references-v1"
+  ]
+}

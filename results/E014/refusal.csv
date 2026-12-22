@@ -1,0 +1,46 @@
+close,mode,limit,shrinkage,sharpness,score,separation,threshold,strangers_named
+False,frozen,,0.6,16.0,similarity,0.36696392,0.25920555,0.925
+False,frozen,,0.6,16.0,gap,0.39243478,0.00708652,0.9
+False,frozen,,0.6,16.0,probability,0.37161304,0.26294516,0.925
+False,finds only,,0.6,16.0,similarity,0.55535822,0.25201303,0.95
+False,finds only,,0.6,16.0,gap,0.41303905,0.00665248,0.9
+False,finds only,,0.6,16.0,probability,0.42210772,0.26220489,0.9
+False,borrowed,,0.6,16.0,similarity,0.36554419,0.23926093,0.875
+False,borrowed,,0.6,16.0,gap,0.40621372,0.00648607,0.9
+False,borrowed,,0.6,16.0,probability,0.37702398,0.25576998,0.975
+False,frozen,8,0.6,16.0,similarity,0.37055061,0.2559367,0.925
+False,frozen,8,0.6,16.0,gap,0.40571827,0.00748446,0.9
+False,frozen,8,0.6,16.0,probability,0.38000675,0.25389538,0.925
+False,finds only,8,0.6,16.0,similarity,0.54456802,0.25771718,0.94354839
+False,finds only,8,0.6,16.0,gap,0.42620478,0.00979387,0.85
+False,finds only,8,0.6,16.0,probability,0.41233279,0.26264719,0.925
+False,borrowed,8,0.6,16.0,similarity,0.37136601,0.2447584,0.875
+False,borrowed,8,0.6,16.0,gap,0.41530833,0.00561523,0.925
+False,borrowed,8,0.6,16.0,probability,0.38466302,0.25740141,0.95
+False,frozen,,0.3,16.0,similarity,0.36753008,0.20517958,0.975
+False,frozen,,0.3,16.0,gap,0.35021152,0.00738735,0.975
+False,frozen,,0.3,16.0,probability,0.3497266,0.23725063,0.95
+False,finds only,,0.3,16.0,similarity,0.5317877,0.2124996,0.95
+False,finds only,,0.3,16.0,gap,0.36635502,0.00815936,0.975
+False,finds only,,0.3,16.0,probability,0.41926382,0.22961287,0.975
+False,borrowed,,0.3,16.0,similarity,0.36433719,0.19563365,0.975
+False,borrowed,,0.3,16.0,gap,0.37022065,0.0080514,0.9
+False,borrowed,,0.3,16.0,probability,0.35384422,0.2249725,0.95
+True,frozen,,0.6,16.0,similarity,0.35857846,0.2762316,0.95
+True,frozen,,0.6,16.0,gap,0.3365416,0.01028496,0.88333333
+True,frozen,,0.6,16.0,probability,0.34158057,0.26694373,0.975
+True,finds only,,0.6,16.0,similarity,0.57512385,0.29019736,0.95
+True,finds only,,0.6,16.0,gap,0.36734133,0.01184895,0.90833333
+True,finds only,,0.6,16.0,probability,0.3963354,0.29387816,0.95
+True,borrowed,,0.6,16.0,similarity,0.3565699,0.26765814,0.9
+True,borrowed,,0.6,16.0,gap,0.34732829,0.00851948,0.85833333
+True,borrowed,,0.6,16.0,probability,0.35258161,0.28031481,0.975
+True,frozen,,0.3,16.0,similarity,0.3668384,0.2345983,1.0
+True,frozen,,0.3,16.0,gap,0.32636172,0.00654861,0.95
+True,frozen,,0.3,16.0,probability,0.33644442,0.25964772,0.95
+True,finds only,,0.3,16.0,similarity,0.55904156,0.24590061,0.94354839
+True,finds only,,0.3,16.0,gap,0.38405264,0.01114574,0.93333333
+True,finds only,,0.3,16.0,probability,0.40678077,0.28336837,0.925
+True,borrowed,,0.3,16.0,similarity,0.3689306,0.23425064,0.925
+True,borrowed,,0.3,16.0,gap,0.34227126,0.00756716,0.95
+True,borrowed,,0.3,16.0,probability,0.34556513,0.27440293,0.925

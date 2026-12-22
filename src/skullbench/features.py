@@ -1,6 +1,7 @@
 """Embed a locked image set as photographed and on black. Resumes from finished skulls.
 
-python -m skullbench.features ENCODER SET [THREADS] [rgb]
+python -m skullbench.features ENCODER SET [THREADS] [rgb | ends]
+The word ends embeds a close-up of each end of the crop, in a file of its own.
 Vectors stay in runs/features and are refused when the weights or the set have changed.
 """
 
@@ -10,12 +11,14 @@ from pathlib import Path
 
 from skullbench import sets
 from skullbench.masks import on_black
+from skullid.crop import closeups
 from skullid.encoders import SPECS, Encoder
 
 OUT = Path("runs/features")
 WEIGHTS = {k: Path("runs/weights") / (k + ".onnx") for k in SPECS}
 WEIGHTS["dinov2-s"] = Path("runs/E006/dinov2.onnx")
 INPUTS = ("rgb", "black")
+ENDS = ("end1", "end2")
 # The locked sets, oldest first. Only the first one trains anything.
 BANK = "naturalis-palatal-images-v1"
 PANEL = "independent-palatal-v1"
@@ -32,34 +35,42 @@ def lock_of(name):
     return (sets.LOCKS / (name + ".sha256")).read_text().strip()
 
 
-def cache(encoder, name):
-    return OUT / f"{encoder}.{name}.jsonl"
+def cache(encoder, name, ends=False):
+    return OUT / f"{encoder}.{name}{'.ends' if ends else ''}.jsonl"
 
 
-def vectors(encoder, name):
+def vectors(encoder, name, ends=False):
     """Finished features of one set as {key: {input: vector}}, or fail if stale."""
-    head, *lines = map(json.loads, cache(encoder, name).read_text().splitlines())
+    head, *lines = map(json.loads, cache(encoder, name, ends).read_text().splitlines())
     if head != dict(model=SPECS[encoder].sha, set=lock_of(name)):
         raise ValueError("Stale features")
-    return {x["key"]: {m: x[m] for m in INPUTS if m in x} for x in lines}
+    return {x["key"]: {m: x[m] for m in INPUTS + ENDS if m in x} for x in lines}
+
+
+def pictures(crop, mask, wanted):
+    """The images to embed for one skull."""
+    if tuple(wanted) == ENDS:
+        return dict(zip(ENDS, closeups(crop), strict=True))
+    return {m: crop if m == "rgb" else on_black(crop, mask) for m in wanted}
 
 
 if __name__ == "__main__":
     encoder, name = sys.argv[1:3]
+    ends = sys.argv[4:] == ["ends"]
+    wanted = ENDS if ends else sys.argv[4:] or INPUTS
     records, crops, masks = sets.load(name)
-    path = cache(encoder, name)
+    path = cache(encoder, name, ends)
     path.parent.mkdir(parents=True, exist_ok=True)
     if not path.exists():
         path.write_text(json.dumps(dict(model=SPECS[encoder].sha, set=lock_of(name))) + "\n")
-    done = vectors(encoder, name)
+    done = vectors(encoder, name, ends)
     encode = Encoder(encoder, WEIGHTS[encoder], int(sys.argv[3]) if sys.argv[3:] else 2)
-    wanted = sys.argv[4:] or INPUTS
     with path.open("a") as f:
         for r in records:
             k = r["key"]
             if k not in done:
-                images = dict(rgb=crops[k], black=on_black(crops[k], masks[k]))
-                row = dict(key=k) | {m: encode(images[m]) for m in wanted}
+                images = pictures(crops[k], masks[k], wanted)
+                row = dict(key=k) | {m: encode(im) for m, im in images.items()}
                 f.write(json.dumps(row) + "\n")
                 f.flush()
-    print(encoder, name, len(vectors(encoder, name)), "skulls")
+    print(encoder, name, len(vectors(encoder, name, ends)), "skulls")

@@ -41,3 +41,25 @@ def common(name):
 
 def family(name):
     return SPECIES[name][1]
+
+
+# Typical adult skull length in mm, rounded from general knowledge and not from a cited
+# source. Only a loose guide where no skull was measured, hence the wide spread beside it.
+TYPICAL = {
+    "Canis familiaris": (190, 0.30),
+    "Capreolus capreolus": (195, 0.10),
+    "Castor fiber": (140, 0.12),
+    "Cervus elaphus": (360, 0.15),
+    "Felis catus": (92, 0.10),
+    "Halichoerus grypus": (240, 0.20),
+    "Lepus europaeus": (98, 0.10),
+    "Lutra lutra": (112, 0.10),
+    "Meles meles": (130, 0.10),
+    "Nyctereutes procyonoides": (120, 0.10),
+    "Ondatra zibethicus": (65, 0.10),
+    "Oryctolagus cuniculus": (77, 0.12),
+    "Ovis aries": (255, 0.15),
+    "Phoca vitulina": (195, 0.20),
+    "Rattus norvegicus": (45, 0.15),
+    "Sus scrofa": (340, 0.20),
+}

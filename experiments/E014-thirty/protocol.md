@@ -86,3 +86,30 @@ porpoise and the birds count as outside species.
 
 No new weights. About 45 minutes of encoding on this machine. Species with too few finds are reported as
 such, rather than relaxing the view rule.
+
+## Amendment 1, after the first development scores
+
+**Seen so far.** The E013 recipe names 58% of species and 81% of families over 24 species with five or
+more finds. Finds only and borrowed worlds do no better, 53% and 58%. Dog has no museum skulls and
+collects 27 wrong finds, mostly foxes. None of the three refusal scores separates strangers. Most
+errors stay among look-alikes, such as hare and rabbit or the two seals. The confirmation has not
+been encoded.
+
+**Pilot.** Encoders see the whole skull at 224 pixels, so teeth and sutures are lost, and finders turn
+skulls every way. On DINOv2-S, averaging the photograph with a close-up of each end of the crop
+raised species from 51 to 59% and family from 70 to 79%. Averaging four rotations gave 53 and 75%.
+
+**Next.** Encode the two close-ups of every reference and development skull with BioCLIP 2, each
+covering 60% of the long side. Average the three vectors, with half weight for a close-up.
+Compare with the photograph alone under the same three ways to combine worlds and with shrinkage
+0.6 or 0.3, since more species may need less suppression.
+
+**Rule.** Freeze the setting with the highest species recall on finds whose family recall is no lower
+than that of the E013 recipe. Within one point take the one closer to E013. The confirmation then
+scores the frozen setting and the E013 recipe side by side.
+
+**Frozen.** Close-ups, borrowed worlds, shrinkage 0.6, with 61.9% of species and 83.0% of families
+against 58.4 and 81.1% for E013. The highest species score, 63.3% with shrinkage 0.3, fell below
+E013 on families. No refusal score works, and the similarity threshold is kept only so the
+confirmation can measure it. Exact length names 45 of 48 weasels, stoats and polecats instead of
+40, a rough guess 41, so length becomes an optional input.

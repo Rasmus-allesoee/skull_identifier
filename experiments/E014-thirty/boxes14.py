@@ -3,13 +3,10 @@
 import json
 import sys
 
-import numpy as np
 from naturalis14 import OUT, source
 from PIL import Image, ImageDraw, ImageOps
 
-from skullbench.masks import Masker
-
-MARGIN = 0.06
+from skullid.crop import Masker, propose
 
 
 def full(r):
@@ -18,20 +15,6 @@ def full(r):
         im = ImageOps.exif_transpose(im).convert("RGB")
     im.thumbnail((2400, 2400))
     return im
-
-
-def propose(im, masker):
-    small = im.copy()
-    small.thumbnail((1200, 1200))
-    ys, xs = np.nonzero(np.asarray(masker(small)) >= 128)
-    if len(xs) < 50:
-        return [0, 0, *im.size]
-    scale = im.width / small.width
-    x0, x1 = np.percentile(xs, [0.5, 99.5]) * scale
-    y0, y1 = np.percentile(ys, [0.5, 99.5]) * scale
-    pad = MARGIN * max(x1 - x0, y1 - y0)
-    box = (max(x0 - pad, 0), max(y0 - pad, 0), min(x1 + pad, im.width), min(y1 + pad, im.height))
-    return [int(v) for v in box]
 
 
 def sheets(rows, boxes, name, columns=6, lines=3, side=330):

@@ -2,12 +2,12 @@
 
 import json
 
-from boxes14 import full, propose
+from boxes14 import full
 from naturalis14 import OUT, chosen
 from PIL import Image, ImageDraw
 
 from skullbench.common import write
-from skullbench.masks import Masker
+from skullid.crop import Masker, propose
 
 TILE = 324  # longest side of a photograph on the sheets
 HOLD = {
