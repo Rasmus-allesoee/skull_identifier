@@ -1,0 +1,433 @@
+lever,encoder,input,references,kind,truth,n,correct
+plain,dinov2-s,rgb,naturalis,collection,Callosciurus notatus,11,3.0
+plain,dinov2-s,rgb,naturalis,collection,Sciurus vulgaris,2,2.0
+plain,dinov2-s,rgb,naturalis,collection,Sundasciurus tenuis,6,2.0
+plain,dinov2-s,rgb,naturalis,collection,Vulpes vulpes,10,2.0
+plain,dinov2-s,rgb,naturalis,field,Martes foina,2,2.0
+plain,dinov2-s,rgb,naturalis,field,Martes martes,1,0.0
+plain,dinov2-s,rgb,naturalis,field,Mustela nivalis,1,1.0
+plain,dinov2-s,rgb,naturalis,field,Sciurus vulgaris,1,0.0
+plain,dinov2-s,rgb,naturalis,field,Vulpes vulpes,17,8.0
+plain,dinov2-s,rgb,other sources,collection,Callosciurus notatus,11,3.0
+plain,dinov2-s,rgb,other sources,collection,Sciurus vulgaris,2,2.0
+plain,dinov2-s,rgb,other sources,collection,Sundasciurus tenuis,6,2.0
+plain,dinov2-s,rgb,other sources,collection,Vulpes vulpes,10,8.0
+plain,dinov2-s,rgb,other sources,field,Martes foina,2,2.0
+plain,dinov2-s,rgb,other sources,field,Martes martes,1,0.0
+plain,dinov2-s,rgb,other sources,field,Mustela nivalis,1,1.0
+plain,dinov2-s,rgb,other sources,field,Sciurus vulgaris,1,0.0
+plain,dinov2-s,rgb,other sources,field,Vulpes vulpes,17,12.0
+plain,dinov2-s,rgb,same source,collection,Callosciurus notatus,11,11.0
+plain,dinov2-s,rgb,same source,field,Martes foina,2,0.0
+plain,dinov2-s,rgb,same source,field,Martes martes,1,0.0
+plain,dinov2-s,rgb,same source,field,Mustela nivalis,1,0.0
+plain,dinov2-s,rgb,same source,collection,Sciurus vulgaris,2,0.0
+plain,dinov2-s,rgb,same source,field,Sciurus vulgaris,1,0.0
+plain,dinov2-s,rgb,same source,collection,Sundasciurus tenuis,6,1.0
+plain,dinov2-s,rgb,same source,collection,Vulpes vulpes,10,9.0
+plain,dinov2-s,rgb,same source,field,Vulpes vulpes,17,17.0
+plain,dinov2-s,black,naturalis,collection,Callosciurus notatus,11,5.0
+plain,dinov2-s,black,naturalis,collection,Sciurus vulgaris,2,1.0
+plain,dinov2-s,black,naturalis,collection,Sundasciurus tenuis,6,0.0
+plain,dinov2-s,black,naturalis,collection,Vulpes vulpes,10,8.0
+plain,dinov2-s,black,naturalis,field,Martes foina,2,0.0
+plain,dinov2-s,black,naturalis,field,Martes martes,1,0.0
+plain,dinov2-s,black,naturalis,field,Mustela nivalis,1,1.0
+plain,dinov2-s,black,naturalis,field,Sciurus vulgaris,1,1.0
+plain,dinov2-s,black,naturalis,field,Vulpes vulpes,17,9.0
+plain,dinov2-s,black,other sources,collection,Callosciurus notatus,11,5.0
+plain,dinov2-s,black,other sources,collection,Sciurus vulgaris,2,2.0
+plain,dinov2-s,black,other sources,collection,Sundasciurus tenuis,6,0.0
+plain,dinov2-s,black,other sources,collection,Vulpes vulpes,10,10.0
+plain,dinov2-s,black,other sources,field,Martes foina,2,1.0
+plain,dinov2-s,black,other sources,field,Martes martes,1,0.0
+plain,dinov2-s,black,other sources,field,Mustela nivalis,1,1.0
+plain,dinov2-s,black,other sources,field,Sciurus vulgaris,1,0.0
+plain,dinov2-s,black,other sources,field,Vulpes vulpes,17,10.0
+plain,dinov2-s,black,same source,collection,Callosciurus notatus,11,11.0
+plain,dinov2-s,black,same source,field,Martes foina,2,0.0
+plain,dinov2-s,black,same source,field,Martes martes,1,0.0
+plain,dinov2-s,black,same source,field,Mustela nivalis,1,1.0
+plain,dinov2-s,black,same source,collection,Sciurus vulgaris,2,0.0
+plain,dinov2-s,black,same source,field,Sciurus vulgaris,1,0.0
+plain,dinov2-s,black,same source,collection,Sundasciurus tenuis,6,0.0
+plain,dinov2-s,black,same source,collection,Vulpes vulpes,10,10.0
+plain,dinov2-s,black,same source,field,Vulpes vulpes,17,14.0
+synthetic,dinov2-s,rgb,naturalis,collection,Callosciurus notatus,11,4.0
+synthetic,dinov2-s,rgb,naturalis,collection,Sciurus vulgaris,2,2.0
+synthetic,dinov2-s,rgb,naturalis,collection,Sundasciurus tenuis,6,0.0
+synthetic,dinov2-s,rgb,naturalis,collection,Vulpes vulpes,10,2.0
+synthetic,dinov2-s,rgb,naturalis,field,Martes foina,2,2.0
+synthetic,dinov2-s,rgb,naturalis,field,Martes martes,1,0.0
+synthetic,dinov2-s,rgb,naturalis,field,Mustela nivalis,1,1.0
+synthetic,dinov2-s,rgb,naturalis,field,Sciurus vulgaris,1,1.0
+synthetic,dinov2-s,rgb,naturalis,field,Vulpes vulpes,17,4.0
+synthetic,dinov2-s,rgb,other sources,collection,Callosciurus notatus,11,4.0
+synthetic,dinov2-s,rgb,other sources,collection,Sciurus vulgaris,2,2.0
+synthetic,dinov2-s,rgb,other sources,collection,Sundasciurus tenuis,6,0.0
+synthetic,dinov2-s,rgb,other sources,collection,Vulpes vulpes,10,9.0
+synthetic,dinov2-s,rgb,other sources,field,Martes foina,2,2.0
+synthetic,dinov2-s,rgb,other sources,field,Martes martes,1,0.0
+synthetic,dinov2-s,rgb,other sources,field,Mustela nivalis,1,1.0
+synthetic,dinov2-s,rgb,other sources,field,Sciurus vulgaris,1,0.0
+synthetic,dinov2-s,rgb,other sources,field,Vulpes vulpes,17,10.0
+synthetic,dinov2-s,rgb,same source,collection,Callosciurus notatus,11,11.0
+synthetic,dinov2-s,rgb,same source,field,Martes foina,2,0.0
+synthetic,dinov2-s,rgb,same source,field,Martes martes,1,0.0
+synthetic,dinov2-s,rgb,same source,field,Mustela nivalis,1,0.0
+synthetic,dinov2-s,rgb,same source,collection,Sciurus vulgaris,2,0.0
+synthetic,dinov2-s,rgb,same source,field,Sciurus vulgaris,1,0.0
+synthetic,dinov2-s,rgb,same source,collection,Sundasciurus tenuis,6,0.0
+synthetic,dinov2-s,rgb,same source,collection,Vulpes vulpes,10,9.0
+synthetic,dinov2-s,rgb,same source,field,Vulpes vulpes,17,17.0
+suppressed,dinov2-s,rgb,naturalis,collection,Callosciurus notatus,11,4.0
+suppressed,dinov2-s,rgb,naturalis,collection,Sciurus vulgaris,2,2.0
+suppressed,dinov2-s,rgb,naturalis,collection,Sundasciurus tenuis,6,0.0
+suppressed,dinov2-s,rgb,naturalis,collection,Vulpes vulpes,10,9.0
+suppressed,dinov2-s,rgb,naturalis,field,Martes foina,2,2.0
+suppressed,dinov2-s,rgb,naturalis,field,Martes martes,1,0.0
+suppressed,dinov2-s,rgb,naturalis,field,Mustela nivalis,1,0.0
+suppressed,dinov2-s,rgb,naturalis,field,Sciurus vulgaris,1,0.0
+suppressed,dinov2-s,rgb,naturalis,field,Vulpes vulpes,17,9.0
+suppressed,dinov2-s,rgb,other sources,collection,Callosciurus notatus,11,1.0
+suppressed,dinov2-s,rgb,other sources,collection,Sciurus vulgaris,2,2.0
+suppressed,dinov2-s,rgb,other sources,collection,Sundasciurus tenuis,6,0.0
+suppressed,dinov2-s,rgb,other sources,collection,Vulpes vulpes,10,10.0
+suppressed,dinov2-s,rgb,other sources,field,Martes foina,2,2.0
+suppressed,dinov2-s,rgb,other sources,field,Martes martes,1,0.0
+suppressed,dinov2-s,rgb,other sources,field,Mustela nivalis,1,0.0
+suppressed,dinov2-s,rgb,other sources,field,Sciurus vulgaris,1,0.0
+suppressed,dinov2-s,rgb,other sources,field,Vulpes vulpes,17,15.0
+suppressed,dinov2-s,rgb,same source,collection,Callosciurus notatus,11,11.0
+suppressed,dinov2-s,rgb,same source,field,Martes foina,2,0.0
+suppressed,dinov2-s,rgb,same source,field,Martes martes,1,0.0
+suppressed,dinov2-s,rgb,same source,field,Mustela nivalis,1,0.0
+suppressed,dinov2-s,rgb,same source,collection,Sciurus vulgaris,2,0.0
+suppressed,dinov2-s,rgb,same source,field,Sciurus vulgaris,1,0.0
+suppressed,dinov2-s,rgb,same source,collection,Sundasciurus tenuis,6,0.0
+suppressed,dinov2-s,rgb,same source,collection,Vulpes vulpes,10,10.0
+suppressed,dinov2-s,rgb,same source,field,Vulpes vulpes,17,17.0
+synthetic,dinov2-s,black,naturalis,collection,Callosciurus notatus,11,4.0
+synthetic,dinov2-s,black,naturalis,collection,Sciurus vulgaris,2,1.0
+synthetic,dinov2-s,black,naturalis,collection,Sundasciurus tenuis,6,0.0
+synthetic,dinov2-s,black,naturalis,collection,Vulpes vulpes,10,8.0
+synthetic,dinov2-s,black,naturalis,field,Martes foina,2,0.0
+synthetic,dinov2-s,black,naturalis,field,Martes martes,1,0.0
+synthetic,dinov2-s,black,naturalis,field,Mustela nivalis,1,1.0
+synthetic,dinov2-s,black,naturalis,field,Sciurus vulgaris,1,1.0
+synthetic,dinov2-s,black,naturalis,field,Vulpes vulpes,17,8.0
+synthetic,dinov2-s,black,other sources,collection,Callosciurus notatus,11,4.0
+synthetic,dinov2-s,black,other sources,collection,Sciurus vulgaris,2,2.0
+synthetic,dinov2-s,black,other sources,collection,Sundasciurus tenuis,6,0.0
+synthetic,dinov2-s,black,other sources,collection,Vulpes vulpes,10,10.0
+synthetic,dinov2-s,black,other sources,field,Martes foina,2,0.0
+synthetic,dinov2-s,black,other sources,field,Martes martes,1,0.0
+synthetic,dinov2-s,black,other sources,field,Mustela nivalis,1,1.0
+synthetic,dinov2-s,black,other sources,field,Sciurus vulgaris,1,0.0
+synthetic,dinov2-s,black,other sources,field,Vulpes vulpes,17,10.0
+synthetic,dinov2-s,black,same source,collection,Callosciurus notatus,11,11.0
+synthetic,dinov2-s,black,same source,field,Martes foina,2,0.0
+synthetic,dinov2-s,black,same source,field,Martes martes,1,0.0
+synthetic,dinov2-s,black,same source,field,Mustela nivalis,1,1.0
+synthetic,dinov2-s,black,same source,collection,Sciurus vulgaris,2,0.0
+synthetic,dinov2-s,black,same source,field,Sciurus vulgaris,1,0.0
+synthetic,dinov2-s,black,same source,collection,Sundasciurus tenuis,6,0.0
+synthetic,dinov2-s,black,same source,collection,Vulpes vulpes,10,10.0
+synthetic,dinov2-s,black,same source,field,Vulpes vulpes,17,14.0
+suppressed,dinov2-s,black,naturalis,collection,Callosciurus notatus,11,0.0
+suppressed,dinov2-s,black,naturalis,collection,Sciurus vulgaris,2,2.0
+suppressed,dinov2-s,black,naturalis,collection,Sundasciurus tenuis,6,0.0
+suppressed,dinov2-s,black,naturalis,collection,Vulpes vulpes,10,10.0
+suppressed,dinov2-s,black,naturalis,field,Martes foina,2,1.0
+suppressed,dinov2-s,black,naturalis,field,Martes martes,1,0.0
+suppressed,dinov2-s,black,naturalis,field,Mustela nivalis,1,0.0
+suppressed,dinov2-s,black,naturalis,field,Sciurus vulgaris,1,0.0
+suppressed,dinov2-s,black,naturalis,field,Vulpes vulpes,17,9.0
+suppressed,dinov2-s,black,other sources,collection,Callosciurus notatus,11,0.0
+suppressed,dinov2-s,black,other sources,collection,Sciurus vulgaris,2,2.0
+suppressed,dinov2-s,black,other sources,collection,Sundasciurus tenuis,6,0.0
+suppressed,dinov2-s,black,other sources,collection,Vulpes vulpes,10,10.0
+suppressed,dinov2-s,black,other sources,field,Martes foina,2,1.0
+suppressed,dinov2-s,black,other sources,field,Martes martes,1,0.0
+suppressed,dinov2-s,black,other sources,field,Mustela nivalis,1,0.0
+suppressed,dinov2-s,black,other sources,field,Sciurus vulgaris,1,0.0
+suppressed,dinov2-s,black,other sources,field,Vulpes vulpes,17,10.0
+suppressed,dinov2-s,black,same source,collection,Callosciurus notatus,11,11.0
+suppressed,dinov2-s,black,same source,field,Martes foina,2,0.0
+suppressed,dinov2-s,black,same source,field,Martes martes,1,0.0
+suppressed,dinov2-s,black,same source,field,Mustela nivalis,1,0.0
+suppressed,dinov2-s,black,same source,collection,Sciurus vulgaris,2,0.0
+suppressed,dinov2-s,black,same source,field,Sciurus vulgaris,1,0.0
+suppressed,dinov2-s,black,same source,collection,Sundasciurus tenuis,6,0.0
+suppressed,dinov2-s,black,same source,collection,Vulpes vulpes,10,10.0
+suppressed,dinov2-s,black,same source,field,Vulpes vulpes,17,16.0
+plain,dinov2-b,rgb,naturalis,collection,Callosciurus notatus,11,1.0
+plain,dinov2-b,rgb,naturalis,collection,Sciurus vulgaris,2,2.0
+plain,dinov2-b,rgb,naturalis,collection,Sundasciurus tenuis,6,2.0
+plain,dinov2-b,rgb,naturalis,collection,Vulpes vulpes,10,0.0
+plain,dinov2-b,rgb,naturalis,field,Martes foina,2,0.0
+plain,dinov2-b,rgb,naturalis,field,Martes martes,1,0.0
+plain,dinov2-b,rgb,naturalis,field,Mustela nivalis,1,0.0
+plain,dinov2-b,rgb,naturalis,field,Sciurus vulgaris,1,0.0
+plain,dinov2-b,rgb,naturalis,field,Vulpes vulpes,17,7.0
+plain,dinov2-b,rgb,other sources,collection,Callosciurus notatus,11,1.0
+plain,dinov2-b,rgb,other sources,collection,Sciurus vulgaris,2,2.0
+plain,dinov2-b,rgb,other sources,collection,Sundasciurus tenuis,6,2.0
+plain,dinov2-b,rgb,other sources,collection,Vulpes vulpes,10,1.0
+plain,dinov2-b,rgb,other sources,field,Martes foina,2,0.0
+plain,dinov2-b,rgb,other sources,field,Martes martes,1,0.0
+plain,dinov2-b,rgb,other sources,field,Mustela nivalis,1,0.0
+plain,dinov2-b,rgb,other sources,field,Sciurus vulgaris,1,0.0
+plain,dinov2-b,rgb,other sources,field,Vulpes vulpes,17,15.0
+plain,dinov2-b,rgb,same source,collection,Callosciurus notatus,11,11.0
+plain,dinov2-b,rgb,same source,field,Martes foina,2,0.0
+plain,dinov2-b,rgb,same source,field,Martes martes,1,0.0
+plain,dinov2-b,rgb,same source,field,Mustela nivalis,1,0.0
+plain,dinov2-b,rgb,same source,collection,Sciurus vulgaris,2,0.0
+plain,dinov2-b,rgb,same source,field,Sciurus vulgaris,1,0.0
+plain,dinov2-b,rgb,same source,collection,Sundasciurus tenuis,6,2.0
+plain,dinov2-b,rgb,same source,collection,Vulpes vulpes,10,2.0
+plain,dinov2-b,rgb,same source,field,Vulpes vulpes,17,17.0
+plain,dinov2-b,black,naturalis,collection,Callosciurus notatus,11,2.0
+plain,dinov2-b,black,naturalis,collection,Sciurus vulgaris,2,2.0
+plain,dinov2-b,black,naturalis,collection,Sundasciurus tenuis,6,1.0
+plain,dinov2-b,black,naturalis,collection,Vulpes vulpes,10,3.0
+plain,dinov2-b,black,naturalis,field,Martes foina,2,0.0
+plain,dinov2-b,black,naturalis,field,Martes martes,1,0.0
+plain,dinov2-b,black,naturalis,field,Mustela nivalis,1,1.0
+plain,dinov2-b,black,naturalis,field,Sciurus vulgaris,1,1.0
+plain,dinov2-b,black,naturalis,field,Vulpes vulpes,17,9.0
+plain,dinov2-b,black,other sources,collection,Callosciurus notatus,11,2.0
+plain,dinov2-b,black,other sources,collection,Sciurus vulgaris,2,2.0
+plain,dinov2-b,black,other sources,collection,Sundasciurus tenuis,6,1.0
+plain,dinov2-b,black,other sources,collection,Vulpes vulpes,10,5.0
+plain,dinov2-b,black,other sources,field,Martes foina,2,0.0
+plain,dinov2-b,black,other sources,field,Martes martes,1,0.0
+plain,dinov2-b,black,other sources,field,Mustela nivalis,1,1.0
+plain,dinov2-b,black,other sources,field,Sciurus vulgaris,1,1.0
+plain,dinov2-b,black,other sources,field,Vulpes vulpes,17,6.0
+plain,dinov2-b,black,same source,collection,Callosciurus notatus,11,11.0
+plain,dinov2-b,black,same source,field,Martes foina,2,0.0
+plain,dinov2-b,black,same source,field,Martes martes,1,0.0
+plain,dinov2-b,black,same source,field,Mustela nivalis,1,0.0
+plain,dinov2-b,black,same source,collection,Sciurus vulgaris,2,0.0
+plain,dinov2-b,black,same source,field,Sciurus vulgaris,1,1.0
+plain,dinov2-b,black,same source,collection,Sundasciurus tenuis,6,1.0
+plain,dinov2-b,black,same source,collection,Vulpes vulpes,10,8.0
+plain,dinov2-b,black,same source,field,Vulpes vulpes,17,16.0
+plain,dinov2-l,rgb,naturalis,collection,Callosciurus notatus,11,6.0
+plain,dinov2-l,rgb,naturalis,collection,Sciurus vulgaris,2,2.0
+plain,dinov2-l,rgb,naturalis,collection,Sundasciurus tenuis,6,1.0
+plain,dinov2-l,rgb,naturalis,collection,Vulpes vulpes,10,3.0
+plain,dinov2-l,rgb,naturalis,field,Martes foina,2,0.0
+plain,dinov2-l,rgb,naturalis,field,Martes martes,1,0.0
+plain,dinov2-l,rgb,naturalis,field,Mustela nivalis,1,0.0
+plain,dinov2-l,rgb,naturalis,field,Sciurus vulgaris,1,0.0
+plain,dinov2-l,rgb,naturalis,field,Vulpes vulpes,17,16.0
+plain,dinov2-l,rgb,other sources,collection,Callosciurus notatus,11,6.0
+plain,dinov2-l,rgb,other sources,collection,Sciurus vulgaris,2,2.0
+plain,dinov2-l,rgb,other sources,collection,Sundasciurus tenuis,6,1.0
+plain,dinov2-l,rgb,other sources,collection,Vulpes vulpes,10,3.0
+plain,dinov2-l,rgb,other sources,field,Martes foina,2,0.0
+plain,dinov2-l,rgb,other sources,field,Martes martes,1,0.0
+plain,dinov2-l,rgb,other sources,field,Mustela nivalis,1,0.0
+plain,dinov2-l,rgb,other sources,field,Sciurus vulgaris,1,0.0
+plain,dinov2-l,rgb,other sources,field,Vulpes vulpes,17,16.0
+plain,dinov2-l,rgb,same source,collection,Callosciurus notatus,11,9.0
+plain,dinov2-l,rgb,same source,field,Martes foina,2,0.0
+plain,dinov2-l,rgb,same source,field,Martes martes,1,0.0
+plain,dinov2-l,rgb,same source,field,Mustela nivalis,1,0.0
+plain,dinov2-l,rgb,same source,collection,Sciurus vulgaris,2,0.0
+plain,dinov2-l,rgb,same source,field,Sciurus vulgaris,1,0.0
+plain,dinov2-l,rgb,same source,collection,Sundasciurus tenuis,6,1.0
+plain,dinov2-l,rgb,same source,collection,Vulpes vulpes,10,6.0
+plain,dinov2-l,rgb,same source,field,Vulpes vulpes,17,17.0
+plain,dinov2-l,black,naturalis,collection,Callosciurus notatus,11,6.0
+plain,dinov2-l,black,naturalis,collection,Sciurus vulgaris,2,2.0
+plain,dinov2-l,black,naturalis,collection,Sundasciurus tenuis,6,1.0
+plain,dinov2-l,black,naturalis,collection,Vulpes vulpes,10,5.0
+plain,dinov2-l,black,naturalis,field,Martes foina,2,0.0
+plain,dinov2-l,black,naturalis,field,Martes martes,1,0.0
+plain,dinov2-l,black,naturalis,field,Mustela nivalis,1,0.0
+plain,dinov2-l,black,naturalis,field,Sciurus vulgaris,1,0.0
+plain,dinov2-l,black,naturalis,field,Vulpes vulpes,17,9.0
+plain,dinov2-l,black,other sources,collection,Callosciurus notatus,11,5.0
+plain,dinov2-l,black,other sources,collection,Sciurus vulgaris,2,2.0
+plain,dinov2-l,black,other sources,collection,Sundasciurus tenuis,6,1.0
+plain,dinov2-l,black,other sources,collection,Vulpes vulpes,10,8.0
+plain,dinov2-l,black,other sources,field,Martes foina,2,0.0
+plain,dinov2-l,black,other sources,field,Martes martes,1,0.0
+plain,dinov2-l,black,other sources,field,Mustela nivalis,1,0.0
+plain,dinov2-l,black,other sources,field,Sciurus vulgaris,1,0.0
+plain,dinov2-l,black,other sources,field,Vulpes vulpes,17,8.0
+plain,dinov2-l,black,same source,collection,Callosciurus notatus,11,8.0
+plain,dinov2-l,black,same source,field,Martes foina,2,0.0
+plain,dinov2-l,black,same source,field,Martes martes,1,0.0
+plain,dinov2-l,black,same source,field,Mustela nivalis,1,0.0
+plain,dinov2-l,black,same source,collection,Sciurus vulgaris,2,0.0
+plain,dinov2-l,black,same source,field,Sciurus vulgaris,1,0.0
+plain,dinov2-l,black,same source,collection,Sundasciurus tenuis,6,1.0
+plain,dinov2-l,black,same source,collection,Vulpes vulpes,10,8.0
+plain,dinov2-l,black,same source,field,Vulpes vulpes,17,13.0
+plain,bioclip2,rgb,naturalis,collection,Callosciurus notatus,11,0.0
+plain,bioclip2,rgb,naturalis,collection,Sciurus vulgaris,2,2.0
+plain,bioclip2,rgb,naturalis,collection,Sundasciurus tenuis,6,0.0
+plain,bioclip2,rgb,naturalis,collection,Vulpes vulpes,10,4.0
+plain,bioclip2,rgb,naturalis,field,Martes foina,2,1.0
+plain,bioclip2,rgb,naturalis,field,Martes martes,1,0.0
+plain,bioclip2,rgb,naturalis,field,Mustela nivalis,1,1.0
+plain,bioclip2,rgb,naturalis,field,Sciurus vulgaris,1,1.0
+plain,bioclip2,rgb,naturalis,field,Vulpes vulpes,17,10.0
+plain,bioclip2,rgb,other sources,collection,Callosciurus notatus,11,0.0
+plain,bioclip2,rgb,other sources,collection,Sciurus vulgaris,2,2.0
+plain,bioclip2,rgb,other sources,collection,Sundasciurus tenuis,6,0.0
+plain,bioclip2,rgb,other sources,collection,Vulpes vulpes,10,10.0
+plain,bioclip2,rgb,other sources,field,Martes foina,2,1.0
+plain,bioclip2,rgb,other sources,field,Martes martes,1,0.0
+plain,bioclip2,rgb,other sources,field,Mustela nivalis,1,1.0
+plain,bioclip2,rgb,other sources,field,Sciurus vulgaris,1,0.0
+plain,bioclip2,rgb,other sources,field,Vulpes vulpes,17,17.0
+plain,bioclip2,rgb,same source,collection,Callosciurus notatus,11,9.0
+plain,bioclip2,rgb,same source,field,Martes foina,2,1.0
+plain,bioclip2,rgb,same source,field,Martes martes,1,0.0
+plain,bioclip2,rgb,same source,field,Mustela nivalis,1,1.0
+plain,bioclip2,rgb,same source,collection,Sciurus vulgaris,2,0.0
+plain,bioclip2,rgb,same source,field,Sciurus vulgaris,1,0.0
+plain,bioclip2,rgb,same source,collection,Sundasciurus tenuis,6,0.0
+plain,bioclip2,rgb,same source,collection,Vulpes vulpes,10,10.0
+plain,bioclip2,rgb,same source,field,Vulpes vulpes,17,17.0
+plain,bioclip2,black,naturalis,collection,Callosciurus notatus,11,1.0
+plain,bioclip2,black,naturalis,collection,Sciurus vulgaris,2,2.0
+plain,bioclip2,black,naturalis,collection,Sundasciurus tenuis,6,0.0
+plain,bioclip2,black,naturalis,collection,Vulpes vulpes,10,10.0
+plain,bioclip2,black,naturalis,field,Martes foina,2,1.0
+plain,bioclip2,black,naturalis,field,Martes martes,1,0.0
+plain,bioclip2,black,naturalis,field,Mustela nivalis,1,1.0
+plain,bioclip2,black,naturalis,field,Sciurus vulgaris,1,1.0
+plain,bioclip2,black,naturalis,field,Vulpes vulpes,17,11.0
+plain,bioclip2,black,other sources,collection,Callosciurus notatus,11,1.0
+plain,bioclip2,black,other sources,collection,Sciurus vulgaris,2,2.0
+plain,bioclip2,black,other sources,collection,Sundasciurus tenuis,6,0.0
+plain,bioclip2,black,other sources,collection,Vulpes vulpes,10,10.0
+plain,bioclip2,black,other sources,field,Martes foina,2,1.0
+plain,bioclip2,black,other sources,field,Martes martes,1,0.0
+plain,bioclip2,black,other sources,field,Mustela nivalis,1,1.0
+plain,bioclip2,black,other sources,field,Sciurus vulgaris,1,1.0
+plain,bioclip2,black,other sources,field,Vulpes vulpes,17,12.0
+plain,bioclip2,black,same source,collection,Callosciurus notatus,11,10.0
+plain,bioclip2,black,same source,field,Martes foina,2,1.0
+plain,bioclip2,black,same source,field,Martes martes,1,0.0
+plain,bioclip2,black,same source,field,Mustela nivalis,1,1.0
+plain,bioclip2,black,same source,collection,Sciurus vulgaris,2,0.0
+plain,bioclip2,black,same source,field,Sciurus vulgaris,1,1.0
+plain,bioclip2,black,same source,collection,Sundasciurus tenuis,6,0.0
+plain,bioclip2,black,same source,collection,Vulpes vulpes,10,10.0
+plain,bioclip2,black,same source,field,Vulpes vulpes,17,14.0
+synthetic,bioclip2,rgb,naturalis,collection,Callosciurus notatus,11,1.0
+synthetic,bioclip2,rgb,naturalis,collection,Sciurus vulgaris,2,2.0
+synthetic,bioclip2,rgb,naturalis,collection,Sundasciurus tenuis,6,0.0
+synthetic,bioclip2,rgb,naturalis,collection,Vulpes vulpes,10,10.0
+synthetic,bioclip2,rgb,naturalis,field,Martes foina,2,2.0
+synthetic,bioclip2,rgb,naturalis,field,Martes martes,1,0.0
+synthetic,bioclip2,rgb,naturalis,field,Mustela nivalis,1,1.0
+synthetic,bioclip2,rgb,naturalis,field,Sciurus vulgaris,1,1.0
+synthetic,bioclip2,rgb,naturalis,field,Vulpes vulpes,17,17.0
+synthetic,bioclip2,rgb,other sources,collection,Callosciurus notatus,11,0.0
+synthetic,bioclip2,rgb,other sources,collection,Sciurus vulgaris,2,2.0
+synthetic,bioclip2,rgb,other sources,collection,Sundasciurus tenuis,6,0.0
+synthetic,bioclip2,rgb,other sources,collection,Vulpes vulpes,10,10.0
+synthetic,bioclip2,rgb,other sources,field,Martes foina,2,2.0
+synthetic,bioclip2,rgb,other sources,field,Martes martes,1,0.0
+synthetic,bioclip2,rgb,other sources,field,Mustela nivalis,1,1.0
+synthetic,bioclip2,rgb,other sources,field,Sciurus vulgaris,1,0.0
+synthetic,bioclip2,rgb,other sources,field,Vulpes vulpes,17,17.0
+synthetic,bioclip2,rgb,same source,collection,Callosciurus notatus,11,11.0
+synthetic,bioclip2,rgb,same source,field,Martes foina,2,2.0
+synthetic,bioclip2,rgb,same source,field,Martes martes,1,0.0
+synthetic,bioclip2,rgb,same source,field,Mustela nivalis,1,1.0
+synthetic,bioclip2,rgb,same source,collection,Sciurus vulgaris,2,0.0
+synthetic,bioclip2,rgb,same source,field,Sciurus vulgaris,1,0.0
+synthetic,bioclip2,rgb,same source,collection,Sundasciurus tenuis,6,0.0
+synthetic,bioclip2,rgb,same source,collection,Vulpes vulpes,10,10.0
+synthetic,bioclip2,rgb,same source,field,Vulpes vulpes,17,17.0
+suppressed,bioclip2,rgb,naturalis,collection,Callosciurus notatus,11,4.0
+suppressed,bioclip2,rgb,naturalis,collection,Sciurus vulgaris,2,2.0
+suppressed,bioclip2,rgb,naturalis,collection,Sundasciurus tenuis,6,0.0
+suppressed,bioclip2,rgb,naturalis,collection,Vulpes vulpes,10,10.0
+suppressed,bioclip2,rgb,naturalis,field,Martes foina,2,2.0
+suppressed,bioclip2,rgb,naturalis,field,Martes martes,1,0.0
+suppressed,bioclip2,rgb,naturalis,field,Mustela nivalis,1,1.0
+suppressed,bioclip2,rgb,naturalis,field,Sciurus vulgaris,1,1.0
+suppressed,bioclip2,rgb,naturalis,field,Vulpes vulpes,17,16.0
+suppressed,bioclip2,rgb,other sources,collection,Callosciurus notatus,11,3.0
+suppressed,bioclip2,rgb,other sources,collection,Sciurus vulgaris,2,2.0
+suppressed,bioclip2,rgb,other sources,collection,Sundasciurus tenuis,6,0.0
+suppressed,bioclip2,rgb,other sources,collection,Vulpes vulpes,10,10.0
+suppressed,bioclip2,rgb,other sources,field,Martes foina,2,2.0
+suppressed,bioclip2,rgb,other sources,field,Martes martes,1,0.0
+suppressed,bioclip2,rgb,other sources,field,Mustela nivalis,1,1.0
+suppressed,bioclip2,rgb,other sources,field,Sciurus vulgaris,1,0.0
+suppressed,bioclip2,rgb,other sources,field,Vulpes vulpes,17,17.0
+suppressed,bioclip2,rgb,same source,collection,Callosciurus notatus,11,11.0
+suppressed,bioclip2,rgb,same source,field,Martes foina,2,0.0
+suppressed,bioclip2,rgb,same source,field,Martes martes,1,0.0
+suppressed,bioclip2,rgb,same source,field,Mustela nivalis,1,1.0
+suppressed,bioclip2,rgb,same source,collection,Sciurus vulgaris,2,0.0
+suppressed,bioclip2,rgb,same source,field,Sciurus vulgaris,1,0.0
+suppressed,bioclip2,rgb,same source,collection,Sundasciurus tenuis,6,0.0
+suppressed,bioclip2,rgb,same source,collection,Vulpes vulpes,10,10.0
+suppressed,bioclip2,rgb,same source,field,Vulpes vulpes,17,17.0
+synthetic,bioclip2,black,naturalis,collection,Callosciurus notatus,11,0.0
+synthetic,bioclip2,black,naturalis,collection,Sciurus vulgaris,2,2.0
+synthetic,bioclip2,black,naturalis,collection,Sundasciurus tenuis,6,0.0
+synthetic,bioclip2,black,naturalis,collection,Vulpes vulpes,10,10.0
+synthetic,bioclip2,black,naturalis,field,Martes foina,2,1.0
+synthetic,bioclip2,black,naturalis,field,Martes martes,1,0.0
+synthetic,bioclip2,black,naturalis,field,Mustela nivalis,1,1.0
+synthetic,bioclip2,black,naturalis,field,Sciurus vulgaris,1,1.0
+synthetic,bioclip2,black,naturalis,field,Vulpes vulpes,17,11.0
+synthetic,bioclip2,black,other sources,collection,Callosciurus notatus,11,1.0
+synthetic,bioclip2,black,other sources,collection,Sciurus vulgaris,2,2.0
+synthetic,bioclip2,black,other sources,collection,Sundasciurus tenuis,6,0.0
+synthetic,bioclip2,black,other sources,collection,Vulpes vulpes,10,10.0
+synthetic,bioclip2,black,other sources,field,Martes foina,2,1.0
+synthetic,bioclip2,black,other sources,field,Martes martes,1,0.0
+synthetic,bioclip2,black,other sources,field,Mustela nivalis,1,1.0
+synthetic,bioclip2,black,other sources,field,Sciurus vulgaris,1,1.0
+synthetic,bioclip2,black,other sources,field,Vulpes vulpes,17,12.0
+synthetic,bioclip2,black,same source,collection,Callosciurus notatus,11,10.0
+synthetic,bioclip2,black,same source,field,Martes foina,2,1.0
+synthetic,bioclip2,black,same source,field,Martes martes,1,0.0
+synthetic,bioclip2,black,same source,field,Mustela nivalis,1,1.0
+synthetic,bioclip2,black,same source,collection,Sciurus vulgaris,2,0.0
+synthetic,bioclip2,black,same source,field,Sciurus vulgaris,1,1.0
+synthetic,bioclip2,black,same source,collection,Sundasciurus tenuis,6,0.0
+synthetic,bioclip2,black,same source,collection,Vulpes vulpes,10,10.0
+synthetic,bioclip2,black,same source,field,Vulpes vulpes,17,14.0
+suppressed,bioclip2,black,naturalis,collection,Callosciurus notatus,11,11.0
+suppressed,bioclip2,black,naturalis,collection,Sciurus vulgaris,2,2.0
+suppressed,bioclip2,black,naturalis,collection,Sundasciurus tenuis,6,0.0
+suppressed,bioclip2,black,naturalis,collection,Vulpes vulpes,10,10.0
+suppressed,bioclip2,black,naturalis,field,Martes foina,2,0.0
+suppressed,bioclip2,black,naturalis,field,Martes martes,1,0.0
+suppressed,bioclip2,black,naturalis,field,Mustela nivalis,1,1.0
+suppressed,bioclip2,black,naturalis,field,Sciurus vulgaris,1,1.0
+suppressed,bioclip2,black,naturalis,field,Vulpes vulpes,17,13.0
+suppressed,bioclip2,black,other sources,collection,Callosciurus notatus,11,11.0
+suppressed,bioclip2,black,other sources,collection,Sciurus vulgaris,2,2.0
+suppressed,bioclip2,black,other sources,collection,Sundasciurus tenuis,6,0.0
+suppressed,bioclip2,black,other sources,collection,Vulpes vulpes,10,10.0
+suppressed,bioclip2,black,other sources,field,Martes foina,2,0.0
+suppressed,bioclip2,black,other sources,field,Martes martes,1,0.0
+suppressed,bioclip2,black,other sources,field,Mustela nivalis,1,1.0
+suppressed,bioclip2,black,other sources,field,Sciurus vulgaris,1,1.0
+suppressed,bioclip2,black,other sources,field,Vulpes vulpes,17,14.0
+suppressed,bioclip2,black,same source,collection,Callosciurus notatus,11,11.0
+suppressed,bioclip2,black,same source,field,Martes foina,2,0.0
+suppressed,bioclip2,black,same source,field,Martes martes,1,0.0
+suppressed,bioclip2,black,same source,field,Mustela nivalis,1,1.0
+suppressed,bioclip2,black,same source,collection,Sciurus vulgaris,2,0.0
+suppressed,bioclip2,black,same source,field,Sciurus vulgaris,1,1.0
+suppressed,bioclip2,black,same source,collection,Sundasciurus tenuis,6,0.0
+suppressed,bioclip2,black,same source,collection,Vulpes vulpes,10,10.0
+suppressed,bioclip2,black,same source,field,Vulpes vulpes,17,15.0

@@ -169,7 +169,7 @@ if __name__ == "__main__":
     settings = summarise(predictions, naturalis)
     for r in settings:
         numbers = (f"{r[k]:.3f}" for k in ("museums", "finder_fox", "score", "naturalis_loo"))
-        tail = (r["false_fox"], r["deployed_false_fox"], f"{r['worst_loss']:g}", r["fails"] or "ELIGIBLE")
+        tail = (r["false_fox"], r["deployed_false_fox"], f"{r['worst_loss']:g}", r["fails"] or ("ELIGIBLE" if r["eligible"] else "ceiling"))
         print(*(f"{r[k]:13}" for k in FIELDS), *numbers, *tail)
     if not sys.argv[1:]:
         RESULTS.mkdir(parents=True, exist_ok=True)

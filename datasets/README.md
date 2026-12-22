@@ -4,6 +4,7 @@
 
 **Cards in use** · [Naturalis palatal references](naturalis-palatal.md)
 · [Independent palatal panel](independent-palatal.md)
+· [Fox and squirrel confirmation set](confirm-fox-squirrel.md)
 
 Access and reuse are separate questions. Keep original identifiers, author,
 rights statement, retrieval date and derivative history. CC0 and CC BY are

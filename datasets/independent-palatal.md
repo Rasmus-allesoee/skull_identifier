@@ -9,8 +9,9 @@ if any are ever shown.
 52 were locked. 11-17 was withdrawn as a mislabelled *Histiotus velatus*.
 **Inclusion.** Rules in the [E011 protocol](../experiments/E011-independent/protocol.md).
 Lock in groups.sha256 there, decisions in review.csv.
-**Held back.** 20 Smithsonian plantain squirrels and 102 iNaturalist fox
-observations have not been scored. Keep them for confirming a chosen change.
+**Images.** `skullbench.sets.load("independent-palatal-v1")` returns records, crops and
+masks, checked against the lock beside this card.
+**Held back.** See the [confirmation set](confirm-fox-squirrel.md).
 
 ## Known confounds
 
@@ -19,3 +20,8 @@ observations have not been scored. Keep them for confirming a chosen change.
 - Finder photographs are 17 foxes and five other skulls.
 - Finder identifications are often made from these same photographs.
 - Two skulls are 300 px copies because the museum host refused access.
+- **Source predicts species.** 17 of 22 finder skulls are foxes and 11 of 25 Smithsonian
+  skulls are plantain squirrels. Used as references without balancing, they turn finder
+  skulls into foxes and Smithsonian squirrels into plantain squirrels (E012).
+- Skull 11-04 (USNM 196670, type of *Sciurus atristriatus*) measures about 35 mm, while the
+  other ten plantain squirrels measure 46 to 53 mm. Possibly young. Needs an expert.

@@ -97,3 +97,25 @@ confirmation skull was scored. It makes the rule stricter and adds one lever.
   recall inside Naturalis, never on the panel.
 - The choice rule and the single confirmation are unchanged. Naturalis leave-one-out for
   this lever refits the whitening without the tested skull.
+
+## Amendment 2
+
+Written after all development scores and before any confirmation skull was encoded.
+
+- **No setting is eligible.** The best ones fail only guard 2. Every BioCLIP 2 setting loses
+  both slender squirrels that the reference had right. The rule above says freeze nothing.
+- **Exception.** The brief asks for one change to be frozen and confirmed, so we test the
+  setting the original rule ranks first among those failing guard 2 alone. That is BioCLIP 2
+  with style suppression (shrinkage 0.03), skull-on-black and added references from other
+  sources, at 0.787. This is a test, not a promotion. See frozen.json.
+- **What the squirrels can show.** On the panel this setting names all 11 plantain squirrels
+  correctly and also calls all six slender squirrels plantain. The reserve holds plantain
+  squirrels only, so a high score there cannot show that it separates the two.
+- **What follows.** If the original confirmation criteria hold, the fox gain is confirmed and
+  the setting becomes the challenger to beat. It does not replace the reference while the
+  slender squirrel loss stands. If they fail, drop it.
+- **Exposure.** Of 49 Smithsonian and other museum skulls in both sets, the public training
+  catalogue lists two by GBIF record, both development foxes. No confirmation squirrel is
+  listed. The catalogue also holds other providers' copies, so this is strong but not complete.
+- After the single run these skulls are development data. Scores of other settings on them
+  are exploratory and labelled so.

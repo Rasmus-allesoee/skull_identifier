@@ -17,3 +17,10 @@ queries must also pass a reflected difference-hash review.
 - Preparation differs between RMNH and ZMA, for example bat jaws (E010).
 - Collection names are provisional. No independent redetermination.
 - One plantain squirrel is recorded from the Netherlands, probably captive or imported.
+- **Squirrel species can be told apart without anatomy here.** Sharpness of the skull
+  pixels alone separates plantain from slender squirrel at 82% balanced recall, probably
+  because smaller skulls were photographed closer ([E012](../experiments/E012-transfer/README.md)).
+  High recall inside Naturalis is weak evidence of anatomy.
+
+**Images.** `skullbench.sets.load("naturalis-palatal-images-v1")` returns the same 106
+records with their crops and U²-NetP masks, checked against the lock beside this card.

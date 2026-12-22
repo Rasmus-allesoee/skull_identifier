@@ -1,0 +1,49 @@
+lever,encoder,input,references,museums,finder_fox,score,naturalis_loo,false_fox,deployed_false_fox,worst_loss,fails,eligible
+suppressed,bioclip2,black,other sources,0.75,0.82352941,0.78676471,0.87141414,0,1,2.0,species,False
+suppressed,bioclip2,rgb,other sources,0.56818182,1.0,0.78409091,0.90828283,0,3,2.0,species deployed,False
+suppressed,bioclip2,rgb,naturalis,0.59090909,0.94117647,0.76604278,0.90828283,0,0,2.0,species,False
+synthetic,bioclip2,rgb,naturalis,0.52272727,1.0,0.76136364,0.75080808,0,0,2.0,species naturalis,False
+suppressed,bioclip2,black,naturalis,0.75,0.76470588,0.75735294,0.87141414,1,1,2.0,species,False
+plain,bioclip2,rgb,other sources,0.5,1.0,0.75,0.82631313,0,0,3.0,species,False
+synthetic,bioclip2,rgb,other sources,0.5,1.0,0.75,0.75080808,0,0,3.0,species naturalis,False
+plain,dinov2-l,rgb,naturalis,0.5030303,0.94117647,0.72210339,0.73287879,1,1,1.0,naturalis,False
+plain,dinov2-l,rgb,other sources,0.5030303,0.94117647,0.72210339,0.73287879,3,5,1.0,false_fox naturalis deployed,False
+suppressed,dinov2-s,rgb,other sources,0.52272727,0.88235294,0.70254011,0.8330303,3,5,2.0,false_fox species deployed,False
+plain,dinov2-s,rgb,other sources,0.60151515,0.70588235,0.65369875,0.82964646,0,5,0.0,deployed,False
+plain,dinov2-b,rgb,other sources,0.38106061,0.88235294,0.63170677,0.79308081,0,5,2.0,panels species deployed,False
+plain,bioclip2,black,other sources,0.52272727,0.70588235,0.61430481,0.81671717,0,0,2.0,species,False
+synthetic,bioclip2,black,other sources,0.52272727,0.70588235,0.61430481,0.81671717,0,0,2.0,species,False
+plain,dinov2-s,black,other sources,0.61363636,0.58823529,0.60093583,0.81436869,3,1,2.0,false_fox species,False
+synthetic,dinov2-s,black,other sources,0.59090909,0.58823529,0.58957219,0.81436869,2,2,2.0,false_fox species deployed,False
+plain,bioclip2,black,naturalis,0.52272727,0.64705882,0.58489305,0.81671717,0,0,2.0,species,False
+synthetic,dinov2-s,rgb,other sources,0.56590909,0.58823529,0.57707219,0.75919192,0,5,2.0,species naturalis deployed,False
+synthetic,bioclip2,black,naturalis,0.5,0.64705882,0.57352941,0.81671717,0,0,3.0,species,False
+suppressed,dinov2-s,rgb,naturalis,0.56590909,0.52941176,0.54766043,0.8330303,0,0,2.0,species,False
+suppressed,dinov2-s,black,other sources,0.5,0.58823529,0.54411765,0.82823232,2,3,3.0,false_fox species deployed,False
+plain,dinov2-l,black,naturalis,0.5530303,0.52941176,0.54122103,0.73209596,1,1,1.0,naturalis,False
+plain,dinov2-l,black,other sources,0.60530303,0.47058824,0.53794563,0.73209596,1,1,1.0,naturalis,False
+suppressed,dinov2-s,black,naturalis,0.5,0.52941176,0.51470588,0.82823232,1,1,3.0,species,False
+plain,dinov2-s,black,naturalis,0.43863636,0.52941176,0.48402406,0.81436869,2,2,2.0,panels false_fox species deployed,False
+plain,dinov2-b,black,naturalis,0.41212121,0.52941176,0.47076649,0.79772727,1,1,1.0,panels,False
+plain,bioclip2,rgb,naturalis,0.35,0.58823529,0.46911765,0.82631313,0,0,3.0,panels species,False
+plain,dinov2-s,rgb,naturalis,0.45151515,0.47058824,0.46105169,0.82964646,0,0,0.0,,True
+synthetic,dinov2-s,black,naturalis,0.41590909,0.47058824,0.44324866,0.81436869,3,3,2.0,panels false_fox species deployed,False
+plain,dinov2-b,black,other sources,0.46212121,0.35294118,0.40753119,0.79772727,2,1,2.0,panels false_fox species,False
+plain,dinov2-b,rgb,naturalis,0.35606061,0.41176471,0.38391266,0.79308081,1,1,2.0,panels species,False
+synthetic,dinov2-s,rgb,naturalis,0.39090909,0.23529412,0.3131016,0.75919192,1,1,4.0,panels species naturalis,False
+plain,dinov2-s,rgb,same source,0.51666667,1.0,0.75833333,0.82964646,5,5,1.0,false_fox deployed,False
+suppressed,dinov2-s,rgb,same source,0.5,1.0,0.75,0.8330303,5,5,2.0,false_fox species deployed,False
+synthetic,bioclip2,rgb,same source,0.5,1.0,0.75,0.75080808,0,0,2.0,species naturalis,False
+suppressed,bioclip2,rgb,same source,0.5,1.0,0.75,0.90828283,3,3,2.0,false_fox species deployed,False
+synthetic,dinov2-s,rgb,same source,0.475,1.0,0.7375,0.75919192,5,5,2.0,false_fox species naturalis deployed,False
+plain,bioclip2,rgb,same source,0.45454545,1.0,0.72727273,0.82631313,0,0,2.0,species,False
+suppressed,dinov2-s,black,same source,0.5,0.94117647,0.72058824,0.82823232,3,3,2.0,false_fox species deployed,False
+plain,dinov2-b,black,same source,0.49166667,0.94117647,0.71642157,0.79772727,1,1,1.0,,False
+plain,dinov2-l,rgb,same source,0.39621212,1.0,0.69810606,0.73287879,5,5,1.0,panels false_fox naturalis deployed,False
+plain,dinov2-b,rgb,same source,0.38333333,1.0,0.69166667,0.79308081,5,5,0.0,panels false_fox deployed,False
+suppressed,bioclip2,black,same source,0.5,0.88235294,0.69117647,0.87141414,1,1,2.0,species,False
+plain,dinov2-s,black,same source,0.5,0.82352941,0.66176471,0.81436869,1,1,2.0,species,False
+synthetic,dinov2-s,black,same source,0.5,0.82352941,0.66176471,0.81436869,2,2,2.0,false_fox species deployed,False
+plain,bioclip2,black,same source,0.47727273,0.82352941,0.65040107,0.81671717,0,0,2.0,species,False
+synthetic,bioclip2,black,same source,0.47727273,0.82352941,0.65040107,0.81671717,0,0,2.0,species,False
+plain,dinov2-l,black,same source,0.42348485,0.76470588,0.59409537,0.73209596,1,1,1.0,panels naturalis,False
