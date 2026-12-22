@@ -1,5 +1,4 @@
 # Private notes, raw data, machine-specific paths and credentials
-/brain_storm.md
 /data/
 /runs/
 /scratch/
@@ -44,3 +43,4 @@ __pycache__/
 *.joblib
 *.mlpackage/
 *.mlmodel
+/agent_context/
