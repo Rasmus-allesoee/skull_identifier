@@ -89,6 +89,11 @@ def records_of(name, root=ROOT):
     return json.loads((root / name / "records.json").read_text())
 
 
+def bytes_of(paths):
+    """Fingerprint of the files as they lie on disk, without decoding them."""
+    return lock({str(p): digest(p.read_bytes()) for p in paths})
+
+
 def load(name, root=ROOT, locks=LOCKS):
     """Return records, crops and masks, or fail on any drift. Masks are empty for photo sets."""
     records, folder = records_of(name, root), root / name
@@ -98,7 +103,14 @@ def load(name, root=ROOT, locks=LOCKS):
     else:
         paths = lambda kind: {r["key"]: folder / kind / (r["key"] + ".png") for r in records}  # noqa: E731
         crops, masks = Images(paths("crops")), Images(paths("masks"), "L")
-        found = fingerprint(records, crops, masks)
+        # Decoding hundreds of images is slow. A set that passed once is recognised by its bytes.
+        stamp = folder / "passed.json"
+        files = [folder / "records.json", *crops.paths.values(), *masks.paths.values()]
+        now = bytes_of(files) if all(p.exists() for p in files) else ""
+        past = json.loads(stamp.read_text()) if stamp.exists() else {}
+        found = past.get(now) or fingerprint(records, crops, masks)
+        if not past.get(now):
+            stamp.write_text(json.dumps({now: found}))
     if found != (locks / (name + ".sha256")).read_text().strip():
         raise ValueError("Set drift: " + name)
     return records, crops, masks

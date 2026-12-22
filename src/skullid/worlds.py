@@ -99,4 +99,4 @@ def fit(x, labels, worlds, rendered, views, shrinkage, mode="frozen", model=None
 def scores(fitted, x):
     """Similarity of each photograph to each species, in the order of names."""
     z = whiten.apply((fitted["centre"], fitted["matrix"]), x)
-    return z @ fitted["directions"].T
+    return z @ fitted["directions"].T + fitted.get("offsets", 0)

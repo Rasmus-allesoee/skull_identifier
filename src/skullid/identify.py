@@ -1,7 +1,8 @@
 """Name the skull in one photograph taken from below. Needs no benchmark data.
 
 The model file holds the fitted recipe: centre, matrix, one direction per species, how
-sharply similarities differ, and how well the best name must fit to count as listed.
+sharply similarities differ, and how well the best name must fit to count as listed. It may
+also know species off the list, which only ever answer together as another mammal.
 Length is optional and only used when the file carries skull lengths.
 """
 
@@ -15,19 +16,20 @@ from PIL import Image, ImageOps
 from skullid import worlds
 from skullid.crop import Masker, closeups, propose
 from skullid.encoders import SPECS, Encoder
-from skullid.evidence import length_terms, posterior
+from skullid.evidence import OTHER, length_terms, posterior, together
 from skullid.species import common, family
 
 MODEL = Path("runs/models/north-30.npz")
 WEIGHTS = Path("runs/weights/bioclip2.onnx")
 ENCODER = "bioclip2"
 ARRAYS = ("centre", "matrix", "names", "directions")
+OPTIONAL = ("offsets",)  # only a trained layer has them
 
 
 def save(path, fitted, **settings):
     """One file with the arrays and a readable settings record."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    arrays = {k: np.asarray(fitted[k]) for k in ARRAYS}
+    arrays = {k: np.asarray(fitted[k]) for k in ARRAYS + OPTIONAL if k in fitted}
     arrays["names"] = arrays["names"].astype(str)
     settings = settings | dict(encoder=ENCODER, encoder_sha=SPECS[ENCODER].sha)
     np.savez_compressed(path, settings=json.dumps(settings, sort_keys=True), **arrays)
@@ -35,7 +37,7 @@ def save(path, fitted, **settings):
 
 def load(path=MODEL):
     with np.load(path, allow_pickle=False) as stored:
-        fitted = {k: stored[k] for k in ARRAYS}
+        fitted = {k: stored[k] for k in ARRAYS + OPTIONAL if k in stored}
         settings = json.loads(str(stored["settings"]))
     if settings["encoder_sha"] != SPECS[ENCODER].sha:
         raise ValueError("Model was fitted on another encoder")
@@ -49,10 +51,15 @@ class Answer:
     listed: bool  # False when no listed species fits well
     fit: float
     used_length: bool
+    other: float = 0.0  # share of all known species off the list together
 
     def text(self, top=3):
         lines = []
-        if not self.listed:
+        if self.other > self.species[0][1]:
+            lines.append(
+                f"{self.other:4.0%}  {OTHER} that is not on the list. The closest are:"
+            )
+        elif not self.listed:
             lines.append("No listed species fits well. The closest are:")
         lines += [f"{share:4.0%}  {common(k)} ({k})" for k, share in self.species[:top]]
         name, share = self.families[0]
@@ -69,21 +76,28 @@ def fit_of(scores, settings):
 def answer(fitted, settings, vector, mm=None, how="exact"):
     """Turn one image vector, and a length if there is one, into ranked names."""
     scores = worlds.scores(fitted, np.asarray(vector)[None])[0]
-    named = dict(zip(map(str, fitted["names"]), map(float, scores), strict=True))
+    outside = set(settings.get("outside", ()))
+    pairs = list(zip(map(str, fitted["names"]), map(float, scores), strict=True))
+    named = {k: s for k, s in pairs if k not in outside}
+    best = fit_of(np.array(list(named.values())), settings)
+    if outside:
+        away = together([s for k, s in pairs if k in outside], settings["sharpness"])
+        named[OTHER] = away + settings.get("margin", 0.0)
     lengths = settings.get("lengths")
     terms = length_terms(lengths, mm, how) if lengths and mm is not None else None
     found = posterior(named, settings["sharpness"], terms)
+    other = found.pop(OTHER, 0.0)
     ranked = sorted(found.items(), key=lambda item: (-item[1], item[0]))
     kin = {}
     for k, share in ranked:
         kin[family(k)] = kin.get(family(k), 0) + share
-    best = fit_of(scores, settings)
     return Answer(
         species=ranked,
         families=sorted(kin.items(), key=lambda item: (-item[1], item[0])),
-        listed=best >= settings["threshold"],
+        listed=best >= settings["threshold"] and other <= ranked[0][1],
         fit=best,
         used_length=terms is not None,
+        other=other,
     )
 
 

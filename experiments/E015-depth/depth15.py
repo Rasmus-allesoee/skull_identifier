@@ -15,7 +15,7 @@ from skullbench.common import digest, write
 from skullbench.north import FOLDS, macro, tally
 
 DEPTHS = (1, 2, 4, 8, 15, 30, 60)
-DRAWS = 2
+DRAWS = 3
 LEVELS = (30, 60)  # species that can reach this depth form one curve
 
 

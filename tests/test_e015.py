@@ -13,7 +13,8 @@ from PIL import Image  # noqa: E402
 
 from skullaudit import finds, views  # noqa: E402
 from skullbench import sets  # noqa: E402
-from skullid import layer  # noqa: E402
+from skullid import identify, layer  # noqa: E402
+from skullid.evidence import posterior, together  # noqa: E402
 
 HERE = Path("experiments/E015-depth")
 
@@ -136,3 +137,44 @@ def test_the_unseen_half_is_fresh_and_never_shares_an_observer(script):
     count = [half[r["label"], r["record"]] for r in rows if r["label"] == "Meles meles"]
     assert count.count("confirmation") == 12
     assert half["Puma concolor", "P"] == "reserve"  # never taught, and too old to test
+
+
+def outsider_model(margin=0.0):
+    names = np.array(["Lutra lutra", "Meles meles", "Lontra canadensis", "Taxidea taxus"])
+    fitted = dict(centre=np.zeros(4), matrix=np.eye(4), names=names, directions=np.eye(4))
+    settings = dict(sharpness=8.0, threshold=0.0, margin=margin)
+    return fitted, settings | dict(outside=["Lontra canadensis", "Taxidea taxus"])
+
+
+def test_species_off_the_list_answer_together_as_another_mammal():
+    fitted, settings = outsider_model()
+    found = identify.answer(fitted, settings, [0.1, 0.0, 1.0, 0.9])
+    assert not found.listed and found.other > 0.9
+    assert {k for k, _ in found.species} == {"Lutra lutra", "Meles meles"}
+    assert "another mammal" in found.text() and "Lontra" not in found.text()
+    assert abs(found.other + sum(share for _, share in found.species) - 1) < 1e-9
+    known = identify.answer(fitted, settings, [1.0, 0.0, 0.2, 0.0])
+    assert known.listed and known.species[0][0] == "Lutra lutra"
+    assert "another" not in known.text()
+
+
+def test_a_margin_makes_the_other_class_more_or_less_eager():
+    vector = [1.0, 0.0, 0.95, 0.0]
+    assert identify.answer(*outsider_model(-0.5), vector).listed
+    assert not identify.answer(*outsider_model(0.5), vector).listed
+
+
+def test_similarities_of_several_species_add_up_as_probabilities():
+    both = together([0.3, 0.1], 16.0)
+    shares = posterior(dict(a=0.2, b=both), 16.0)
+    apart = posterior(dict(a=0.2, b=0.3, c=0.1), 16.0)
+    assert shares["b"] == pytest.approx(apart["b"] + apart["c"])
+
+
+def test_a_trained_layer_survives_the_model_file(tmp_path):
+    fitted, settings = outsider_model()
+    fitted["offsets"] = np.array([0.0, 2.0, 0.0, 0.0])
+    keep = {k: settings[k] for k in ("sharpness", "threshold", "outside")}
+    identify.save(tmp_path / "m.npz", fitted, **keep)
+    stored, known = identify.load(tmp_path / "m.npz")
+    assert identify.answer(stored, known, [1.0, 0.5, 0, 0]).species[0][0] == "Meles meles"

@@ -1,0 +1,32 @@
+{
+  "encoder": "bioclip2",
+  "input": "rgb",
+  "close": true,
+  "mode": "borrowed",
+  "limit": null,
+  "shrinkage": 0.6,
+  "layer": 0.0003,
+  "teach": false,
+  "margin": 0.0,
+  "sharpness": 16.0,
+  "refusal": "similarity",
+  "threshold": 0.32374435,
+  "length": "optional",
+  "references": [
+    "naturalis-palatal-images-v1",
+    "independent-palatal-v1",
+    "confirm-fox-squirrel-v1",
+    "fresh-palatal-v1",
+    "north-references-v1",
+    "north-confirmation-v1",
+    "deep-references-v1"
+  ],
+  "also_measured": {
+    "another mammal": {
+      "layer": null,
+      "teach": true,
+      "margin": -0.0674966,
+      "threshold": -9.0
+    }
+  }
+}

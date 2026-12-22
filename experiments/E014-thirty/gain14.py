@@ -25,6 +25,11 @@ QUANTILES = [NormalDist().inv_cdf((i + 0.5) / 41) for i in range(41)]
 REGIONAL = 0.09  # shift of species means between museums, estimated in E013
 
 
+def size_of():
+    """Every length measured beside a ruler, by skull."""
+    return {r["key"]: float(r["length_mm"]) for r in rows(RESULTS / "lengths.csv")}
+
+
 def lengths(size, labels):
     """Measured species with their shared spread, all others from rough adult values."""
     model = fit_lengths(size, labels) | dict(regional=REGIONAL)
@@ -55,7 +60,7 @@ def answers(scores, names, sharp, model, mm):
 if __name__ == "__main__":
     setting, frozen = chosen()
     data, sharp = Data(close=setting.pop("close")), frozen["sharpness"]
-    size = {r["key"]: float(r["length_mm"]) for r in rows(RESULTS / "lengths.csv")}
+    size = size_of()
     known = [i for i, r in enumerate(data.rows) if r["key"] in size]
     tested = [i for i in known if data.labels[i] in SMALL + OTHERS]
     inside, _ = data.held_out(**setting)

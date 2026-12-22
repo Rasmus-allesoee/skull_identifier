@@ -39,11 +39,11 @@ stranger sets are spent, so they teach.
 
 15,241 marked records gave 24,834 thumbnails, 13,109 got the full look of the view model and a person
 judged 2,320 crops in three rounds. Another 18,706 unmarked records of six scarce species held 39 with a
-skull, of which nine show a usable palate.
+skull, of which ten show a usable palate.
 
 | Set | Skulls | Use |
 | --- | ---: | --- |
-| deep-references-v1 | 798 | New references, with E014's 79 usable reserve finds |
+| deep-references-v1 | 798 | New references, with E014's 78 usable reserve finds |
 | deep-confirmation-v1 | 164 | Unseen finds, scored once |
 | outside-references-v1 | 193 | 38 species that teach another mammal |
 | outside-confirmation-v1 | 145 | 57 new skulls of 24 taught species, 88 of 20 others |
@@ -82,3 +82,27 @@ The owner's skulls are scored again as a private test, with and without length.
 ## Budget
 
 No new weights and no cloud. About two hours of encoding on this machine and 2 GB of photographs.
+
+## Amendment 1, development done and unseen skulls still unscored
+
+**Depth.** The gain has not stopped. Thirteen species with at least 33 finds go from 66.5% of species at
+eight finds to 69.7% at fifteen and 72.8% at thirty. Eight species with at least 66 finds reach 77.3% at
+sixty. Each doubling now adds two to three points.
+
+**Trained layer.** Strength 0.0003 names 73.2% of species and 90.6% of families, against 71.5 and 90.2% for
+the averages. Every training fold chooses that strength. Species with 30 or more finds gain 3.7 points and
+those with 5 to 29 lose 2.3. Without style suppression the layer reaches at most 70.1%, averaging it with
+the species averages does not help, and shrinkage 0.15, 0.3 or 0.8 does not either. It passes the rule.
+
+**Another mammal.** When one in ten listed finds may be turned away, it catches 46% of the taught outside
+species and 33% of the left-out ones, against 19 and 18% for low similarity. It fails the rule, which asks
+for half of the left-out ones, and stays out of the frozen setting.
+
+**Old species.** On the 84 finder foxes of E014 the averages now name 39 instead of 60, because raccoon
+dog and dog became stronger. The layer names 47.
+
+**Frozen.** The E014 recipe on all new references plus the trained layer at 0.0003. The similarity
+threshold is reset to turn away one in ten listed finds, as in E014.
+
+**Fourth arm.** The unseen outside skulls are spent by any scoring, so the class is measured on them too,
+on the averages, where it did best, with its margin fixed above. It cannot be adopted from that result.

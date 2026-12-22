@@ -117,11 +117,14 @@ def even(groups):
 
 
 def summary(data, inside, beyond, met, margin=0.0):
-    """Recall on finds with and without the outside class, and strangers it catches."""
+    """Recall on finds with and without the outside class, and strangers it catches.
+
+    A higher margin sends more skulls to the outside class, as in skullid.identify.
+    """
     finds = np.flatnonzero(data.worlds == "finds")
     rows = [data.rows[i] for i in finds]
     guess = LISTED[inside[finds].argmax(1)]
-    away = beyond[finds] > inside[finds].max(1) + margin
+    away = beyond[finds] + margin > inside[finds].max(1)
     hit, kin, false = tally(rows, guess)
     turned, right = defaultdict(list), defaultdict(list)
     for r, g, a in zip(rows, guess, away, strict=True):
@@ -129,7 +132,7 @@ def summary(data, inside, beyond, met, margin=0.0):
         right[r["label"]].append(bool(g == r["label"] and not a))
     caught = {True: defaultdict(list), False: defaultdict(list)}
     for r in met:
-        caught[r["taught"]][r["label"]].append(bool(r["beyond"] > r["scores"].max() + margin))
+        caught[r["taught"]][r["label"]].append(bool(r["beyond"] + margin > r["scores"].max()))
     row = dict(species=macro(hit, ENOUGH), family=macro(kin, ENOUGH))
     row |= dict(old=mean(mean(hit[k]) for k in OLD), skulls=sum(map(sum, hit.values())))
     row |= dict(turned_away=even(turned), species_with_class=macro(right, ENOUGH))

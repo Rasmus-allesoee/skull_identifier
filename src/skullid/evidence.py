@@ -11,6 +11,7 @@ SPAN = (5.0, 1000.0)  # mm, from the smallest bats to large hoofed mammals
 OUTLIER = 0.05  # chance that a stated length is wrong altogether
 ERROR = dict(exact=0.03, rough=0.15)  # relative, one standard deviation
 SHARPNESS = tuple(2.0**k for k in range(0, 9))
+OTHER = "another mammal"  # everything that is known but not on the list, as one answer
 
 
 def fit_lengths(lengths, labels):
@@ -60,6 +61,12 @@ def posterior(scores, sharpness, *terms):
             weight = {k: w * term[k] for k, w in weight.items()}
     total = sum(weight.values())
     return {k: w / total for k, w in weight.items()}
+
+
+def together(scores, sharpness):
+    """One similarity for several species, so that their probabilities add up."""
+    best = max(scores)
+    return best + math.log(sum(math.exp(sharpness * (s - best)) for s in scores)) / sharpness
 
 
 def fit_sharpness(scores, labels):
