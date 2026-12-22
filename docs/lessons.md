@@ -88,3 +88,16 @@ Keep only findings that change how we work. Revise when stronger evidence arrive
   passed its rule once weasel, stoat and polecat competed. [E014](../experiments/E014-thirty/README.md)
 - **Assert freshness in code, not by care.** The freeze script refused a skull whose finder sat on the
   right side but whose upload was too old. [E014](../experiments/E014-thirty/README.md)
+- **More finds help the average and can still hurt one species.** Foxes went from 60 to 39 of 84 when their
+  rivals dog and raccoon dog grew from 8 finds to 95 and 32. Read every species beside the mean.
+  [E015](../experiments/E015-depth/README.md)
+- **A model that ranks thumbnails makes review cheap.** Trained on earlier picks and blind to species, it put
+  usable views first, so 2,320 crops were judged instead of 24,834 photographs. It also hides what looks
+  unlike the earlier picks. [E015](../experiments/E015-depth/README.md)
+- **Unmarked records are a poor source.** 18,706 of them held 39 skulls and ten usable palates.
+  [E015](../experiments/E015-depth/README.md)
+- **Known neighbours are caught, unknown ones much less in development.** An outside class caught 46% of
+  species it had been taught and 33% of genera it had not. [E015](../experiments/E015-depth/README.md)
+- **Give a measurement and the shipped code the same sign and the same path.** A margin meant opposite
+  things in the two until they were compared. Check that both give identical scores before a
+  single-use test. [E015](../experiments/E015-depth/README.md)

@@ -86,3 +86,12 @@ close-up of each end. A species without museum skulls gets an estimated museum s
 optional, and a missing one changes nothing. Show the two or three best species, since the right one is
 among the first two in 90%. Do not claim that unknown mammals are recognised. Collect more finds per
 species before a larger encoder or fine-tuning. Revisit the small model once references are deeper.
+
+**D015 · Deep references with a small trained layer** —
+[E015](../experiments/E015-depth/README.md). Extends D014 and is the reference to beat, confirmed at 79% of
+species and 92% of families on unseen finds. The layer starts from the species averages and is pulled
+back to them, so it pays where a species has 30 or more finds. Keep adding finds, since
+doubling them still gains two to three points. Similarity stays the refusal rule, and "another mammal" built from
+known outside species is the challenger, to be judged on fresh strangers. iNaturalist has almost no more
+palates of stoat, weasel, polecat, martens and red squirrel, so those need other views or museums.
+Do not claim a gain for careful studio photographs. Revisit when other views join or the encoder is tuned.

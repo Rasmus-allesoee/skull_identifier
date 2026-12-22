@@ -1,0 +1,313 @@
+skull,background,arm,length,truth,guess,hit
+SPEC-0003,black,E014,none,Felis catus,Felis catus,1
+SPEC-0003,black,E014,exact,Felis catus,Felis catus,1
+SPEC-0003,black,E014 deep,none,Felis catus,Felis catus,1
+SPEC-0003,black,E014 deep,exact,Felis catus,Felis catus,1
+SPEC-0003,black,E015,none,Felis catus,Felis catus,1
+SPEC-0003,black,E015,exact,Felis catus,Felis catus,1
+SPEC-0003,grey,E014,none,Felis catus,Felis catus,1
+SPEC-0003,grey,E014,exact,Felis catus,Felis catus,1
+SPEC-0003,grey,E014 deep,none,Felis catus,Felis catus,1
+SPEC-0003,grey,E014 deep,exact,Felis catus,Felis catus,1
+SPEC-0003,grey,E015,none,Felis catus,Felis catus,1
+SPEC-0003,grey,E015,exact,Felis catus,Felis catus,1
+SPEC-0003,white,E014,none,Felis catus,Felis catus,1
+SPEC-0003,white,E014,exact,Felis catus,Felis catus,1
+SPEC-0003,white,E014 deep,none,Felis catus,Felis catus,1
+SPEC-0003,white,E014 deep,exact,Felis catus,Felis catus,1
+SPEC-0003,white,E015,none,Felis catus,Felis catus,1
+SPEC-0003,white,E015,exact,Felis catus,Felis catus,1
+SPEC-0003,earth,E014,none,Felis catus,Felis catus,1
+SPEC-0003,earth,E014,exact,Felis catus,Felis catus,1
+SPEC-0003,earth,E014 deep,none,Felis catus,Felis catus,1
+SPEC-0003,earth,E014 deep,exact,Felis catus,Felis catus,1
+SPEC-0003,earth,E015,none,Felis catus,Felis catus,1
+SPEC-0003,earth,E015,exact,Felis catus,Felis catus,1
+SPEC-0007,black,E014,none,Lepus europaeus,Lepus europaeus,1
+SPEC-0007,black,E014,exact,Lepus europaeus,Lepus europaeus,1
+SPEC-0007,black,E014 deep,none,Lepus europaeus,Oryctolagus cuniculus,0
+SPEC-0007,black,E014 deep,exact,Lepus europaeus,Lepus europaeus,1
+SPEC-0007,black,E015,none,Lepus europaeus,Lepus europaeus,1
+SPEC-0007,black,E015,exact,Lepus europaeus,Lepus europaeus,1
+SPEC-0007,grey,E014,none,Lepus europaeus,Lepus europaeus,1
+SPEC-0007,grey,E014,exact,Lepus europaeus,Lepus europaeus,1
+SPEC-0007,grey,E014 deep,none,Lepus europaeus,Oryctolagus cuniculus,0
+SPEC-0007,grey,E014 deep,exact,Lepus europaeus,Lepus europaeus,1
+SPEC-0007,grey,E015,none,Lepus europaeus,Oryctolagus cuniculus,0
+SPEC-0007,grey,E015,exact,Lepus europaeus,Lepus europaeus,1
+SPEC-0007,white,E014,none,Lepus europaeus,Lepus europaeus,1
+SPEC-0007,white,E014,exact,Lepus europaeus,Lepus europaeus,1
+SPEC-0007,white,E014 deep,none,Lepus europaeus,Oryctolagus cuniculus,0
+SPEC-0007,white,E014 deep,exact,Lepus europaeus,Lepus europaeus,1
+SPEC-0007,white,E015,none,Lepus europaeus,Meles meles,0
+SPEC-0007,white,E015,exact,Lepus europaeus,Lepus europaeus,1
+SPEC-0007,earth,E014,none,Lepus europaeus,Lepus europaeus,1
+SPEC-0007,earth,E014,exact,Lepus europaeus,Lepus europaeus,1
+SPEC-0007,earth,E014 deep,none,Lepus europaeus,Oryctolagus cuniculus,0
+SPEC-0007,earth,E014 deep,exact,Lepus europaeus,Lepus europaeus,1
+SPEC-0007,earth,E015,none,Lepus europaeus,Rattus norvegicus,0
+SPEC-0007,earth,E015,exact,Lepus europaeus,Lepus europaeus,1
+SPEC-0008,black,E014,none,Martes foina,Meles meles,0
+SPEC-0008,black,E014,exact,Martes foina,Martes foina,1
+SPEC-0008,black,E014 deep,none,Martes foina,Meles meles,0
+SPEC-0008,black,E014 deep,exact,Martes foina,Martes foina,1
+SPEC-0008,black,E015,none,Martes foina,Meles meles,0
+SPEC-0008,black,E015,exact,Martes foina,Martes foina,1
+SPEC-0008,grey,E014,none,Martes foina,Martes martes,0
+SPEC-0008,grey,E014,exact,Martes foina,Martes martes,0
+SPEC-0008,grey,E014 deep,none,Martes foina,Martes martes,0
+SPEC-0008,grey,E014 deep,exact,Martes foina,Martes martes,0
+SPEC-0008,grey,E015,none,Martes foina,Martes martes,0
+SPEC-0008,grey,E015,exact,Martes foina,Martes martes,0
+SPEC-0008,white,E014,none,Martes foina,Meles meles,0
+SPEC-0008,white,E014,exact,Martes foina,Martes martes,0
+SPEC-0008,white,E014 deep,none,Martes foina,Meles meles,0
+SPEC-0008,white,E014 deep,exact,Martes foina,Martes martes,0
+SPEC-0008,white,E015,none,Martes foina,Meles meles,0
+SPEC-0008,white,E015,exact,Martes foina,Martes martes,0
+SPEC-0008,earth,E014,none,Martes foina,Lutra lutra,0
+SPEC-0008,earth,E014,exact,Martes foina,Martes martes,0
+SPEC-0008,earth,E014 deep,none,Martes foina,Lutra lutra,0
+SPEC-0008,earth,E014 deep,exact,Martes foina,Martes martes,0
+SPEC-0008,earth,E015,none,Martes foina,Martes martes,0
+SPEC-0008,earth,E015,exact,Martes foina,Martes martes,0
+SPEC-0009,black,E014,none,Meles meles,Meles meles,1
+SPEC-0009,black,E014,exact,Meles meles,Meles meles,1
+SPEC-0009,black,E014 deep,none,Meles meles,Meles meles,1
+SPEC-0009,black,E014 deep,exact,Meles meles,Meles meles,1
+SPEC-0009,black,E015,none,Meles meles,Meles meles,1
+SPEC-0009,black,E015,exact,Meles meles,Meles meles,1
+SPEC-0009,grey,E014,none,Meles meles,Meles meles,1
+SPEC-0009,grey,E014,exact,Meles meles,Meles meles,1
+SPEC-0009,grey,E014 deep,none,Meles meles,Meles meles,1
+SPEC-0009,grey,E014 deep,exact,Meles meles,Meles meles,1
+SPEC-0009,grey,E015,none,Meles meles,Meles meles,1
+SPEC-0009,grey,E015,exact,Meles meles,Meles meles,1
+SPEC-0009,white,E014,none,Meles meles,Meles meles,1
+SPEC-0009,white,E014,exact,Meles meles,Meles meles,1
+SPEC-0009,white,E014 deep,none,Meles meles,Meles meles,1
+SPEC-0009,white,E014 deep,exact,Meles meles,Meles meles,1
+SPEC-0009,white,E015,none,Meles meles,Meles meles,1
+SPEC-0009,white,E015,exact,Meles meles,Meles meles,1
+SPEC-0009,earth,E014,none,Meles meles,Meles meles,1
+SPEC-0009,earth,E014,exact,Meles meles,Meles meles,1
+SPEC-0009,earth,E014 deep,none,Meles meles,Meles meles,1
+SPEC-0009,earth,E014 deep,exact,Meles meles,Meles meles,1
+SPEC-0009,earth,E015,none,Meles meles,Meles meles,1
+SPEC-0009,earth,E015,exact,Meles meles,Meles meles,1
+SPEC-0010,black,E014,none,Meles meles,Meles meles,1
+SPEC-0010,black,E014,exact,Meles meles,Meles meles,1
+SPEC-0010,black,E014 deep,none,Meles meles,Meles meles,1
+SPEC-0010,black,E014 deep,exact,Meles meles,Meles meles,1
+SPEC-0010,black,E015,none,Meles meles,Meles meles,1
+SPEC-0010,black,E015,exact,Meles meles,Meles meles,1
+SPEC-0010,grey,E014,none,Meles meles,Meles meles,1
+SPEC-0010,grey,E014,exact,Meles meles,Meles meles,1
+SPEC-0010,grey,E014 deep,none,Meles meles,Meles meles,1
+SPEC-0010,grey,E014 deep,exact,Meles meles,Meles meles,1
+SPEC-0010,grey,E015,none,Meles meles,Meles meles,1
+SPEC-0010,grey,E015,exact,Meles meles,Meles meles,1
+SPEC-0010,white,E014,none,Meles meles,Meles meles,1
+SPEC-0010,white,E014,exact,Meles meles,Meles meles,1
+SPEC-0010,white,E014 deep,none,Meles meles,Meles meles,1
+SPEC-0010,white,E014 deep,exact,Meles meles,Meles meles,1
+SPEC-0010,white,E015,none,Meles meles,Meles meles,1
+SPEC-0010,white,E015,exact,Meles meles,Meles meles,1
+SPEC-0010,earth,E014,none,Meles meles,Meles meles,1
+SPEC-0010,earth,E014,exact,Meles meles,Meles meles,1
+SPEC-0010,earth,E014 deep,none,Meles meles,Meles meles,1
+SPEC-0010,earth,E014 deep,exact,Meles meles,Meles meles,1
+SPEC-0010,earth,E015,none,Meles meles,Meles meles,1
+SPEC-0010,earth,E015,exact,Meles meles,Meles meles,1
+SPEC-0012,black,E014,none,Mustela nivalis,Mustela nivalis,1
+SPEC-0012,black,E014,exact,Mustela nivalis,Mustela nivalis,1
+SPEC-0012,black,E014 deep,none,Mustela nivalis,Neogale vison,0
+SPEC-0012,black,E014 deep,exact,Mustela nivalis,Mustela nivalis,1
+SPEC-0012,black,E015,none,Mustela nivalis,Mustela nivalis,1
+SPEC-0012,black,E015,exact,Mustela nivalis,Mustela nivalis,1
+SPEC-0012,grey,E014,none,Mustela nivalis,Neogale vison,0
+SPEC-0012,grey,E014,exact,Mustela nivalis,Mustela nivalis,1
+SPEC-0012,grey,E014 deep,none,Mustela nivalis,Neogale vison,0
+SPEC-0012,grey,E014 deep,exact,Mustela nivalis,Mustela nivalis,1
+SPEC-0012,grey,E015,none,Mustela nivalis,Neogale vison,0
+SPEC-0012,grey,E015,exact,Mustela nivalis,Mustela nivalis,1
+SPEC-0012,white,E014,none,Mustela nivalis,Neogale vison,0
+SPEC-0012,white,E014,exact,Mustela nivalis,Mustela nivalis,1
+SPEC-0012,white,E014 deep,none,Mustela nivalis,Mustela nivalis,1
+SPEC-0012,white,E014 deep,exact,Mustela nivalis,Mustela nivalis,1
+SPEC-0012,white,E015,none,Mustela nivalis,Mustela nivalis,1
+SPEC-0012,white,E015,exact,Mustela nivalis,Mustela nivalis,1
+SPEC-0012,earth,E014,none,Mustela nivalis,Neogale vison,0
+SPEC-0012,earth,E014,exact,Mustela nivalis,Mustela nivalis,1
+SPEC-0012,earth,E014 deep,none,Mustela nivalis,Neogale vison,0
+SPEC-0012,earth,E014 deep,exact,Mustela nivalis,Mustela nivalis,1
+SPEC-0012,earth,E015,none,Mustela nivalis,Neogale vison,0
+SPEC-0012,earth,E015,exact,Mustela nivalis,Mustela nivalis,1
+SPEC-0013,black,E014,none,Phoca vitulina,Meles meles,0
+SPEC-0013,black,E014,exact,Phoca vitulina,Phoca vitulina,1
+SPEC-0013,black,E014 deep,none,Phoca vitulina,Meles meles,0
+SPEC-0013,black,E014 deep,exact,Phoca vitulina,Phoca vitulina,1
+SPEC-0013,black,E015,none,Phoca vitulina,Meles meles,0
+SPEC-0013,black,E015,exact,Phoca vitulina,Phoca vitulina,1
+SPEC-0013,grey,E014,none,Phoca vitulina,Meles meles,0
+SPEC-0013,grey,E014,exact,Phoca vitulina,Phoca vitulina,1
+SPEC-0013,grey,E014 deep,none,Phoca vitulina,Meles meles,0
+SPEC-0013,grey,E014 deep,exact,Phoca vitulina,Meles meles,0
+SPEC-0013,grey,E015,none,Phoca vitulina,Meles meles,0
+SPEC-0013,grey,E015,exact,Phoca vitulina,Meles meles,0
+SPEC-0013,white,E014,none,Phoca vitulina,Meles meles,0
+SPEC-0013,white,E014,exact,Phoca vitulina,Meles meles,0
+SPEC-0013,white,E014 deep,none,Phoca vitulina,Meles meles,0
+SPEC-0013,white,E014 deep,exact,Phoca vitulina,Phoca vitulina,1
+SPEC-0013,white,E015,none,Phoca vitulina,Meles meles,0
+SPEC-0013,white,E015,exact,Phoca vitulina,Phoca vitulina,1
+SPEC-0013,earth,E014,none,Phoca vitulina,Meles meles,0
+SPEC-0013,earth,E014,exact,Phoca vitulina,Phoca vitulina,1
+SPEC-0013,earth,E014 deep,none,Phoca vitulina,Meles meles,0
+SPEC-0013,earth,E014 deep,exact,Phoca vitulina,Phoca vitulina,1
+SPEC-0013,earth,E015,none,Phoca vitulina,Meles meles,0
+SPEC-0013,earth,E015,exact,Phoca vitulina,Phoca vitulina,1
+SPEC-0014,black,E014,none,Phoca vitulina,Meles meles,0
+SPEC-0014,black,E014,exact,Phoca vitulina,Halichoerus grypus,0
+SPEC-0014,black,E014 deep,none,Phoca vitulina,Meles meles,0
+SPEC-0014,black,E014 deep,exact,Phoca vitulina,Halichoerus grypus,0
+SPEC-0014,black,E015,none,Phoca vitulina,Meles meles,0
+SPEC-0014,black,E015,exact,Phoca vitulina,Phoca vitulina,1
+SPEC-0014,grey,E014,none,Phoca vitulina,Meles meles,0
+SPEC-0014,grey,E014,exact,Phoca vitulina,Halichoerus grypus,0
+SPEC-0014,grey,E014 deep,none,Phoca vitulina,Meles meles,0
+SPEC-0014,grey,E014 deep,exact,Phoca vitulina,Halichoerus grypus,0
+SPEC-0014,grey,E015,none,Phoca vitulina,Meles meles,0
+SPEC-0014,grey,E015,exact,Phoca vitulina,Phoca vitulina,1
+SPEC-0014,white,E014,none,Phoca vitulina,Meles meles,0
+SPEC-0014,white,E014,exact,Phoca vitulina,Halichoerus grypus,0
+SPEC-0014,white,E014 deep,none,Phoca vitulina,Meles meles,0
+SPEC-0014,white,E014 deep,exact,Phoca vitulina,Halichoerus grypus,0
+SPEC-0014,white,E015,none,Phoca vitulina,Meles meles,0
+SPEC-0014,white,E015,exact,Phoca vitulina,Phoca vitulina,1
+SPEC-0014,earth,E014,none,Phoca vitulina,Meles meles,0
+SPEC-0014,earth,E014,exact,Phoca vitulina,Halichoerus grypus,0
+SPEC-0014,earth,E014 deep,none,Phoca vitulina,Meles meles,0
+SPEC-0014,earth,E014 deep,exact,Phoca vitulina,Halichoerus grypus,0
+SPEC-0014,earth,E015,none,Phoca vitulina,Meles meles,0
+SPEC-0014,earth,E015,exact,Phoca vitulina,Phoca vitulina,1
+SPEC-0015,black,E014,none,Phoca vitulina,Meles meles,0
+SPEC-0015,black,E014,exact,Phoca vitulina,Phoca vitulina,1
+SPEC-0015,black,E014 deep,none,Phoca vitulina,Meles meles,0
+SPEC-0015,black,E014 deep,exact,Phoca vitulina,Halichoerus grypus,0
+SPEC-0015,black,E015,none,Phoca vitulina,Meles meles,0
+SPEC-0015,black,E015,exact,Phoca vitulina,Canis familiaris,0
+SPEC-0015,grey,E014,none,Phoca vitulina,Meles meles,0
+SPEC-0015,grey,E014,exact,Phoca vitulina,Halichoerus grypus,0
+SPEC-0015,grey,E014 deep,none,Phoca vitulina,Meles meles,0
+SPEC-0015,grey,E014 deep,exact,Phoca vitulina,Halichoerus grypus,0
+SPEC-0015,grey,E015,none,Phoca vitulina,Meles meles,0
+SPEC-0015,grey,E015,exact,Phoca vitulina,Phoca vitulina,1
+SPEC-0015,white,E014,none,Phoca vitulina,Meles meles,0
+SPEC-0015,white,E014,exact,Phoca vitulina,Halichoerus grypus,0
+SPEC-0015,white,E014 deep,none,Phoca vitulina,Meles meles,0
+SPEC-0015,white,E014 deep,exact,Phoca vitulina,Phoca vitulina,1
+SPEC-0015,white,E015,none,Phoca vitulina,Meles meles,0
+SPEC-0015,white,E015,exact,Phoca vitulina,Phoca vitulina,1
+SPEC-0015,earth,E014,none,Phoca vitulina,Meles meles,0
+SPEC-0015,earth,E014,exact,Phoca vitulina,Halichoerus grypus,0
+SPEC-0015,earth,E014 deep,none,Phoca vitulina,Meles meles,0
+SPEC-0015,earth,E014 deep,exact,Phoca vitulina,Halichoerus grypus,0
+SPEC-0015,earth,E015,none,Phoca vitulina,Meles meles,0
+SPEC-0015,earth,E015,exact,Phoca vitulina,Phoca vitulina,1
+SPEC-0016,black,E014,none,Talpa europaea,Talpa europaea,1
+SPEC-0016,black,E014,exact,Talpa europaea,Talpa europaea,1
+SPEC-0016,black,E014 deep,none,Talpa europaea,Talpa europaea,1
+SPEC-0016,black,E014 deep,exact,Talpa europaea,Talpa europaea,1
+SPEC-0016,black,E015,none,Talpa europaea,Martes martes,0
+SPEC-0016,black,E015,exact,Talpa europaea,Talpa europaea,1
+SPEC-0016,grey,E014,none,Talpa europaea,Talpa europaea,1
+SPEC-0016,grey,E014,exact,Talpa europaea,Talpa europaea,1
+SPEC-0016,grey,E014 deep,none,Talpa europaea,Talpa europaea,1
+SPEC-0016,grey,E014 deep,exact,Talpa europaea,Talpa europaea,1
+SPEC-0016,grey,E015,none,Talpa europaea,Martes martes,0
+SPEC-0016,grey,E015,exact,Talpa europaea,Talpa europaea,1
+SPEC-0016,white,E014,none,Talpa europaea,Talpa europaea,1
+SPEC-0016,white,E014,exact,Talpa europaea,Talpa europaea,1
+SPEC-0016,white,E014 deep,none,Talpa europaea,Talpa europaea,1
+SPEC-0016,white,E014 deep,exact,Talpa europaea,Talpa europaea,1
+SPEC-0016,white,E015,none,Talpa europaea,Talpa europaea,1
+SPEC-0016,white,E015,exact,Talpa europaea,Talpa europaea,1
+SPEC-0016,earth,E014,none,Talpa europaea,Talpa europaea,1
+SPEC-0016,earth,E014,exact,Talpa europaea,Talpa europaea,1
+SPEC-0016,earth,E014 deep,none,Talpa europaea,Talpa europaea,1
+SPEC-0016,earth,E014 deep,exact,Talpa europaea,Talpa europaea,1
+SPEC-0016,earth,E015,none,Talpa europaea,Talpa europaea,1
+SPEC-0016,earth,E015,exact,Talpa europaea,Talpa europaea,1
+SPEC-0018,black,E014,none,Vulpes vulpes,Nyctereutes procyonoides,0
+SPEC-0018,black,E014,exact,Vulpes vulpes,Vulpes vulpes,1
+SPEC-0018,black,E014 deep,none,Vulpes vulpes,Vulpes vulpes,1
+SPEC-0018,black,E014 deep,exact,Vulpes vulpes,Vulpes vulpes,1
+SPEC-0018,black,E015,none,Vulpes vulpes,Vulpes vulpes,1
+SPEC-0018,black,E015,exact,Vulpes vulpes,Vulpes vulpes,1
+SPEC-0018,grey,E014,none,Vulpes vulpes,Vulpes vulpes,1
+SPEC-0018,grey,E014,exact,Vulpes vulpes,Vulpes vulpes,1
+SPEC-0018,grey,E014 deep,none,Vulpes vulpes,Vulpes vulpes,1
+SPEC-0018,grey,E014 deep,exact,Vulpes vulpes,Vulpes vulpes,1
+SPEC-0018,grey,E015,none,Vulpes vulpes,Vulpes vulpes,1
+SPEC-0018,grey,E015,exact,Vulpes vulpes,Vulpes vulpes,1
+SPEC-0018,white,E014,none,Vulpes vulpes,Nyctereutes procyonoides,0
+SPEC-0018,white,E014,exact,Vulpes vulpes,Vulpes vulpes,1
+SPEC-0018,white,E014 deep,none,Vulpes vulpes,Vulpes vulpes,1
+SPEC-0018,white,E014 deep,exact,Vulpes vulpes,Vulpes vulpes,1
+SPEC-0018,white,E015,none,Vulpes vulpes,Vulpes vulpes,1
+SPEC-0018,white,E015,exact,Vulpes vulpes,Vulpes vulpes,1
+SPEC-0018,earth,E014,none,Vulpes vulpes,Nyctereutes procyonoides,0
+SPEC-0018,earth,E014,exact,Vulpes vulpes,Vulpes vulpes,1
+SPEC-0018,earth,E014 deep,none,Vulpes vulpes,Vulpes vulpes,1
+SPEC-0018,earth,E014 deep,exact,Vulpes vulpes,Vulpes vulpes,1
+SPEC-0018,earth,E015,none,Vulpes vulpes,Vulpes vulpes,1
+SPEC-0018,earth,E015,exact,Vulpes vulpes,Vulpes vulpes,1
+SPEC-0001,black,E014,none,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0001,black,E014,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0001,black,E014 deep,none,Nyctereutes procyonoides,Vulpes vulpes,0
+SPEC-0001,black,E014 deep,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0001,black,E015,none,Nyctereutes procyonoides,Vulpes vulpes,0
+SPEC-0001,black,E015,exact,Nyctereutes procyonoides,Vulpes vulpes,0
+SPEC-0001,grey,E014,none,Nyctereutes procyonoides,Vulpes vulpes,0
+SPEC-0001,grey,E014,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0001,grey,E014 deep,none,Nyctereutes procyonoides,Vulpes vulpes,0
+SPEC-0001,grey,E014 deep,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0001,grey,E015,none,Nyctereutes procyonoides,Vulpes vulpes,0
+SPEC-0001,grey,E015,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0001,white,E014,none,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0001,white,E014,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0001,white,E014 deep,none,Nyctereutes procyonoides,Meles meles,0
+SPEC-0001,white,E014 deep,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0001,white,E015,none,Nyctereutes procyonoides,Canis familiaris,0
+SPEC-0001,white,E015,exact,Nyctereutes procyonoides,Meles meles,0
+SPEC-0001,earth,E014,none,Nyctereutes procyonoides,Vulpes vulpes,0
+SPEC-0001,earth,E014,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0001,earth,E014 deep,none,Nyctereutes procyonoides,Vulpes vulpes,0
+SPEC-0001,earth,E014 deep,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0001,earth,E015,none,Nyctereutes procyonoides,Vulpes vulpes,0
+SPEC-0001,earth,E015,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0020,black,E014,none,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0020,black,E014,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0020,black,E014 deep,none,Nyctereutes procyonoides,Vulpes vulpes,0
+SPEC-0020,black,E014 deep,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0020,black,E015,none,Nyctereutes procyonoides,Canis familiaris,0
+SPEC-0020,black,E015,exact,Nyctereutes procyonoides,Meles meles,0
+SPEC-0020,grey,E014,none,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0020,grey,E014,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0020,grey,E014 deep,none,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0020,grey,E014 deep,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0020,grey,E015,none,Nyctereutes procyonoides,Martes martes,0
+SPEC-0020,grey,E015,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0020,white,E014,none,Nyctereutes procyonoides,Meles meles,0
+SPEC-0020,white,E014,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0020,white,E014 deep,none,Nyctereutes procyonoides,Meles meles,0
+SPEC-0020,white,E014 deep,exact,Nyctereutes procyonoides,Meles meles,0
+SPEC-0020,white,E015,none,Nyctereutes procyonoides,Meles meles,0
+SPEC-0020,white,E015,exact,Nyctereutes procyonoides,Meles meles,0
+SPEC-0020,earth,E014,none,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0020,earth,E014,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0020,earth,E014 deep,none,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0020,earth,E014 deep,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0020,earth,E015,none,Nyctereutes procyonoides,Nyctereutes procyonoides,1
+SPEC-0020,earth,E015,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1

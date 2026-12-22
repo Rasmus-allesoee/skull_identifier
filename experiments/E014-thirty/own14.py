@@ -1,9 +1,9 @@
 """The owner's skulls, a private test of careful photographs. Never a reference.
 
 own14.py prepare CUTOUTS ORIGINALS SPECIMENS crops each skull seen from below twice, cut out
-on black and, where the photograph was never moved, from that photograph. own14.py score names
-them with the finished command, with and without the measured length. Images, places and
-measurements stay in runs/, only species and answers are published.
+on black and, where the photograph was never moved, from that photograph. own14.py score OUT
+[MODEL] names them with the finished command, with and without the measured length. Images,
+places and measurements stay in runs/, only species and answers are published in OUT.
 """
 
 import json
@@ -16,7 +16,7 @@ from naturalis14 import OUT
 from PIL import Image, ImageOps
 
 from skullbench.common import digest, write
-from skullid.identify import Identifier, answer
+from skullid.identify import MODEL, Identifier, answer
 from skullid.species import SPECIES, family
 
 OWN = OUT / "own"
@@ -66,9 +66,9 @@ def source_of(cutout, originals):
     return best
 
 
-def score():
+def score(out, model=MODEL):
     """Every skull once per photograph and length condition, in the order of the records."""
-    identifier, table = Identifier(), []
+    identifier, table = Identifier(model), []
     for r in json.loads((OWN / "records.json").read_text()):
         for name in r["inputs"]:
             with Image.open(OWN / f"{r['key']}-{name}.png") as im:
@@ -84,7 +84,7 @@ def score():
                 kin = listed and family(guess) == family(r["label"])
                 row |= dict(family=int(kin), share=share, accepted=int(found.listed))
                 table.append(row | dict(listed=int(listed)))
-    write(Path("results/E014/own.csv"), table)
+    write(out, table)
     for name in ("cutout", "photo"):
         for how in ("none", "exact", "rough"):
             mine = [r for r in table if (r["input"], r["length"]) == (name, how)]
@@ -97,8 +97,8 @@ def score():
 
 
 if __name__ == "__main__":
-    if sys.argv[1:] == ["score"]:
-        score()
+    if sys.argv[1] == "score":
+        score(*map(Path, sys.argv[2:]))
         sys.exit()
     cutouts, originals, specimens = map(Path, sys.argv[2:5])
     OWN.mkdir(parents=True, exist_ok=True)

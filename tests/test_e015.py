@@ -1,8 +1,10 @@
 """Lead search, view ranking, photo sets, the trained layer and the E015 division."""
 
+import csv
 import gzip
 import importlib
 import json
+from collections import Counter
 from pathlib import Path
 
 import pytest
@@ -178,3 +180,60 @@ def test_a_trained_layer_survives_the_model_file(tmp_path):
     identify.save(tmp_path / "m.npz", fitted, **keep)
     stored, known = identify.load(tmp_path / "m.npz")
     assert identify.answer(stored, known, [1.0, 0.5, 0, 0]).species[0][0] == "Meles meles"
+
+
+def table(name):
+    with (Path("results/E015") / name).open() as f:
+        return list(csv.DictReader(f))
+
+
+def recall(rows, field):
+    """Mean over species with five or more skulls."""
+    groups = {}
+    for r in rows:
+        groups.setdefault(r["truth"], []).append(int(r[field]))
+    return np.mean([np.mean(v) for v in groups.values() if len(v) >= 5])
+
+
+def test_reported_confirmation_matches_its_table():
+    rows = table("confirmation.csv")
+    reported = {"E014": (72, 88, 114), "E014 deep": (76, 92, 123), "E015": (79, 92, 128)}
+    for arm, (species, kin, hits) in reported.items():
+        mine = [r for r in rows if r["arm"] == arm and r["listed"] == "1"]
+        assert len(mine) == 164 and sum(int(r["hit"]) for r in mine) == hits
+        assert round(100 * recall(mine, "hit")) == species
+        assert round(100 * recall(mine, "family")) == kin
+    away = [r for r in rows if r["arm"].endswith("another mammal") and r["named"] == "0"]
+    assert Counter(r["listed"] for r in away) == {"0": 72, "1": 22}
+    away = [r for r in rows if r["arm"] == "E015" and r["named"] == "0"]
+    assert Counter(r["listed"] for r in away) == {"0": 40, "1": 15}
+
+
+def test_the_frozen_layer_passes_the_written_rule_and_the_outside_class_does_not():
+    frozen = json.loads(Path("experiments/E015-depth/frozen.json").read_text())
+    rows = {(r["vectors"], r["layer"]): r for r in table("layers.csv")}
+    plain = rows["style suppressed", "None"]
+    layer = rows["style suppressed", str(frozen["layer"])]
+    assert float(layer["species"]) - float(plain["species"]) >= 0.01
+    assert float(layer["family"]) >= float(plain["family"])
+    caught = [
+        float(r["unknown_caught"])
+        for r in table("refusal.csv")
+        if r["signal"] == "another mammal" and float(r["allowed"]) <= 0.1
+    ]
+    assert max(caught) < 0.5 and not frozen["teach"]
+
+
+def test_every_doubling_of_finds_still_helped():
+    for reach in ("30", "60"):
+        curve = [float(r["species"]) for r in table("depth.csv") if r["reach"] == reach]
+        assert len(curve) > 5 and all(
+            b > a + 0.02 for a, b in zip(curve, curve[1:], strict=False)
+        )
+
+
+def test_reported_own_skulls_match_their_table():
+    rows = [r for r in table("own.csv") if r["input"] == "cutout"]
+    count = lambda how: sum(int(r["hit"]) for r in rows if r["length"] == how)  # noqa: E731
+    assert (count("none"), count("exact")) == (6, 10)
+    assert all(r["accepted"] == "0" for r in rows if r["listed"] == "0")

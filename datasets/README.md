@@ -7,6 +7,7 @@
 · [Fox and squirrel confirmation set](confirm-fox-squirrel.md)
 · [Fresh finds and museum weasels](fresh-palatal.md)
 · [Thirty northern mammals](north-mammals.md)
+· [Deep finds and other mammals](deep-finds.md)
 
 Access and reuse are separate questions. Keep original identifiers, author,
 rights statement, retrieval date and derivative history. CC0 and CC BY are

@@ -1,0 +1,1237 @@
+arm,key,quality,truth,guess,hit,family,second,share,other,fit,named,listed,taught
+E014,15-c0001,clear,Canis familiaris,Canis familiaris,1,1,Vulpes vulpes,0.51988824,0.0,0.40002331,1,1,0
+E014,15-c0002,hard,Canis familiaris,Canis familiaris,1,1,Vulpes vulpes,0.90226057,0.0,0.50932995,1,1,0
+E014,15-c0003,clear,Canis familiaris,Canis familiaris,1,1,Vulpes vulpes,0.85583731,0.0,0.50566391,1,1,0
+E014,15-c0004,hard,Canis familiaris,Canis familiaris,1,1,Felis catus,0.709271,0.0,0.49019384,1,1,0
+E014,15-c0005,clear,Canis familiaris,Canis familiaris,1,1,Vulpes vulpes,0.47003726,0.0,0.50764458,1,1,0
+E014,15-c0006,clear,Canis familiaris,Canis familiaris,1,1,Meles meles,0.89578618,0.0,0.47871468,1,1,0
+E014,15-c0007,hard,Canis familiaris,Canis familiaris,1,1,Meles meles,0.28875807,0.0,0.27498582,1,1,0
+E014,15-c0008,clear,Canis familiaris,Canis familiaris,1,1,Vulpes vulpes,0.42396655,0.0,0.26767415,1,1,0
+E014,15-c0009,hard,Canis familiaris,Canis familiaris,1,1,Vulpes vulpes,0.66024713,0.0,0.40619597,1,1,0
+E014,15-c0010,clear,Canis familiaris,Canis familiaris,1,1,Vulpes vulpes,0.34553157,0.0,0.26090531,0,1,0
+E014,15-c0011,hard,Canis familiaris,Halichoerus grypus,0,0,Canis familiaris,0.29977532,0.0,0.30103135,1,1,0
+E014,15-c0012,hard,Canis familiaris,Lutra lutra,0,0,Canis familiaris,0.16407072,0.0,0.21146289,0,1,0
+E014,15-c0013,hard,Capreolus capreolus,Capreolus capreolus,1,1,Ovis aries,0.7280516,0.0,0.54334087,1,1,0
+E014,15-c0014,hard,Capreolus capreolus,Capreolus capreolus,1,1,Cervus elaphus,0.69707917,0.0,0.59324805,1,1,0
+E014,15-c0015,hard,Capreolus capreolus,Capreolus capreolus,1,1,Ovis aries,0.69393143,0.0,0.5599516,1,1,0
+E014,15-c0016,hard,Capreolus capreolus,Capreolus capreolus,1,1,Cervus elaphus,0.95990188,0.0,0.46815171,1,1,0
+E014,15-c0017,hard,Capreolus capreolus,Capreolus capreolus,1,1,Cervus elaphus,0.43817166,0.0,0.39368841,1,1,0
+E014,15-c0018,hard,Capreolus capreolus,Capreolus capreolus,1,1,Ovis aries,0.83419641,0.0,0.5724228,1,1,0
+E014,15-c0019,clear,Capreolus capreolus,Capreolus capreolus,1,1,Ovis aries,0.67665322,0.0,0.52674122,1,1,0
+E014,15-c0020,hard,Capreolus capreolus,Capreolus capreolus,1,1,Ovis aries,0.51045372,0.0,0.56698049,1,1,0
+E014,15-c0021,clear,Capreolus capreolus,Capreolus capreolus,1,1,Cervus elaphus,0.70424144,0.0,0.67895175,1,1,0
+E014,15-c0022,hard,Capreolus capreolus,Cervus elaphus,0,1,Ovis aries,0.58998295,0.0,0.62933581,1,1,0
+E014,15-c0023,clear,Capreolus capreolus,Ovis aries,0,0,Capreolus capreolus,0.39615807,0.0,0.54858352,1,1,0
+E014,15-c0024,hard,Capreolus capreolus,Capreolus capreolus,1,1,Cervus elaphus,0.62344676,0.0,0.40442719,1,1,0
+E014,15-c0025,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.90706814,0.0,0.49147566,1,1,0
+E014,15-c0026,hard,Castor fiber,Castor fiber,1,1,Oryctolagus cuniculus,0.69027933,0.0,0.519806,1,1,0
+E014,15-c0027,clear,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.69377147,0.0,0.5038161,1,1,0
+E014,15-c0028,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.85533009,0.0,0.60248958,1,1,0
+E014,15-c0029,clear,Castor fiber,Castor fiber,1,1,Sus scrofa,0.71151444,0.0,0.40245953,1,1,0
+E014,15-c0030,hard,Castor fiber,Castor fiber,1,1,Sus scrofa,0.64651332,0.0,0.29615379,1,1,0
+E014,15-c0031,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.96988845,0.0,0.51779516,1,1,0
+E014,15-c0032,hard,Castor fiber,Castor fiber,1,1,Sus scrofa,0.38791869,0.0,0.32384803,1,1,0
+E014,15-c0033,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.9414941,0.0,0.63791199,1,1,0
+E014,15-c0034,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.98242603,0.0,0.56790551,1,1,0
+E014,15-c0035,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.91818886,0.0,0.44576055,1,1,0
+E014,15-c0036,hard,Castor fiber,Castor fiber,1,1,Oryctolagus cuniculus,0.4894183,0.0,0.28942698,1,1,0
+E014,15-c0037,hard,Cervus elaphus,Cervus elaphus,1,1,Ovis aries,0.67275983,0.0,0.71323796,1,1,0
+E014,15-c0038,hard,Cervus elaphus,Cervus elaphus,1,1,Ovis aries,0.61420219,0.0,0.51129334,1,1,0
+E014,15-c0039,hard,Erinaceus europaeus,Vulpes vulpes,0,0,Canis familiaris,0.30058647,0.0,0.26525777,0,1,0
+E014,15-c0040,clear,Felis catus,Felis catus,1,1,Canis familiaris,0.94459448,0.0,0.47468087,1,1,0
+E014,15-c0041,clear,Felis catus,Felis catus,1,1,Mustela erminea,0.75163537,0.0,0.34665049,1,1,0
+E014,15-c0042,clear,Felis catus,Felis catus,1,1,Mustela putorius,0.93861882,0.0,0.52394491,1,1,0
+E014,15-c0043,hard,Felis catus,Felis catus,1,1,Mustela putorius,0.79199353,0.0,0.41066925,1,1,0
+E014,15-c0044,hard,Felis catus,Felis catus,1,1,Canis familiaris,0.94437203,0.0,0.51316906,1,1,0
+E014,15-c0045,hard,Felis catus,Felis catus,1,1,Lutra lutra,0.96765395,0.0,0.48235575,1,1,0
+E014,15-c0046,hard,Felis catus,Felis catus,1,1,Lutra lutra,0.83042373,0.0,0.41110027,1,1,0
+E014,15-c0047,hard,Felis catus,Felis catus,1,1,Martes foina,0.63568713,0.0,0.43933092,1,1,0
+E014,15-c0048,clear,Felis catus,Felis catus,1,1,Neogale vison,0.90230125,0.0,0.46338412,1,1,0
+E014,15-c0049,clear,Felis catus,Felis catus,1,1,Canis familiaris,0.9535169,0.0,0.54788983,1,1,0
+E014,15-c0050,clear,Felis catus,Neogale vison,0,0,Martes foina,0.22265688,0.0,0.34972284,1,1,0
+E014,15-c0051,hard,Felis catus,Felis catus,1,1,Lutra lutra,0.26631787,0.0,0.22390966,0,1,0
+E014,15-c0052,hard,Halichoerus grypus,Phoca vitulina,0,1,Halichoerus grypus,0.32864861,0.0,0.18684137,0,1,0
+E014,15-c0053,hard,Halichoerus grypus,Halichoerus grypus,1,1,Phoca vitulina,0.83420793,0.0,0.45770742,1,1,0
+E014,15-c0054,hard,Lepus europaeus,Lepus europaeus,1,1,Oryctolagus cuniculus,0.73991986,0.0,0.4065672,1,1,0
+E014,15-c0055,hard,Lepus europaeus,Oryctolagus cuniculus,0,1,Lepus europaeus,0.30361511,0.0,0.24435072,0,1,0
+E014,15-c0056,hard,Lepus europaeus,Oryctolagus cuniculus,0,1,Lepus europaeus,0.77957903,0.0,0.58679087,1,1,0
+E014,15-c0057,hard,Lepus europaeus,Lepus europaeus,1,1,Oryctolagus cuniculus,0.78446293,0.0,0.3114306,1,1,0
+E014,15-c0058,hard,Lepus europaeus,Oryctolagus cuniculus,0,1,Ondatra zibethicus,0.69367014,0.0,0.49098592,1,1,0
+E014,15-c0059,clear,Lepus europaeus,Lepus europaeus,1,1,Oryctolagus cuniculus,0.57312682,0.0,0.38339162,1,1,0
+E014,15-c0060,hard,Lutra lutra,Mustela putorius,0,1,Canis familiaris,0.37114215,0.0,0.41070428,1,1,0
+E014,15-c0061,clear,Martes foina,Neogale vison,0,1,Martes foina,0.44882052,0.0,0.44244614,1,1,0
+E014,15-c0062,clear,Martes martes,Martes foina,0,1,Martes martes,0.28704401,0.0,0.27820046,1,1,0
+E014,15-c0063,clear,Martes martes,Martes martes,1,1,Martes foina,0.4995551,0.0,0.48917971,1,1,0
+E014,15-c0064,clear,Meles meles,Meles meles,1,1,Lutra lutra,0.6429077,0.0,0.51057755,1,1,0
+E014,15-c0065,hard,Meles meles,Meles meles,1,1,Lutra lutra,0.80416259,0.0,0.5558123,1,1,0
+E014,15-c0066,hard,Meles meles,Meles meles,1,1,Martes martes,0.81280615,0.0,0.51244705,1,1,0
+E014,15-c0067,hard,Meles meles,Meles meles,1,1,Phoca vitulina,0.68195234,0.0,0.33832462,1,1,0
+E014,15-c0068,clear,Meles meles,Meles meles,1,1,Lutra lutra,0.95333535,0.0,0.51175105,1,1,0
+E014,15-c0069,clear,Meles meles,Meles meles,1,1,Canis familiaris,0.38119675,0.0,0.30023942,1,1,0
+E014,15-c0070,hard,Meles meles,Canis familiaris,0,0,Vulpes vulpes,0.39033628,0.0,0.29985139,1,1,0
+E014,15-c0071,clear,Meles meles,Meles meles,1,1,Lutra lutra,0.64070539,0.0,0.49621719,1,1,0
+E014,15-c0072,hard,Meles meles,Meles meles,1,1,Nyctereutes procyonoides,0.38620828,0.0,0.26922111,1,1,0
+E014,15-c0073,hard,Meles meles,Meles meles,1,1,Lutra lutra,0.84500894,0.0,0.54337884,1,1,0
+E014,15-c0074,clear,Meles meles,Felis catus,0,0,Sus scrofa,0.24768706,0.0,0.25574995,0,1,0
+E014,15-c0075,hard,Meles meles,Meles meles,1,1,Canis familiaris,0.27105294,0.0,0.32650911,1,1,0
+E014,15-c0076,clear,Neogale vison,Lutra lutra,0,1,Martes foina,0.24927294,0.0,0.41121453,1,1,0
+E014,15-c0077,hard,Neogale vison,Neogale vison,1,1,Lutra lutra,0.37988024,0.0,0.31237356,1,1,0
+E014,15-c0078,clear,Neogale vison,Lutra lutra,0,1,Martes martes,0.17665639,0.0,0.19843415,0,1,0
+E014,15-c0079,clear,Neogale vison,Neogale vison,1,1,Mustela putorius,0.45178504,0.0,0.35863154,1,1,0
+E014,15-c0080,clear,Neogale vison,Mustela nivalis,0,1,Neogale vison,0.35271712,0.0,0.38097967,1,1,0
+E014,15-c0081,clear,Neogale vison,Neogale vison,1,1,Mustela nivalis,0.25221092,0.0,0.34988889,1,1,0
+E014,15-c0082,clear,Neogale vison,Martes martes,0,1,Martes foina,0.36383527,0.0,0.38768824,1,1,0
+E014,15-c0083,clear,Neogale vison,Neogale vison,1,1,Martes foina,0.30707239,0.0,0.31507694,1,1,0
+E014,15-c0084,hard,Neogale vison,Mustela putorius,0,1,Lutra lutra,0.38671144,0.0,0.27458281,1,1,0
+E014,15-c0085,hard,Neogale vison,Mustela nivalis,0,1,Mustela erminea,0.46954531,0.0,0.43311366,1,1,0
+E014,15-c0086,hard,Nyctereutes procyonoides,Canis familiaris,0,1,Vulpes vulpes,0.57114225,0.0,0.46778511,1,1,0
+E014,15-c0087,hard,Nyctereutes procyonoides,Canis familiaris,0,1,Vulpes vulpes,0.60288207,0.0,0.39384111,1,1,0
+E014,15-c0088,clear,Nyctereutes procyonoides,Vulpes vulpes,0,1,Canis familiaris,0.49323008,0.0,0.29491899,1,1,0
+E014,15-c0089,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Castor fiber,0.59176672,0.0,0.49388522,1,1,0
+E014,15-c0090,hard,Ondatra zibethicus,Ondatra zibethicus,1,1,Oryctolagus cuniculus,0.78741973,0.0,0.59710529,1,1,0
+E014,15-c0091,hard,Ondatra zibethicus,Ondatra zibethicus,1,1,Oryctolagus cuniculus,0.9295335,0.0,0.66521295,1,1,0
+E014,15-c0092,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Castor fiber,0.98027978,0.0,0.70458338,1,1,0
+E014,15-c0093,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Rattus norvegicus,0.98862295,0.0,0.75383153,1,1,0
+E014,15-c0094,hard,Ondatra zibethicus,Ondatra zibethicus,1,1,Oryctolagus cuniculus,0.40036641,0.0,0.24036037,0,1,0
+E014,15-c0095,hard,Ondatra zibethicus,Ondatra zibethicus,1,1,Castor fiber,0.96822696,0.0,0.58947053,1,1,0
+E014,15-c0096,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Castor fiber,0.97212248,0.0,0.66939343,1,1,0
+E014,15-c0097,hard,Ondatra zibethicus,Cervus elaphus,0,0,Ovis aries,0.63901388,0.0,0.34001057,1,1,0
+E014,15-c0098,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Oryctolagus cuniculus,0.98642841,0.0,0.74083986,1,1,0
+E014,15-c0099,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Oryctolagus cuniculus,0.82210868,0.0,0.64073869,1,1,0
+E014,15-c0100,hard,Ondatra zibethicus,Ondatra zibethicus,1,1,Castor fiber,0.96510644,0.0,0.72138704,1,1,0
+E014,15-c0101,clear,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.72995616,0.0,0.60237806,1,1,0
+E014,15-c0102,clear,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.78577644,0.0,0.5043094,1,1,0
+E014,15-c0103,clear,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Ondatra zibethicus,0.72399182,0.0,0.56261119,1,1,0
+E014,15-c0104,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.36748626,0.0,0.26182158,0,1,0
+E014,15-c0105,clear,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.79254443,0.0,0.51239572,1,1,0
+E014,15-c0106,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.82455283,0.0,0.5153576,1,1,0
+E014,15-c0107,hard,Oryctolagus cuniculus,Lepus europaeus,0,1,Oryctolagus cuniculus,0.45925548,0.0,0.25581452,0,1,0
+E014,15-c0108,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Ondatra zibethicus,0.5179916,0.0,0.543525,1,1,0
+E014,15-c0109,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.72046564,0.0,0.54435164,1,1,0
+E014,15-c0110,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.55724388,0.0,0.35741166,1,1,0
+E014,15-c0111,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.81119709,0.0,0.51807856,1,1,0
+E014,15-c0112,hard,Oryctolagus cuniculus,Lepus europaeus,0,1,Oryctolagus cuniculus,0.44677285,0.0,0.3328853,1,1,0
+E014,15-c0113,hard,Ovis aries,Ovis aries,1,1,Cervus elaphus,0.50378014,0.0,0.53566962,1,1,0
+E014,15-c0114,clear,Ovis aries,Ovis aries,1,1,Cervus elaphus,0.48429938,0.0,0.60255842,1,1,0
+E014,15-c0115,clear,Ovis aries,Capreolus capreolus,0,0,Cervus elaphus,0.61821019,0.0,0.49205963,1,1,0
+E014,15-c0116,hard,Ovis aries,Ovis aries,1,1,Cervus elaphus,0.34842896,0.0,0.35048564,1,1,0
+E014,15-c0117,clear,Ovis aries,Sus scrofa,0,0,Cervus elaphus,0.58755227,0.0,0.45507479,1,1,0
+E014,15-c0118,hard,Ovis aries,Sus scrofa,0,0,Ovis aries,0.46613299,0.0,0.41800903,1,1,0
+E014,15-c0119,hard,Ovis aries,Ovis aries,1,1,Capreolus capreolus,0.37161473,0.0,0.66463818,1,1,0
+E014,15-c0120,hard,Ovis aries,Halichoerus grypus,0,0,Sus scrofa,0.25631962,0.0,0.16843581,0,1,0
+E014,15-c0121,hard,Ovis aries,Sus scrofa,0,0,Cervus elaphus,0.64254485,0.0,0.57477946,1,1,0
+E014,15-c0122,clear,Ovis aries,Cervus elaphus,0,0,Ovis aries,0.56631665,0.0,0.59974342,1,1,0
+E014,15-c0123,clear,Ovis aries,Capreolus capreolus,0,0,Ovis aries,0.45698126,0.0,0.46332529,1,1,0
+E014,15-c0124,clear,Ovis aries,Ovis aries,1,1,Capreolus capreolus,0.43228096,0.0,0.55110097,1,1,0
+E014,15-c0125,hard,Phoca vitulina,Halichoerus grypus,0,1,Phoca vitulina,0.57158092,0.0,0.32918321,1,1,0
+E014,15-c0126,hard,Rattus norvegicus,Rattus norvegicus,1,1,Ondatra zibethicus,0.52269211,0.0,0.37272045,1,1,0
+E014,15-c0127,hard,Rattus norvegicus,Ovis aries,0,0,Capreolus capreolus,0.25222307,0.0,0.19751261,0,1,0
+E014,15-c0128,hard,Rattus norvegicus,Rattus norvegicus,1,1,Ondatra zibethicus,0.67152185,0.0,0.3503731,1,1,0
+E014,15-c0129,hard,Sciurus carolinensis,Sciurus carolinensis,1,1,Ondatra zibethicus,0.58275218,0.0,0.41374048,1,1,0
+E014,15-c0130,hard,Sciurus carolinensis,Sciurus carolinensis,1,1,Sciurus vulgaris,0.52022505,0.0,0.34609958,1,1,0
+E014,15-c0131,hard,Sciurus carolinensis,Sciurus vulgaris,0,1,Sciurus carolinensis,0.61528555,0.0,0.38785219,1,1,0
+E014,15-c0132,hard,Sciurus carolinensis,Rattus norvegicus,0,0,Ondatra zibethicus,0.41333376,0.0,0.38228619,1,1,0
+E014,15-c0133,clear,Sciurus carolinensis,Sciurus carolinensis,1,1,Rattus norvegicus,0.36930606,0.0,0.35420378,1,1,0
+E014,15-c0134,clear,Sciurus carolinensis,Sciurus carolinensis,1,1,Sciurus vulgaris,0.53380738,0.0,0.44407163,1,1,0
+E014,15-c0135,hard,Sciurus carolinensis,Sciurus carolinensis,1,1,Sciurus vulgaris,0.51255758,0.0,0.47542913,1,1,0
+E014,15-c0136,hard,Sciurus carolinensis,Sciurus vulgaris,0,1,Sciurus carolinensis,0.55506089,0.0,0.37703483,1,1,0
+E014,15-c0137,clear,Sciurus carolinensis,Sciurus vulgaris,0,1,Sciurus carolinensis,0.59984687,0.0,0.43296114,1,1,0
+E014,15-c0138,hard,Sciurus carolinensis,Castor fiber,0,0,Oryctolagus cuniculus,0.23038416,0.0,0.2420013,0,1,0
+E014,15-c0139,clear,Sciurus carolinensis,Sciurus vulgaris,0,1,Sciurus carolinensis,0.5667884,0.0,0.50216304,1,1,0
+E014,15-c0140,hard,Sciurus carolinensis,Sciurus vulgaris,0,1,Sciurus carolinensis,0.5166918,0.0,0.43288963,1,1,0
+E014,15-c0141,clear,Sus scrofa,Sus scrofa,1,1,Ovis aries,0.93405361,0.0,0.57123618,1,1,0
+E014,15-c0142,hard,Sus scrofa,Sus scrofa,1,1,Ovis aries,0.92227662,0.0,0.52174166,1,1,0
+E014,15-c0143,hard,Sus scrofa,Sus scrofa,1,1,Canis familiaris,0.44600479,0.0,0.29884008,1,1,0
+E014,15-c0144,hard,Sus scrofa,Meles meles,0,0,Sus scrofa,0.4253208,0.0,0.28413114,1,1,0
+E014,15-c0145,hard,Sus scrofa,Sus scrofa,1,1,Ovis aries,0.72518385,0.0,0.36639184,1,1,0
+E014,15-c0146,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.69115066,0.0,0.45341419,1,1,0
+E014,15-c0147,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.96023473,0.0,0.67478356,1,1,0
+E014,15-c0148,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.73203272,0.0,0.57283774,1,1,0
+E014,15-c0149,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.54803776,0.0,0.32424054,1,1,0
+E014,15-c0150,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.96872851,0.0,0.5892903,1,1,0
+E014,15-c0151,hard,Sus scrofa,Sus scrofa,1,1,Ovis aries,0.86569967,0.0,0.51366452,1,1,0
+E014,15-c0152,clear,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.94549409,0.0,0.65423294,1,1,0
+E014,15-c0153,clear,Vulpes vulpes,Vulpes vulpes,1,1,Canis familiaris,0.68271732,0.0,0.52401983,1,1,0
+E014,15-c0154,clear,Vulpes vulpes,Vulpes vulpes,1,1,Canis familiaris,0.7667651,0.0,0.54857092,1,1,0
+E014,15-c0155,hard,Vulpes vulpes,Meles meles,0,0,Canis familiaris,0.28610987,0.0,0.37539092,1,1,0
+E014,15-c0156,hard,Vulpes vulpes,Canis familiaris,0,1,Felis catus,0.53560267,0.0,0.32294804,1,1,0
+E014,15-c0157,clear,Vulpes vulpes,Vulpes vulpes,1,1,Canis familiaris,0.72118476,0.0,0.43897122,1,1,0
+E014,15-c0158,hard,Vulpes vulpes,Canis familiaris,0,1,Vulpes vulpes,0.4358402,0.0,0.56262543,1,1,0
+E014,15-c0159,clear,Vulpes vulpes,Vulpes vulpes,1,1,Nyctereutes procyonoides,0.70954041,0.0,0.47960962,1,1,0
+E014,15-c0160,hard,Vulpes vulpes,Nyctereutes procyonoides,0,1,Vulpes vulpes,0.66605166,0.0,0.38740585,1,1,0
+E014,15-c0161,hard,Vulpes vulpes,Sus scrofa,0,0,Canis familiaris,0.37434455,0.0,0.25053212,0,1,0
+E014,15-c0162,hard,Vulpes vulpes,Canis familiaris,0,1,Vulpes vulpes,0.64283101,0.0,0.47863348,1,1,0
+E014,15-c0163,hard,Vulpes vulpes,Vulpes vulpes,1,1,Canis familiaris,0.46561215,0.0,0.32837448,1,1,0
+E014,15-c0164,hard,Vulpes vulpes,Vulpes vulpes,1,1,Martes foina,0.42270225,0.0,0.28043403,1,1,0
+E014,15-s0001,hard,Antilocapra americana,Ovis aries,0,0,Sus scrofa,0.53853916,0.0,0.42006815,1,0,0
+E014,15-s0002,hard,Antilocapra americana,Ovis aries,0,0,Halichoerus grypus,0.19248486,0.0,0.17582602,0,0,0
+E014,15-s0003,clear,Aplodontia rufa,Ondatra zibethicus,0,0,Castor fiber,0.79350491,0.0,0.5570687,1,0,0
+E014,15-s0004,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Rattus norvegicus,0.53967353,0.0,0.38308829,1,0,0
+E014,15-s0005,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Castor fiber,0.7468131,0.0,0.39293894,1,0,0
+E014,15-s0006,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Rattus norvegicus,0.84817087,0.0,0.56571773,1,0,0
+E014,15-s0007,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Castor fiber,0.69902616,0.0,0.47339949,1,0,0
+E014,15-s0008,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Rattus norvegicus,0.47398528,0.0,0.35181747,1,0,0
+E014,15-s0009,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Rattus norvegicus,0.53079012,0.0,0.43406455,1,0,0
+E014,15-s0010,clear,Arctocephalus pusillus,Halichoerus grypus,0,0,Meles meles,0.68822963,0.0,0.35328961,1,0,1
+E014,15-s0011,hard,Arvicola amphibius,Ondatra zibethicus,0,0,Rattus norvegicus,0.62275531,0.0,0.4272641,1,0,0
+E014,15-s0012,hard,Canis aureus,Canis familiaris,0,0,Felis catus,0.2267096,0.0,0.19728709,0,0,0
+E014,15-s0013,hard,Canis latrans,Vulpes vulpes,0,0,Nyctereutes procyonoides,0.49396931,0.0,0.33528549,1,0,1
+E014,15-s0014,hard,Canis latrans,Sus scrofa,0,0,Halichoerus grypus,0.42751329,0.0,0.24688553,0,0,1
+E014,15-s0015,hard,Canis latrans,Canis familiaris,0,0,Vulpes vulpes,0.7634325,0.0,0.47741355,1,0,1
+E014,15-s0016,hard,Canis lupus,Vulpes vulpes,0,0,Canis familiaris,0.39474644,0.0,0.36039367,1,0,0
+E014,15-s0017,hard,Canis lupus,Canis familiaris,0,0,Vulpes vulpes,0.72934385,0.0,0.45025686,1,0,0
+E014,15-s0018,clear,Canis lupus,Canis familiaris,0,0,Vulpes vulpes,0.6430293,0.0,0.4161456,1,0,0
+E014,15-s0019,hard,Didelphis virginiana,Erinaceus europaeus,0,0,Talpa europaea,0.50393078,0.0,0.27145753,1,0,1
+E014,15-s0020,hard,Enhydra lutris,Lutra lutra,0,0,Meles meles,0.34288119,0.0,0.28986262,1,0,0
+E014,15-s0021,hard,Enhydra lutris,Felis catus,0,0,Halichoerus grypus,0.2671355,0.0,0.21497682,0,0,0
+E014,15-s0022,hard,Enhydra lutris,Felis catus,0,0,Canis familiaris,0.20983661,0.0,0.19125552,0,0,0
+E014,15-s0023,hard,Enhydra lutris,Neogale vison,0,0,Felis catus,0.26822496,0.0,0.37256453,1,0,0
+E014,15-s0024,hard,Erethizon dorsatum,Ondatra zibethicus,0,0,Oryctolagus cuniculus,0.42949558,0.0,0.52921591,1,0,1
+E014,15-s0025,clear,Erethizon dorsatum,Castor fiber,0,0,Oryctolagus cuniculus,0.42450408,0.0,0.39342076,1,0,1
+E014,15-s0026,clear,Glis glis,Rattus norvegicus,0,0,Ondatra zibethicus,0.49556182,0.0,0.42543318,1,0,0
+E014,15-s0027,clear,Hydrochoerus hydrochaeris,Castor fiber,0,0,Ondatra zibethicus,0.46419065,0.0,0.3604905,1,0,0
+E014,15-s0028,hard,Hydrochoerus hydrochaeris,Castor fiber,0,0,Ondatra zibethicus,0.33402915,0.0,0.27422943,1,0,0
+E014,15-s0029,hard,Hydrochoerus hydrochaeris,Cervus elaphus,0,0,Sus scrofa,0.52321866,0.0,0.33848329,1,0,0
+E014,15-s0030,clear,Hydrochoerus hydrochaeris,Castor fiber,0,0,Sus scrofa,0.74393126,0.0,0.4063738,1,0,0
+E014,15-s0031,clear,Hydrochoerus hydrochaeris,Castor fiber,0,0,Ondatra zibethicus,0.8395593,0.0,0.61956831,1,0,0
+E014,15-s0032,hard,Hystrix cristata,Halichoerus grypus,0,0,Capreolus capreolus,0.14454071,0.0,0.13922587,0,0,1
+E014,15-s0033,clear,Lepus californicus,Oryctolagus cuniculus,0,0,Lepus europaeus,0.71969192,0.0,0.60268799,1,0,1
+E014,15-s0034,hard,Lepus californicus,Oryctolagus cuniculus,0,0,Ondatra zibethicus,0.77997975,0.0,0.43886239,1,0,1
+E014,15-s0035,hard,Lepus timidus,Lepus europaeus,0,0,Capreolus capreolus,0.33556161,0.0,0.2709461,1,0,0
+E014,15-s0036,hard,Lepus timidus,Oryctolagus cuniculus,0,0,Lepus europaeus,0.87150544,0.0,0.54177702,1,0,0
+E014,15-s0037,hard,Lepus timidus,Oryctolagus cuniculus,0,0,Lepus europaeus,0.28115353,0.0,0.2357432,0,0,0
+E014,15-s0038,clear,Lontra canadensis,Martes foina,0,0,Lutra lutra,0.34302566,0.0,0.46321384,1,0,1
+E014,15-s0039,hard,Lontra canadensis,Vulpes vulpes,0,0,Mustela putorius,0.24572379,0.0,0.24589853,0,0,1
+E014,15-s0040,hard,Lontra canadensis,Meles meles,0,0,Lutra lutra,0.47066623,0.0,0.36704822,1,0,1
+E014,15-s0041,hard,Lontra canadensis,Lutra lutra,0,0,Martes foina,0.27978762,0.0,0.35871371,1,0,1
+E014,15-s0042,hard,Lontra canadensis,Lutra lutra,0,0,Phoca vitulina,0.26281552,0.0,0.32490427,1,0,1
+E014,15-s0043,clear,Lynx rufus,Felis catus,0,0,Neogale vison,0.80566893,0.0,0.43311589,1,0,1
+E014,15-s0044,hard,Lynx rufus,Felis catus,0,0,Canis familiaris,0.35820563,0.0,0.31490774,1,0,1
+E014,15-s0045,hard,Macropus giganteus,Sus scrofa,0,0,Cervus elaphus,0.5304788,0.0,0.40700562,1,0,1
+E014,15-s0046,clear,Macropus giganteus,Erinaceus europaeus,0,0,Lepus europaeus,0.20155736,0.0,0.1513323,0,0,1
+E014,15-s0047,hard,Macropus giganteus,Sus scrofa,0,0,Ovis aries,0.57810574,0.0,0.34389272,1,0,1
+E014,15-s0048,clear,Marmota monax,Rattus norvegicus,0,0,Ondatra zibethicus,0.49619612,0.0,0.24672503,0,0,1
+E014,15-s0049,clear,Marmota monax,Ondatra zibethicus,0,0,Castor fiber,0.64625496,0.0,0.47766435,1,0,1
+E014,15-s0050,hard,Marmota monax,Rattus norvegicus,0,0,Castor fiber,0.5533097,0.0,0.29057387,1,0,1
+E014,15-s0051,clear,Marmota monax,Ondatra zibethicus,0,0,Castor fiber,0.82384086,0.0,0.60898785,1,0,1
+E014,15-s0052,clear,Marmota monax,Rattus norvegicus,0,0,Oryctolagus cuniculus,0.26504417,0.0,0.32079729,1,0,1
+E014,15-s0053,clear,Megascapheus bottae,Ondatra zibethicus,0,0,Rattus norvegicus,0.97453516,0.0,0.63246355,1,0,1
+E014,15-s0054,clear,Mephitis mephitis,Martes martes,0,0,Meles meles,0.23927417,0.0,0.27884929,1,0,1
+E014,15-s0055,hard,Mephitis mephitis,Meles meles,0,0,Lutra lutra,0.48558266,0.0,0.41797166,1,0,1
+E014,15-s0056,clear,Mephitis mephitis,Martes foina,0,0,Neogale vison,0.35471769,0.0,0.40354433,1,0,1
+E014,15-s0057,clear,Microtus agrestis,Ondatra zibethicus,0,0,Oryctolagus cuniculus,0.837345,0.0,0.38817449,1,0,1
+E014,15-s0058,hard,Muntiacus reevesi,Capreolus capreolus,0,0,Cervus elaphus,0.66401412,0.0,0.58078453,1,0,1
+E014,15-s0059,clear,Myocastor coypus,Castor fiber,0,0,Ondatra zibethicus,0.72774599,0.0,0.64732269,1,0,1
+E014,15-s0060,hard,Myocastor coypus,Castor fiber,0,0,Ondatra zibethicus,0.82113318,0.0,0.47325727,1,0,1
+E014,15-s0061,hard,Myocastor coypus,Ondatra zibethicus,0,0,Castor fiber,0.71550393,0.0,0.60428679,1,0,1
+E014,15-s0062,clear,Nasua narica,Canis familiaris,0,0,Meles meles,0.25187634,0.0,0.32638967,1,0,0
+E014,15-s0063,clear,Nasua narica,Vulpes vulpes,0,0,Nyctereutes procyonoides,0.22889455,0.0,0.28262587,1,0,0
+E014,15-s0064,clear,Nasua narica,Erinaceus europaeus,0,0,Martes foina,0.41516044,0.0,0.29622644,1,0,0
+E014,15-s0065,hard,Nasua narica,Vulpes vulpes,0,0,Nyctereutes procyonoides,0.4149237,0.0,0.32607008,1,0,0
+E014,15-s0066,clear,Nasua narica,Nyctereutes procyonoides,0,0,Vulpes vulpes,0.36678281,0.0,0.38931999,1,0,0
+E014,15-s0067,hard,Nasua narica,Vulpes vulpes,0,0,Meles meles,0.21002006,0.0,0.23576688,0,0,0
+E014,15-s0068,hard,Odocoileus virginianus,Cervus elaphus,0,0,Ovis aries,0.66907295,0.0,0.63633453,1,0,1
+E014,15-s0069,hard,Otospermophilus beecheyi,Sciurus vulgaris,0,0,Sciurus carolinensis,0.37900721,0.0,0.33755635,1,0,0
+E014,15-s0070,hard,Otospermophilus beecheyi,Sciurus vulgaris,0,0,Sciurus carolinensis,0.29912165,0.0,0.23240242,0,0,0
+E014,15-s0071,hard,Otospermophilus beecheyi,Rattus norvegicus,0,0,Sciurus carolinensis,0.51015792,0.0,0.42427316,1,0,0
+E014,15-s0072,hard,Otospermophilus beecheyi,Sciurus vulgaris,0,0,Sciurus carolinensis,0.35952996,0.0,0.27320368,1,0,0
+E014,15-s0073,hard,Otospermophilus beecheyi,Sciurus carolinensis,0,0,Oryctolagus cuniculus,0.48934567,0.0,0.34011267,1,0,0
+E014,15-s0074,clear,Otospermophilus beecheyi,Rattus norvegicus,0,0,Sciurus carolinensis,0.51234422,0.0,0.34355772,1,0,0
+E014,15-s0075,clear,Pecari tajacu,Sciurus carolinensis,0,0,Lepus europaeus,0.16369683,0.0,0.15700209,0,0,1
+E014,15-s0076,clear,Pecari tajacu,Sus scrofa,0,0,Ovis aries,0.22800446,0.0,0.23249081,0,0,1
+E014,15-s0077,hard,Phascolarctos cinereus,Sus scrofa,0,0,Ovis aries,0.63364184,0.0,0.32039804,1,0,0
+E014,15-s0078,clear,Phascolarctos cinereus,Meles meles,0,0,Sus scrofa,0.23304825,0.0,0.17718078,0,0,0
+E014,15-s0079,hard,Phascolarctos cinereus,Castor fiber,0,0,Lepus europaeus,0.18160734,0.0,0.1467012,0,0,0
+E014,15-s0080,hard,Phascolarctos cinereus,Capreolus capreolus,0,0,Oryctolagus cuniculus,0.34720193,0.0,0.33879049,1,0,0
+E014,15-s0081,clear,Procavia capensis,Erinaceus europaeus,0,0,Capreolus capreolus,0.44588453,0.0,0.21878548,0,0,0
+E014,15-s0082,clear,Procavia capensis,Capreolus capreolus,0,0,Ovis aries,0.38088575,0.0,0.25332836,0,0,0
+E014,15-s0083,hard,Procavia capensis,Erinaceus europaeus,0,0,Capreolus capreolus,0.66711611,0.0,0.30669665,1,0,0
+E014,15-s0084,hard,Procavia capensis,Mustela nivalis,0,0,Erinaceus europaeus,0.19372858,0.0,0.16986315,0,0,0
+E014,15-s0085,clear,Procavia capensis,Erinaceus europaeus,0,0,Lepus europaeus,0.35014656,0.0,0.25364399,0,0,0
+E014,15-s0086,hard,Procavia capensis,Ondatra zibethicus,0,0,Erinaceus europaeus,0.26687935,0.0,0.23406491,0,0,0
+E014,15-s0087,hard,Procyon lotor,Canis familiaris,0,0,Martes foina,0.27063188,0.0,0.29553315,1,0,1
+E014,15-s0088,hard,Procyon lotor,Canis familiaris,0,0,Nyctereutes procyonoides,0.21639953,0.0,0.20680214,0,0,1
+E014,15-s0089,hard,Procyon lotor,Mustela putorius,0,0,Mustela erminea,0.13656689,0.0,0.14294454,0,0,1
+E014,15-s0090,hard,Puma concolor,Felis catus,0,0,Canis familiaris,0.45869214,0.0,0.38292363,1,0,0
+E014,15-s0091,clear,Puma concolor,Felis catus,0,0,Canis familiaris,0.2431706,0.0,0.29335697,1,0,0
+E014,15-s0092,hard,Puma concolor,Halichoerus grypus,0,0,Canis familiaris,0.17182368,0.0,0.20417633,0,0,0
+E014,15-s0093,clear,Puma concolor,Mustela putorius,0,0,Nyctereutes procyonoides,0.30760332,0.0,0.36980941,1,0,0
+E014,15-s0094,hard,Puma concolor,Felis catus,0,0,Mustela putorius,0.32276884,0.0,0.28618415,1,0,0
+E014,15-s0095,hard,Pusa hispida,Halichoerus grypus,0,0,Phoca vitulina,0.69136168,0.0,0.34365537,1,0,0
+E014,15-s0096,hard,Pusa hispida,Lepus europaeus,0,0,Felis catus,0.19928019,0.0,0.14956405,0,0,0
+E014,15-s0097,clear,Rattus rattus,Rattus norvegicus,0,0,Ondatra zibethicus,0.5992688,0.0,0.3393388,1,0,1
+E014,15-s0098,hard,Rattus rattus,Ondatra zibethicus,0,0,Pipistrellus pipistrellus,0.20455902,0.0,0.1782516,0,0,1
+E014,15-s0099,clear,Rattus rattus,Ondatra zibethicus,0,0,Rattus norvegicus,0.53845289,0.0,0.40939653,1,0,1
+E014,15-s0100,hard,Sciurus niger,Sciurus carolinensis,0,0,Ondatra zibethicus,0.3979611,0.0,0.25477844,0,0,1
+E014,15-s0101,clear,Sciurus niger,Rattus norvegicus,0,0,Sciurus carolinensis,0.51556679,0.0,0.30914617,1,0,1
+E014,15-s0102,clear,Sciurus niger,Sciurus carolinensis,0,0,Rattus norvegicus,0.44138115,0.0,0.37164233,1,0,1
+E014,15-s0103,hard,Sciurus niger,Sciurus carolinensis,0,0,Sciurus vulgaris,0.66091029,0.0,0.43899208,1,0,1
+E014,15-s0104,clear,Sciurus niger,Sciurus carolinensis,0,0,Sciurus vulgaris,0.51880863,0.0,0.44275439,1,0,1
+E014,15-s0105,clear,Sciurus niger,Sciurus carolinensis,0,0,Sciurus vulgaris,0.4172306,0.0,0.31152451,1,0,1
+E014,15-s0106,hard,Sciurus niger,Rattus norvegicus,0,0,Ondatra zibethicus,0.84539787,0.0,0.46284423,1,0,1
+E014,15-s0107,clear,Sylvilagus floridanus,Oryctolagus cuniculus,0,0,Lepus europaeus,0.47947036,0.0,0.51389952,1,0,1
+E014,15-s0108,hard,Tamiasciurus hudsonicus,Ondatra zibethicus,0,0,Rattus norvegicus,0.54524584,0.0,0.38063193,1,0,1
+E014,15-s0109,hard,Taxidea taxus,Meles meles,0,0,Halichoerus grypus,0.29381409,0.0,0.24766479,0,0,0
+E014,15-s0110,hard,Taxidea taxus,Martes foina,0,0,Meles meles,0.35296395,0.0,0.41583577,1,0,0
+E014,15-s0111,clear,Taxidea taxus,Meles meles,0,0,Phoca vitulina,0.56491851,0.0,0.43239075,1,0,0
+E014,15-s0112,hard,Taxidea taxus,Meles meles,0,0,Lutra lutra,0.39808375,0.0,0.33745504,1,0,0
+E014,15-s0113,hard,Taxidea taxus,Nyctereutes procyonoides,0,0,Canis familiaris,0.60197496,0.0,0.38984341,1,0,0
+E014,15-s0114,clear,Taxidea taxus,Meles meles,0,0,Lutra lutra,0.79538282,0.0,0.43163837,1,0,0
+E014,15-s0115,hard,Trichosurus vulpecula,Ondatra zibethicus,0,0,Erinaceus europaeus,0.35215441,0.0,0.29915671,1,0,0
+E014,15-s0116,hard,Trichosurus vulpecula,Ovis aries,0,0,Erinaceus europaeus,0.12157874,0.0,0.10009916,0,0,0
+E014,15-s0117,hard,Trichosurus vulpecula,Erinaceus europaeus,0,0,Sciurus vulgaris,0.78994641,0.0,0.33030137,1,0,0
+E014,15-s0118,clear,Trichosurus vulpecula,Oryctolagus cuniculus,0,0,Lepus europaeus,0.27234194,0.0,0.24349997,0,0,0
+E014,15-s0119,hard,Trichosurus vulpecula,Rattus norvegicus,0,0,Sciurus carolinensis,0.27492111,0.0,0.24604283,0,0,0
+E014,15-s0120,clear,Trichosurus vulpecula,Erinaceus europaeus,0,0,Sciurus carolinensis,0.74109936,0.0,0.32507697,1,0,0
+E014,15-s0121,hard,Trichosurus vulpecula,Halichoerus grypus,0,0,Nyctereutes procyonoides,0.28294815,0.0,0.24130789,0,0,0
+E014,15-s0122,hard,Urocyon cinereoargenteus,Oryctolagus cuniculus,0,0,Lepus europaeus,0.16400856,0.0,0.13060985,0,0,0
+E014,15-s0123,clear,Urocyon cinereoargenteus,Nyctereutes procyonoides,0,0,Vulpes vulpes,0.36182904,0.0,0.32161866,1,0,0
+E014,15-s0124,clear,Urocyon cinereoargenteus,Vulpes vulpes,0,0,Canis familiaris,0.78745728,0.0,0.49095261,1,0,0
+E014,15-s0125,hard,Urocyon cinereoargenteus,Vulpes vulpes,0,0,Felis catus,0.17145409,0.0,0.17005135,0,0,0
+E014,15-s0126,clear,Urocyon cinereoargenteus,Vulpes vulpes,0,0,Nyctereutes procyonoides,0.59071957,0.0,0.52044434,1,0,0
+E014,15-s0127,clear,Urocyon cinereoargenteus,Vulpes vulpes,0,0,Nyctereutes procyonoides,0.49098445,0.0,0.43531896,1,0,0
+E014,15-s0128,hard,Urocyon cinereoargenteus,Vulpes vulpes,0,0,Nyctereutes procyonoides,0.38949453,0.0,0.22795182,0,0,0
+E014,15-s0129,hard,Ursus americanus,Sus scrofa,0,0,Halichoerus grypus,0.49577559,0.0,0.28143473,1,0,0
+E014,15-s0130,hard,Ursus americanus,Sus scrofa,0,0,Capreolus capreolus,0.18638288,0.0,0.22259563,0,0,0
+E014,15-s0131,hard,Ursus americanus,Sus scrofa,0,0,Castor fiber,0.65482109,0.0,0.33230536,1,0,0
+E014,15-s0132,hard,Ursus americanus,Sus scrofa,0,0,Halichoerus grypus,0.76739885,0.0,0.39041417,1,0,0
+E014,15-s0133,hard,Ursus americanus,Sus scrofa,0,0,Halichoerus grypus,0.73722996,0.0,0.39281607,1,0,0
+E014,15-s0134,clear,Ursus americanus,Meles meles,0,0,Halichoerus grypus,0.67246696,0.0,0.3527832,1,0,0
+E014,15-s0135,clear,Vombatus ursinus,Castor fiber,0,0,Sus scrofa,0.36180089,0.0,0.26116494,0,0,1
+E014,15-s0136,clear,Vombatus ursinus,Castor fiber,0,0,Sus scrofa,0.48344338,0.0,0.24071544,0,0,1
+E014,15-s0137,clear,Vombatus ursinus,Castor fiber,0,0,Ondatra zibethicus,0.72247917,0.0,0.31897654,1,0,1
+E014,15-s0138,clear,Vombatus ursinus,Sus scrofa,0,0,Cervus elaphus,0.89972007,0.0,0.53678363,1,0,1
+E014,15-s0139,hard,Wallabia bicolor,Sus scrofa,0,0,Ovis aries,0.74374613,0.0,0.35265349,1,0,0
+E014,15-s0140,hard,Wallabia bicolor,Sus scrofa,0,0,Castor fiber,0.24211756,0.0,0.26387924,0,0,0
+E014,15-s0141,clear,Wallabia bicolor,Oryctolagus cuniculus,0,0,Ondatra zibethicus,0.42482679,0.0,0.40871557,1,0,0
+E014,15-s0142,hard,Wallabia bicolor,Lepus europaeus,0,0,Capreolus capreolus,0.39836891,0.0,0.3188264,1,0,0
+E014,15-s0143,hard,Wallabia bicolor,Sus scrofa,0,0,Capreolus capreolus,0.49421947,0.0,0.29414553,1,0,0
+E014,15-s0144,hard,Wallabia bicolor,Sciurus carolinensis,0,0,Sciurus vulgaris,0.13373095,0.0,0.16271606,0,0,0
+E014,15-s0145,hard,Zalophus californianus,Halichoerus grypus,0,0,Phoca vitulina,0.79549345,0.0,0.39067274,1,0,1
+E014 deep,15-c0001,clear,Canis familiaris,Canis familiaris,1,1,Vulpes vulpes,0.75580771,0.0,0.48946129,1,1,0
+E014 deep,15-c0002,hard,Canis familiaris,Canis familiaris,1,1,Nyctereutes procyonoides,0.8690437,0.0,0.52095665,1,1,0
+E014 deep,15-c0003,clear,Canis familiaris,Canis familiaris,1,1,Nyctereutes procyonoides,0.91902164,0.0,0.57088354,1,1,0
+E014 deep,15-c0004,hard,Canis familiaris,Canis familiaris,1,1,Halichoerus grypus,0.78898574,0.0,0.49707189,1,1,0
+E014 deep,15-c0005,clear,Canis familiaris,Canis familiaris,1,1,Vulpes vulpes,0.66368148,0.0,0.56706003,1,1,0
+E014 deep,15-c0006,clear,Canis familiaris,Canis familiaris,1,1,Meles meles,0.90696641,0.0,0.52602513,1,1,0
+E014 deep,15-c0007,hard,Canis familiaris,Nyctereutes procyonoides,0,1,Meles meles,0.42332638,0.0,0.33493197,1,1,0
+E014 deep,15-c0008,clear,Canis familiaris,Canis familiaris,1,1,Nyctereutes procyonoides,0.62969771,0.0,0.33093405,1,1,0
+E014 deep,15-c0009,hard,Canis familiaris,Canis familiaris,1,1,Vulpes vulpes,0.76951232,0.0,0.49870445,1,1,0
+E014 deep,15-c0010,clear,Canis familiaris,Canis familiaris,1,1,Nyctereutes procyonoides,0.33817189,0.0,0.29498488,1,1,0
+E014 deep,15-c0011,hard,Canis familiaris,Canis familiaris,1,1,Halichoerus grypus,0.54519167,0.0,0.38248354,1,1,0
+E014 deep,15-c0012,hard,Canis familiaris,Lutra lutra,0,0,Neogale vison,0.17667682,0.0,0.2193535,0,1,0
+E014 deep,15-c0013,hard,Capreolus capreolus,Capreolus capreolus,1,1,Ovis aries,0.82548281,0.0,0.51805324,1,1,0
+E014 deep,15-c0014,hard,Capreolus capreolus,Capreolus capreolus,1,1,Ovis aries,0.70798227,0.0,0.57944138,1,1,0
+E014 deep,15-c0015,hard,Capreolus capreolus,Capreolus capreolus,1,1,Ovis aries,0.72649601,0.0,0.62240059,1,1,0
+E014 deep,15-c0016,hard,Capreolus capreolus,Capreolus capreolus,1,1,Cervus elaphus,0.90693663,0.0,0.43309882,1,1,0
+E014 deep,15-c0017,hard,Capreolus capreolus,Capreolus capreolus,1,1,Cervus elaphus,0.4380401,0.0,0.40027553,1,1,0
+E014 deep,15-c0018,hard,Capreolus capreolus,Capreolus capreolus,1,1,Ovis aries,0.76236754,0.0,0.52625689,1,1,0
+E014 deep,15-c0019,clear,Capreolus capreolus,Capreolus capreolus,1,1,Cervus elaphus,0.71877087,0.0,0.51778474,1,1,0
+E014 deep,15-c0020,hard,Capreolus capreolus,Capreolus capreolus,1,1,Cervus elaphus,0.67509547,0.0,0.56163435,1,1,0
+E014 deep,15-c0021,clear,Capreolus capreolus,Capreolus capreolus,1,1,Cervus elaphus,0.58494399,0.0,0.66178827,1,1,0
+E014 deep,15-c0022,hard,Capreolus capreolus,Cervus elaphus,0,1,Ovis aries,0.51764639,0.0,0.54882082,1,1,0
+E014 deep,15-c0023,clear,Capreolus capreolus,Ovis aries,0,0,Capreolus capreolus,0.47985337,0.0,0.6061534,1,1,0
+E014 deep,15-c0024,hard,Capreolus capreolus,Capreolus capreolus,1,1,Cervus elaphus,0.63239414,0.0,0.42716721,1,1,0
+E014 deep,15-c0025,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.95521336,0.0,0.53042351,1,1,0
+E014 deep,15-c0026,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.90362412,0.0,0.5785829,1,1,0
+E014 deep,15-c0027,clear,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.81804195,0.0,0.53781731,1,1,0
+E014 deep,15-c0028,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.83390043,0.0,0.60245787,1,1,0
+E014 deep,15-c0029,clear,Castor fiber,Castor fiber,1,1,Cervus elaphus,0.83831269,0.0,0.41380456,1,1,0
+E014 deep,15-c0030,hard,Castor fiber,Castor fiber,1,1,Felis catus,0.8044008,0.0,0.32587362,1,1,0
+E014 deep,15-c0031,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.95879179,0.0,0.50540143,1,1,0
+E014 deep,15-c0032,hard,Castor fiber,Castor fiber,1,1,Sus scrofa,0.69643034,0.0,0.34942923,1,1,0
+E014 deep,15-c0033,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.96021837,0.0,0.67784549,1,1,0
+E014 deep,15-c0034,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.98909179,0.0,0.62139182,1,1,0
+E014 deep,15-c0035,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.88702402,0.0,0.44707901,1,1,0
+E014 deep,15-c0036,hard,Castor fiber,Castor fiber,1,1,Lepus europaeus,0.7422726,0.0,0.30827519,1,1,0
+E014 deep,15-c0037,hard,Cervus elaphus,Cervus elaphus,1,1,Capreolus capreolus,0.6808706,0.0,0.66536904,1,1,0
+E014 deep,15-c0038,hard,Cervus elaphus,Cervus elaphus,1,1,Capreolus capreolus,0.56056685,0.0,0.46965381,1,1,0
+E014 deep,15-c0039,hard,Erinaceus europaeus,Nyctereutes procyonoides,0,0,Vulpes vulpes,0.48824664,0.0,0.30532319,1,1,0
+E014 deep,15-c0040,clear,Felis catus,Felis catus,1,1,Canis familiaris,0.97805132,0.0,0.53331087,1,1,0
+E014 deep,15-c0041,clear,Felis catus,Felis catus,1,1,Neogale vison,0.90423693,0.0,0.3911893,1,1,0
+E014 deep,15-c0042,clear,Felis catus,Felis catus,1,1,Mustela putorius,0.97151183,0.0,0.56070195,1,1,0
+E014 deep,15-c0043,hard,Felis catus,Felis catus,1,1,Neogale vison,0.89835629,0.0,0.46059284,1,1,0
+E014 deep,15-c0044,hard,Felis catus,Felis catus,1,1,Lutra lutra,0.97615262,0.0,0.54862759,1,1,0
+E014 deep,15-c0045,hard,Felis catus,Felis catus,1,1,Lutra lutra,0.98493277,0.0,0.5401871,1,1,0
+E014 deep,15-c0046,hard,Felis catus,Felis catus,1,1,Canis familiaris,0.91277981,0.0,0.43982803,1,1,0
+E014 deep,15-c0047,hard,Felis catus,Felis catus,1,1,Martes foina,0.7041005,0.0,0.42522285,1,1,0
+E014 deep,15-c0048,clear,Felis catus,Felis catus,1,1,Mustela putorius,0.9450963,0.0,0.51416039,1,1,0
+E014 deep,15-c0049,clear,Felis catus,Felis catus,1,1,Lutra lutra,0.97703708,0.0,0.58371976,1,1,0
+E014 deep,15-c0050,clear,Felis catus,Felis catus,1,1,Neogale vison,0.31467389,0.0,0.3680586,1,1,0
+E014 deep,15-c0051,hard,Felis catus,Felis catus,1,1,Canis familiaris,0.65147082,0.0,0.32576445,1,1,0
+E014 deep,15-c0052,hard,Halichoerus grypus,Phoca vitulina,0,1,Halichoerus grypus,0.36409174,0.0,0.20204687,0,1,0
+E014 deep,15-c0053,hard,Halichoerus grypus,Halichoerus grypus,1,1,Phoca vitulina,0.9264819,0.0,0.53536463,1,1,0
+E014 deep,15-c0054,hard,Lepus europaeus,Lepus europaeus,1,1,Oryctolagus cuniculus,0.74143664,0.0,0.48598563,1,1,0
+E014 deep,15-c0055,hard,Lepus europaeus,Oryctolagus cuniculus,0,1,Lepus europaeus,0.42834837,0.0,0.27177995,1,1,0
+E014 deep,15-c0056,hard,Lepus europaeus,Oryctolagus cuniculus,0,1,Lepus europaeus,0.52593218,0.0,0.52090553,1,1,0
+E014 deep,15-c0057,hard,Lepus europaeus,Lepus europaeus,1,1,Oryctolagus cuniculus,0.58965689,0.0,0.29641325,1,1,0
+E014 deep,15-c0058,hard,Lepus europaeus,Lepus europaeus,1,1,Oryctolagus cuniculus,0.40569086,0.0,0.45326373,1,1,0
+E014 deep,15-c0059,clear,Lepus europaeus,Lepus europaeus,1,1,Oryctolagus cuniculus,0.55281174,0.0,0.38124515,1,1,0
+E014 deep,15-c0060,hard,Lutra lutra,Canis familiaris,0,0,Mustela putorius,0.47983596,0.0,0.39430674,1,1,0
+E014 deep,15-c0061,clear,Martes foina,Neogale vison,0,1,Martes foina,0.31741895,0.0,0.41227267,1,1,0
+E014 deep,15-c0062,clear,Martes martes,Martes foina,0,1,Martes martes,0.26744376,0.0,0.2430571,0,1,0
+E014 deep,15-c0063,clear,Martes martes,Martes martes,1,1,Martes foina,0.54065562,0.0,0.47501898,1,1,0
+E014 deep,15-c0064,clear,Meles meles,Meles meles,1,1,Lutra lutra,0.85179562,0.0,0.52728109,1,1,0
+E014 deep,15-c0065,hard,Meles meles,Meles meles,1,1,Martes martes,0.79842714,0.0,0.51303125,1,1,0
+E014 deep,15-c0066,hard,Meles meles,Meles meles,1,1,Martes martes,0.91210639,0.0,0.51349943,1,1,0
+E014 deep,15-c0067,hard,Meles meles,Meles meles,1,1,Nyctereutes procyonoides,0.5179496,0.0,0.31811068,1,1,0
+E014 deep,15-c0068,clear,Meles meles,Meles meles,1,1,Lutra lutra,0.95530408,0.0,0.49711268,1,1,0
+E014 deep,15-c0069,clear,Meles meles,Meles meles,1,1,Canis familiaris,0.48452139,0.0,0.35788571,1,1,0
+E014 deep,15-c0070,hard,Meles meles,Canis familiaris,0,0,Meles meles,0.46447,0.0,0.33505417,1,1,0
+E014 deep,15-c0071,clear,Meles meles,Meles meles,1,1,Lutra lutra,0.77222678,0.0,0.50973334,1,1,0
+E014 deep,15-c0072,hard,Meles meles,Meles meles,1,1,Nyctereutes procyonoides,0.38027568,0.0,0.25920023,0,1,0
+E014 deep,15-c0073,hard,Meles meles,Meles meles,1,1,Lutra lutra,0.87835065,0.0,0.53556343,1,1,0
+E014 deep,15-c0074,clear,Meles meles,Halichoerus grypus,0,0,Phoca vitulina,0.42712266,0.0,0.30845952,1,1,0
+E014 deep,15-c0075,hard,Meles meles,Meles meles,1,1,Canis familiaris,0.30324092,0.0,0.35575029,1,1,0
+E014 deep,15-c0076,clear,Neogale vison,Lutra lutra,0,1,Martes foina,0.22214371,0.0,0.38089544,1,1,0
+E014 deep,15-c0077,hard,Neogale vison,Neogale vison,1,1,Lutra lutra,0.27380017,0.0,0.28735407,1,1,0
+E014 deep,15-c0078,clear,Neogale vison,Mustela putorius,0,1,Lutra lutra,0.15578362,0.0,0.16899457,0,1,0
+E014 deep,15-c0079,clear,Neogale vison,Neogale vison,1,1,Mustela putorius,0.42086317,0.0,0.3460093,1,1,0
+E014 deep,15-c0080,clear,Neogale vison,Mustela nivalis,0,1,Neogale vison,0.3155933,0.0,0.3787333,1,1,0
+E014 deep,15-c0081,clear,Neogale vison,Mustela nivalis,0,1,Martes foina,0.32257911,0.0,0.34650358,1,1,0
+E014 deep,15-c0082,clear,Neogale vison,Martes martes,0,1,Martes foina,0.34273848,0.0,0.37225312,1,1,0
+E014 deep,15-c0083,clear,Neogale vison,Mustela putorius,0,1,Neogale vison,0.28714609,0.0,0.29104376,1,1,0
+E014 deep,15-c0084,hard,Neogale vison,Mustela putorius,0,1,Lutra lutra,0.33436183,0.0,0.24321187,0,1,0
+E014 deep,15-c0085,hard,Neogale vison,Mustela nivalis,0,1,Mustela erminea,0.50651222,0.0,0.48330015,1,1,0
+E014 deep,15-c0086,hard,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,Canis familiaris,0.51093071,0.0,0.38718146,1,1,0
+E014 deep,15-c0087,hard,Nyctereutes procyonoides,Canis familiaris,0,1,Nyctereutes procyonoides,0.40342818,0.0,0.32202416,1,1,0
+E014 deep,15-c0088,clear,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,Vulpes vulpes,0.41761132,0.0,0.28222291,1,1,0
+E014 deep,15-c0089,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Castor fiber,0.81866561,0.0,0.56678359,1,1,0
+E014 deep,15-c0090,hard,Ondatra zibethicus,Ondatra zibethicus,1,1,Castor fiber,0.91546013,0.0,0.64903266,1,1,0
+E014 deep,15-c0091,hard,Ondatra zibethicus,Ondatra zibethicus,1,1,Rattus norvegicus,0.902701,0.0,0.63280345,1,1,0
+E014 deep,15-c0092,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Castor fiber,0.98186445,0.0,0.6829887,1,1,0
+E014 deep,15-c0093,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Rattus norvegicus,0.98400333,0.0,0.73273208,1,1,0
+E014 deep,15-c0094,hard,Ondatra zibethicus,Ondatra zibethicus,1,1,Oryctolagus cuniculus,0.61650693,0.0,0.33102308,1,1,0
+E014 deep,15-c0095,hard,Ondatra zibethicus,Ondatra zibethicus,1,1,Castor fiber,0.91834067,0.0,0.56122473,1,1,0
+E014 deep,15-c0096,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Castor fiber,0.9589489,0.0,0.64695248,1,1,0
+E014 deep,15-c0097,hard,Ondatra zibethicus,Cervus elaphus,0,0,Ovis aries,0.56526,0.0,0.31199289,1,1,0
+E014 deep,15-c0098,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Rattus norvegicus,0.9893107,0.0,0.75197225,1,1,0
+E014 deep,15-c0099,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Castor fiber,0.87065848,0.0,0.61102328,1,1,0
+E014 deep,15-c0100,hard,Ondatra zibethicus,Ondatra zibethicus,1,1,Rattus norvegicus,0.96991354,0.0,0.72122212,1,1,0
+E014 deep,15-c0101,clear,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.61116553,0.0,0.63298987,1,1,0
+E014 deep,15-c0102,clear,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.81947908,0.0,0.55212534,1,1,0
+E014 deep,15-c0103,clear,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.56498393,0.0,0.54078623,1,1,0
+E014 deep,15-c0104,hard,Oryctolagus cuniculus,Lepus europaeus,0,1,Oryctolagus cuniculus,0.54852589,0.0,0.27275863,1,1,0
+E014 deep,15-c0105,clear,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.64482832,0.0,0.54337303,1,1,0
+E014 deep,15-c0106,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.71609197,0.0,0.56306065,1,1,0
+E014 deep,15-c0107,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.59195473,0.0,0.29424321,1,1,0
+E014 deep,15-c0108,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Ondatra zibethicus,0.47791792,0.0,0.51239213,1,1,0
+E014 deep,15-c0109,hard,Oryctolagus cuniculus,Lepus europaeus,0,1,Oryctolagus cuniculus,0.60604737,0.0,0.49486536,1,1,0
+E014 deep,15-c0110,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.50780891,0.0,0.39667849,1,1,0
+E014 deep,15-c0111,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.75352696,0.0,0.58272585,1,1,0
+E014 deep,15-c0112,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.4659285,0.0,0.35841502,1,1,0
+E014 deep,15-c0113,hard,Ovis aries,Cervus elaphus,0,0,Ovis aries,0.37946368,0.0,0.52523541,1,1,0
+E014 deep,15-c0114,clear,Ovis aries,Ovis aries,1,1,Cervus elaphus,0.56666888,0.0,0.62515364,1,1,0
+E014 deep,15-c0115,clear,Ovis aries,Capreolus capreolus,0,0,Ovis aries,0.59590815,0.0,0.49696347,1,1,0
+E014 deep,15-c0116,hard,Ovis aries,Ovis aries,1,1,Cervus elaphus,0.49795377,0.0,0.44183526,1,1,0
+E014 deep,15-c0117,clear,Ovis aries,Ovis aries,1,1,Cervus elaphus,0.78849118,0.0,0.60034156,1,1,0
+E014 deep,15-c0118,hard,Ovis aries,Ovis aries,1,1,Sus scrofa,0.36326912,0.0,0.46219589,1,1,0
+E014 deep,15-c0119,hard,Ovis aries,Capreolus capreolus,0,0,Ovis aries,0.33411159,0.0,0.63105856,1,1,0
+E014 deep,15-c0120,hard,Ovis aries,Ovis aries,1,1,Cervus elaphus,0.37277878,0.0,0.24184231,0,1,0
+E014 deep,15-c0121,hard,Ovis aries,Ovis aries,1,1,Cervus elaphus,0.55271748,0.0,0.58879562,1,1,0
+E014 deep,15-c0122,clear,Ovis aries,Ovis aries,1,1,Cervus elaphus,0.66728703,0.0,0.64995629,1,1,0
+E014 deep,15-c0123,clear,Ovis aries,Capreolus capreolus,0,0,Ovis aries,0.61801032,0.0,0.54942555,1,1,0
+E014 deep,15-c0124,clear,Ovis aries,Ovis aries,1,1,Capreolus capreolus,0.58573043,0.0,0.56524357,1,1,0
+E014 deep,15-c0125,hard,Phoca vitulina,Phoca vitulina,1,1,Halichoerus grypus,0.63047885,0.0,0.32936047,1,1,0
+E014 deep,15-c0126,hard,Rattus norvegicus,Rattus norvegicus,1,1,Ondatra zibethicus,0.75611601,0.0,0.41400836,1,1,0
+E014 deep,15-c0127,hard,Rattus norvegicus,Capreolus capreolus,0,0,Ovis aries,0.21280543,0.0,0.20285486,0,1,0
+E014 deep,15-c0128,hard,Rattus norvegicus,Rattus norvegicus,1,1,Sciurus carolinensis,0.87297417,0.0,0.40166031,1,1,0
+E014 deep,15-c0129,hard,Sciurus carolinensis,Sciurus carolinensis,1,1,Rattus norvegicus,0.63422277,0.0,0.44305724,1,1,0
+E014 deep,15-c0130,hard,Sciurus carolinensis,Sciurus carolinensis,1,1,Sciurus vulgaris,0.61167458,0.0,0.36273633,1,1,0
+E014 deep,15-c0131,hard,Sciurus carolinensis,Sciurus carolinensis,1,1,Sciurus vulgaris,0.64386551,0.0,0.41025343,1,1,0
+E014 deep,15-c0132,hard,Sciurus carolinensis,Rattus norvegicus,0,0,Sciurus carolinensis,0.51599781,0.0,0.41310735,1,1,0
+E014 deep,15-c0133,clear,Sciurus carolinensis,Sciurus carolinensis,1,1,Rattus norvegicus,0.47403985,0.0,0.36763537,1,1,0
+E014 deep,15-c0134,clear,Sciurus carolinensis,Sciurus carolinensis,1,1,Rattus norvegicus,0.66813586,0.0,0.48948798,1,1,0
+E014 deep,15-c0135,hard,Sciurus carolinensis,Sciurus carolinensis,1,1,Sciurus vulgaris,0.70862411,0.0,0.52344826,1,1,0
+E014 deep,15-c0136,hard,Sciurus carolinensis,Sciurus vulgaris,0,1,Sciurus carolinensis,0.4477024,0.0,0.36265656,1,1,0
+E014 deep,15-c0137,clear,Sciurus carolinensis,Sciurus carolinensis,1,1,Sciurus vulgaris,0.6695651,0.0,0.47010012,1,1,0
+E014 deep,15-c0138,hard,Sciurus carolinensis,Castor fiber,0,0,Oryctolagus cuniculus,0.28365117,0.0,0.24470411,0,1,0
+E014 deep,15-c0139,clear,Sciurus carolinensis,Sciurus carolinensis,1,1,Sciurus vulgaris,0.45840287,0.0,0.50137671,1,1,0
+E014 deep,15-c0140,hard,Sciurus carolinensis,Sciurus carolinensis,1,1,Sciurus vulgaris,0.54852462,0.0,0.44524579,1,1,0
+E014 deep,15-c0141,clear,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.97734604,0.0,0.66333258,1,1,0
+E014 deep,15-c0142,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.96433723,0.0,0.56395662,1,1,0
+E014 deep,15-c0143,hard,Sus scrofa,Sus scrofa,1,1,Nyctereutes procyonoides,0.88551492,0.0,0.45058094,1,1,0
+E014 deep,15-c0144,hard,Sus scrofa,Sus scrofa,1,1,Meles meles,0.64958623,0.0,0.35541341,1,1,0
+E014 deep,15-c0145,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.88282512,0.0,0.43753705,1,1,0
+E014 deep,15-c0146,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.58291784,0.0,0.42179897,1,1,0
+E014 deep,15-c0147,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.94620282,0.0,0.67650154,1,1,0
+E014 deep,15-c0148,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.8778965,0.0,0.59024059,1,1,0
+E014 deep,15-c0149,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.87851209,0.0,0.41180195,1,1,0
+E014 deep,15-c0150,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.988889,0.0,0.68215642,1,1,0
+E014 deep,15-c0151,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.82256979,0.0,0.54521106,1,1,0
+E014 deep,15-c0152,clear,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.9898175,0.0,0.71964982,1,1,0
+E014 deep,15-c0153,clear,Vulpes vulpes,Vulpes vulpes,1,1,Nyctereutes procyonoides,0.48975545,0.0,0.53824147,1,1,0
+E014 deep,15-c0154,clear,Vulpes vulpes,Vulpes vulpes,1,1,Nyctereutes procyonoides,0.5364447,0.0,0.5311743,1,1,0
+E014 deep,15-c0155,hard,Vulpes vulpes,Meles meles,0,0,Canis familiaris,0.40963366,0.0,0.38359992,1,1,0
+E014 deep,15-c0156,hard,Vulpes vulpes,Canis familiaris,0,1,Felis catus,0.41408022,0.0,0.30518524,1,1,0
+E014 deep,15-c0157,clear,Vulpes vulpes,Canis familiaris,0,1,Vulpes vulpes,0.58515783,0.0,0.51507797,1,1,0
+E014 deep,15-c0158,hard,Vulpes vulpes,Nyctereutes procyonoides,0,1,Canis familiaris,0.5044634,0.0,0.5925715,1,1,0
+E014 deep,15-c0159,clear,Vulpes vulpes,Vulpes vulpes,1,1,Nyctereutes procyonoides,0.50600684,0.0,0.48139506,1,1,0
+E014 deep,15-c0160,hard,Vulpes vulpes,Nyctereutes procyonoides,0,1,Vulpes vulpes,0.4664947,0.0,0.31122059,1,1,0
+E014 deep,15-c0161,hard,Vulpes vulpes,Sus scrofa,0,0,Canis familiaris,0.25115282,0.0,0.22792728,0,1,0
+E014 deep,15-c0162,hard,Vulpes vulpes,Canis familiaris,0,1,Vulpes vulpes,0.4299129,0.0,0.41108679,1,1,0
+E014 deep,15-c0163,hard,Vulpes vulpes,Canis familiaris,0,1,Vulpes vulpes,0.36872008,0.0,0.34969666,1,1,0
+E014 deep,15-c0164,hard,Vulpes vulpes,Vulpes vulpes,1,1,Nyctereutes procyonoides,0.39238363,0.0,0.25300398,0,1,0
+E014 deep,15-s0001,hard,Antilocapra americana,Ovis aries,0,0,Capreolus capreolus,0.5618303,0.0,0.44296029,1,0,0
+E014 deep,15-s0002,hard,Antilocapra americana,Ovis aries,0,0,Phoca vitulina,0.2636664,0.0,0.22525482,0,0,0
+E014 deep,15-s0003,clear,Aplodontia rufa,Ondatra zibethicus,0,0,Castor fiber,0.8668155,0.0,0.57005059,1,0,0
+E014 deep,15-s0004,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Rattus norvegicus,0.55744624,0.0,0.37338017,1,0,0
+E014 deep,15-s0005,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Castor fiber,0.78272055,0.0,0.41880392,1,0,0
+E014 deep,15-s0006,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Castor fiber,0.86384365,0.0,0.51112261,1,0,0
+E014 deep,15-s0007,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Castor fiber,0.63944015,0.0,0.4153038,1,0,0
+E014 deep,15-s0008,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Castor fiber,0.51466562,0.0,0.3247927,1,0,0
+E014 deep,15-s0009,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Rattus norvegicus,0.54829491,0.0,0.41686368,1,0,0
+E014 deep,15-s0010,clear,Arctocephalus pusillus,Halichoerus grypus,0,0,Meles meles,0.83634956,0.0,0.44875681,1,0,1
+E014 deep,15-s0011,hard,Arvicola amphibius,Ondatra zibethicus,0,0,Rattus norvegicus,0.55808493,0.0,0.3842651,1,0,0
+E014 deep,15-s0012,hard,Canis aureus,Felis catus,0,0,Canis familiaris,0.35504758,0.0,0.25120412,0,0,0
+E014 deep,15-s0013,hard,Canis latrans,Canis familiaris,0,0,Nyctereutes procyonoides,0.6214642,0.0,0.43938829,1,0,1
+E014 deep,15-s0014,hard,Canis latrans,Sus scrofa,0,0,Canis familiaris,0.39567252,0.0,0.26766283,1,0,1
+E014 deep,15-s0015,hard,Canis latrans,Canis familiaris,0,0,Vulpes vulpes,0.78455013,0.0,0.5128534,1,0,1
+E014 deep,15-s0016,hard,Canis lupus,Canis familiaris,0,0,Nyctereutes procyonoides,0.50721854,0.0,0.43744299,1,0,0
+E014 deep,15-s0017,hard,Canis lupus,Canis familiaris,0,0,Nyctereutes procyonoides,0.83451411,0.0,0.54966724,1,0,0
+E014 deep,15-s0018,clear,Canis lupus,Canis familiaris,0,0,Nyctereutes procyonoides,0.88352882,0.0,0.52734391,1,0,0
+E014 deep,15-s0019,hard,Didelphis virginiana,Erinaceus europaeus,0,0,Talpa europaea,0.2719608,0.0,0.23075336,0,0,1
+E014 deep,15-s0020,hard,Enhydra lutris,Lutra lutra,0,0,Halichoerus grypus,0.46571244,0.0,0.31326119,1,0,0
+E014 deep,15-s0021,hard,Enhydra lutris,Halichoerus grypus,0,0,Phoca vitulina,0.51684295,0.0,0.27467901,1,0,0
+E014 deep,15-s0022,hard,Enhydra lutris,Canis familiaris,0,0,Felis catus,0.2446024,0.0,0.21940403,0,0,0
+E014 deep,15-s0023,hard,Enhydra lutris,Felis catus,0,0,Mustela putorius,0.31143438,0.0,0.35028378,1,0,0
+E014 deep,15-s0024,hard,Erethizon dorsatum,Ondatra zibethicus,0,0,Oryctolagus cuniculus,0.36812228,0.0,0.48367554,1,0,1
+E014 deep,15-s0025,clear,Erethizon dorsatum,Ondatra zibethicus,0,0,Capreolus capreolus,0.2057462,0.0,0.30999588,1,0,1
+E014 deep,15-s0026,clear,Glis glis,Rattus norvegicus,0,0,Sciurus carolinensis,0.4694353,0.0,0.45475634,1,0,0
+E014 deep,15-s0027,clear,Hydrochoerus hydrochaeris,Castor fiber,0,0,Ondatra zibethicus,0.35411294,0.0,0.32802069,1,0,0
+E014 deep,15-s0028,hard,Hydrochoerus hydrochaeris,Castor fiber,0,0,Ondatra zibethicus,0.35841822,0.0,0.2789027,1,0,0
+E014 deep,15-s0029,hard,Hydrochoerus hydrochaeris,Ovis aries,0,0,Cervus elaphus,0.21222737,0.0,0.25353015,0,0,0
+E014 deep,15-s0030,clear,Hydrochoerus hydrochaeris,Castor fiber,0,0,Lepus europaeus,0.69366555,0.0,0.34879138,1,0,0
+E014 deep,15-s0031,clear,Hydrochoerus hydrochaeris,Castor fiber,0,0,Ondatra zibethicus,0.75507972,0.0,0.60862466,1,0,0
+E014 deep,15-s0032,hard,Hystrix cristata,Capreolus capreolus,0,0,Ovis aries,0.17395655,0.0,0.14212675,0,0,1
+E014 deep,15-s0033,clear,Lepus californicus,Oryctolagus cuniculus,0,0,Lepus europaeus,0.62049591,0.0,0.59565587,1,0,1
+E014 deep,15-s0034,hard,Lepus californicus,Lepus europaeus,0,0,Oryctolagus cuniculus,0.66073318,0.0,0.43440803,1,0,1
+E014 deep,15-s0035,hard,Lepus timidus,Capreolus capreolus,0,0,Ovis aries,0.32718252,0.0,0.29539153,1,0,0
+E014 deep,15-s0036,hard,Lepus timidus,Lepus europaeus,0,0,Oryctolagus cuniculus,0.63104491,0.0,0.51444139,1,0,0
+E014 deep,15-s0037,hard,Lepus timidus,Lepus europaeus,0,0,Oryctolagus cuniculus,0.52128085,0.0,0.30993334,1,0,0
+E014 deep,15-s0038,clear,Lontra canadensis,Lutra lutra,0,0,Martes foina,0.37063124,0.0,0.46013199,1,0,1
+E014 deep,15-s0039,hard,Lontra canadensis,Canis familiaris,0,0,Nyctereutes procyonoides,0.28410068,0.0,0.3061053,1,0,1
+E014 deep,15-s0040,hard,Lontra canadensis,Meles meles,0,0,Lutra lutra,0.58501914,0.0,0.38327278,1,0,1
+E014 deep,15-s0041,hard,Lontra canadensis,Lutra lutra,0,0,Felis catus,0.46973121,0.0,0.37022711,1,0,1
+E014 deep,15-s0042,hard,Lontra canadensis,Halichoerus grypus,0,0,Lutra lutra,0.28088535,0.0,0.34921826,1,0,1
+E014 deep,15-s0043,clear,Lynx rufus,Felis catus,0,0,Neogale vison,0.94049077,0.0,0.52611585,1,0,1
+E014 deep,15-s0044,hard,Lynx rufus,Felis catus,0,0,Canis familiaris,0.48464927,0.0,0.35898527,1,0,1
+E014 deep,15-s0045,hard,Macropus giganteus,Cervus elaphus,0,0,Ovis aries,0.37227017,0.0,0.3966062,1,0,1
+E014 deep,15-s0046,clear,Macropus giganteus,Capreolus capreolus,0,0,Erinaceus europaeus,0.19182176,0.0,0.16604281,0,0,1
+E014 deep,15-s0047,hard,Macropus giganteus,Sus scrofa,0,0,Ovis aries,0.38203547,0.0,0.35160213,1,0,1
+E014 deep,15-s0048,clear,Marmota monax,Rattus norvegicus,0,0,Erinaceus europaeus,0.27380805,0.0,0.16697786,0,0,1
+E014 deep,15-s0049,clear,Marmota monax,Ondatra zibethicus,0,0,Castor fiber,0.58408793,0.0,0.42314025,1,0,1
+E014 deep,15-s0050,hard,Marmota monax,Rattus norvegicus,0,0,Castor fiber,0.26517155,0.0,0.19480006,0,0,1
+E014 deep,15-s0051,clear,Marmota monax,Ondatra zibethicus,0,0,Castor fiber,0.8742318,0.0,0.59332257,1,0,1
+E014 deep,15-s0052,clear,Marmota monax,Rattus norvegicus,0,0,Oryctolagus cuniculus,0.27212347,0.0,0.31950539,1,0,1
+E014 deep,15-s0053,clear,Megascapheus bottae,Ondatra zibethicus,0,0,Rattus norvegicus,0.91002107,0.0,0.57766637,1,0,1
+E014 deep,15-s0054,clear,Mephitis mephitis,Meles meles,0,0,Lutra lutra,0.1788154,0.0,0.2452982,0,0,1
+E014 deep,15-s0055,hard,Mephitis mephitis,Meles meles,0,0,Lutra lutra,0.51708008,0.0,0.37307158,1,0,1
+E014 deep,15-s0056,clear,Mephitis mephitis,Martes foina,0,0,Neogale vison,0.30520685,0.0,0.39363601,1,0,1
+E014 deep,15-s0057,clear,Microtus agrestis,Ondatra zibethicus,0,0,Rattus norvegicus,0.71943975,0.0,0.37500181,1,0,1
+E014 deep,15-s0058,hard,Muntiacus reevesi,Capreolus capreolus,0,0,Cervus elaphus,0.55950655,0.0,0.57501174,1,0,1
+E014 deep,15-s0059,clear,Myocastor coypus,Castor fiber,0,0,Ondatra zibethicus,0.79677615,0.0,0.64783191,1,0,1
+E014 deep,15-s0060,hard,Myocastor coypus,Castor fiber,0,0,Ondatra zibethicus,0.63871129,0.0,0.37836182,1,0,1
+E014 deep,15-s0061,hard,Myocastor coypus,Ondatra zibethicus,0,0,Castor fiber,0.55707952,0.0,0.56738641,1,0,1
+E014 deep,15-s0062,clear,Nasua narica,Canis familiaris,0,0,Nyctereutes procyonoides,0.3933544,0.0,0.39769611,1,0,0
+E014 deep,15-s0063,clear,Nasua narica,Canis familiaris,0,0,Nyctereutes procyonoides,0.32619646,0.0,0.2999479,1,0,0
+E014 deep,15-s0064,clear,Nasua narica,Erinaceus europaeus,0,0,Martes foina,0.42200167,0.0,0.26396807,0,0,0
+E014 deep,15-s0065,hard,Nasua narica,Nyctereutes procyonoides,0,0,Canis familiaris,0.50603916,0.0,0.39257705,1,0,0
+E014 deep,15-s0066,clear,Nasua narica,Nyctereutes procyonoides,0,0,Vulpes vulpes,0.42359947,0.0,0.39665591,1,0,0
+E014 deep,15-s0067,hard,Nasua narica,Nyctereutes procyonoides,0,0,Meles meles,0.20561674,0.0,0.26139131,0,0,0
+E014 deep,15-s0068,hard,Odocoileus virginianus,Cervus elaphus,0,0,Ovis aries,0.52717307,0.0,0.61226007,1,0,1
+E014 deep,15-s0069,hard,Otospermophilus beecheyi,Sciurus carolinensis,0,0,Rattus norvegicus,0.40655093,0.0,0.35340111,1,0,0
+E014 deep,15-s0070,hard,Otospermophilus beecheyi,Sciurus vulgaris,0,0,Sciurus carolinensis,0.2007312,0.0,0.20902528,0,0,0
+E014 deep,15-s0071,hard,Otospermophilus beecheyi,Sciurus carolinensis,0,0,Rattus norvegicus,0.52510283,0.0,0.44150069,1,0,0
+E014 deep,15-s0072,hard,Otospermophilus beecheyi,Sciurus carolinensis,0,0,Sciurus vulgaris,0.39461525,0.0,0.26781877,1,0,0
+E014 deep,15-s0073,hard,Otospermophilus beecheyi,Sciurus carolinensis,0,0,Lepus europaeus,0.24966195,0.0,0.27908206,1,0,0
+E014 deep,15-s0074,clear,Otospermophilus beecheyi,Sciurus carolinensis,0,0,Rattus norvegicus,0.50146399,0.0,0.32557808,1,0,0
+E014 deep,15-s0075,clear,Pecari tajacu,Sus scrofa,0,0,Ovis aries,0.23360385,0.0,0.17471706,0,0,1
+E014 deep,15-s0076,clear,Pecari tajacu,Sus scrofa,0,0,Cervus elaphus,0.1827962,0.0,0.21233747,0,0,1
+E014 deep,15-s0077,hard,Phascolarctos cinereus,Ovis aries,0,0,Capreolus capreolus,0.39779226,0.0,0.30839725,1,0,0
+E014 deep,15-s0078,clear,Phascolarctos cinereus,Meles meles,0,0,Canis familiaris,0.19545214,0.0,0.16752651,0,0,0
+E014 deep,15-s0079,hard,Phascolarctos cinereus,Lepus europaeus,0,0,Oryctolagus cuniculus,0.33962404,0.0,0.23984039,0,0,0
+E014 deep,15-s0080,hard,Phascolarctos cinereus,Capreolus capreolus,0,0,Ovis aries,0.28298354,0.0,0.35015172,1,0,0
+E014 deep,15-s0081,clear,Procavia capensis,Erinaceus europaeus,0,0,Lepus europaeus,0.28511706,0.0,0.2141581,0,0,0
+E014 deep,15-s0082,clear,Procavia capensis,Ovis aries,0,0,Capreolus capreolus,0.50069416,0.0,0.34666679,1,0,0
+E014 deep,15-s0083,hard,Procavia capensis,Erinaceus europaeus,0,0,Ovis aries,0.62455433,0.0,0.33890659,1,0,0
+E014 deep,15-s0084,hard,Procavia capensis,Mustela nivalis,0,0,Talpa europaea,0.15114519,0.0,0.12950375,0,0,0
+E014 deep,15-s0085,clear,Procavia capensis,Lepus europaeus,0,0,Erinaceus europaeus,0.34412792,0.0,0.28677997,1,0,0
+E014 deep,15-s0086,hard,Procavia capensis,Capreolus capreolus,0,0,Ovis aries,0.2144478,0.0,0.25724425,0,0,0
+E014 deep,15-s0087,hard,Procyon lotor,Meles meles,0,0,Martes foina,0.21745466,0.0,0.240824,0,0,1
+E014 deep,15-s0088,hard,Procyon lotor,Canis familiaris,0,0,Nyctereutes procyonoides,0.45359896,0.0,0.30746092,1,0,1
+E014 deep,15-s0089,hard,Procyon lotor,Neogale vison,0,0,Mustela putorius,0.12822692,0.0,0.14728628,0,0,1
+E014 deep,15-s0090,hard,Puma concolor,Felis catus,0,0,Canis familiaris,0.65711354,0.0,0.42892453,1,0,0
+E014 deep,15-s0091,clear,Puma concolor,Canis familiaris,0,0,Felis catus,0.40944076,0.0,0.33467489,1,0,0
+E014 deep,15-s0092,hard,Puma concolor,Canis familiaris,0,0,Halichoerus grypus,0.32654455,0.0,0.25037127,0,0,0
+E014 deep,15-s0093,clear,Puma concolor,Lutra lutra,0,0,Canis familiaris,0.21594785,0.0,0.32883175,1,0,0
+E014 deep,15-s0094,hard,Puma concolor,Felis catus,0,0,Phoca vitulina,0.57015509,0.0,0.32976828,1,0,0
+E014 deep,15-s0095,hard,Pusa hispida,Phoca vitulina,0,0,Halichoerus grypus,0.51410822,0.0,0.33745841,1,0,0
+E014 deep,15-s0096,hard,Pusa hispida,Lepus europaeus,0,0,Oryctolagus cuniculus,0.31143831,0.0,0.18476971,0,0,0
+E014 deep,15-s0097,clear,Rattus rattus,Rattus norvegicus,0,0,Sciurus carolinensis,0.82799529,0.0,0.43846432,1,0,1
+E014 deep,15-s0098,hard,Rattus rattus,Rattus norvegicus,0,0,Ondatra zibethicus,0.38045155,0.0,0.22727771,0,0,1
+E014 deep,15-s0099,clear,Rattus rattus,Rattus norvegicus,0,0,Ondatra zibethicus,0.86814006,0.0,0.51550177,1,0,1
+E014 deep,15-s0100,hard,Sciurus niger,Rattus norvegicus,0,0,Sciurus carolinensis,0.19972221,0.0,0.19072749,0,0,1
+E014 deep,15-s0101,clear,Sciurus niger,Sciurus carolinensis,0,0,Rattus norvegicus,0.43310669,0.0,0.27183392,1,0,1
+E014 deep,15-s0102,clear,Sciurus niger,Sciurus carolinensis,0,0,Rattus norvegicus,0.52693305,0.0,0.37097792,1,0,1
+E014 deep,15-s0103,hard,Sciurus niger,Sciurus carolinensis,0,0,Sciurus vulgaris,0.70742503,0.0,0.44540149,1,0,1
+E014 deep,15-s0104,clear,Sciurus niger,Sciurus carolinensis,0,0,Rattus norvegicus,0.56187911,0.0,0.43997313,1,0,1
+E014 deep,15-s0105,clear,Sciurus niger,Sciurus carolinensis,0,0,Sciurus vulgaris,0.50626614,0.0,0.34091919,1,0,1
+E014 deep,15-s0106,hard,Sciurus niger,Rattus norvegicus,0,0,Sciurus carolinensis,0.7694815,0.0,0.43309747,1,0,1
+E014 deep,15-s0107,clear,Sylvilagus floridanus,Oryctolagus cuniculus,0,0,Lepus europaeus,0.51207109,0.0,0.57133541,1,0,1
+E014 deep,15-s0108,hard,Tamiasciurus hudsonicus,Rattus norvegicus,0,0,Ondatra zibethicus,0.4630354,0.0,0.35437517,1,0,1
+E014 deep,15-s0109,hard,Taxidea taxus,Meles meles,0,0,Phoca vitulina,0.38507704,0.0,0.2922833,1,0,0
+E014 deep,15-s0110,hard,Taxidea taxus,Meles meles,0,0,Martes foina,0.35033902,0.0,0.40916629,1,0,0
+E014 deep,15-s0111,clear,Taxidea taxus,Meles meles,0,0,Canis familiaris,0.48584439,0.0,0.41020998,1,0,0
+E014 deep,15-s0112,hard,Taxidea taxus,Meles meles,0,0,Canis familiaris,0.58074346,0.0,0.41364285,1,0,0
+E014 deep,15-s0113,hard,Taxidea taxus,Canis familiaris,0,0,Nyctereutes procyonoides,0.34415638,0.0,0.34702634,1,0,0
+E014 deep,15-s0114,clear,Taxidea taxus,Meles meles,0,0,Lutra lutra,0.86448384,0.0,0.46151971,1,0,0
+E014 deep,15-s0115,hard,Trichosurus vulpecula,Erinaceus europaeus,0,0,Ondatra zibethicus,0.35667452,0.0,0.26366926,0,0,0
+E014 deep,15-s0116,hard,Trichosurus vulpecula,Ovis aries,0,0,Capreolus capreolus,0.23259518,0.0,0.19223516,0,0,0
+E014 deep,15-s0117,hard,Trichosurus vulpecula,Erinaceus europaeus,0,0,Lepus europaeus,0.8124371,0.0,0.35419669,1,0,0
+E014 deep,15-s0118,clear,Trichosurus vulpecula,Lepus europaeus,0,0,Oryctolagus cuniculus,0.33220261,0.0,0.26209611,0,0,0
+E014 deep,15-s0119,hard,Trichosurus vulpecula,Lepus europaeus,0,0,Erinaceus europaeus,0.22510906,0.0,0.22299644,0,0,0
+E014 deep,15-s0120,clear,Trichosurus vulpecula,Erinaceus europaeus,0,0,Sciurus carolinensis,0.76592217,0.0,0.33458421,1,0,0
+E014 deep,15-s0121,hard,Trichosurus vulpecula,Halichoerus grypus,0,0,Phoca vitulina,0.36245107,0.0,0.25162969,0,0,0
+E014 deep,15-s0122,hard,Urocyon cinereoargenteus,Lepus europaeus,0,0,Oryctolagus cuniculus,0.17707458,0.0,0.14277668,0,0,0
+E014 deep,15-s0123,clear,Urocyon cinereoargenteus,Nyctereutes procyonoides,0,0,Felis catus,0.35032117,0.0,0.32437135,1,0,0
+E014 deep,15-s0124,clear,Urocyon cinereoargenteus,Vulpes vulpes,0,0,Canis familiaris,0.36180896,0.0,0.464593,1,0,0
+E014 deep,15-s0125,hard,Urocyon cinereoargenteus,Canis familiaris,0,0,Felis catus,0.13025365,0.0,0.1620061,0,0,0
+E014 deep,15-s0126,clear,Urocyon cinereoargenteus,Nyctereutes procyonoides,0,0,Vulpes vulpes,0.5794874,0.0,0.55760636,1,0,0
+E014 deep,15-s0127,clear,Urocyon cinereoargenteus,Canis familiaris,0,0,Nyctereutes procyonoides,0.37955653,0.0,0.46529193,1,0,0
+E014 deep,15-s0128,hard,Urocyon cinereoargenteus,Nyctereutes procyonoides,0,0,Vulpes vulpes,0.3408855,0.0,0.24942449,0,0,0
+E014 deep,15-s0129,hard,Ursus americanus,Sus scrofa,0,0,Canis familiaris,0.31495482,0.0,0.27193104,1,0,0
+E014 deep,15-s0130,hard,Ursus americanus,Sus scrofa,0,0,Canis familiaris,0.63151957,0.0,0.38711868,1,0,0
+E014 deep,15-s0131,hard,Ursus americanus,Sus scrofa,0,0,Halichoerus grypus,0.57023962,0.0,0.30796916,1,0,0
+E014 deep,15-s0132,hard,Ursus americanus,Sus scrofa,0,0,Halichoerus grypus,0.87105737,0.0,0.45735038,1,0,0
+E014 deep,15-s0133,hard,Ursus americanus,Sus scrofa,0,0,Canis familiaris,0.63368804,0.0,0.40866245,1,0,0
+E014 deep,15-s0134,clear,Ursus americanus,Meles meles,0,0,Sus scrofa,0.55736638,0.0,0.34923445,1,0,0
+E014 deep,15-s0135,clear,Vombatus ursinus,Castor fiber,0,0,Lepus europaeus,0.25568034,0.0,0.2613714,0,0,1
+E014 deep,15-s0136,clear,Vombatus ursinus,Castor fiber,0,0,Lepus europaeus,0.400713,0.0,0.23539272,0,0,1
+E014 deep,15-s0137,clear,Vombatus ursinus,Castor fiber,0,0,Ondatra zibethicus,0.72969189,0.0,0.33572203,1,0,1
+E014 deep,15-s0138,clear,Vombatus ursinus,Sus scrofa,0,0,Ovis aries,0.59572185,0.0,0.44693723,1,0,1
+E014 deep,15-s0139,hard,Wallabia bicolor,Sus scrofa,0,0,Ovis aries,0.6309635,0.0,0.38652012,1,0,0
+E014 deep,15-s0140,hard,Wallabia bicolor,Lepus europaeus,0,0,Ovis aries,0.31471063,0.0,0.33464365,1,0,0
+E014 deep,15-s0141,clear,Wallabia bicolor,Lepus europaeus,0,0,Oryctolagus cuniculus,0.46986209,0.0,0.43754482,1,0,0
+E014 deep,15-s0142,hard,Wallabia bicolor,Lepus europaeus,0,0,Capreolus capreolus,0.49853372,0.0,0.36506757,1,0,0
+E014 deep,15-s0143,hard,Wallabia bicolor,Sus scrofa,0,0,Ovis aries,0.43752925,0.0,0.36011709,1,0,0
+E014 deep,15-s0144,hard,Wallabia bicolor,Lepus europaeus,0,0,Capreolus capreolus,0.20323092,0.0,0.23293953,0,0,0
+E014 deep,15-s0145,hard,Zalophus californianus,Halichoerus grypus,0,0,Phoca vitulina,0.54120221,0.0,0.36493377,1,0,1
+E015,15-c0001,clear,Canis familiaris,Canis familiaris,1,1,Vulpes vulpes,0.90420255,0.0,0.60058122,1,1,0
+E015,15-c0002,hard,Canis familiaris,Canis familiaris,1,1,Nyctereutes procyonoides,0.9217366,0.0,0.60401562,1,1,0
+E015,15-c0003,clear,Canis familiaris,Canis familiaris,1,1,Vulpes vulpes,0.96395919,0.0,0.67004005,1,1,0
+E015,15-c0004,hard,Canis familiaris,Canis familiaris,1,1,Felis catus,0.90367965,0.0,0.59721051,1,1,0
+E015,15-c0005,clear,Canis familiaris,Canis familiaris,1,1,Vulpes vulpes,0.7503615,0.0,0.65214075,1,1,0
+E015,15-c0006,clear,Canis familiaris,Canis familiaris,1,1,Meles meles,0.96171735,0.0,0.63756539,1,1,0
+E015,15-c0007,hard,Canis familiaris,Nyctereutes procyonoides,0,1,Meles meles,0.49365123,0.0,0.40337077,1,1,0
+E015,15-c0008,clear,Canis familiaris,Canis familiaris,1,1,Nyctereutes procyonoides,0.84733854,0.0,0.43388876,1,1,0
+E015,15-c0009,hard,Canis familiaris,Canis familiaris,1,1,Vulpes vulpes,0.86999505,0.0,0.59465875,1,1,0
+E015,15-c0010,clear,Canis familiaris,Canis familiaris,1,1,Nyctereutes procyonoides,0.46004854,0.0,0.37077525,1,1,0
+E015,15-c0011,hard,Canis familiaris,Canis familiaris,1,1,Halichoerus grypus,0.76131617,0.0,0.47014283,1,1,0
+E015,15-c0012,hard,Canis familiaris,Neogale vison,0,0,Lutra lutra,0.21783515,0.0,0.27958425,0,1,0
+E015,15-c0013,hard,Capreolus capreolus,Capreolus capreolus,1,1,Ovis aries,0.92635792,0.0,0.54691085,1,1,0
+E015,15-c0014,hard,Capreolus capreolus,Capreolus capreolus,1,1,Ovis aries,0.756973,0.0,0.56503617,1,1,0
+E015,15-c0015,hard,Capreolus capreolus,Capreolus capreolus,1,1,Ovis aries,0.74284582,0.0,0.6281898,1,1,0
+E015,15-c0016,hard,Capreolus capreolus,Capreolus capreolus,1,1,Ovis aries,0.96763147,0.0,0.47253554,1,1,0
+E015,15-c0017,hard,Capreolus capreolus,Capreolus capreolus,1,1,Sus scrofa,0.35215201,0.0,0.37598445,1,1,0
+E015,15-c0018,hard,Capreolus capreolus,Capreolus capreolus,1,1,Ovis aries,0.87237964,0.0,0.53742564,1,1,0
+E015,15-c0019,clear,Capreolus capreolus,Capreolus capreolus,1,1,Cervus elaphus,0.79724642,0.0,0.51556252,1,1,0
+E015,15-c0020,hard,Capreolus capreolus,Capreolus capreolus,1,1,Cervus elaphus,0.74994552,0.0,0.55924524,1,1,0
+E015,15-c0021,clear,Capreolus capreolus,Capreolus capreolus,1,1,Cervus elaphus,0.73551221,0.0,0.67061274,1,1,0
+E015,15-c0022,hard,Capreolus capreolus,Cervus elaphus,0,1,Ovis aries,0.51770967,0.0,0.529547,1,1,0
+E015,15-c0023,clear,Capreolus capreolus,Ovis aries,0,0,Capreolus capreolus,0.64553627,0.0,0.61972877,1,1,0
+E015,15-c0024,hard,Capreolus capreolus,Capreolus capreolus,1,1,Cervus elaphus,0.76317191,0.0,0.43566434,1,1,0
+E015,15-c0025,hard,Castor fiber,Castor fiber,1,1,Sus scrofa,0.96444929,0.0,0.55610534,1,1,0
+E015,15-c0026,hard,Castor fiber,Castor fiber,1,1,Lepus europaeus,0.90721026,0.0,0.59652448,1,1,0
+E015,15-c0027,clear,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.77960585,0.0,0.54298888,1,1,0
+E015,15-c0028,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.81214073,0.0,0.61860426,1,1,0
+E015,15-c0029,clear,Castor fiber,Castor fiber,1,1,Sus scrofa,0.86135371,0.0,0.42980787,1,1,0
+E015,15-c0030,hard,Castor fiber,Castor fiber,1,1,Felis catus,0.73060267,0.0,0.34262528,1,1,0
+E015,15-c0031,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.96328648,0.0,0.52321563,1,1,0
+E015,15-c0032,hard,Castor fiber,Castor fiber,1,1,Sus scrofa,0.69202786,0.0,0.36508554,1,1,0
+E015,15-c0033,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.96583754,0.0,0.69992487,1,1,0
+E015,15-c0034,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.99077592,0.0,0.6461026,1,1,0
+E015,15-c0035,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.88372085,0.0,0.46021567,1,1,0
+E015,15-c0036,hard,Castor fiber,Castor fiber,1,1,Felis catus,0.68157173,0.0,0.32161114,0,1,0
+E015,15-c0037,hard,Cervus elaphus,Cervus elaphus,1,1,Capreolus capreolus,0.7856705,0.0,0.67026468,1,1,0
+E015,15-c0038,hard,Cervus elaphus,Cervus elaphus,1,1,Capreolus capreolus,0.60150973,0.0,0.46392798,1,1,0
+E015,15-c0039,hard,Erinaceus europaeus,Nyctereutes procyonoides,0,0,Vulpes vulpes,0.59361499,0.0,0.36963964,1,1,0
+E015,15-c0040,clear,Felis catus,Felis catus,1,1,Canis familiaris,0.98832518,0.0,0.63631174,1,1,0
+E015,15-c0041,clear,Felis catus,Felis catus,1,1,Neogale vison,0.96473405,0.0,0.50628875,1,1,0
+E015,15-c0042,clear,Felis catus,Felis catus,1,1,Neogale vison,0.98628938,0.0,0.6561555,1,1,0
+E015,15-c0043,hard,Felis catus,Felis catus,1,1,Neogale vison,0.92740619,0.0,0.55494107,1,1,0
+E015,15-c0044,hard,Felis catus,Felis catus,1,1,Neogale vison,0.98957446,0.0,0.65866735,1,1,0
+E015,15-c0045,hard,Felis catus,Felis catus,1,1,Neogale vison,0.98667449,0.0,0.63382524,1,1,0
+E015,15-c0046,hard,Felis catus,Felis catus,1,1,Canis familiaris,0.96599662,0.0,0.54685428,1,1,0
+E015,15-c0047,hard,Felis catus,Felis catus,1,1,Martes foina,0.82233342,0.0,0.50376097,1,1,0
+E015,15-c0048,clear,Felis catus,Felis catus,1,1,Neogale vison,0.97414126,0.0,0.61227138,1,1,0
+E015,15-c0049,clear,Felis catus,Felis catus,1,1,Neogale vison,0.9855388,0.0,0.67619879,1,1,0
+E015,15-c0050,clear,Felis catus,Felis catus,1,1,Neogale vison,0.46291361,0.0,0.45509337,1,1,0
+E015,15-c0051,hard,Felis catus,Felis catus,1,1,Canis familiaris,0.74505952,0.0,0.41639151,1,1,0
+E015,15-c0052,hard,Halichoerus grypus,Phoca vitulina,0,1,Nyctereutes procyonoides,0.55365778,0.0,0.27161533,0,1,0
+E015,15-c0053,hard,Halichoerus grypus,Halichoerus grypus,1,1,Phoca vitulina,0.87953998,0.0,0.56252026,1,1,0
+E015,15-c0054,hard,Lepus europaeus,Lepus europaeus,1,1,Oryctolagus cuniculus,0.8546799,0.0,0.52907862,1,1,0
+E015,15-c0055,hard,Lepus europaeus,Oryctolagus cuniculus,0,1,Lepus europaeus,0.61057753,0.0,0.31382106,0,1,0
+E015,15-c0056,hard,Lepus europaeus,Oryctolagus cuniculus,0,1,Lepus europaeus,0.64303267,0.0,0.56106569,1,1,0
+E015,15-c0057,hard,Lepus europaeus,Lepus europaeus,1,1,Oryctolagus cuniculus,0.70501701,0.0,0.33364035,1,1,0
+E015,15-c0058,hard,Lepus europaeus,Lepus europaeus,1,1,Oryctolagus cuniculus,0.41245074,0.0,0.47306347,1,1,0
+E015,15-c0059,clear,Lepus europaeus,Lepus europaeus,1,1,Oryctolagus cuniculus,0.59185623,0.0,0.40145921,1,1,0
+E015,15-c0060,hard,Lutra lutra,Canis familiaris,0,0,Felis catus,0.79815812,0.0,0.51721001,1,1,0
+E015,15-c0061,clear,Martes foina,Neogale vison,0,1,Martes foina,0.44082214,0.0,0.48726902,1,1,0
+E015,15-c0062,clear,Martes martes,Martes foina,0,1,Martes martes,0.32548903,0.0,0.29961739,0,1,0
+E015,15-c0063,clear,Martes martes,Martes martes,1,1,Martes foina,0.72575991,0.0,0.56231875,1,1,0
+E015,15-c0064,clear,Meles meles,Meles meles,1,1,Lutra lutra,0.93190037,0.0,0.63470174,1,1,0
+E015,15-c0065,hard,Meles meles,Meles meles,1,1,Martes martes,0.87736845,0.0,0.61191186,1,1,0
+E015,15-c0066,hard,Meles meles,Meles meles,1,1,Martes martes,0.96566552,0.0,0.62207861,1,1,0
+E015,15-c0067,hard,Meles meles,Meles meles,1,1,Nyctereutes procyonoides,0.60379141,0.0,0.39154451,1,1,0
+E015,15-c0068,clear,Meles meles,Meles meles,1,1,Lutra lutra,0.98818434,0.0,0.61262634,1,1,0
+E015,15-c0069,clear,Meles meles,Meles meles,1,1,Canis familiaris,0.7224245,0.0,0.46238454,1,1,0
+E015,15-c0070,hard,Meles meles,Canis familiaris,0,0,Meles meles,0.42164953,0.0,0.38113792,1,1,0
+E015,15-c0071,clear,Meles meles,Meles meles,1,1,Lutra lutra,0.86450211,0.0,0.59480201,1,1,0
+E015,15-c0072,hard,Meles meles,Meles meles,1,1,Nyctereutes procyonoides,0.46255583,0.0,0.33458896,1,1,0
+E015,15-c0073,hard,Meles meles,Meles meles,1,1,Lutra lutra,0.94880679,0.0,0.6359857,1,1,0
+E015,15-c0074,clear,Meles meles,Halichoerus grypus,0,0,Felis catus,0.22803716,0.0,0.31024814,0,1,0
+E015,15-c0075,hard,Meles meles,Meles meles,1,1,Canis familiaris,0.35036949,0.0,0.4248119,1,1,0
+E015,15-c0076,clear,Neogale vison,Martes foina,0,1,Lutra lutra,0.23867716,0.0,0.44050441,1,1,0
+E015,15-c0077,hard,Neogale vison,Neogale vison,1,1,Lutra lutra,0.43064727,0.0,0.36734838,1,1,0
+E015,15-c0078,clear,Neogale vison,Felis catus,0,0,Neogale vison,0.15068304,0.0,0.204538,0,1,0
+E015,15-c0079,clear,Neogale vison,Neogale vison,1,1,Mustela putorius,0.71388426,0.0,0.43936455,1,1,0
+E015,15-c0080,clear,Neogale vison,Neogale vison,1,1,Mustela nivalis,0.51502871,0.0,0.45755472,1,1,0
+E015,15-c0081,clear,Neogale vison,Mustela nivalis,0,1,Martes foina,0.36071694,0.0,0.39393104,1,1,0
+E015,15-c0082,clear,Neogale vison,Martes foina,0,1,Martes martes,0.50752937,0.0,0.44931118,1,1,0
+E015,15-c0083,clear,Neogale vison,Neogale vison,1,1,Mustela putorius,0.39036007,0.0,0.34956977,1,1,0
+E015,15-c0084,hard,Neogale vison,Lutra lutra,0,1,Mustela putorius,0.24157384,0.0,0.26401821,0,1,0
+E015,15-c0085,hard,Neogale vison,Mustela nivalis,0,1,Mustela erminea,0.55708629,0.0,0.52448646,1,1,0
+E015,15-c0086,hard,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,Canis familiaris,0.57392055,0.0,0.4558957,1,1,0
+E015,15-c0087,hard,Nyctereutes procyonoides,Canis familiaris,0,1,Meles meles,0.4898054,0.0,0.39560021,1,1,0
+E015,15-c0088,clear,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,Vulpes vulpes,0.42051438,0.0,0.3396622,1,1,0
+E015,15-c0089,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Castor fiber,0.91406247,0.0,0.6115218,1,1,0
+E015,15-c0090,hard,Ondatra zibethicus,Ondatra zibethicus,1,1,Oryctolagus cuniculus,0.9599945,0.0,0.70875864,1,1,0
+E015,15-c0091,hard,Ondatra zibethicus,Ondatra zibethicus,1,1,Rattus norvegicus,0.9244405,0.0,0.68179066,1,1,0
+E015,15-c0092,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Rattus norvegicus,0.99239316,0.0,0.7416889,1,1,0
+E015,15-c0093,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Rattus norvegicus,0.99075296,0.0,0.79565646,1,1,0
+E015,15-c0094,hard,Ondatra zibethicus,Ondatra zibethicus,1,1,Oryctolagus cuniculus,0.65732686,0.0,0.36138482,1,1,0
+E015,15-c0095,hard,Ondatra zibethicus,Ondatra zibethicus,1,1,Castor fiber,0.96586467,0.0,0.61736666,1,1,0
+E015,15-c0096,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Rattus norvegicus,0.97696379,0.0,0.69992299,1,1,0
+E015,15-c0097,hard,Ondatra zibethicus,Cervus elaphus,0,0,Sus scrofa,0.5267804,0.0,0.29306418,0,1,0
+E015,15-c0098,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Rattus norvegicus,0.99455443,0.0,0.82480915,1,1,0
+E015,15-c0099,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Castor fiber,0.93160581,0.0,0.66284919,1,1,0
+E015,15-c0100,hard,Ondatra zibethicus,Ondatra zibethicus,1,1,Rattus norvegicus,0.98495872,0.0,0.78637565,1,1,0
+E015,15-c0101,clear,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.74941384,0.0,0.68458578,1,1,0
+E015,15-c0102,clear,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.93501474,0.0,0.61943673,1,1,0
+E015,15-c0103,clear,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.61373295,0.0,0.57066903,1,1,0
+E015,15-c0104,hard,Oryctolagus cuniculus,Lepus europaeus,0,1,Oryctolagus cuniculus,0.6688991,0.0,0.30716616,0,1,0
+E015,15-c0105,clear,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.81016846,0.0,0.59964147,1,1,0
+E015,15-c0106,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.78150583,0.0,0.59633819,1,1,0
+E015,15-c0107,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.69518559,0.0,0.32525835,1,1,0
+E015,15-c0108,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Ondatra zibethicus,0.53066008,0.0,0.551875,1,1,0
+E015,15-c0109,hard,Oryctolagus cuniculus,Lepus europaeus,0,1,Oryctolagus cuniculus,0.79306456,0.0,0.54680091,1,1,0
+E015,15-c0110,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.59471517,0.0,0.42689452,1,1,0
+E015,15-c0111,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.90855783,0.0,0.64570335,1,1,0
+E015,15-c0112,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.56778024,0.0,0.38696049,1,1,0
+E015,15-c0113,hard,Ovis aries,Cervus elaphus,0,0,Ovis aries,0.42149181,0.0,0.52200753,1,1,0
+E015,15-c0114,clear,Ovis aries,Ovis aries,1,1,Cervus elaphus,0.72401514,0.0,0.65260076,1,1,0
+E015,15-c0115,clear,Ovis aries,Capreolus capreolus,0,0,Ovis aries,0.63948418,0.0,0.48526542,1,1,0
+E015,15-c0116,hard,Ovis aries,Ovis aries,1,1,Sus scrofa,0.63665714,0.0,0.47448455,1,1,0
+E015,15-c0117,clear,Ovis aries,Ovis aries,1,1,Sus scrofa,0.91476948,0.0,0.6487048,1,1,0
+E015,15-c0118,hard,Ovis aries,Sus scrofa,0,0,Ovis aries,0.54858141,0.0,0.50771648,1,1,0
+E015,15-c0119,hard,Ovis aries,Ovis aries,1,1,Cervus elaphus,0.45609126,0.0,0.63540686,1,1,0
+E015,15-c0120,hard,Ovis aries,Ovis aries,1,1,Sus scrofa,0.40011452,0.0,0.26389416,0,1,0
+E015,15-c0121,hard,Ovis aries,Ovis aries,1,1,Sus scrofa,0.63579319,0.0,0.59832595,1,1,0
+E015,15-c0122,clear,Ovis aries,Ovis aries,1,1,Capreolus capreolus,0.87596106,0.0,0.67916247,1,1,0
+E015,15-c0123,clear,Ovis aries,Capreolus capreolus,0,0,Ovis aries,0.6025423,0.0,0.54848519,1,1,0
+E015,15-c0124,clear,Ovis aries,Ovis aries,1,1,Capreolus capreolus,0.7931728,0.0,0.60127206,1,1,0
+E015,15-c0125,hard,Phoca vitulina,Phoca vitulina,1,1,Halichoerus grypus,0.90515602,0.0,0.4285113,1,1,0
+E015,15-c0126,hard,Rattus norvegicus,Rattus norvegicus,1,1,Sciurus carolinensis,0.86158168,0.0,0.47948628,1,1,0
+E015,15-c0127,hard,Rattus norvegicus,Ovis aries,0,0,Capreolus capreolus,0.20201959,0.0,0.20358566,0,1,0
+E015,15-c0128,hard,Rattus norvegicus,Rattus norvegicus,1,1,Sciurus carolinensis,0.95932287,0.0,0.4947393,1,1,0
+E015,15-c0129,hard,Sciurus carolinensis,Sciurus carolinensis,1,1,Rattus norvegicus,0.87738487,0.0,0.55653663,1,1,0
+E015,15-c0130,hard,Sciurus carolinensis,Sciurus carolinensis,1,1,Sciurus vulgaris,0.82357038,0.0,0.4520441,1,1,0
+E015,15-c0131,hard,Sciurus carolinensis,Sciurus carolinensis,1,1,Sciurus vulgaris,0.8440779,0.0,0.51068645,1,1,0
+E015,15-c0132,hard,Sciurus carolinensis,Sciurus carolinensis,1,1,Rattus norvegicus,0.51464743,0.0,0.46793904,1,1,0
+E015,15-c0133,clear,Sciurus carolinensis,Sciurus carolinensis,1,1,Rattus norvegicus,0.68597914,0.0,0.45065578,1,1,0
+E015,15-c0134,clear,Sciurus carolinensis,Sciurus carolinensis,1,1,Rattus norvegicus,0.87284315,0.0,0.58990052,1,1,0
+E015,15-c0135,hard,Sciurus carolinensis,Sciurus carolinensis,1,1,Sciurus vulgaris,0.84306786,0.0,0.61936571,1,1,0
+E015,15-c0136,hard,Sciurus carolinensis,Sciurus carolinensis,1,1,Sciurus vulgaris,0.56928144,0.0,0.43559126,1,1,0
+E015,15-c0137,clear,Sciurus carolinensis,Sciurus carolinensis,1,1,Sciurus vulgaris,0.87125126,0.0,0.58127765,1,1,0
+E015,15-c0138,hard,Sciurus carolinensis,Felis catus,0,0,Sciurus carolinensis,0.33197995,0.0,0.29576402,0,1,0
+E015,15-c0139,clear,Sciurus carolinensis,Sciurus carolinensis,1,1,Sciurus vulgaris,0.58904893,0.0,0.58387895,1,1,0
+E015,15-c0140,hard,Sciurus carolinensis,Sciurus carolinensis,1,1,Sciurus vulgaris,0.68413983,0.0,0.53413859,1,1,0
+E015,15-c0141,clear,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.99525791,0.0,0.73634284,1,1,0
+E015,15-c0142,hard,Sus scrofa,Sus scrofa,1,1,Halichoerus grypus,0.98895105,0.0,0.62909002,1,1,0
+E015,15-c0143,hard,Sus scrofa,Sus scrofa,1,1,Nyctereutes procyonoides,0.93923024,0.0,0.53042777,1,1,0
+E015,15-c0144,hard,Sus scrofa,Sus scrofa,1,1,Meles meles,0.645157,0.0,0.41894828,1,1,0
+E015,15-c0145,hard,Sus scrofa,Sus scrofa,1,1,Ovis aries,0.94405037,0.0,0.48993894,1,1,0
+E015,15-c0146,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.84574136,0.0,0.48472727,1,1,0
+E015,15-c0147,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.98540811,0.0,0.74756481,1,1,0
+E015,15-c0148,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.96395625,0.0,0.6530676,1,1,0
+E015,15-c0149,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.95974784,0.0,0.47924271,1,1,0
+E015,15-c0150,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.99757108,0.0,0.75258803,1,1,0
+E015,15-c0151,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.94110787,0.0,0.59846254,1,1,0
+E015,15-c0152,clear,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.99749523,0.0,0.79945415,1,1,0
+E015,15-c0153,clear,Vulpes vulpes,Vulpes vulpes,1,1,Nyctereutes procyonoides,0.61115302,0.0,0.62722308,1,1,0
+E015,15-c0154,clear,Vulpes vulpes,Vulpes vulpes,1,1,Canis familiaris,0.69214802,0.0,0.62595265,1,1,0
+E015,15-c0155,hard,Vulpes vulpes,Meles meles,0,0,Canis familiaris,0.41174246,0.0,0.43863086,1,1,0
+E015,15-c0156,hard,Vulpes vulpes,Canis familiaris,0,1,Felis catus,0.43743659,0.0,0.37514158,1,1,0
+E015,15-c0157,clear,Vulpes vulpes,Canis familiaris,0,1,Vulpes vulpes,0.61331593,0.0,0.59727753,1,1,0
+E015,15-c0158,hard,Vulpes vulpes,Nyctereutes procyonoides,0,1,Canis familiaris,0.51017491,0.0,0.65577301,1,1,0
+E015,15-c0159,clear,Vulpes vulpes,Vulpes vulpes,1,1,Nyctereutes procyonoides,0.48980144,0.0,0.54989514,1,1,0
+E015,15-c0160,hard,Vulpes vulpes,Nyctereutes procyonoides,0,1,Vulpes vulpes,0.59020135,0.0,0.39165542,1,1,0
+E015,15-c0161,hard,Vulpes vulpes,Canis familiaris,0,1,Sus scrofa,0.26199596,0.0,0.27254096,0,1,0
+E015,15-c0162,hard,Vulpes vulpes,Canis familiaris,0,1,Vulpes vulpes,0.51685399,0.0,0.49580425,1,1,0
+E015,15-c0163,hard,Vulpes vulpes,Vulpes vulpes,1,1,Canis familiaris,0.42082166,0.0,0.41673205,1,1,0
+E015,15-c0164,hard,Vulpes vulpes,Vulpes vulpes,1,1,Martes foina,0.48075922,0.0,0.31570408,0,1,0
+E015,15-s0001,hard,Antilocapra americana,Ovis aries,0,0,Capreolus capreolus,0.71602457,0.0,0.45974687,1,0,0
+E015,15-s0002,hard,Antilocapra americana,Phoca vitulina,0,0,Ovis aries,0.2476902,0.0,0.2515646,0,0,0
+E015,15-s0003,clear,Aplodontia rufa,Ondatra zibethicus,0,0,Castor fiber,0.94863853,0.0,0.62955486,1,0,0
+E015,15-s0004,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Rattus norvegicus,0.52778571,0.0,0.41192458,1,0,0
+E015,15-s0005,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Oryctolagus cuniculus,0.82048696,0.0,0.45755882,1,0,0
+E015,15-s0006,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Rattus norvegicus,0.91235917,0.0,0.55826663,1,0,0
+E015,15-s0007,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Castor fiber,0.67188073,0.0,0.44239722,1,0,0
+E015,15-s0008,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Rattus norvegicus,0.53406133,0.0,0.3436792,1,0,0
+E015,15-s0009,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Rattus norvegicus,0.53378408,0.0,0.45336461,1,0,0
+E015,15-s0010,clear,Arctocephalus pusillus,Halichoerus grypus,0,0,Meles meles,0.67741604,0.0,0.4572539,1,0,1
+E015,15-s0011,hard,Arvicola amphibius,Ondatra zibethicus,0,0,Rattus norvegicus,0.49151493,0.0,0.41867118,1,0,0
+E015,15-s0012,hard,Canis aureus,Felis catus,0,0,Canis familiaris,0.48872007,0.0,0.33613355,1,0,0
+E015,15-s0013,hard,Canis latrans,Canis familiaris,0,0,Nyctereutes procyonoides,0.70229886,0.0,0.51874328,1,0,1
+E015,15-s0014,hard,Canis latrans,Sus scrofa,0,0,Canis familiaris,0.47606498,0.0,0.32543312,1,0,1
+E015,15-s0015,hard,Canis latrans,Canis familiaris,0,0,Vulpes vulpes,0.78662276,0.0,0.58241369,1,0,1
+E015,15-s0016,hard,Canis lupus,Canis familiaris,0,0,Nyctereutes procyonoides,0.59226624,0.0,0.50731417,1,0,0
+E015,15-s0017,hard,Canis lupus,Canis familiaris,0,0,Nyctereutes procyonoides,0.92706545,0.0,0.65528827,1,0,0
+E015,15-s0018,clear,Canis lupus,Canis familiaris,0,0,Vulpes vulpes,0.94856809,0.0,0.62703724,1,0,0
+E015,15-s0019,hard,Didelphis virginiana,Nyctereutes procyonoides,0,0,Erinaceus europaeus,0.25743618,0.0,0.26002686,0,0,1
+E015,15-s0020,hard,Enhydra lutris,Lutra lutra,0,0,Halichoerus grypus,0.70830969,0.0,0.41614955,1,0,0
+E015,15-s0021,hard,Enhydra lutris,Halichoerus grypus,0,0,Felis catus,0.30626215,0.0,0.27970583,0,0,0
+E015,15-s0022,hard,Enhydra lutris,Canis familiaris,0,0,Felis catus,0.32363347,0.0,0.29525617,0,0,0
+E015,15-s0023,hard,Enhydra lutris,Felis catus,0,0,Neogale vison,0.47745334,0.0,0.43160965,1,0,0
+E015,15-s0024,hard,Erethizon dorsatum,Ondatra zibethicus,0,0,Oryctolagus cuniculus,0.37644601,0.0,0.49834261,1,0,1
+E015,15-s0025,clear,Erethizon dorsatum,Ondatra zibethicus,0,0,Lepus europaeus,0.29796557,0.0,0.33519472,1,0,1
+E015,15-s0026,clear,Glis glis,Rattus norvegicus,0,0,Sciurus carolinensis,0.49449999,0.0,0.50417469,1,0,0
+E015,15-s0027,clear,Hydrochoerus hydrochaeris,Ondatra zibethicus,0,0,Castor fiber,0.33358601,0.0,0.33623295,1,0,0
+E015,15-s0028,hard,Hydrochoerus hydrochaeris,Ondatra zibethicus,0,0,Castor fiber,0.37488979,0.0,0.29689594,0,0,0
+E015,15-s0029,hard,Hydrochoerus hydrochaeris,Ovis aries,0,0,Castor fiber,0.22306696,0.0,0.25558415,0,0,0
+E015,15-s0030,clear,Hydrochoerus hydrochaeris,Castor fiber,0,0,Sus scrofa,0.70577558,0.0,0.3665712,1,0,0
+E015,15-s0031,clear,Hydrochoerus hydrochaeris,Castor fiber,0,0,Ondatra zibethicus,0.63548687,0.0,0.61457363,1,0,0
+E015,15-s0032,hard,Hystrix cristata,Ovis aries,0,0,Capreolus capreolus,0.11490398,0.0,0.12133935,0,0,1
+E015,15-s0033,clear,Lepus californicus,Oryctolagus cuniculus,0,0,Lepus europaeus,0.73275221,0.0,0.64231238,1,0,1
+E015,15-s0034,hard,Lepus californicus,Lepus europaeus,0,0,Oryctolagus cuniculus,0.81183056,0.0,0.48006399,1,0,1
+E015,15-s0035,hard,Lepus timidus,Lepus europaeus,0,0,Capreolus capreolus,0.25145559,0.0,0.27330336,0,0,0
+E015,15-s0036,hard,Lepus timidus,Lepus europaeus,0,0,Oryctolagus cuniculus,0.63045465,0.0,0.5407586,1,0,0
+E015,15-s0037,hard,Lepus timidus,Lepus europaeus,0,0,Oryctolagus cuniculus,0.56945494,0.0,0.34506957,1,0,0
+E015,15-s0038,clear,Lontra canadensis,Lutra lutra,0,0,Martes foina,0.45917125,0.0,0.53228402,1,0,1
+E015,15-s0039,hard,Lontra canadensis,Canis familiaris,0,0,Nyctereutes procyonoides,0.32407825,0.0,0.37171955,1,0,1
+E015,15-s0040,hard,Lontra canadensis,Meles meles,0,0,Lutra lutra,0.70382943,0.0,0.47361962,1,0,1
+E015,15-s0041,hard,Lontra canadensis,Lutra lutra,0,0,Felis catus,0.59958534,0.0,0.45214669,1,0,1
+E015,15-s0042,hard,Lontra canadensis,Lutra lutra,0,0,Meles meles,0.39203445,0.0,0.42552629,1,0,1
+E015,15-s0043,clear,Lynx rufus,Felis catus,0,0,Neogale vison,0.9683519,0.0,0.62463291,1,0,1
+E015,15-s0044,hard,Lynx rufus,Felis catus,0,0,Canis familiaris,0.54177135,0.0,0.43641802,1,0,1
+E015,15-s0045,hard,Macropus giganteus,Ovis aries,0,0,Cervus elaphus,0.33875546,0.0,0.38921242,1,0,1
+E015,15-s0046,clear,Macropus giganteus,Erinaceus europaeus,0,0,Lepus europaeus,0.19170238,0.0,0.17995176,0,0,1
+E015,15-s0047,hard,Macropus giganteus,Sus scrofa,0,0,Ovis aries,0.52846245,0.0,0.40233417,1,0,1
+E015,15-s0048,clear,Marmota monax,Rattus norvegicus,0,0,Erinaceus europaeus,0.3145481,0.0,0.2037372,0,0,1
+E015,15-s0049,clear,Marmota monax,Ondatra zibethicus,0,0,Oryctolagus cuniculus,0.70437192,0.0,0.46407599,1,0,1
+E015,15-s0050,hard,Marmota monax,Rattus norvegicus,0,0,Sciurus carolinensis,0.34292618,0.0,0.24061774,0,0,1
+E015,15-s0051,clear,Marmota monax,Ondatra zibethicus,0,0,Castor fiber,0.92820668,0.0,0.63674847,1,0,1
+E015,15-s0052,clear,Marmota monax,Rattus norvegicus,0,0,Sciurus carolinensis,0.33402245,0.0,0.36717734,1,0,1
+E015,15-s0053,clear,Megascapheus bottae,Ondatra zibethicus,0,0,Rattus norvegicus,0.89872116,0.0,0.62323368,1,0,1
+E015,15-s0054,clear,Mephitis mephitis,Neogale vison,0,0,Felis catus,0.18109018,0.0,0.29710184,0,0,1
+E015,15-s0055,hard,Mephitis mephitis,Meles meles,0,0,Martes foina,0.56889539,0.0,0.4376049,1,0,1
+E015,15-s0056,clear,Mephitis mephitis,Martes foina,0,0,Neogale vison,0.36586673,0.0,0.45594655,1,0,1
+E015,15-s0057,clear,Microtus agrestis,Ondatra zibethicus,0,0,Rattus norvegicus,0.6881898,0.0,0.41118961,1,0,1
+E015,15-s0058,hard,Muntiacus reevesi,Capreolus capreolus,0,0,Ovis aries,0.62060515,0.0,0.56277263,1,0,1
+E015,15-s0059,clear,Myocastor coypus,Castor fiber,0,0,Ondatra zibethicus,0.77068407,0.0,0.66014228,1,0,1
+E015,15-s0060,hard,Myocastor coypus,Castor fiber,0,0,Ondatra zibethicus,0.60847709,0.0,0.38839114,1,0,1
+E015,15-s0061,hard,Myocastor coypus,Ondatra zibethicus,0,0,Castor fiber,0.64664512,0.0,0.59586621,1,0,1
+E015,15-s0062,clear,Nasua narica,Canis familiaris,0,0,Nyctereutes procyonoides,0.44461799,0.0,0.46366122,1,0,0
+E015,15-s0063,clear,Nasua narica,Canis familiaris,0,0,Vulpes vulpes,0.51515572,0.0,0.39102459,1,0,0
+E015,15-s0064,clear,Nasua narica,Erinaceus europaeus,0,0,Martes foina,0.34255353,0.0,0.2937576,0,0,0
+E015,15-s0065,hard,Nasua narica,Nyctereutes procyonoides,0,0,Vulpes vulpes,0.55979874,0.0,0.4524181,1,0,0
+E015,15-s0066,clear,Nasua narica,Nyctereutes procyonoides,0,0,Vulpes vulpes,0.47199572,0.0,0.46462889,1,0,0
+E015,15-s0067,hard,Nasua narica,Nyctereutes procyonoides,0,0,Vulpes vulpes,0.21538059,0.0,0.31363956,0,0,0
+E015,15-s0068,hard,Odocoileus virginianus,Cervus elaphus,0,0,Ovis aries,0.56835398,0.0,0.60458876,1,0,1
+E015,15-s0069,hard,Otospermophilus beecheyi,Sciurus carolinensis,0,0,Rattus norvegicus,0.61224977,0.0,0.43680174,1,0,0
+E015,15-s0070,hard,Otospermophilus beecheyi,Sciurus carolinensis,0,0,Sciurus vulgaris,0.34316993,0.0,0.26709047,0,0,0
+E015,15-s0071,hard,Otospermophilus beecheyi,Sciurus carolinensis,0,0,Rattus norvegicus,0.70711264,0.0,0.53820086,1,0,0
+E015,15-s0072,hard,Otospermophilus beecheyi,Sciurus carolinensis,0,0,Sciurus vulgaris,0.62191006,0.0,0.36175598,1,0,0
+E015,15-s0073,hard,Otospermophilus beecheyi,Sciurus carolinensis,0,0,Lepus europaeus,0.40292996,0.0,0.34310913,1,0,0
+E015,15-s0074,clear,Otospermophilus beecheyi,Sciurus carolinensis,0,0,Rattus norvegicus,0.69755723,0.0,0.40162702,1,0,0
+E015,15-s0075,clear,Pecari tajacu,Sus scrofa,0,0,Ovis aries,0.34619168,0.0,0.21521545,0,0,1
+E015,15-s0076,clear,Pecari tajacu,Sus scrofa,0,0,Sciurus carolinensis,0.28757102,0.0,0.24619866,0,0,1
+E015,15-s0077,hard,Phascolarctos cinereus,Ovis aries,0,0,Sus scrofa,0.44407486,0.0,0.32875309,1,0,0
+E015,15-s0078,clear,Phascolarctos cinereus,Meles meles,0,0,Canis familiaris,0.29319022,0.0,0.24093639,0,0,0
+E015,15-s0079,hard,Phascolarctos cinereus,Lepus europaeus,0,0,Oryctolagus cuniculus,0.28003457,0.0,0.24523584,0,0,0
+E015,15-s0080,hard,Phascolarctos cinereus,Ovis aries,0,0,Capreolus capreolus,0.33792748,0.0,0.37333734,1,0,0
+E015,15-s0081,clear,Procavia capensis,Erinaceus europaeus,0,0,Felis catus,0.29952659,0.0,0.23761839,0,0,0
+E015,15-s0082,clear,Procavia capensis,Ovis aries,0,0,Capreolus capreolus,0.64715718,0.0,0.37270154,1,0,0
+E015,15-s0083,hard,Procavia capensis,Erinaceus europaeus,0,0,Ovis aries,0.71458194,0.0,0.37202206,1,0,0
+E015,15-s0084,hard,Procavia capensis,Mustela nivalis,0,0,Neogale vison,0.16672605,0.0,0.1603826,0,0,0
+E015,15-s0085,clear,Procavia capensis,Lepus europaeus,0,0,Erinaceus europaeus,0.3996617,0.0,0.31076604,0,0,0
+E015,15-s0086,hard,Procavia capensis,Ovis aries,0,0,Ondatra zibethicus,0.22473512,0.0,0.26765604,0,0,0
+E015,15-s0087,hard,Procyon lotor,Meles meles,0,0,Felis catus,0.28950828,0.0,0.30397234,0,0,1
+E015,15-s0088,hard,Procyon lotor,Canis familiaris,0,0,Nyctereutes procyonoides,0.62566576,0.0,0.3896293,1,0,1
+E015,15-s0089,hard,Procyon lotor,Neogale vison,0,0,Nyctereutes procyonoides,0.25776242,0.0,0.22994382,0,0,1
+E015,15-s0090,hard,Puma concolor,Felis catus,0,0,Canis familiaris,0.69877687,0.0,0.50984832,1,0,0
+E015,15-s0091,clear,Puma concolor,Canis familiaris,0,0,Felis catus,0.60811169,0.0,0.43768303,1,0,0
+E015,15-s0092,hard,Puma concolor,Canis familiaris,0,0,Phoca vitulina,0.47454706,0.0,0.32684604,1,0,0
+E015,15-s0093,clear,Puma concolor,Canis familiaris,0,0,Felis catus,0.35454838,0.0,0.42005605,1,0,0
+E015,15-s0094,hard,Puma concolor,Felis catus,0,0,Phoca vitulina,0.73966129,0.0,0.41219354,1,0,0
+E015,15-s0095,hard,Pusa hispida,Phoca vitulina,0,0,Halichoerus grypus,0.7875702,0.0,0.42279417,1,0,0
+E015,15-s0096,hard,Pusa hispida,Lepus europaeus,0,0,Felis catus,0.24830228,0.0,0.20235466,0,0,0
+E015,15-s0097,clear,Rattus rattus,Rattus norvegicus,0,0,Sciurus carolinensis,0.90242983,0.0,0.51952438,1,0,1
+E015,15-s0098,hard,Rattus rattus,Rattus norvegicus,0,0,Ondatra zibethicus,0.67284755,0.0,0.30213642,0,0,1
+E015,15-s0099,clear,Rattus rattus,Rattus norvegicus,0,0,Ondatra zibethicus,0.92669718,0.0,0.58994266,1,0,1
+E015,15-s0100,hard,Sciurus niger,Sciurus carolinensis,0,0,Rattus norvegicus,0.34603162,0.0,0.2531173,0,0,1
+E015,15-s0101,clear,Sciurus niger,Sciurus carolinensis,0,0,Rattus norvegicus,0.67784667,0.0,0.36705408,1,0,1
+E015,15-s0102,clear,Sciurus niger,Sciurus carolinensis,0,0,Rattus norvegicus,0.69428314,0.0,0.43806028,1,0,1
+E015,15-s0103,hard,Sciurus niger,Sciurus carolinensis,0,0,Rattus norvegicus,0.88055993,0.0,0.53099898,1,0,1
+E015,15-s0104,clear,Sciurus niger,Sciurus carolinensis,0,0,Rattus norvegicus,0.78080263,0.0,0.52685744,1,0,1
+E015,15-s0105,clear,Sciurus niger,Sciurus carolinensis,0,0,Sciurus vulgaris,0.62270024,0.0,0.40232453,1,0,1
+E015,15-s0106,hard,Sciurus niger,Rattus norvegicus,0,0,Sciurus carolinensis,0.81952508,0.0,0.49819926,1,0,1
+E015,15-s0107,clear,Sylvilagus floridanus,Oryctolagus cuniculus,0,0,Lepus europaeus,0.49819757,0.0,0.59715162,1,0,1
+E015,15-s0108,hard,Tamiasciurus hudsonicus,Rattus norvegicus,0,0,Sciurus carolinensis,0.53079904,0.0,0.40548585,1,0,1
+E015,15-s0109,hard,Taxidea taxus,Meles meles,0,0,Phoca vitulina,0.59041628,0.0,0.38293737,1,0,0
+E015,15-s0110,hard,Taxidea taxus,Meles meles,0,0,Martes foina,0.39506184,0.0,0.47484124,1,0,0
+E015,15-s0111,clear,Taxidea taxus,Meles meles,0,0,Canis familiaris,0.62402714,0.0,0.4946701,1,0,0
+E015,15-s0112,hard,Taxidea taxus,Meles meles,0,0,Canis familiaris,0.60061736,0.0,0.48881551,1,0,0
+E015,15-s0113,hard,Taxidea taxus,Canis familiaris,0,0,Meles meles,0.46973758,0.0,0.4322354,1,0,0
+E015,15-s0114,clear,Taxidea taxus,Meles meles,0,0,Lutra lutra,0.91373882,0.0,0.53809986,1,0,0
+E015,15-s0115,hard,Trichosurus vulpecula,Erinaceus europaeus,0,0,Ondatra zibethicus,0.36572252,0.0,0.29016048,0,0,0
+E015,15-s0116,hard,Trichosurus vulpecula,Ovis aries,0,0,Sciurus carolinensis,0.22325195,0.0,0.20388635,0,0,0
+E015,15-s0117,hard,Trichosurus vulpecula,Erinaceus europaeus,0,0,Lepus europaeus,0.81804703,0.0,0.38611259,1,0,0
+E015,15-s0118,clear,Trichosurus vulpecula,Lepus europaeus,0,0,Oryctolagus cuniculus,0.35136624,0.0,0.27935166,0,0,0
+E015,15-s0119,hard,Trichosurus vulpecula,Lepus europaeus,0,0,Erinaceus europaeus,0.23861994,0.0,0.25061376,0,0,0
+E015,15-s0120,clear,Trichosurus vulpecula,Erinaceus europaeus,0,0,Sciurus carolinensis,0.74278476,0.0,0.36316128,1,0,0
+E015,15-s0121,hard,Trichosurus vulpecula,Halichoerus grypus,0,0,Phoca vitulina,0.25289219,0.0,0.25938087,0,0,0
+E015,15-s0122,hard,Urocyon cinereoargenteus,Phoca vitulina,0,0,Oryctolagus cuniculus,0.33532324,0.0,0.21777726,0,0,0
+E015,15-s0123,clear,Urocyon cinereoargenteus,Felis catus,0,0,Nyctereutes procyonoides,0.364499,0.0,0.39458687,1,0,0
+E015,15-s0124,clear,Urocyon cinereoargenteus,Vulpes vulpes,0,0,Canis familiaris,0.41699349,0.0,0.54428086,1,0,0
+E015,15-s0125,hard,Urocyon cinereoargenteus,Neogale vison,0,0,Felis catus,0.19021944,0.0,0.24689988,0,0,0
+E015,15-s0126,clear,Urocyon cinereoargenteus,Nyctereutes procyonoides,0,0,Vulpes vulpes,0.61368863,0.0,0.62847836,1,0,0
+E015,15-s0127,clear,Urocyon cinereoargenteus,Canis familiaris,0,0,Nyctereutes procyonoides,0.4240576,0.0,0.54023185,1,0,0
+E015,15-s0128,hard,Urocyon cinereoargenteus,Nyctereutes procyonoides,0,0,Vulpes vulpes,0.37241171,0.0,0.30982883,0,0,0
+E015,15-s0129,hard,Ursus americanus,Sus scrofa,0,0,Canis familiaris,0.34346257,0.0,0.31871769,0,0,0
+E015,15-s0130,hard,Ursus americanus,Sus scrofa,0,0,Canis familiaris,0.66948355,0.0,0.44414967,1,0,0
+E015,15-s0131,hard,Ursus americanus,Sus scrofa,0,0,Halichoerus grypus,0.76996909,0.0,0.37487603,1,0,0
+E015,15-s0132,hard,Ursus americanus,Sus scrofa,0,0,Meles meles,0.91217369,0.0,0.52216862,1,0,0
+E015,15-s0133,hard,Ursus americanus,Sus scrofa,0,0,Canis familiaris,0.68326441,0.0,0.47258669,1,0,0
+E015,15-s0134,clear,Ursus americanus,Meles meles,0,0,Sus scrofa,0.70971615,0.0,0.4330723,1,0,0
+E015,15-s0135,clear,Vombatus ursinus,Castor fiber,0,0,Ovis aries,0.21643529,0.0,0.25765359,0,0,1
+E015,15-s0136,clear,Vombatus ursinus,Castor fiber,0,0,Ovis aries,0.33273061,0.0,0.23429535,0,0,1
+E015,15-s0137,clear,Vombatus ursinus,Castor fiber,0,0,Canis familiaris,0.61796697,0.0,0.33511489,1,0,1
+E015,15-s0138,clear,Vombatus ursinus,Sus scrofa,0,0,Ovis aries,0.81168034,0.0,0.50707299,1,0,1
+E015,15-s0139,hard,Wallabia bicolor,Sus scrofa,0,0,Ovis aries,0.80790808,0.0,0.44027071,1,0,0
+E015,15-s0140,hard,Wallabia bicolor,Lepus europaeus,0,0,Sus scrofa,0.37991564,0.0,0.36182442,1,0,0
+E015,15-s0141,clear,Wallabia bicolor,Lepus europaeus,0,0,Oryctolagus cuniculus,0.5391696,0.0,0.46960382,1,0,0
+E015,15-s0142,hard,Wallabia bicolor,Lepus europaeus,0,0,Capreolus capreolus,0.66955742,0.0,0.41463445,1,0,0
+E015,15-s0143,hard,Wallabia bicolor,Sus scrofa,0,0,Ovis aries,0.6407379,0.0,0.41352997,1,0,0
+E015,15-s0144,hard,Wallabia bicolor,Ovis aries,0,0,Lepus europaeus,0.23817553,0.0,0.25559906,0,0,0
+E015,15-s0145,hard,Zalophus californianus,Phoca vitulina,0,0,Halichoerus grypus,0.76891198,0.0,0.43837051,1,0,1
+"E014 deep, another mammal",15-c0001,clear,Canis familiaris,Canis familiaris,1,1,Vulpes vulpes,0.7410832,0.04038329,0.51876321,1,1,0
+"E014 deep, another mammal",15-c0002,hard,Canis familiaris,Canis familiaris,1,1,Nyctereutes procyonoides,0.84278056,0.04838069,0.53690679,1,1,0
+"E014 deep, another mammal",15-c0003,clear,Canis familiaris,Canis familiaris,1,1,Nyctereutes procyonoides,0.81973673,0.07958789,0.58177004,1,1,0
+"E014 deep, another mammal",15-c0004,hard,Canis familiaris,Canis familiaris,1,1,Lutra lutra,0.65124098,0.14698557,0.52896426,1,1,0
+"E014 deep, another mammal",15-c0005,clear,Canis familiaris,Canis familiaris,1,1,Vulpes vulpes,0.57320224,0.0395729,0.59387718,1,1,0
+"E014 deep, another mammal",15-c0006,clear,Canis familiaris,Canis familiaris,1,1,Nyctereutes procyonoides,0.79194423,0.09969634,0.55047106,1,1,0
+"E014 deep, another mammal",15-c0007,hard,Canis familiaris,Nyctereutes procyonoides,0,1,Meles meles,0.34694087,0.07068004,0.38949613,1,1,0
+"E014 deep, another mammal",15-c0008,clear,Canis familiaris,Canis familiaris,1,1,Nyctereutes procyonoides,0.61022017,0.11183104,0.34011638,1,1,0
+"E014 deep, another mammal",15-c0009,hard,Canis familiaris,Canis familiaris,1,1,Nyctereutes procyonoides,0.65971452,0.14803375,0.53001222,1,1,0
+"E014 deep, another mammal",15-c0010,clear,Canis familiaris,Canis familiaris,1,1,Nyctereutes procyonoides,0.23427664,0.20785455,0.29723007,1,1,0
+"E014 deep, another mammal",15-c0011,hard,Canis familiaris,Canis familiaris,1,1,Halichoerus grypus,0.45950775,0.1012819,0.4189073,1,1,0
+"E014 deep, another mammal",15-c0012,hard,Canis familiaris,Neogale vison,0,0,Martes foina,0.14760954,0.11809069,0.26785109,1,1,0
+"E014 deep, another mammal",15-c0013,hard,Capreolus capreolus,Capreolus capreolus,1,1,Ovis aries,0.71758484,0.17704255,0.46467765,1,1,0
+"E014 deep, another mammal",15-c0014,hard,Capreolus capreolus,Capreolus capreolus,1,1,Cervus elaphus,0.69032765,0.1256298,0.51930171,1,1,0
+"E014 deep, another mammal",15-c0015,hard,Capreolus capreolus,Capreolus capreolus,1,1,Ovis aries,0.73181765,0.1106241,0.54899719,1,1,0
+"E014 deep, another mammal",15-c0016,hard,Capreolus capreolus,Capreolus capreolus,1,1,Cervus elaphus,0.80743009,0.13968114,0.40769543,1,1,0
+"E014 deep, another mammal",15-c0017,hard,Capreolus capreolus,Capreolus capreolus,1,1,Cervus elaphus,0.41030683,0.16821967,0.30049315,1,1,0
+"E014 deep, another mammal",15-c0018,hard,Capreolus capreolus,Capreolus capreolus,1,1,Ovis aries,0.74435295,0.10640043,0.47598468,1,1,0
+"E014 deep, another mammal",15-c0019,clear,Capreolus capreolus,Capreolus capreolus,1,1,Cervus elaphus,0.66331566,0.13156011,0.44807146,1,1,0
+"E014 deep, another mammal",15-c0020,hard,Capreolus capreolus,Capreolus capreolus,1,1,Cervus elaphus,0.52131752,0.2071695,0.46900173,1,1,0
+"E014 deep, another mammal",15-c0021,clear,Capreolus capreolus,Capreolus capreolus,1,1,Cervus elaphus,0.58973036,0.14527998,0.57808968,1,1,0
+"E014 deep, another mammal",15-c0022,hard,Capreolus capreolus,Cervus elaphus,0,1,Ovis aries,0.43920681,0.29822388,0.49223687,1,1,0
+"E014 deep, another mammal",15-c0023,clear,Capreolus capreolus,Capreolus capreolus,1,1,Ovis aries,0.45003799,0.12651406,0.50930099,1,1,0
+"E014 deep, another mammal",15-c0024,hard,Capreolus capreolus,Capreolus capreolus,1,1,Cervus elaphus,0.59196457,0.17990698,0.40825973,1,1,0
+"E014 deep, another mammal",15-c0025,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.93511789,0.04855116,0.51903323,1,1,0
+"E014 deep, another mammal",15-c0026,hard,Castor fiber,Castor fiber,1,1,Lepus europaeus,0.89825242,0.0657389,0.52233637,1,1,0
+"E014 deep, another mammal",15-c0027,clear,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.79180105,0.10754517,0.50770296,1,1,0
+"E014 deep, another mammal",15-c0028,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.77623224,0.11469213,0.53868066,1,1,0
+"E014 deep, another mammal",15-c0029,clear,Castor fiber,Castor fiber,1,1,Cervus elaphus,0.83914402,0.08671393,0.38383811,1,1,0
+"E014 deep, another mammal",15-c0030,hard,Castor fiber,Castor fiber,1,1,Felis catus,0.57436621,0.13508743,0.28910731,1,1,0
+"E014 deep, another mammal",15-c0031,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.92201694,0.04894133,0.50023056,1,1,0
+"E014 deep, another mammal",15-c0032,hard,Castor fiber,Castor fiber,1,1,Halichoerus grypus,0.59057049,0.2540904,0.32500811,1,1,0
+"E014 deep, another mammal",15-c0033,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.88809936,0.09528487,0.63974815,1,1,0
+"E014 deep, another mammal",15-c0034,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.9779995,0.01658101,0.60721149,1,1,0
+"E014 deep, another mammal",15-c0035,hard,Castor fiber,Castor fiber,1,1,Ondatra zibethicus,0.76652447,0.16505766,0.40910761,1,1,0
+"E014 deep, another mammal",15-c0036,hard,Castor fiber,Castor fiber,1,1,Felis catus,0.3874958,0.1891064,0.2464786,1,1,0
+"E014 deep, another mammal",15-c0037,hard,Cervus elaphus,Cervus elaphus,1,1,Capreolus capreolus,0.57423744,0.26327877,0.58873132,1,1,0
+"E014 deep, another mammal",15-c0038,hard,Cervus elaphus,Cervus elaphus,1,1,Capreolus capreolus,0.49598078,0.2740657,0.42886508,1,1,0
+"E014 deep, another mammal",15-c0039,hard,Erinaceus europaeus,Nyctereutes procyonoides,0,0,Vulpes vulpes,0.37919429,0.15078747,0.31055714,1,1,0
+"E014 deep, another mammal",15-c0040,clear,Felis catus,Felis catus,1,1,Canis familiaris,0.91576669,0.06606865,0.56980816,1,1,0
+"E014 deep, another mammal",15-c0041,clear,Felis catus,Felis catus,1,1,Neogale vison,0.77400012,0.13979676,0.4296018,1,1,0
+"E014 deep, another mammal",15-c0042,clear,Felis catus,Felis catus,1,1,Mustela putorius,0.90857314,0.04642519,0.62113757,1,1,0
+"E014 deep, another mammal",15-c0043,hard,Felis catus,Felis catus,1,1,Neogale vison,0.793217,0.06289106,0.50568535,1,1,0
+"E014 deep, another mammal",15-c0044,hard,Felis catus,Felis catus,1,1,Neogale vison,0.87391657,0.08440343,0.5666347,1,1,0
+"E014 deep, another mammal",15-c0045,hard,Felis catus,Felis catus,1,1,Lutra lutra,0.92532471,0.05523885,0.55461335,1,1,0
+"E014 deep, another mammal",15-c0046,hard,Felis catus,Felis catus,1,1,Lutra lutra,0.66153419,0.27701486,0.48143977,1,1,0
+"E014 deep, another mammal",15-c0047,hard,Felis catus,Felis catus,1,1,Martes foina,0.60591727,0.0317981,0.48606819,1,1,0
+"E014 deep, another mammal",15-c0048,clear,Felis catus,Felis catus,1,1,Mustela putorius,0.8865632,0.03814995,0.56461496,1,1,0
+"E014 deep, another mammal",15-c0049,clear,Felis catus,Felis catus,1,1,Neogale vison,0.89636387,0.06721063,0.6151098,1,1,0
+"E014 deep, another mammal",15-c0050,clear,Felis catus,Felis catus,1,1,Mustela putorius,0.32552482,0.06956382,0.47799678,1,1,0
+"E014 deep, another mammal",15-c0051,hard,Felis catus,Felis catus,1,1,Lutra lutra,0.50087984,0.17755979,0.35242598,1,1,0
+"E014 deep, another mammal",15-c0052,hard,Halichoerus grypus,Phoca vitulina,0,1,Halichoerus grypus,0.2253548,0.17186802,0.18566418,1,1,0
+"E014 deep, another mammal",15-c0053,hard,Halichoerus grypus,Halichoerus grypus,1,1,Phoca vitulina,0.92778834,0.01682782,0.50445488,1,1,0
+"E014 deep, another mammal",15-c0054,hard,Lepus europaeus,Lepus europaeus,1,1,Oryctolagus cuniculus,0.70238129,0.08490582,0.43790203,1,1,0
+"E014 deep, another mammal",15-c0055,hard,Lepus europaeus,Oryctolagus cuniculus,0,1,Lepus europaeus,0.25713027,0.39069539,0.22131867,0,1,0
+"E014 deep, another mammal",15-c0056,hard,Lepus europaeus,Lepus europaeus,1,1,Oryctolagus cuniculus,0.45765091,0.09103997,0.44885936,1,1,0
+"E014 deep, another mammal",15-c0057,hard,Lepus europaeus,Lepus europaeus,1,1,Oryctolagus cuniculus,0.51423712,0.17818905,0.2546558,1,1,0
+"E014 deep, another mammal",15-c0058,hard,Lepus europaeus,Lepus europaeus,1,1,Oryctolagus cuniculus,0.36686267,0.12330119,0.37491926,1,1,0
+"E014 deep, another mammal",15-c0059,clear,Lepus europaeus,Lepus europaeus,1,1,Oryctolagus cuniculus,0.41190081,0.18610117,0.31839603,1,1,0
+"E014 deep, another mammal",15-c0060,hard,Lutra lutra,Canis familiaris,0,0,Mustela putorius,0.29193017,0.25308837,0.4572388,1,1,0
+"E014 deep, another mammal",15-c0061,clear,Martes foina,Neogale vison,0,1,Martes foina,0.26088431,0.04143874,0.48680563,1,1,0
+"E014 deep, another mammal",15-c0062,clear,Martes martes,Martes foina,0,1,Martes martes,0.25356323,0.02426909,0.32433163,1,1,0
+"E014 deep, another mammal",15-c0063,clear,Martes martes,Martes martes,1,1,Martes foina,0.37824385,0.21215875,0.53274397,1,1,0
+"E014 deep, another mammal",15-c0064,clear,Meles meles,Meles meles,1,1,Lutra lutra,0.57744079,0.26866374,0.57412457,1,1,0
+"E014 deep, another mammal",15-c0065,hard,Meles meles,Meles meles,1,1,Martes martes,0.64884647,0.16748076,0.55080021,1,1,0
+"E014 deep, another mammal",15-c0066,hard,Meles meles,Meles meles,1,1,Martes martes,0.68981241,0.18630083,0.53042675,1,1,0
+"E014 deep, another mammal",15-c0067,hard,Meles meles,Meles meles,1,1,Nyctereutes procyonoides,0.382707,0.22490119,0.32085844,1,1,0
+"E014 deep, another mammal",15-c0068,clear,Meles meles,Meles meles,1,1,Lutra lutra,0.90144703,0.03360104,0.52292728,1,1,0
+"E014 deep, another mammal",15-c0069,clear,Meles meles,Meles meles,1,1,Canis familiaris,0.34534087,0.22754501,0.38018901,1,1,0
+"E014 deep, another mammal",15-c0070,hard,Meles meles,Canis familiaris,0,0,Nyctereutes procyonoides,0.38475162,0.08756869,0.41785792,1,1,0
+"E014 deep, another mammal",15-c0071,clear,Meles meles,Meles meles,1,1,Lutra lutra,0.56610849,0.2256563,0.53888799,1,1,0
+"E014 deep, another mammal",15-c0072,hard,Meles meles,Meles meles,1,1,Nyctereutes procyonoides,0.19138302,0.48488476,0.29949646,0,1,0
+"E014 deep, another mammal",15-c0073,hard,Meles meles,Meles meles,1,1,Martes martes,0.73583568,0.06945542,0.54958789,1,1,0
+"E014 deep, another mammal",15-c0074,clear,Meles meles,Halichoerus grypus,0,0,Felis catus,0.25090044,0.45692827,0.25929926,0,1,0
+"E014 deep, another mammal",15-c0075,hard,Meles meles,Meles meles,1,1,Canis familiaris,0.23238027,0.18167633,0.38545508,1,1,0
+"E014 deep, another mammal",15-c0076,clear,Neogale vison,Lutra lutra,0,1,Martes foina,0.15199986,0.29098756,0.48088221,0,1,0
+"E014 deep, another mammal",15-c0077,hard,Neogale vison,Neogale vison,1,1,Mustela putorius,0.23908488,0.11216747,0.39108958,1,1,0
+"E014 deep, another mammal",15-c0078,clear,Neogale vison,Mustela putorius,0,1,Lutra lutra,0.15846542,0.14345788,0.27952081,1,1,0
+"E014 deep, another mammal",15-c0079,clear,Neogale vison,Neogale vison,1,1,Mustela putorius,0.42757212,0.01919061,0.47411969,1,1,0
+"E014 deep, another mammal",15-c0080,clear,Neogale vison,Neogale vison,1,1,Mustela nivalis,0.28538481,0.01438348,0.46340956,1,1,0
+"E014 deep, another mammal",15-c0081,clear,Neogale vison,Mustela nivalis,0,1,Martes foina,0.25556783,0.03928543,0.43001952,1,1,0
+"E014 deep, another mammal",15-c0082,clear,Neogale vison,Martes martes,0,1,Martes foina,0.2801639,0.0638859,0.47622143,1,1,0
+"E014 deep, another mammal",15-c0083,clear,Neogale vison,Neogale vison,1,1,Mustela putorius,0.25479637,0.05283675,0.40351027,1,1,0
+"E014 deep, another mammal",15-c0084,hard,Neogale vison,Mustela putorius,0,1,Lutra lutra,0.26930846,0.10336199,0.29465411,1,1,0
+"E014 deep, another mammal",15-c0085,hard,Neogale vison,Mustela nivalis,0,1,Mustela erminea,0.46205966,0.00456436,0.50456662,1,1,0
+"E014 deep, another mammal",15-c0086,hard,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,Canis familiaris,0.41672406,0.04276352,0.45108773,1,1,0
+"E014 deep, another mammal",15-c0087,hard,Nyctereutes procyonoides,Canis familiaris,0,1,Nyctereutes procyonoides,0.33038977,0.12027412,0.37815758,1,1,0
+"E014 deep, another mammal",15-c0088,clear,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,Vulpes vulpes,0.31125934,0.10685954,0.27678305,1,1,0
+"E014 deep, another mammal",15-c0089,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Castor fiber,0.7782893,0.08693059,0.504528,1,1,0
+"E014 deep, another mammal",15-c0090,hard,Ondatra zibethicus,Ondatra zibethicus,1,1,Castor fiber,0.85519213,0.07448353,0.56014506,1,1,0
+"E014 deep, another mammal",15-c0091,hard,Ondatra zibethicus,Ondatra zibethicus,1,1,Rattus norvegicus,0.82102872,0.09872744,0.55063446,1,1,0
+"E014 deep, another mammal",15-c0092,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Castor fiber,0.96452333,0.02567798,0.63013075,1,1,0
+"E014 deep, another mammal",15-c0093,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Rattus norvegicus,0.97536252,0.01501645,0.69410578,1,1,0
+"E014 deep, another mammal",15-c0094,hard,Ondatra zibethicus,Ondatra zibethicus,1,1,Rattus norvegicus,0.29874706,0.40297046,0.26599413,0,1,0
+"E014 deep, another mammal",15-c0095,hard,Ondatra zibethicus,Ondatra zibethicus,1,1,Castor fiber,0.83029466,0.09849568,0.4939399,1,1,0
+"E014 deep, another mammal",15-c0096,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Castor fiber,0.87524863,0.10027078,0.60374374,1,1,0
+"E014 deep, another mammal",15-c0097,hard,Ondatra zibethicus,Cervus elaphus,0,0,Ovis aries,0.22804657,0.47374069,0.18875406,0,1,0
+"E014 deep, another mammal",15-c0098,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Rattus norvegicus,0.97166707,0.02244728,0.70138022,1,1,0
+"E014 deep, another mammal",15-c0099,clear,Ondatra zibethicus,Ondatra zibethicus,1,1,Castor fiber,0.78698284,0.08271275,0.54587883,1,1,0
+"E014 deep, another mammal",15-c0100,hard,Ondatra zibethicus,Ondatra zibethicus,1,1,Rattus norvegicus,0.95041145,0.02697576,0.64791633,1,1,0
+"E014 deep, another mammal",15-c0101,clear,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.63168549,0.01360269,0.58269984,1,1,0
+"E014 deep, another mammal",15-c0102,clear,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.7604601,0.07822844,0.49193138,1,1,0
+"E014 deep, another mammal",15-c0103,clear,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.52837555,0.1480342,0.48028207,1,1,0
+"E014 deep, another mammal",15-c0104,hard,Oryctolagus cuniculus,Lepus europaeus,0,1,Oryctolagus cuniculus,0.30386039,0.40208892,0.24135666,0,1,0
+"E014 deep, another mammal",15-c0105,clear,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.59018151,0.11341736,0.48773739,1,1,0
+"E014 deep, another mammal",15-c0106,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.7040367,0.02408879,0.53728155,1,1,0
+"E014 deep, another mammal",15-c0107,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.3998043,0.29372922,0.24616255,1,1,0
+"E014 deep, another mammal",15-c0108,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Ondatra zibethicus,0.53158232,0.11081739,0.47099863,1,1,0
+"E014 deep, another mammal",15-c0109,hard,Oryctolagus cuniculus,Lepus europaeus,0,1,Oryctolagus cuniculus,0.53370271,0.11031177,0.42058541,1,1,0
+"E014 deep, another mammal",15-c0110,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.53643283,0.06086377,0.38887228,1,1,0
+"E014 deep, another mammal",15-c0111,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.72315823,0.06971438,0.53918549,1,1,0
+"E014 deep, another mammal",15-c0112,hard,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,Lepus europaeus,0.35582642,0.18413675,0.27938829,1,1,0
+"E014 deep, another mammal",15-c0113,hard,Ovis aries,Cervus elaphus,0,0,Capreolus capreolus,0.23963246,0.33560648,0.44257112,0,1,0
+"E014 deep, another mammal",15-c0114,clear,Ovis aries,Ovis aries,1,1,Cervus elaphus,0.39141769,0.27457972,0.52833951,1,1,0
+"E014 deep, another mammal",15-c0115,clear,Ovis aries,Capreolus capreolus,0,0,Ovis aries,0.54557781,0.26507136,0.41575456,1,1,0
+"E014 deep, another mammal",15-c0116,hard,Ovis aries,Ovis aries,1,1,Cervus elaphus,0.22619747,0.52861003,0.3240162,0,1,0
+"E014 deep, another mammal",15-c0117,clear,Ovis aries,Ovis aries,1,1,Capreolus capreolus,0.61725711,0.24361103,0.49352092,1,1,0
+"E014 deep, another mammal",15-c0118,hard,Ovis aries,Sus scrofa,0,0,Ovis aries,0.3066383,0.35487014,0.35579113,0,1,0
+"E014 deep, another mammal",15-c0119,hard,Ovis aries,Ovis aries,1,1,Capreolus capreolus,0.2849281,0.17654025,0.54680203,1,1,0
+"E014 deep, another mammal",15-c0120,hard,Ovis aries,Meles meles,0,0,Ovis aries,0.08221892,0.56582656,0.13871164,0,1,0
+"E014 deep, another mammal",15-c0121,hard,Ovis aries,Ovis aries,1,1,Cervus elaphus,0.52039458,0.1545475,0.47695309,1,1,0
+"E014 deep, another mammal",15-c0122,clear,Ovis aries,Ovis aries,1,1,Cervus elaphus,0.51788169,0.22813828,0.57116693,1,1,0
+"E014 deep, another mammal",15-c0123,clear,Ovis aries,Capreolus capreolus,0,0,Ovis aries,0.61168548,0.15088765,0.48891487,1,1,0
+"E014 deep, another mammal",15-c0124,clear,Ovis aries,Ovis aries,1,1,Capreolus capreolus,0.59212732,0.16228824,0.51527484,1,1,0
+"E014 deep, another mammal",15-c0125,hard,Phoca vitulina,Phoca vitulina,1,1,Halichoerus grypus,0.47843629,0.13808389,0.30094606,1,1,0
+"E014 deep, another mammal",15-c0126,hard,Rattus norvegicus,Rattus norvegicus,1,1,Sciurus carolinensis,0.59684555,0.20773242,0.37258134,1,1,0
+"E014 deep, another mammal",15-c0127,hard,Rattus norvegicus,Castor fiber,0,0,Sciurus vulgaris,0.11798302,0.29207875,0.13114516,0,1,0
+"E014 deep, another mammal",15-c0128,hard,Rattus norvegicus,Rattus norvegicus,1,1,Sciurus carolinensis,0.60090857,0.30103543,0.38860389,1,1,0
+"E014 deep, another mammal",15-c0129,hard,Sciurus carolinensis,Sciurus carolinensis,1,1,Rattus norvegicus,0.31849519,0.42213146,0.3879837,0,1,0
+"E014 deep, another mammal",15-c0130,hard,Sciurus carolinensis,Sciurus carolinensis,1,1,Sciurus vulgaris,0.3295172,0.39013715,0.32377547,0,1,0
+"E014 deep, another mammal",15-c0131,hard,Sciurus carolinensis,Sciurus carolinensis,1,1,Sciurus vulgaris,0.32841621,0.46394365,0.37422184,0,1,0
+"E014 deep, another mammal",15-c0132,hard,Sciurus carolinensis,Rattus norvegicus,0,0,Sciurus carolinensis,0.45905367,0.31510698,0.39693413,1,1,0
+"E014 deep, another mammal",15-c0133,clear,Sciurus carolinensis,Sciurus carolinensis,1,1,Rattus norvegicus,0.25848633,0.33618326,0.30281996,0,1,0
+"E014 deep, another mammal",15-c0134,clear,Sciurus carolinensis,Sciurus carolinensis,1,1,Rattus norvegicus,0.33047012,0.42861502,0.41264932,0,1,0
+"E014 deep, another mammal",15-c0135,hard,Sciurus carolinensis,Sciurus carolinensis,1,1,Sciurus vulgaris,0.41318365,0.35516147,0.45289331,1,1,0
+"E014 deep, another mammal",15-c0136,hard,Sciurus carolinensis,Sciurus vulgaris,0,1,Sciurus carolinensis,0.22812697,0.50727826,0.32195615,0,1,0
+"E014 deep, another mammal",15-c0137,clear,Sciurus carolinensis,Sciurus carolinensis,1,1,Sciurus vulgaris,0.22499435,0.64805319,0.40967461,0,1,0
+"E014 deep, another mammal",15-c0138,hard,Sciurus carolinensis,Felis catus,0,0,Castor fiber,0.3582185,0.22636589,0.26611042,1,1,0
+"E014 deep, another mammal",15-c0139,clear,Sciurus carolinensis,Sciurus carolinensis,1,1,Sciurus vulgaris,0.18078501,0.58334943,0.41408168,0,1,0
+"E014 deep, another mammal",15-c0140,hard,Sciurus carolinensis,Sciurus carolinensis,1,1,Sciurus vulgaris,0.37143921,0.28570066,0.38022436,1,1,0
+"E014 deep, another mammal",15-c0141,clear,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.97469384,0.01467646,0.61591229,1,1,0
+"E014 deep, another mammal",15-c0142,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.94740542,0.03330596,0.5170968,1,1,0
+"E014 deep, another mammal",15-c0143,hard,Sus scrofa,Sus scrofa,1,1,Vulpes vulpes,0.82943518,0.04611316,0.41256332,1,1,0
+"E014 deep, another mammal",15-c0144,hard,Sus scrofa,Sus scrofa,1,1,Meles meles,0.52244744,0.28708691,0.31251844,1,1,0
+"E014 deep, another mammal",15-c0145,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.81098145,0.10791749,0.38250785,1,1,0
+"E014 deep, another mammal",15-c0146,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.4636106,0.2596707,0.34183346,1,1,0
+"E014 deep, another mammal",15-c0147,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.97016642,0.01250441,0.63057994,1,1,0
+"E014 deep, another mammal",15-c0148,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.80746571,0.13318531,0.53081969,1,1,0
+"E014 deep, another mammal",15-c0149,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.62278792,0.26935152,0.33012319,1,1,0
+"E014 deep, another mammal",15-c0150,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.9601651,0.03596397,0.6349084,1,1,0
+"E014 deep, another mammal",15-c0151,hard,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.85075789,0.0645813,0.48127706,1,1,0
+"E014 deep, another mammal",15-c0152,clear,Sus scrofa,Sus scrofa,1,1,Cervus elaphus,0.98717801,0.00815617,0.68749098,1,1,0
+"E014 deep, another mammal",15-c0153,clear,Vulpes vulpes,Vulpes vulpes,1,1,Nyctereutes procyonoides,0.47858521,0.03518679,0.58378812,1,1,0
+"E014 deep, another mammal",15-c0154,clear,Vulpes vulpes,Vulpes vulpes,1,1,Canis familiaris,0.49977203,0.04098132,0.57261297,1,1,0
+"E014 deep, another mammal",15-c0155,hard,Vulpes vulpes,Meles meles,0,0,Canis familiaris,0.24523132,0.44087352,0.4256904,0,1,0
+"E014 deep, another mammal",15-c0156,hard,Vulpes vulpes,Canis familiaris,0,1,Felis catus,0.41497527,0.07003836,0.32813023,1,1,0
+"E014 deep, another mammal",15-c0157,clear,Vulpes vulpes,Canis familiaris,0,1,Vulpes vulpes,0.5636845,0.07645379,0.52413849,1,1,0
+"E014 deep, another mammal",15-c0158,hard,Vulpes vulpes,Nyctereutes procyonoides,0,1,Canis familiaris,0.40535908,0.03341853,0.62233662,1,1,0
+"E014 deep, another mammal",15-c0159,clear,Vulpes vulpes,Vulpes vulpes,1,1,Nyctereutes procyonoides,0.4889825,0.02379667,0.48745582,1,1,0
+"E014 deep, another mammal",15-c0160,hard,Vulpes vulpes,Nyctereutes procyonoides,0,1,Vulpes vulpes,0.30962275,0.0771344,0.34751914,1,1,0
+"E014 deep, another mammal",15-c0161,hard,Vulpes vulpes,Canis familiaris,0,1,Sus scrofa,0.2205398,0.23603595,0.2077241,0,1,0
+"E014 deep, another mammal",15-c0162,hard,Vulpes vulpes,Canis familiaris,0,1,Vulpes vulpes,0.38872712,0.03046552,0.46718717,1,1,0
+"E014 deep, another mammal",15-c0163,hard,Vulpes vulpes,Canis familiaris,0,1,Vulpes vulpes,0.38297657,0.15197348,0.3486639,1,1,0
+"E014 deep, another mammal",15-c0164,hard,Vulpes vulpes,Vulpes vulpes,1,1,Nyctereutes procyonoides,0.35964801,0.06713869,0.33245727,1,1,0
+"E014 deep, another mammal",15-s0001,hard,Antilocapra americana,Ovis aries,0,0,Capreolus capreolus,0.48782168,0.17597637,0.32704524,1,0,0
+"E014 deep, another mammal",15-s0002,hard,Antilocapra americana,Ovis aries,0,0,Phoca vitulina,0.1184226,0.48811753,0.15804404,0,0,0
+"E014 deep, another mammal",15-s0003,clear,Aplodontia rufa,Ondatra zibethicus,0,0,Castor fiber,0.77854705,0.09462373,0.47205973,1,0,0
+"E014 deep, another mammal",15-s0004,hard,Aplodontia rufa,Rattus norvegicus,0,0,Ondatra zibethicus,0.28436738,0.38276665,0.29110382,0,0,0
+"E014 deep, another mammal",15-s0005,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Rattus norvegicus,0.55902249,0.2406051,0.34498424,1,0,0
+"E014 deep, another mammal",15-s0006,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Castor fiber,0.69086531,0.1617457,0.41305,1,0,0
+"E014 deep, another mammal",15-s0007,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Castor fiber,0.19643514,0.68104781,0.3325219,0,0,0
+"E014 deep, another mammal",15-s0008,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Castor fiber,0.22951094,0.45224644,0.25709035,0,0,0
+"E014 deep, another mammal",15-s0009,hard,Aplodontia rufa,Ondatra zibethicus,0,0,Rattus norvegicus,0.41765865,0.21983793,0.36268332,1,0,0
+"E014 deep, another mammal",15-s0010,clear,Arctocephalus pusillus,Halichoerus grypus,0,0,Meles meles,0.46927212,0.44883856,0.40262931,1,0,1
+"E014 deep, another mammal",15-s0011,hard,Arvicola amphibius,Ondatra zibethicus,0,0,Rattus norvegicus,0.26544577,0.46679044,0.33074738,0,0,0
+"E014 deep, another mammal",15-s0012,hard,Canis aureus,Felis catus,0,0,Canis familiaris,0.23851502,0.27072898,0.26033201,0,0,0
+"E014 deep, another mammal",15-s0013,hard,Canis latrans,Canis familiaris,0,0,Nyctereutes procyonoides,0.50703529,0.11822914,0.47236312,1,0,1
+"E014 deep, another mammal",15-s0014,hard,Canis latrans,Sus scrofa,0,0,Vulpes vulpes,0.17743732,0.32761706,0.2194386,0,0,1
+"E014 deep, another mammal",15-s0015,hard,Canis latrans,Canis familiaris,0,0,Vulpes vulpes,0.69534556,0.09593411,0.57590191,1,0,1
+"E014 deep, another mammal",15-s0016,hard,Canis lupus,Canis familiaris,0,0,Nyctereutes procyonoides,0.42650536,0.08137478,0.44658398,1,0,0
+"E014 deep, another mammal",15-s0017,hard,Canis lupus,Canis familiaris,0,0,Nyctereutes procyonoides,0.76518563,0.04273581,0.57959979,1,0,0
+"E014 deep, another mammal",15-s0018,clear,Canis lupus,Canis familiaris,0,0,Nyctereutes procyonoides,0.81110364,0.065145,0.53762025,1,0,0
+"E014 deep, another mammal",15-s0019,hard,Didelphis virginiana,Talpa europaea,0,0,Erinaceus europaeus,0.01085602,0.96042667,0.18098197,0,0,1
+"E014 deep, another mammal",15-s0020,hard,Enhydra lutris,Lutra lutra,0,0,Meles meles,0.15756648,0.63657499,0.31408488,0,0,0
+"E014 deep, another mammal",15-s0021,hard,Enhydra lutris,Felis catus,0,0,Halichoerus grypus,0.15319537,0.25157934,0.23205977,0,0,0
+"E014 deep, another mammal",15-s0022,hard,Enhydra lutris,Felis catus,0,0,Canis familiaris,0.25039295,0.26415569,0.26579612,0,0,0
+"E014 deep, another mammal",15-s0023,hard,Enhydra lutris,Felis catus,0,0,Mustela putorius,0.15602568,0.47757758,0.42083429,0,0,0
+"E014 deep, another mammal",15-s0024,hard,Erethizon dorsatum,Ondatra zibethicus,0,0,Oryctolagus cuniculus,0.28009714,0.28588847,0.39833258,0,0,1
+"E014 deep, another mammal",15-s0025,clear,Erethizon dorsatum,Ondatra zibethicus,0,0,Capreolus capreolus,0.06003975,0.75723395,0.20205536,0,0,1
+"E014 deep, another mammal",15-s0026,clear,Glis glis,Rattus norvegicus,0,0,Sciurus carolinensis,0.35114762,0.34476709,0.40871091,1,0,0
+"E014 deep, another mammal",15-s0027,clear,Hydrochoerus hydrochaeris,Castor fiber,0,0,Ondatra zibethicus,0.153261,0.4873385,0.22304773,0,0,0
+"E014 deep, another mammal",15-s0028,hard,Hydrochoerus hydrochaeris,Castor fiber,0,0,Lepus europaeus,0.18477224,0.43811498,0.20482016,0,0,0
+"E014 deep, another mammal",15-s0029,hard,Hydrochoerus hydrochaeris,Cervus elaphus,0,0,Ovis aries,0.07647153,0.67633688,0.16929286,0,0,0
+"E014 deep, another mammal",15-s0030,clear,Hydrochoerus hydrochaeris,Castor fiber,0,0,Lepus europaeus,0.385571,0.46858494,0.29700162,0,0,0
+"E014 deep, another mammal",15-s0031,clear,Hydrochoerus hydrochaeris,Castor fiber,0,0,Ondatra zibethicus,0.68049156,0.21071156,0.54619029,1,0,0
+"E014 deep, another mammal",15-s0032,hard,Hystrix cristata,Lutra lutra,0,0,Mustela nivalis,0.05570684,0.42126062,0.08878193,0,0,1
+"E014 deep, another mammal",15-s0033,clear,Lepus californicus,Oryctolagus cuniculus,0,0,Lepus europaeus,0.40959442,0.38301542,0.53840418,1,0,1
+"E014 deep, another mammal",15-s0034,hard,Lepus californicus,Lepus europaeus,0,0,Oryctolagus cuniculus,0.60249091,0.14126579,0.37855076,1,0,1
+"E014 deep, another mammal",15-s0035,hard,Lepus timidus,Capreolus capreolus,0,0,Castor fiber,0.27672736,0.29282438,0.21973944,0,0,0
+"E014 deep, another mammal",15-s0036,hard,Lepus timidus,Lepus europaeus,0,0,Oryctolagus cuniculus,0.62844752,0.02659018,0.44222089,1,0,0
+"E014 deep, another mammal",15-s0037,hard,Lepus timidus,Lepus europaeus,0,0,Oryctolagus cuniculus,0.31016547,0.23106616,0.24907095,1,0,0
+"E014 deep, another mammal",15-s0038,clear,Lontra canadensis,Lutra lutra,0,0,Martes foina,0.26928938,0.19618375,0.51681901,1,0,1
+"E014 deep, another mammal",15-s0039,hard,Lontra canadensis,Nyctereutes procyonoides,0,0,Canis familiaris,0.26804736,0.09584387,0.3979467,1,0,1
+"E014 deep, another mammal",15-s0040,hard,Lontra canadensis,Meles meles,0,0,Lutra lutra,0.34997048,0.30803734,0.39328364,1,0,1
+"E014 deep, another mammal",15-s0041,hard,Lontra canadensis,Lutra lutra,0,0,Felis catus,0.26838749,0.26845361,0.38455868,0,0,1
+"E014 deep, another mammal",15-s0042,hard,Lontra canadensis,Lutra lutra,0,0,Meles meles,0.20099544,0.31602195,0.35810013,0,0,1
+"E014 deep, another mammal",15-s0043,clear,Lynx rufus,Felis catus,0,0,Neogale vison,0.80343412,0.12988592,0.55525012,1,0,1
+"E014 deep, another mammal",15-s0044,hard,Lynx rufus,Felis catus,0,0,Canis familiaris,0.39051985,0.17046705,0.36128031,1,0,1
+"E014 deep, another mammal",15-s0045,hard,Macropus giganteus,Cervus elaphus,0,0,Ovis aries,0.18308599,0.56704899,0.31142887,0,0,1
+"E014 deep, another mammal",15-s0046,clear,Macropus giganteus,Erinaceus europaeus,0,0,Capreolus capreolus,0.01903017,0.93070866,0.15173741,0,0,1
+"E014 deep, another mammal",15-s0047,hard,Macropus giganteus,Sus scrofa,0,0,Ovis aries,0.11658724,0.71895639,0.24020329,0,0,1
+"E014 deep, another mammal",15-s0048,clear,Marmota monax,Rattus norvegicus,0,0,Erinaceus europaeus,0.15138532,0.54867426,0.20242141,0,0,1
+"E014 deep, another mammal",15-s0049,clear,Marmota monax,Ondatra zibethicus,0,0,Castor fiber,0.4688078,0.25994927,0.33053484,1,0,1
+"E014 deep, another mammal",15-s0050,hard,Marmota monax,Rattus norvegicus,0,0,Sciurus carolinensis,0.15281834,0.5309048,0.18596538,0,0,1
+"E014 deep, another mammal",15-s0051,clear,Marmota monax,Ondatra zibethicus,0,0,Castor fiber,0.76387547,0.15688476,0.52692553,1,0,1
+"E014 deep, another mammal",15-s0052,clear,Marmota monax,Rattus norvegicus,0,0,Sciurus carolinensis,0.27450617,0.30962008,0.25489029,0,0,1
+"E014 deep, another mammal",15-s0053,clear,Megascapheus bottae,Ondatra zibethicus,0,0,Rattus norvegicus,0.85898813,0.07387714,0.5455416,1,0,1
+"E014 deep, another mammal",15-s0054,clear,Mephitis mephitis,Lutra lutra,0,0,Neogale vison,0.14125041,0.1622996,0.29263069,0,0,1
+"E014 deep, another mammal",15-s0055,hard,Mephitis mephitis,Meles meles,0,0,Lutra lutra,0.49130892,0.09587243,0.43810084,1,0,1
+"E014 deep, another mammal",15-s0056,clear,Mephitis mephitis,Martes foina,0,0,Martes martes,0.22144807,0.12091985,0.42299745,1,0,1
+"E014 deep, another mammal",15-s0057,clear,Microtus agrestis,Ondatra zibethicus,0,0,Rattus norvegicus,0.03140095,0.95320428,0.33342587,0,0,1
+"E014 deep, another mammal",15-s0058,hard,Muntiacus reevesi,Capreolus capreolus,0,0,Cervus elaphus,0.58647259,0.18253834,0.50689083,1,0,1
+"E014 deep, another mammal",15-s0059,clear,Myocastor coypus,Castor fiber,0,0,Ondatra zibethicus,0.63256053,0.27004191,0.59151117,1,0,1
+"E014 deep, another mammal",15-s0060,hard,Myocastor coypus,Castor fiber,0,0,Ondatra zibethicus,0.43310869,0.44031317,0.2988218,0,0,1
+"E014 deep, another mammal",15-s0061,hard,Myocastor coypus,Ondatra zibethicus,0,0,Castor fiber,0.25704517,0.54035579,0.48758058,0,0,1
+"E014 deep, another mammal",15-s0062,clear,Nasua narica,Canis familiaris,0,0,Nyctereutes procyonoides,0.2743642,0.3220241,0.38057496,0,0,0
+"E014 deep, another mammal",15-s0063,clear,Nasua narica,Canis familiaris,0,0,Nyctereutes procyonoides,0.26962521,0.12650047,0.34120579,1,0,0
+"E014 deep, another mammal",15-s0064,clear,Nasua narica,Erinaceus europaeus,0,0,Martes martes,0.30719781,0.04831237,0.3020289,1,0,0
+"E014 deep, another mammal",15-s0065,hard,Nasua narica,Nyctereutes procyonoides,0,0,Vulpes vulpes,0.38298536,0.16892902,0.38531553,1,0,0
+"E014 deep, another mammal",15-s0066,clear,Nasua narica,Vulpes vulpes,0,0,Nyctereutes procyonoides,0.41660029,0.03418544,0.4529863,1,0,0
+"E014 deep, another mammal",15-s0067,hard,Nasua narica,Vulpes vulpes,0,0,Nyctereutes procyonoides,0.19536068,0.12663653,0.30678397,1,0,0
+"E014 deep, another mammal",15-s0068,hard,Odocoileus virginianus,Cervus elaphus,0,0,Ovis aries,0.40272652,0.2545244,0.49090903,1,0,1
+"E014 deep, another mammal",15-s0069,hard,Otospermophilus beecheyi,Rattus norvegicus,0,0,Sciurus carolinensis,0.15633817,0.6018205,0.30352803,0,0,0
+"E014 deep, another mammal",15-s0070,hard,Otospermophilus beecheyi,Sciurus vulgaris,0,0,Pipistrellus pipistrellus,0.10237995,0.31804607,0.19236698,0,0,0
+"E014 deep, another mammal",15-s0071,hard,Otospermophilus beecheyi,Sciurus carolinensis,0,0,Rattus norvegicus,0.38363245,0.26869708,0.42316343,1,0,0
+"E014 deep, another mammal",15-s0072,hard,Otospermophilus beecheyi,Sciurus carolinensis,0,0,Felis catus,0.11529534,0.53325814,0.21898278,0,0,0
+"E014 deep, another mammal",15-s0073,hard,Otospermophilus beecheyi,Sciurus carolinensis,0,0,Sciurus vulgaris,0.20380431,0.40640461,0.21978746,0,0,0
+"E014 deep, another mammal",15-s0074,clear,Otospermophilus beecheyi,Sciurus carolinensis,0,0,Rattus norvegicus,0.26553319,0.42954021,0.25859497,0,0,0
+"E014 deep, another mammal",15-s0075,clear,Pecari tajacu,Sus scrofa,0,0,Ovis aries,0.10111183,0.52254249,0.1113931,0,0,1
+"E014 deep, another mammal",15-s0076,clear,Pecari tajacu,Sus scrofa,0,0,Halichoerus grypus,0.05955307,0.63955337,0.11714838,0,0,1
+"E014 deep, another mammal",15-s0077,hard,Phascolarctos cinereus,Ovis aries,0,0,Capreolus capreolus,0.07641091,0.78875666,0.18692798,0,0,0
+"E014 deep, another mammal",15-s0078,clear,Phascolarctos cinereus,Meles meles,0,0,Canis familiaris,0.03067336,0.78827325,0.07437667,0,0,0
+"E014 deep, another mammal",15-s0079,hard,Phascolarctos cinereus,Lepus europaeus,0,0,Oryctolagus cuniculus,0.06552184,0.8316881,0.17712574,0,0,0
+"E014 deep, another mammal",15-s0080,hard,Phascolarctos cinereus,Capreolus capreolus,0,0,Ovis aries,0.12089126,0.58402245,0.2297599,0,0,0
+"E014 deep, another mammal",15-s0081,clear,Procavia capensis,Erinaceus europaeus,0,0,Lepus europaeus,0.27378257,0.22709281,0.19314671,1,0,0
+"E014 deep, another mammal",15-s0082,clear,Procavia capensis,Ovis aries,0,0,Capreolus capreolus,0.17678978,0.54388185,0.19839375,0,0,0
+"E014 deep, another mammal",15-s0083,hard,Procavia capensis,Erinaceus europaeus,0,0,Ovis aries,0.620855,0.23328718,0.29988308,1,0,0
+"E014 deep, another mammal",15-s0084,hard,Procavia capensis,Mustela nivalis,0,0,Mustela putorius,0.18870217,0.10652223,0.22277686,1,0,0
+"E014 deep, another mammal",15-s0085,clear,Procavia capensis,Erinaceus europaeus,0,0,Lepus europaeus,0.24135579,0.23831013,0.23470322,1,0,0
+"E014 deep, another mammal",15-s0086,hard,Procavia capensis,Capreolus capreolus,0,0,Ondatra zibethicus,0.14927942,0.42465688,0.18743625,0,0,0
+"E014 deep, another mammal",15-s0087,hard,Procyon lotor,Meles meles,0,0,Martes foina,0.14425717,0.23768191,0.31244492,0,0,1
+"E014 deep, another mammal",15-s0088,hard,Procyon lotor,Canis familiaris,0,0,Nyctereutes procyonoides,0.19716453,0.42546418,0.28691091,0,0,1
+"E014 deep, another mammal",15-s0089,hard,Procyon lotor,Neogale vison,0,0,Mustela putorius,0.16412329,0.09081296,0.25145545,1,0,1
+"E014 deep, another mammal",15-s0090,hard,Puma concolor,Felis catus,0,0,Canis familiaris,0.39799001,0.34552039,0.43851469,1,0,0
+"E014 deep, another mammal",15-s0091,clear,Puma concolor,Canis familiaris,0,0,Felis catus,0.29766318,0.22603959,0.37285908,1,0,0
+"E014 deep, another mammal",15-s0092,hard,Puma concolor,Canis familiaris,0,0,Neogale vison,0.21169561,0.28246008,0.30580099,0,0,0
+"E014 deep, another mammal",15-s0093,clear,Puma concolor,Felis catus,0,0,Lutra lutra,0.19931387,0.25910943,0.40884471,0,0,0
+"E014 deep, another mammal",15-s0094,hard,Puma concolor,Felis catus,0,0,Mustela putorius,0.55917609,0.23945207,0.37774429,1,0,0
+"E014 deep, another mammal",15-s0095,hard,Pusa hispida,Halichoerus grypus,0,0,Phoca vitulina,0.33539529,0.1012299,0.29084338,1,0,0
+"E014 deep, another mammal",15-s0096,hard,Pusa hispida,Lepus europaeus,0,0,Oryctolagus cuniculus,0.15880362,0.23330408,0.16502052,0,0,0
+"E014 deep, another mammal",15-s0097,clear,Rattus rattus,Rattus norvegicus,0,0,Sciurus carolinensis,0.56916545,0.31606598,0.43130727,1,0,1
+"E014 deep, another mammal",15-s0098,hard,Rattus rattus,Rattus norvegicus,0,0,Pipistrellus pipistrellus,0.04843168,0.86409475,0.20215855,0,0,1
+"E014 deep, another mammal",15-s0099,clear,Rattus rattus,Rattus norvegicus,0,0,Ondatra zibethicus,0.51566924,0.3892223,0.47305355,1,0,1
+"E014 deep, another mammal",15-s0100,hard,Sciurus niger,Rattus norvegicus,0,0,Sciurus carolinensis,0.10789467,0.37811564,0.1449181,0,0,1
+"E014 deep, another mammal",15-s0101,clear,Sciurus niger,Rattus norvegicus,0,0,Sciurus carolinensis,0.23532683,0.31032037,0.26250127,0,0,1
+"E014 deep, another mammal",15-s0102,clear,Sciurus niger,Sciurus carolinensis,0,0,Rattus norvegicus,0.36392021,0.2617944,0.32576397,1,0,1
+"E014 deep, another mammal",15-s0103,hard,Sciurus niger,Sciurus carolinensis,0,0,Rattus norvegicus,0.4577248,0.31298192,0.39739504,1,0,1
+"E014 deep, another mammal",15-s0104,clear,Sciurus niger,Sciurus carolinensis,0,0,Rattus norvegicus,0.34375705,0.35795354,0.37974608,0,0,1
+"E014 deep, another mammal",15-s0105,clear,Sciurus niger,Sciurus carolinensis,0,0,Sciurus vulgaris,0.30828789,0.26161384,0.28220603,1,0,1
+"E014 deep, another mammal",15-s0106,hard,Sciurus niger,Rattus norvegicus,0,0,Sciurus carolinensis,0.61215798,0.27936602,0.42160357,1,0,1
+"E014 deep, another mammal",15-s0107,clear,Sylvilagus floridanus,Oryctolagus cuniculus,0,0,Lepus europaeus,0.47675996,0.06129543,0.52297534,1,0,1
+"E014 deep, another mammal",15-s0108,hard,Tamiasciurus hudsonicus,Rattus norvegicus,0,0,Sciurus carolinensis,0.38321734,0.32510912,0.34390497,1,0,1
+"E014 deep, another mammal",15-s0109,hard,Taxidea taxus,Meles meles,0,0,Canis familiaris,0.31246419,0.27931682,0.27626703,1,0,0
+"E014 deep, another mammal",15-s0110,hard,Taxidea taxus,Martes foina,0,0,Meles meles,0.27081284,0.10806019,0.45976882,1,0,0
+"E014 deep, another mammal",15-s0111,clear,Taxidea taxus,Meles meles,0,0,Canis familiaris,0.34328505,0.26684405,0.39024861,1,0,0
+"E014 deep, another mammal",15-s0112,hard,Taxidea taxus,Meles meles,0,0,Lutra lutra,0.48404527,0.16055036,0.42567627,1,0,0
+"E014 deep, another mammal",15-s0113,hard,Taxidea taxus,Canis familiaris,0,0,Meles meles,0.26926849,0.20775651,0.37766323,1,0,0
+"E014 deep, another mammal",15-s0114,clear,Taxidea taxus,Meles meles,0,0,Lutra lutra,0.73244612,0.14320957,0.50050742,1,0,0
+"E014 deep, another mammal",15-s0115,hard,Trichosurus vulpecula,Erinaceus europaeus,0,0,Ondatra zibethicus,0.28029846,0.41916839,0.24009033,0,0,0
+"E014 deep, another mammal",15-s0116,hard,Trichosurus vulpecula,Capreolus capreolus,0,0,Erinaceus europaeus,0.12200239,0.35820106,0.14133988,0,0,0
+"E014 deep, another mammal",15-s0117,hard,Trichosurus vulpecula,Erinaceus europaeus,0,0,Lepus europaeus,0.67713994,0.15622623,0.3147051,1,0,0
+"E014 deep, another mammal",15-s0118,clear,Trichosurus vulpecula,Lepus europaeus,0,0,Erinaceus europaeus,0.13762831,0.44633226,0.18780083,0,0,0
+"E014 deep, another mammal",15-s0119,hard,Trichosurus vulpecula,Erinaceus europaeus,0,0,Rattus norvegicus,0.11491949,0.69613473,0.18155603,0,0,0
+"E014 deep, another mammal",15-s0120,clear,Trichosurus vulpecula,Erinaceus europaeus,0,0,Sciurus carolinensis,0.51792241,0.34021442,0.28215329,1,0,0
+"E014 deep, another mammal",15-s0121,hard,Trichosurus vulpecula,Halichoerus grypus,0,0,Vulpes vulpes,0.22231771,0.29528941,0.21277192,0,0,0
+"E014 deep, another mammal",15-s0122,hard,Urocyon cinereoargenteus,Lepus europaeus,0,0,Oryctolagus cuniculus,0.12640945,0.23807871,0.12990383,0,0,0
+"E014 deep, another mammal",15-s0123,clear,Urocyon cinereoargenteus,Felis catus,0,0,Nyctereutes procyonoides,0.27591146,0.18144951,0.3242713,1,0,0
+"E014 deep, another mammal",15-s0124,clear,Urocyon cinereoargenteus,Vulpes vulpes,0,0,Nyctereutes procyonoides,0.34885182,0.05835701,0.51936342,1,0,0
+"E014 deep, another mammal",15-s0125,hard,Urocyon cinereoargenteus,Vulpes vulpes,0,0,Neogale vison,0.11785738,0.12440055,0.22041221,0,0,0
+"E014 deep, another mammal",15-s0126,clear,Urocyon cinereoargenteus,Nyctereutes procyonoides,0,0,Vulpes vulpes,0.51641169,0.04512761,0.58785438,1,0,0
+"E014 deep, another mammal",15-s0127,clear,Urocyon cinereoargenteus,Canis familiaris,0,0,Nyctereutes procyonoides,0.36914532,0.08096807,0.50662811,1,0,0
+"E014 deep, another mammal",15-s0128,hard,Urocyon cinereoargenteus,Nyctereutes procyonoides,0,0,Vulpes vulpes,0.27340046,0.1789494,0.24561145,1,0,0
+"E014 deep, another mammal",15-s0129,hard,Ursus americanus,Canis familiaris,0,0,Sus scrofa,0.16947177,0.28279083,0.22249982,0,0,0
+"E014 deep, another mammal",15-s0130,hard,Ursus americanus,Sus scrofa,0,0,Canis familiaris,0.46977924,0.21933067,0.31389501,1,0,0
+"E014 deep, another mammal",15-s0131,hard,Ursus americanus,Sus scrofa,0,0,Halichoerus grypus,0.35601748,0.31371422,0.22723512,1,0,0
+"E014 deep, another mammal",15-s0132,hard,Ursus americanus,Sus scrofa,0,0,Canis familiaris,0.64381317,0.24434781,0.40468025,1,0,0
+"E014 deep, another mammal",15-s0133,hard,Ursus americanus,Sus scrofa,0,0,Canis familiaris,0.66276645,0.12218736,0.39782425,1,0,0
+"E014 deep, another mammal",15-s0134,clear,Ursus americanus,Meles meles,0,0,Nyctereutes procyonoides,0.36945565,0.39895002,0.31943551,0,0,0
+"E014 deep, another mammal",15-s0135,clear,Vombatus ursinus,Castor fiber,0,0,Lepus europaeus,0.0034402,0.98922611,0.17759531,0,0,1
+"E014 deep, another mammal",15-s0136,clear,Vombatus ursinus,Castor fiber,0,0,Lepus europaeus,0.01535558,0.96258246,0.17313974,0,0,1
+"E014 deep, another mammal",15-s0137,clear,Vombatus ursinus,Castor fiber,0,0,Ondatra zibethicus,0.18318448,0.77594763,0.28875307,0,0,1
+"E014 deep, another mammal",15-s0138,clear,Vombatus ursinus,Sus scrofa,0,0,Ovis aries,0.2074369,0.65932483,0.32605869,0,0,1
+"E014 deep, another mammal",15-s0139,hard,Wallabia bicolor,Sus scrofa,0,0,Ovis aries,0.37267591,0.45003504,0.27972909,0,0,0
+"E014 deep, another mammal",15-s0140,hard,Wallabia bicolor,Lepus europaeus,0,0,Ovis aries,0.02009468,0.93431955,0.22133321,0,0,0
+"E014 deep, another mammal",15-s0141,clear,Wallabia bicolor,Lepus europaeus,0,0,Oryctolagus cuniculus,0.37692878,0.26100798,0.35074521,1,0,0
+"E014 deep, another mammal",15-s0142,hard,Wallabia bicolor,Lepus europaeus,0,0,Capreolus capreolus,0.44946529,0.14633554,0.33470091,1,0,0
+"E014 deep, another mammal",15-s0143,hard,Wallabia bicolor,Sus scrofa,0,0,Capreolus capreolus,0.04330367,0.89789896,0.2608687,0,0,0
+"E014 deep, another mammal",15-s0144,hard,Wallabia bicolor,Ovis aries,0,0,Capreolus capreolus,0.09422173,0.55519986,0.1659437,0,0,0
+"E014 deep, another mammal",15-s0145,hard,Zalophus californianus,Halichoerus grypus,0,0,Phoca vitulina,0.56030882,0.11729514,0.36963246,1,0,1
