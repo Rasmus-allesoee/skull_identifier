@@ -41,6 +41,9 @@ including the current plan. A default is a starting point, never a veto on ideas
 - Split by physical individual and duplicate group before augmentation. Screens,
   crops, scans and alternate views of one skull travel together. Keep labels,
   accession text, file names and evaluation metadata out of model inputs.
+- For every new source, tabulate label against backdrop, provider and preparation
+  before scoring. Record confounds on its card in datasets/, not only in a report.
+  Check that the pictured animal and its locality match the name.
 - Explore on development data. Use a reserved test only for milestone estimates.
   Log the reason and version in that experiment. If test evidence guides design,
   reclassify it as development data and obtain a fresh test before final claims.
@@ -52,9 +55,10 @@ including the current plan. A default is a starting point, never a veto on ideas
 
 ## Implementation and Git
 
-- src/skullaudit/ owns discovery. Add src/skullid/ for inference and a separate
-  research harness when there is working code to put there. Inference must work
-  without benchmark keys, truth tables or a network connection to the harness.
+- src/skullaudit/ owns discovery, src/skullid/ inference and src/skullbench/ the
+  shared evaluator, masks, hashes and reference bank. Import those rather than
+  another experiment's folder, and promote code a second experiment needs.
+  Inference must work without benchmark keys, truth tables or the harness.
 - Keep source-specific assumptions in adapters and reusable behavior in tested
   modules. Prefer a simple file interface over a new service. Document inputs,
   outputs and failure modes when adding stages. See docs/workflow.md.

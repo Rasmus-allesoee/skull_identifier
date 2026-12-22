@@ -55,3 +55,10 @@ with particular attention to the repeated whiskered bat regression.
 references for known views. Preserve palatal RGB as the common comparison.
 Revisit a second-view requirement only with gains over both single views
 across independent styles, relevant relatives and varied jaw positions.
+
+**D011 · Judge progress outside Naturalis and distrust single-backdrop classes** —
+[E011](../experiments/E011-independent/README.md). Use the 51 independent skulls
+as the main development comparison beside any Naturalis score. Keep RGB as the
+reference, since the silhouette lost both slender squirrels it had right. Report
+a skull-on-black arm next to it. Fox recall inside Naturalis is not evidence of
+fox anatomy. Revisit once each label has references from several photographic styles.

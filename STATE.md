@@ -1,46 +1,43 @@
 # State · 22 December 2026
 
-**E010 complete · Retain palatal RGB and keep view identity explicit.**
-The biggest outstanding question is transfer beyond Naturalis. The goal
-is reliable identification of unfamiliar skulls in user photographs, ranked
-species suggestions and a calibrated higher-taxon fallback.
+**E011 complete · The reference roughly halves outside Naturalis.**
+The bottleneck is now robustness to new photographic styles. The goal is reliable
+identification of unfamiliar skulls in user photographs, ranked species
+suggestions and a calibrated higher-taxon fallback.
 
 ## Current evidence
 
-- [E010](experiments/E010-views/README.md) · [Coverage](results/E010/coverage.csv)
-  · [Paired cases](results/E010/paired.csv). Of 106 reviewed palates, 81 side
-  partners reviewed, 23 usable pairs, 25 unchecked. No new individuals.
-  Only four species with pairs in both collections (19 targets). At depth
-  one, RGB palate 86.6%, side 76.7%, both 81.1%. Mismatched views lost
-  21–29 points. Known views throughout. Preparation differs across sources.
-- [E009](experiments/E009-replication/README.md) remains the ten-label
-  development comparison. E008's silhouette challenger improved the mean
-  at depth two but missed all three whiskered bats. See D007–D010.
-  No independent phone, novel species or calibration evidence.
-- Keep all views, duplicates and derivatives of one physical specimen
-  together. Reuse earlier development groups only as such. Exclude prior
-  selections including rejected views from fresh acquisition.
+- [E011](experiments/E011-independent/README.md) · 51 independent skulls.
+  Mean recall over four species is 88% within Naturalis and 45% in other museums.
+  Finder foxes 8/17. The silhouette challenger got 49% and 9/17 but lost both
+  slender squirrels RGB had right, so RGB stays the reference. See D011.
+- All eight Naturalis foxes lie on blue grid paper. Blacking out the background
+  lifted museum foxes from 2/10 to 8/10 but helped neither squirrels nor finder
+  foxes. Post hoc lead, not a chosen method.
+- No bats outside Naturalis. Pine marten and weasel have one skull each. No
+  independent phone set, novel species or calibration evidence.
+- Inside Naturalis, [E009](experiments/E009-replication/README.md) is the ten-label
+  comparison and [E010](experiments/E010-views/README.md) covers views.
 
-## Local setup and replays
+## Setup and data
 
-- No live jobs, blockers or cloud spend. Intel Mac 16 GiB and ~17 GiB free
-  before E010. Added 99 MB in the private preview cache and ~9 MiB in runs.
-- Group freeze eec2d1f. Use .venv for make check and .local/e006 for ONNX.
-  See E010 report for replay and runs/E010/pairs.jpg and shapes.jpg for
-  local review. Keep earlier runs intact. No review sheets or ink derivatives
-  in model inputs. Push verified code, docs and compact results to public main.
-- [Source register](datasets/README.md) · [E001 overlap](results/E001/overlap.csv).
-  Existing links and nominal matches need photo, label, rights and duplicate
-  checks. The two collection codes so far share the same provider.
+- No live jobs or cloud spend. About 17 GiB free on the Intel Mac.
+- src/skullbench/ holds the shared evaluator, masks and locked 106-skull bank.
+  E007, E009 and E010 replay to identical tables with it.
+- Use .venv for make check and .local/e006 with PYTHONPATH=src for models.
+- Cards with confounds: [references](datasets/naturalis-palatal.md) ·
+  [independent panel](datasets/independent-palatal.md).
+- Unscored, for confirming one chosen change: 20 Smithsonian plantain squirrels
+  (runs/E011/reserve.json) and 102 finder fox observations.
+- E011 is committed locally and not pushed, as its brief asked for local work.
 
 ## Next prompt
 
-Start E011. Audit whether we can build a small independent development
-benchmark outside Naturalis for the current species. Check cached E001
-museum and field leads first. Prioritize actual skull photographs with
-credible labels, known views and independent specimens. Bound any selective
-retrieval before fetching and verify rights, duplicates and identifiers.
-Freeze eligible targets and competitors before scoring. Where feasible,
-compare the existing RGB reference and silhouette challenger on matched
-views. Report coverage gaps, preparation effects and species errors. Keep
-the work local. No outreach, cloud, fine-tuning, confidence claims or website work.
+Start E012. Find out what best closes the gap outside Naturalis, on the E011
+panel as development data. Compare two levers with the same evaluator: a stronger
+frozen image encoder, and references from several photographic styles with one
+source left out at a time. Run RGB and skull-on-black for each. State download
+sizes and licences before fetching any weights. Report every species, not only
+the mean, and check that fox gains do not turn squirrels into foxes. Freeze one
+change, then confirm it once on the unscored squirrels and finder foxes.
+Keep it local. No cloud, fine-tuning, outreach or website work.

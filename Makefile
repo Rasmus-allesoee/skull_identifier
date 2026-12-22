@@ -10,10 +10,10 @@ setup:
 test:
 	$(BIN)/python -m pytest
 lint:
-	$(BIN)/ruff check src tests
+	$(BIN)/ruff check src tests experiments
 	$(BIN)/ruff format --check src tests
 format:
-	$(BIN)/ruff check --fix src tests
+	$(BIN)/ruff check --fix src tests experiments
 	$(BIN)/ruff format src tests
 check: lint test
 

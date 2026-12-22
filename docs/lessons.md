@@ -41,3 +41,13 @@ Keep only findings that change how we work. Revise when stronger evidence arrive
   Some lateral files showed the palate again. Every retained RMNH whiskered
   bat had separate jaws while each ZMA animal had associated jaws. A view
   effect can also reflect preparation. [E010](../experiments/E010-views/README.md)
+- **Tabulate label against backdrop before trusting a class.** All eight fox
+  references were on grid paper, and fox recall fell from 100% to 2/10 in other
+  museums. The first warning sat in one report and never reached a handoff.
+  Known confounds now live on the dataset card. [E011](../experiments/E011-independent/README.md)
+- **Check the photograph against the name, even from a museum.** Two of 48
+  Smithsonian squirrel and fox records showed another animal. Dentition and the
+  image title exposed them. The aggregator's species field did not. A Paris
+  long-eared bat from Brazil proved to be another genus, found only after scoring.
+  Check locality against range before the freeze.
+  [E011](../experiments/E011-independent/README.md)

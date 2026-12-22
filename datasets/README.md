@@ -2,6 +2,9 @@
 
 [Results](../experiments/E001-global-audit.md) · [Tables](../results/E001/)
 
+**Cards in use** · [Naturalis palatal references](naturalis-palatal.md)
+· [Independent palatal panel](independent-palatal.md)
+
 Access and reuse are separate questions. Keep original identifiers, author,
 rights statement, retrieval date and derivative history. CC0 and CC BY are
 discovery filters. Review provider terms and attribution before use. Keep

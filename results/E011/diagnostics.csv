@@ -1,0 +1,45 @@
+check,truth,n,correct,false_fox
+collection reference,Callosciurus notatus,11,3,0
+collection reference,Sciurus vulgaris,2,2,0
+collection reference,Sundasciurus tenuis,6,2,0
+collection reference,Vulpes vulpes,10,2,0
+collection nearest skull,Callosciurus notatus,11,0,0
+collection nearest skull,Sciurus vulgaris,2,2,0
+collection nearest skull,Sundasciurus tenuis,6,2,0
+collection nearest skull,Vulpes vulpes,10,0,0
+collection bank mean removed,Callosciurus notatus,11,2,6
+collection bank mean removed,Sciurus vulgaris,2,1,6
+collection bank mean removed,Sundasciurus tenuis,6,2,6
+collection bank mean removed,Vulpes vulpes,10,9,6
+collection each mean removed,Callosciurus notatus,11,2,0
+collection each mean removed,Sciurus vulgaris,2,2,0
+collection each mean removed,Sundasciurus tenuis,6,0,0
+collection each mean removed,Vulpes vulpes,10,3,0
+collection pad,Callosciurus notatus,11,5,0
+collection pad,Sciurus vulgaris,2,2,0
+collection pad,Sundasciurus tenuis,6,1,0
+collection pad,Vulpes vulpes,10,2,0
+collection small,Callosciurus notatus,11,5,0
+collection small,Sciurus vulgaris,2,2,0
+collection small,Sundasciurus tenuis,6,2,0
+collection small,Vulpes vulpes,10,3,0
+field reference,Martes foina,2,2,0
+field reference,Martes martes,1,0,0
+field reference,Mustela nivalis,1,1,0
+field reference,Sciurus vulgaris,1,0,0
+field reference,Vulpes vulpes,17,8,0
+field nearest skull,Martes foina,2,2,0
+field nearest skull,Martes martes,1,0,0
+field nearest skull,Mustela nivalis,1,1,0
+field nearest skull,Sciurus vulgaris,1,1,0
+field nearest skull,Vulpes vulpes,17,9,0
+field bank mean removed,Martes foina,2,1,1
+field bank mean removed,Martes martes,1,1,1
+field bank mean removed,Mustela nivalis,1,1,1
+field bank mean removed,Sciurus vulgaris,1,0,1
+field bank mean removed,Vulpes vulpes,17,14,1
+field each mean removed,Martes foina,2,0,0
+field each mean removed,Martes martes,1,1,0
+field each mean removed,Mustela nivalis,1,1,0
+field each mean removed,Sciurus vulgaris,1,0,0
+field each mean removed,Vulpes vulpes,17,7,0

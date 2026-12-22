@@ -5,7 +5,7 @@ import math
 from pathlib import Path
 from statistics import mean
 
-from freeze11 import HERE, OUT, check_independent, reviewed
+from freeze11 import HERE, OUT, check_independent, reviewed, scored
 
 from skullbench import bank
 from skullbench.common import lock, write
@@ -52,10 +52,12 @@ def load():
         or set(cache["data"]) != {r["key"] for r in keep}
     ):
         raise ValueError("Stale features")
+    keep = scored(keep)
     poses = {}
     for pose, suffix in (("photographed", ""), ("left", "_left")):
         poses[pose] = {}
-        for k, v in cache["data"].items():
+        for k in (r["key"] for r in keep):
+            v = cache["data"][k]
             rgb, shape = (v.get(m + suffix, v[m]) for m in ("rgb", "shape"))
             poses[pose][k] = dict(rgb=rgb, fusion=unit(rgb) + unit(shape))
     return reference, features, keep, poses
@@ -161,3 +163,8 @@ if __name__ == "__main__":
     write(RESULTS / "panels.csv", panels(rows))
     for r in panels(rows):
         print(r)
+    for r in table(rows, loo):
+        if (r["depth"], r["pose"]) == ("all", "photographed") and r["n"] >= 5:
+            for arm in ARMS:
+                low, high = wilson(r[arm] * r["n"], r["n"])
+                print(r["kind"], r["truth"], arm, f"{r[arm]:.2f} [{low:.2f}, {high:.2f}]")

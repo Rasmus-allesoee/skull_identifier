@@ -5,13 +5,17 @@ import re
 from collections import Counter
 
 from PIL import Image, ImageDraw, ImageOps
-from probe import museum
+from probe import LABELS, museum
 from select11 import CACHE, HERE, OUT, source
+from triage import leads
 
 from skullbench import bank
 from skullbench.common import digest, distances, lock, orientations, rows, write
 
 MIN_SIDE = 200
+# Locked with the panel, then dropped after scoring because the label is wrong. MNHN
+# MO-1997-1828 is the holotype of Plecotus velatus, now Histiotus velatus, from Brazil.
+WITHDRAWN = {"11-17"}
 # Quarter turns that bring the snout to the left, the most common bank pose.
 TURN = {"left": None, "up": Image.Transpose.ROTATE_90, "down": Image.Transpose.ROTATE_270}
 TURN["right"] = Image.Transpose.ROTATE_180
@@ -67,6 +71,11 @@ def reviewed():
     return panel, keep, images
 
 
+def scored(keep):
+    """The locked panel without skulls whose label was later disproved."""
+    return [r for r in keep if r["key"] not in WITHDRAWN]
+
+
 def check_independent(keep, reference):
     """No shared identifier, file, crop or collection with the Naturalis bank."""
     seen = {v for r in reference for v in (r["file"], r["pixels"], r["url"], r["key"])}
@@ -77,6 +86,29 @@ def check_independent(keep, reference):
         seen |= ids
     if {r["source"] for r in keep} & {r["collection"] for r in reference}:
         raise ValueError("Naturalis specimen")
+
+
+def coverage(panel, keep, reserve):
+    """Open-licence records seen, chosen, held or withdrawn, and scored for every label and source."""
+    seen = {(r["label"], r["source"], r["record"]) for r in leads()}
+    kept = {r["key"] for r in keep}
+    table = []
+    for label in LABELS:
+        for src in sorted({s for k, s, _ in seen if k == label}) or ["none"]:
+            chosen = [r for r in panel if (r["label"], r["source"]) == (label, src)]
+            n = sum(r["key"] in kept for r in chosen)
+            table.append(
+                dict(
+                    label=label,
+                    source=src,
+                    open_records=sum((k, s) == (label, src) for k, s, _ in seen),
+                    selected=len(chosen),
+                    held=len(chosen) - n,
+                    scored=n,
+                    reserve=sum((r["label"], r["source"]) == (label, src) for r in reserve),
+                )
+            )
+    return table
 
 
 def upright(im, snout):
@@ -110,6 +142,7 @@ if __name__ == "__main__":
         "reserve conflicts",
         [r["catalog"] for r in reserve if conflicts(r["label"], r["record"])],
     )
+    write(HERE.parents[1] / "results/E011/coverage.csv", coverage(panel, scored(keep), reserve))
     sheet = Image.new("RGB", (8 * 190, 206 * ((len(keep) + 7) // 8)), "#444")
     for i, r in enumerate(keep):
         small = upright(images[r["key"]], r["snout"]).copy()

@@ -14,8 +14,8 @@
 | data/, runs/, scratch/ | Ignored inputs, generated outputs and disposable work |
 
 A new dataset card needs a source/version, permissions, sampling unit, inclusion
-criteria, duplicate policy, role and known failure modes. Add detail only when
-it changes interpretation. A new experiment can be four paragraphs answering
+criteria, duplicate policy, role and known confounds, since cards carry warnings
+between experiments. Add detail only when it changes interpretation. A new experiment can be four paragraphs answering
 what we asked, what we ran, what happened and what changes next. Include the
 command, data snapshot, split, random seed and evaluator where relevant.
 When multiple runs matter, give each a local directory and keep a small table

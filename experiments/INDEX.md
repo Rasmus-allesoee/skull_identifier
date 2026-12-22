@@ -12,3 +12,4 @@
 | [E008](E008-background/README.md) | Does foreground segmentation improve transfer? | Retain original crops. Test the exploratory original + silhouette combination on fresh groups. |
 | [E009](E009-replication/README.md) | Does adding a silhouette help on fresh specimens? | +2.7 points at matched depth two. Keep fusion as a challenger after a repeated whiskered bat regression. |
 | [E010](E010-views/README.md) | How costly is a different view and does a second help? | Mismatched RGB lost 21–29 points across four labels. Keep views explicit and paired capture optional. |
+| [E011](E011-independent/README.md) | Does the reference work outside Naturalis? | 45% across four species in other museums, 8/17 finder foxes. Naturalis foxes all share a grid background. Fix reference diversity before adding species. |

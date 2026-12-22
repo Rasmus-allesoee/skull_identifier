@@ -2,7 +2,7 @@
 
 An animal skull identifier for [Skull Collection](https://github.com/Rasmus-allesoee/skull_website). The research goal is to identify a previously unseen specimen from one or more photographs and know when the evidence supports only a broader taxon.
 
-**Status** · [View comparison](experiments/E010-views/README.md) on 23 paired museum skulls. Matching the reference view mattered more than adding a second RGB view across collections. Field performance and confidence remain untested.
+**Status** · [First test outside Naturalis](experiments/E011-independent/README.md) on 51 independent skulls. The reference that gets 88% of four species right within Naturalis gets 45% in other museums and 8 of 17 foxes photographed by finders. Not ready for real use. Confidence remains untested.
 
 [Current state](STATE.md) · [Research plan](docs/plan.md) · [Experiments](experiments/INDEX.md) · [Source inventory](datasets/README.md) · [Working agreement](AGENTS.md)
 
