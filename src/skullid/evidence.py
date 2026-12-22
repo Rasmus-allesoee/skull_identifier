@@ -1,0 +1,64 @@
+"""Combine an image score with optional measurements. What is not given changes nothing.
+
+Every input becomes a probability per species and the probabilities are multiplied. Skull
+length is the first measurement. Others, such as find location, can join as further terms.
+"""
+
+import math
+from statistics import mean
+
+SPAN = (5.0, 1000.0)  # mm, from the smallest bats to whales in spirit
+OUTLIER = 0.05  # chance that a stated length is wrong altogether
+ERROR = dict(exact=0.03, rough=0.15)  # relative, one standard deviation
+SHARPNESS = tuple(2.0**k for k in range(0, 9))
+
+
+def fit_lengths(lengths, labels):
+    """Mean log length per species and one spread shared by all of them."""
+    groups = {}
+    for mm, label in zip(lengths, labels, strict=True):
+        if not SPAN[0] <= mm <= SPAN[1]:
+            raise ValueError("Length out of range")
+        groups.setdefault(label, []).append(math.log(mm))
+    freedom = sum(map(len, groups.values())) - len(groups)
+    if freedom < 1:
+        raise ValueError("Need repeated species")
+    centres = {k: mean(v) for k, v in groups.items()}
+    spread = math.sqrt(sum((x - centres[k]) ** 2 for k, v in groups.items() for x in v) / freedom)
+    return dict(centres=centres, spread=spread)
+
+
+def length_terms(model, mm, how="exact"):
+    """Likelihood of a stated length for each species. None when there is no length."""
+    if mm is None:
+        return None
+    if not SPAN[0] <= mm <= SPAN[1]:
+        raise ValueError("Length out of range")
+    x, wide = math.log(mm), math.hypot(model["spread"], ERROR[how])
+    flat = OUTLIER / math.log(SPAN[1] / SPAN[0])
+    scale = (1 - OUTLIER) / (wide * math.sqrt(2 * math.pi))
+    return {
+        k: flat + scale * math.exp(-(((x - c) / wide) ** 2) / 2)
+        for k, c in model["centres"].items()
+    }
+
+
+def posterior(scores, sharpness, *terms):
+    """Species probabilities from image similarities and any available terms."""
+    best = max(scores.values())
+    weight = {k: math.exp(sharpness * (s - best)) for k, s in scores.items()}
+    for term in terms:
+        if term is not None:
+            weight = {k: w * term[k] for k, w in weight.items()}
+    total = sum(weight.values())
+    return {k: w / total for k, w in weight.items()}
+
+
+def fit_sharpness(scores, labels):
+    """How strongly similarity differences count, by likelihood on skulls left out."""
+
+    def loss(sharpness):
+        pairs = zip(scores, labels, strict=True)
+        return -sum(math.log(max(posterior(s, sharpness)[k], 1e-12)) for s, k in pairs)
+
+    return min(SHARPNESS, key=loss)

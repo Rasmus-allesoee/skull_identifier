@@ -73,3 +73,31 @@ in, and at most one more skull is falsely called a fox either way.
 Freeze one input, one reference bank and the length rule in frozen.json. Everything else,
 such as learning style from real finds, is exploratory. The fresh set is then development
 data. No fresh martens, weasels or red squirrels remain on iNaturalist for a second test.
+
+## Amendment 1, after the first fresh scores
+
+**Seen so far.** RGB scores 50.7% species and 71.4% family, skull-on-black 41.4% and 81.1%.
+RGB names 37 of 38 foxes but also calls 18 other skulls foxes, so it wins on species and fails
+the family condition. Neither can be frozen with Naturalis references alone. Added references
+fail the rule for sources left out, because earlier finds are nearly all foxes. With every
+source in and only the tested observer out, RGB reaches 75.5% and 93.4%. Length misses its
+squirrel condition with both recipes.
+
+**Next.** Tested skulls and everything by their observer always stay out of references and
+of any fitting. Ten folds by observer or museum skull. Compare on all 202 skulls outside
+Naturalis and on the fresh five species:
+
+1. RGB, black, plain, and the mean of RGB and black similarity.
+2. References averaged over all skulls, or first within Naturalis, museums and finds.
+3. Style learned from synthetic renderings only, or also from real skulls of one species
+   photographed by different people and museums.
+4. **Uncovered species.** Remove every outside reference of one species and test its outside
+   skulls. This is the situation of all bats and Asian squirrels in finds today. Try a borrowed
+   style: move the Naturalis mean of an uncovered species by the average shift of covered ones.
+
+**Rule.** Freeze the setting with the highest mean recall over species with five or more
+outside skulls, if it has at most four false foxes among the fresh skulls and its recall on
+uncovered species is no lower than that of RGB with the same references. Within one
+point take the simpler one. Then repeat the length test on top of it, with one added spread
+for regional size differences, estimated without the tested source. These choices use the
+fresh skulls, so the result is a development estimate.

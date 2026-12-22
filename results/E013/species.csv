@@ -1,0 +1,117 @@
+recipe,part,kind,truth,n,species,family,low,high
+reference,all,field,Martes foina,22,11,18,0.30721805,0.69278195
+reference,all,field,Martes martes,13,4,13,0.12680497,0.57631112
+reference,all,field,Mustela nivalis,1,0,1,0.0,0.79345671
+reference,all,field,Sciurus vulgaris,15,1,3,0.01186659,0.29817078
+reference,all,field,Vulpes vulpes,38,13,13,0.2121222,0.50108188
+reference,all,collection,Martes martes,1,1,1,0.20654329,1.0
+reference,all,collection,Mustela nivalis,11,3,3,0.09745881,0.56565029
+reference,all,collection,Sciurus vulgaris,1,0,1,0.0,0.79345671
+reference,clear,field,Martes foina,12,5,8,0.19325746,0.68049266
+reference,clear,field,Martes martes,8,2,8,0.07147769,0.59073012
+reference,clear,field,Mustela nivalis,1,0,1,0.0,0.79345671
+reference,clear,field,Sciurus vulgaris,8,1,3,0.02241691,0.47089481
+reference,clear,field,Vulpes vulpes,24,9,9,0.21159133,0.57290381
+reference,clear,collection,Martes martes,1,1,1,0.20654329,1.0
+reference,clear,collection,Mustela nivalis,11,3,3,0.09745881,0.56565029
+reference,clear,collection,Sciurus vulgaris,1,0,1,0.0,0.79345671
+reference,hard,field,Martes foina,10,6,10,0.31266955,0.83182242
+reference,hard,field,Martes martes,5,2,5,0.11761823,0.76928007
+reference,hard,field,Sciurus vulgaris,7,0,0,0.0,0.35433884
+reference,hard,field,Vulpes vulpes,14,4,4,0.11721188,0.54649541
+reference,research grade,field,Martes foina,18,9,15,0.29030704,0.70969296
+reference,research grade,field,Martes martes,11,3,11,0.09745881,0.56565029
+reference,research grade,field,Sciurus vulgaris,9,1,2,0.01989037,0.43500621
+reference,research grade,field,Vulpes vulpes,36,13,13,0.22475387,0.5242522
+reference,after snapshot,field,Martes foina,14,7,11,0.26798868,0.73201132
+reference,after snapshot,field,Martes martes,9,4,9,0.18877543,0.73335265
+reference,after snapshot,field,Mustela nivalis,1,0,1,0.0,0.79345671
+reference,after snapshot,field,Sciurus vulgaris,5,0,0,0.0,0.43449149
+reference,after snapshot,field,Vulpes vulpes,20,7,7,0.18118955,0.56714949
+plain,all,field,Martes foina,22,3,22,0.04748917,0.33335412
+plain,all,field,Martes martes,13,2,13,0.04325726,0.42235171
+plain,all,field,Mustela nivalis,1,1,1,0.20654329,1.0
+plain,all,field,Sciurus vulgaris,15,11,15,0.4804911,0.89102724
+plain,all,field,Vulpes vulpes,38,26,26,0.52543944,0.8091558
+plain,all,collection,Martes martes,1,0,1,0.0,0.79345671
+plain,all,collection,Mustela nivalis,11,6,6,0.28008776,0.78729042
+plain,all,collection,Sciurus vulgaris,1,0,1,0.0,0.79345671
+plain,clear,field,Martes foina,12,3,12,0.08894004,0.53231034
+plain,clear,field,Martes martes,8,2,8,0.07147769,0.59073012
+plain,clear,field,Mustela nivalis,1,1,1,0.20654329,1.0
+plain,clear,field,Sciurus vulgaris,8,7,8,0.52910519,0.97758309
+plain,clear,field,Vulpes vulpes,24,18,18,0.55100175,0.88000797
+plain,clear,collection,Martes martes,1,0,1,0.0,0.79345671
+plain,clear,collection,Mustela nivalis,11,6,6,0.28008776,0.78729042
+plain,clear,collection,Sciurus vulgaris,1,0,1,0.0,0.79345671
+plain,hard,field,Martes foina,10,0,10,0.0,0.27754017
+plain,hard,field,Martes martes,5,0,5,0.0,0.43449149
+plain,hard,field,Sciurus vulgaris,7,4,7,0.25045423,0.84178308
+plain,hard,field,Vulpes vulpes,14,8,8,0.32590267,0.7861949
+plain,research grade,field,Martes foina,18,2,18,0.03101887,0.32800245
+plain,research grade,field,Martes martes,11,2,11,0.0513666,0.47698614
+plain,research grade,field,Sciurus vulgaris,9,7,9,0.45258334,0.93677624
+plain,research grade,field,Vulpes vulpes,36,25,25,0.53143421,0.8199573
+plain,after snapshot,field,Martes foina,14,3,14,0.07571248,0.47589724
+plain,after snapshot,field,Martes martes,9,1,9,0.01989037,0.43500621
+plain,after snapshot,field,Mustela nivalis,1,1,1,0.20654329,1.0
+plain,after snapshot,field,Sciurus vulgaris,5,5,5,0.56550851,1.0
+plain,after snapshot,field,Vulpes vulpes,20,14,14,0.48102322,0.85452473
+rgb,all,field,Martes foina,22,5,12,0.10122891,0.43440356
+rgb,all,field,Martes martes,13,0,5,0.0,0.22810184
+rgb,all,field,Mustela nivalis,1,1,1,0.20654329,1.0
+rgb,all,field,Sciurus vulgaris,15,10,15,0.41713125,0.84823899
+rgb,all,field,Vulpes vulpes,38,37,37,0.86504822,0.99533953
+rgb,all,collection,Martes martes,1,0,1,0.0,0.79345671
+rgb,all,collection,Mustela nivalis,11,7,7,0.35379678,0.84833776
+rgb,all,collection,Sciurus vulgaris,1,1,1,0.20654329,1.0
+rgb,clear,field,Martes foina,12,3,7,0.08894004,0.53231034
+rgb,clear,field,Martes martes,8,0,3,0.0,0.32441562
+rgb,clear,field,Mustela nivalis,1,1,1,0.20654329,1.0
+rgb,clear,field,Sciurus vulgaris,8,7,8,0.52910519,0.97758309
+rgb,clear,field,Vulpes vulpes,24,24,24,0.86201942,1.0
+rgb,clear,collection,Martes martes,1,0,1,0.0,0.79345671
+rgb,clear,collection,Mustela nivalis,11,7,7,0.35379678,0.84833776
+rgb,clear,collection,Sciurus vulgaris,1,1,1,0.20654329,1.0
+rgb,hard,field,Martes foina,10,2,5,0.05668095,0.50984315
+rgb,hard,field,Martes martes,5,0,2,0.0,0.43449149
+rgb,hard,field,Sciurus vulgaris,7,3,7,0.15821692,0.74954577
+rgb,hard,field,Vulpes vulpes,14,13,13,0.6853073,0.98727811
+rgb,research grade,field,Martes foina,18,4,10,0.09000782,0.45215026
+rgb,research grade,field,Martes martes,11,0,3,0.0,0.25884002
+rgb,research grade,field,Sciurus vulgaris,9,7,9,0.45258334,0.93677624
+rgb,research grade,field,Vulpes vulpes,36,36,36,0.90357817,1.0
+rgb,after snapshot,field,Martes foina,14,4,7,0.11721188,0.54649541
+rgb,after snapshot,field,Martes martes,9,0,3,0.0,0.29915275
+rgb,after snapshot,field,Mustela nivalis,1,1,1,0.20654329,1.0
+rgb,after snapshot,field,Sciurus vulgaris,5,4,5,0.37552826,0.96377684
+rgb,after snapshot,field,Vulpes vulpes,20,19,19,0.76386411,0.99111878
+black,all,field,Martes foina,22,3,17,0.04748917,0.33335412
+black,all,field,Martes martes,13,3,11,0.08179379,0.50256874
+black,all,field,Mustela nivalis,1,1,1,0.20654329,1.0
+black,all,field,Sciurus vulgaris,15,4,15,0.10897276,0.5195089
+black,all,field,Vulpes vulpes,38,26,26,0.52543944,0.8091558
+black,all,collection,Martes martes,1,1,1,0.20654329,1.0
+black,all,collection,Mustela nivalis,11,8,8,0.43434971,0.90254119
+black,all,collection,Sciurus vulgaris,1,1,1,0.20654329,1.0
+black,clear,field,Martes foina,12,3,9,0.08894004,0.53231034
+black,clear,field,Martes martes,8,3,7,0.13684176,0.69426215
+black,clear,field,Mustela nivalis,1,1,1,0.20654329,1.0
+black,clear,field,Sciurus vulgaris,8,3,8,0.13684176,0.69426215
+black,clear,field,Vulpes vulpes,24,18,18,0.55100175,0.88000797
+black,clear,collection,Martes martes,1,1,1,0.20654329,1.0
+black,clear,collection,Mustela nivalis,11,8,8,0.43434971,0.90254119
+black,clear,collection,Sciurus vulgaris,1,1,1,0.20654329,1.0
+black,hard,field,Martes foina,10,0,8,0.0,0.27754017
+black,hard,field,Martes martes,5,0,4,0.0,0.43449149
+black,hard,field,Sciurus vulgaris,7,1,7,0.02567896,0.5131345
+black,hard,field,Vulpes vulpes,14,8,8,0.32590267,0.7861949
+black,research grade,field,Martes foina,18,3,13,0.0583647,0.392225
+black,research grade,field,Martes martes,11,3,9,0.09745881,0.56565029
+black,research grade,field,Sciurus vulgaris,9,4,9,0.18877543,0.73335265
+black,research grade,field,Vulpes vulpes,36,25,25,0.53143421,0.8199573
+black,after snapshot,field,Martes foina,14,2,12,0.04009307,0.39941908
+black,after snapshot,field,Martes martes,9,2,7,0.06322376,0.54741666
+black,after snapshot,field,Mustela nivalis,1,1,1,0.20654329,1.0
+black,after snapshot,field,Sciurus vulgaris,5,4,5,0.37552826,0.96377684
+black,after snapshot,field,Vulpes vulpes,20,12,12,0.38657794,0.78119603
