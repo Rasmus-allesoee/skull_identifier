@@ -1,0 +1,57 @@
+key,status,quality,box,note
+12-01,keep,clear,"[70, 210, 1930, 1305]",
+12-02,keep,hard,"[630, 231, 1970, 989]",string across arch
+12-03,keep,clear,"[80, 220, 1935, 1275]",
+12-04,keep,clear,"[75, 230, 1930, 1292]",
+12-05,keep,clear,"[60, 205, 1955, 1383]",
+12-06,keep,clear,"[40, 175, 1955, 1312]",
+12-07,keep,clear,"[55, 135, 1950, 1302]",
+12-08,keep,clear,"[40, 135, 1955, 1247]",
+12-09,keep,clear,"[85, 165, 1924, 1223]",
+12-10,keep,clear,"[60, 255, 1935, 1289]",
+12-11,keep,clear,"[70, 125, 1950, 1237]",
+12-12,keep,clear,"[50, 150, 1949, 1344]",
+12-13,keep,clear,"[60, 160, 1935, 1288]",
+12-14,keep,clear,"[60, 210, 1950, 1321]",
+12-15,keep,clear,"[70, 165, 1945, 1239]",
+12-16,keep,clear,"[65, 195, 1945, 1319]",
+12-17,keep,clear,"[60, 170, 1930, 1262]",
+12-18,keep,clear,"[85, 240, 1925, 1368]",
+12-19,keep,clear,"[75, 180, 1940, 1263]",
+12-20,keep,clear,"[55, 220, 1950, 1294]",
+12-21,keep,clear,"[69, 143, 461, 809]",
+12-22,keep,hard,"[102, 123, 840, 599]","oblique, fingers"
+12-23,keep,hard,"[372, 655, 637, 1024]",cut by frame
+12-24,hold,,,palate and rostrum missing
+12-25,hold,,,palate and rostrum missing
+12-26,hold,,,seen from above
+12-27,hold,,,side view dominates
+12-28,keep,clear,"[223, 113, 622, 922]",
+12-29,keep,clear,"[98, 102, 490, 891]",
+12-30,keep,hard,"[77, 430, 622, 829]",rostrum missing
+12-31,keep,hard,"[207, 164, 768, 952]",jaw alongside
+12-32,keep,hard,"[193, 133, 582, 794]",rostrum broken
+12-33,keep,clear,"[150, 236, 461, 870]",
+12-34,keep,clear,"[146, 195, 538, 911]",
+12-35,keep,clear,"[113, 261, 840, 660]",
+12-36,keep,clear,"[154, 70, 809, 411]",
+12-37,hold,,,seen from behind
+12-38,keep,hard,"[113, 200, 952, 617]","dried tissue, fingers"
+12-39,hold,,,palate broken away
+12-40,keep,hard,"[69, 328, 622, 676]",oblique
+12-41,keep,clear,"[152, 164, 526, 922]",
+12-42,keep,clear,"[266, 223, 932, 622]",
+12-43,keep,clear,"[123, 133, 538, 916]",
+12-44,keep,hard,"[131, 195, 545, 932]",soil and grass
+12-45,keep,hard,"[51, 246, 942, 745]","dried tissue, needles"
+12-46,keep,clear,"[192, 51, 622, 804]",
+12-47,keep,clear,"[161, 164, 561, 927]",
+12-48,hold,,,fragments
+12-49,keep,hard,"[230, 399, 568, 737]","dark, stick across palate"
+12-50,keep,hard,"[266, 69, 748, 578]","oblique, grass"
+12-51,keep,clear,"[256, 10, 778, 1014]",
+12-52,keep,clear,"[123, 205, 522, 870]",
+12-53,keep,clear,"[113, 81, 922, 501]",
+12-54,keep,clear,"[40, 184, 449, 947]",
+12-55,keep,hard,"[36, 23, 799, 443]",broken palate and arches
+12-56,keep,hard,"[246, 184, 860, 599]","oblique, leaf"
