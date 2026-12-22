@@ -1,7 +1,7 @@
 """Learn photographic style from synthetic renderings of Naturalis skulls, then suppress it.
 
-python -m skullbench.style ENCODER [THREADS] renders and embeds every Naturalis skull on
-new grounds and in new light. Queries are never altered. All ten species get the same
+python -m skullbench.style ENCODER [THREADS] [SET rgb] renders and embeds every Naturalis
+skull on new grounds and in new light. Queries are never altered. All species get the same
 treatment, so a rendered ground cannot point at a species.
 """
 
@@ -60,33 +60,40 @@ def render(im, mask, name, seed):
     return dict(rgb=rgb, black=black)
 
 
-def path(encoder):
-    return OUT / f"{encoder}.synthetic.json"
+def path(encoder, name=BANK):
+    middle = "" if name == BANK else name + "."
+    return OUT / f"{encoder}.{middle}synthetic.json"
 
 
-def encode(encoder, threads):
-    records, crops, masks = sets.load(BANK)
+def museum(records):
+    """Naturalis skulls of a set. Older sets hold nothing else and carry no kind."""
+    return [r for r in records if r.get("kind", "naturalis") == "naturalis"]
+
+
+def encode(encoder, threads, name=BANK, inputs=INPUTS):
+    records, crops, masks = sets.load(name)
+    records = museum(records)
     model = Encoder(encoder, WEIGHTS[encoder], threads)
     data = {}
     for r in records:
         k = r["key"]
         seed = int(digest("E012:" + k)[:8], 16)
         images = [render(crops[k], masks[k], s, seed + i) for i, s in enumerate(STYLES)]
-        data[k] = {m: [model(im[m]) for im in images] for m in INPUTS}
-    head = dict(model=SPECS[encoder].sha, set=lock_of(BANK), styles=STYLES)
-    path(encoder).write_text(json.dumps(dict(head=head, data=data)))
+        data[k] = {m: [model(im[m]) for im in images] for m in inputs}
+    head = dict(model=SPECS[encoder].sha, set=lock_of(name), styles=STYLES)
+    path(encoder, name).write_text(json.dumps(dict(head=head, data=data)))
 
 
-def stacks(encoder, bank):
+def stacks(encoder, bank, name=BANK, inputs=INPUTS):
     """Skulls x (photograph + renderings) x features for each input, unit length."""
-    stored = json.loads(path(encoder).read_text())
-    head = dict(model=SPECS[encoder].sha, set=lock_of(BANK), styles=STYLES)
+    stored = json.loads(path(encoder, name).read_text())
+    head = dict(model=SPECS[encoder].sha, set=lock_of(name), styles=STYLES)
     if stored["head"] != json.loads(json.dumps(head)):
         raise ValueError("Stale features")
-    plain = vectors(encoder, BANK)
+    plain = vectors(encoder, name)
     return {
         m: unit([[plain[r["key"]][m], *stored["data"][r["key"]][m]] for r in bank])
-        for m in INPUTS
+        for m in inputs
     }
 
 
@@ -141,4 +148,9 @@ def leave_one_out(views, labels, shrinkage):
 
 
 if __name__ == "__main__":
-    encode(sys.argv[1], int(sys.argv[2]) if sys.argv[2:] else 2)
+    encode(
+        sys.argv[1],
+        int(sys.argv[2]) if sys.argv[2:] else 2,
+        *sys.argv[3:4],
+        sys.argv[4:] or INPUTS,
+    )

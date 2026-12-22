@@ -1,6 +1,6 @@
 """Embed a locked image set as photographed and on black. Resumes from finished skulls.
 
-python -m skullbench.features ENCODER SET [THREADS]
+python -m skullbench.features ENCODER SET [THREADS] [rgb]
 Vectors stay in runs/features and are refused when the weights or the set have changed.
 """
 
@@ -21,6 +21,11 @@ BANK = "naturalis-palatal-images-v1"
 PANEL = "independent-palatal-v1"
 CONFIRM = "confirm-fox-squirrel-v1"
 FRESH = "fresh-palatal-v1"
+# Thirty northern European mammals, photographs only. The confirmation sets came later.
+NORTH = "north-references-v1"
+NORTH_TEST = "north-confirmation-v1"
+STRANGERS = "strangers-tuning-v1"
+STRANGERS_TEST = "strangers-confirmation-v1"
 
 
 def lock_of(name):
@@ -36,7 +41,7 @@ def vectors(encoder, name):
     head, *lines = map(json.loads, cache(encoder, name).read_text().splitlines())
     if head != dict(model=SPECS[encoder].sha, set=lock_of(name)):
         raise ValueError("Stale features")
-    return {x["key"]: {m: x[m] for m in INPUTS} for x in lines}
+    return {x["key"]: {m: x[m] for m in INPUTS if m in x} for x in lines}
 
 
 if __name__ == "__main__":
@@ -48,13 +53,13 @@ if __name__ == "__main__":
         path.write_text(json.dumps(dict(model=SPECS[encoder].sha, set=lock_of(name))) + "\n")
     done = vectors(encoder, name)
     encode = Encoder(encoder, WEIGHTS[encoder], int(sys.argv[3]) if sys.argv[3:] else 2)
+    wanted = sys.argv[4:] or INPUTS
     with path.open("a") as f:
         for r in records:
             k = r["key"]
             if k not in done:
-                row = dict(
-                    key=k, rgb=encode(crops[k]), black=encode(on_black(crops[k], masks[k]))
-                )
+                images = dict(rgb=crops[k], black=on_black(crops[k], masks[k]))
+                row = dict(key=k) | {m: encode(images[m]) for m in wanted}
                 f.write(json.dumps(row) + "\n")
                 f.flush()
     print(encoder, name, len(vectors(encoder, name)), "skulls")
