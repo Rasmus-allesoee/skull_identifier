@@ -34,6 +34,12 @@ DEEP = "deep-references-v1"
 DEEP_TEST = "deep-confirmation-v1"
 OUTSIDE = "outside-references-v1"
 OUTSIDE_TEST = "outside-confirmation-v1"
+# Skulls from below, above and the side. Rows carry view, and earlier sets show palates only.
+VIEWS = "views-references-v1"
+VIEWS_TEST = "views-confirmation-v1"
+VIEWS_MUSEUM = "views-museum-v1"
+VIEWS_OUTSIDE = "views-outside-v1"
+VIEWS_STRANGERS = "views-strangers-v1"
 
 
 def lock_of(name):

@@ -94,9 +94,9 @@ def score(model, x):
 
 
 class Glance:
-    """DINOv2-S at 112 pixels in batches. About six times quicker, enough to spot bones."""
+    """DINOv2-S in batches. At 112 pixels it is several times quicker and still spots bones."""
 
-    def __init__(self, path, threads=1):
+    def __init__(self, path, threads=1, side=112):
         import onnxruntime as ort
 
         options = ort.SessionOptions()
@@ -105,12 +105,13 @@ class Glance:
         self.session = ort.InferenceSession(
             str(path), options, providers=["CPUExecutionProvider"]
         )
-        self.input = self.session.get_inputs()[0].name
+        self.input, self.side = self.session.get_inputs()[0].name, side
 
     def __call__(self, images):
         batch = []
         for im in images:
-            small = ImageOps.pad(im, (112, 112), method=Image.Resampling.BICUBIC, color="black")
+            size = (self.side, self.side)
+            small = ImageOps.pad(im, size, method=Image.Resampling.BICUBIC, color="black")
             values = (np.asarray(small, np.float32) / 255 - IMAGENET[0]) / IMAGENET[1]
             batch.append(values.transpose(2, 0, 1))
         return self.session.run(None, {self.input: np.stack(batch).astype(np.float32)})[0][:, 0]
