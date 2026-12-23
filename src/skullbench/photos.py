@@ -149,3 +149,23 @@ def read(place):
     with open(path, "rb") as f:
         f.seek(offset)
         return f.read(size)
+
+
+def nearby(root, place, threads=24):
+    """Copy every archive and loose photograph to the machine's own disk, where random reads are quick.
+
+    Loose files come one request at a time over the network, so many threads save minutes.
+    """
+    import shutil
+
+    place = Path(place)
+    paths = [p for p in Path(root).rglob("*") if p.suffix in (".tar", ".jpg")]
+
+    def copy(path):
+        target = place / path.relative_to(root)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(path, target)
+
+    with ThreadPoolExecutor(threads) as pool:
+        list(pool.map(copy, paths))
+    return place

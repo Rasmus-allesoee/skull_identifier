@@ -6,3 +6,4 @@ Pygments==2.21.0
 pytest==9.2.0
 ruff==0.17.8
 numpy==2.2.6
+scipy==1.18.1

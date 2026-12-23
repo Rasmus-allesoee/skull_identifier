@@ -4,7 +4,7 @@ import json
 import pytest
 
 from skullaudit import commons, finds
-from skullbench import photos
+from skullbench import photos, wide
 
 
 def test_sweep_goes_on_after_a_short_page(tmp_path):
@@ -77,3 +77,28 @@ def test_commons_is_asked_for_a_prepared_size():
     assert commons.smaller(url, 1800) == small
     assert commons.smaller(url, 1000).endswith("/960px-Skull.jpeg")
     assert commons.smaller(url, 400) == url
+
+
+def test_photographs_are_found_again_in_archives_and_folders(tmp_path):
+    (tmp_path / "in/set-1").mkdir(parents=True)
+    (tmp_path / "in/set-1/a.jpg").write_bytes(b"loose")
+    shards = photos.Shards(tmp_path / "in/crops")
+    shards.add("crops/7.jpg", b"packed")
+    shards.close()
+    places = photos.index(photos.nearby(tmp_path / "in", tmp_path / "out"))
+    assert {k: photos.read(v) for k, v in places.items()} == {
+        "set-1/a.jpg": b"loose",
+        "crops/7.jpg": b"packed",
+    }
+
+
+def test_a_source_can_be_left_out_without_its_reviewed_photographs():
+    row = dict(label="fox", view="side")
+    rows = [
+        *(row | dict(role="teach", world="finds", reviewed="0") for _ in range(5)),
+        *(row | dict(role="teach", world="naturalis", reviewed="0") for _ in range(5)),
+        row | dict(role="teach", world="naturalis", reviewed="1"),
+        row | dict(role="check", world="naturalis", reviewed="1"),
+    ]
+    assert wide.share(rows, 3).tolist().count(True) == 3 + 3 + 1
+    assert wide.share(rows, 99, ["naturalis"]).nonzero()[0].tolist() == [0, 1, 2, 3, 4, 10, 11]

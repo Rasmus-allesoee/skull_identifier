@@ -12,12 +12,14 @@ from pathlib import Path
 from leads17 import OUT, leads
 from select17 import AGAIN, CHECKED, NEVER, SURE, VIEWS, chances
 
-from skullbench import sets
+from skullbench import look, sets
 from skullbench.common import digest, rows, write
 from skullbench.sides import fold, genus_fold
 from skullid.species import SPECIES
 
 TABLE = OUT / "upload/teach/teach.csv"
+LOOKED = Path(__file__).resolve().parent / "looked.csv"
+CROPPED = OUT / "museum-crops"  # tables of the crops that cards.py cut out
 UNSEEN = OUT / "unseen.json"  # finders and photographs of the locked test, written by freeze17.py
 SAME = {"Neovison vison": "Neogale vison", "Mustela vison": "Neogale vison"}
 LISTED = {k.split()[0] for k in SPECIES}
@@ -89,18 +91,23 @@ def sorted_finds(find, seen):
 
 
 def museum(find, checked):
-    """Naturalis skulls from Commons, without those that already sit in a set."""
+    """Naturalis skulls from Commons, without those that already sit in a set or had no clear cranium."""
+    cut = {r["id"] for p in CROPPED.glob("museum-?.csv") for r in rows(p)}
+    cut -= {r["id"] for r in rows(LOOKED.with_name("tagged.csv"))}  # a card or tag is still in the crop
     for r in rows(OUT / "upload/museum/museum.csv"):
+        if r["id"] not in cut:
+            continue
         genus, family = find(r["label"], r["family"])
         if withheld(r["label"]) or digest("Naturalis:" + r["catalog"])[:12] in checked:
             continue
         yield dict(
-            name=f"crops/{r['id']}.jpg", label=r["label"], genus=genus, family=family, view=r["view"], world="naturalis",
+            name=f"museum/{r['id']}.jpg", label=r["label"], genus=genus, family=family, view=r["view"], world="naturalis",
             who=digest(r["catalog"])[:12], trust=1.0, role="teach", reviewed=0,
         )  # fmt: skip
 
 
 if __name__ == "__main__":
+    look.refuse(rows(LOOKED), ["old-museums", "old-finds", "finds", "museum"])
     find = ranks()
     old = list(reviewed(find))
     away = json.loads(UNSEEN.read_text())

@@ -1,0 +1,67 @@
+"""Museum tables hold cards with the species name. In E017 those reached an encoder, so this must not come back."""
+
+import numpy as np
+import pytest
+from PIL import Image, ImageDraw
+
+from skullbench import cards, look
+
+
+def table(grid=False):
+    """A small skull, a jaw, two large cards with writing and rulers along two edges."""
+    ground = (70, 95, 130) if grid else (12, 12, 12)
+    im = Image.new("RGB", (1280, 1500), ground)
+    draw = ImageDraw.Draw(im)
+    if grid:
+        for v in range(0, 1500, 60):
+            draw.line([v, 0, v, 1500], fill=(150, 170, 200), width=3)
+            draw.line([0, v, 1280, v], fill=(150, 170, 200), width=3)
+    else:
+        draw.rectangle([0, 0, 1280, 30], fill="white")
+        draw.rectangle([0, 0, 30, 1500], fill="white")
+    for box in ([600, 100, 1200, 450], [200, 700, 1200, 1400]):
+        draw.rectangle(box, fill=(245, 243, 235))
+        for y in range(box[1] + 40, box[3] - 40, 60):
+            draw.line([box[0] + 40, y, box[2] - 40, y], fill=(20, 20, 20), width=6)
+    draw.ellipse([150, 150, 450, 330], fill=(205, 170, 110))
+    draw.polygon([(150, 480), (440, 470), (430, 540)], fill=(200, 165, 105))
+    return im
+
+
+@pytest.mark.parametrize("grid", [False, True])
+def test_the_skull_is_cut_out_without_the_cards(grid):
+    found = list(cards.pieces(table(grid)))
+    middles = [((b[0] + b[2]) / 2, (b[1] + b[3]) / 2) for _, b in found]
+    skull = [i for i, (x, y) in enumerate(middles) if abs(x - 300) < 25 and abs(y - 240) < 25]
+    assert len(skull) == 1
+    for crop, box in found:
+        assert box[2] - box[0] < 420, "a card was kept"
+        assert (np.asarray(crop).min(2) > 200).mean() < 0.02, "white paper in the crop"
+
+
+def test_a_card_that_reaches_into_the_crop_is_painted_over():
+    im = table()
+    ImageDraw.Draw(im).rectangle([420, 90, 580, 142], fill="white")
+    crop = min(cards.pieces(im), key=lambda p: abs(p[1][1] - 140))[0]
+    assert (np.asarray(crop).min(2) > 200).mean() < 0.01
+
+
+def test_an_unsure_picker_leaves_the_photograph_out():
+    picker = dict(w=np.zeros(3), b=np.float32(-1))
+    assert cards.cranium(table(), lambda im: [1, 0, 0], picker) is None
+
+
+def test_a_source_passes_only_when_wrong_crops_are_rare():
+    assert look.passed([""] * 95 + ["o"] * 5)
+    assert look.passed([""] * 60 + ["c"] * 40), (
+        "a cut skull wastes pixels and teaches nothing false"
+    )
+    assert not look.passed([""] * 94 + ["o"] * 5 + ["n"])
+    assert not look.passed([])
+
+
+def test_a_source_that_nobody_looked_at_cannot_teach():
+    looked = [dict(source="finds", id=str(i), fault="") for i in range(20)]
+    look.refuse(looked, ["finds"])
+    with pytest.raises(ValueError, match="museum"):
+        look.refuse(looked, ["finds", "museum"])

@@ -15,13 +15,13 @@ import numpy as np
 subprocess.run("pip install -q open_clip_torch", shell=True, check=True)
 
 from skullbench import gpu, wide  # noqa: E402
-from skullbench.photos import index  # noqa: E402
+from skullbench.photos import index, nearby  # noqa: E402
 from skullid.species import SPECIES  # noqa: E402
 
 SETTINGS = json.loads(os.environ["JOB"])
 start = time.time()
 rows = list(csv.DictReader(open(glob.glob("/kaggle/input/**/teach.csv", recursive=True)[0])))
-where = index("/kaggle/input")
+where = index(nearby("/kaggle/input", "/tmp/photos"))
 missing = [r["name"] for r in rows if r["name"] not in where]
 rows = [r for r in rows if r["name"] in where]
 print(len(rows), "photographs", len(missing), "missing", missing[:3], round(time.time() - start), "s", flush=True)
@@ -30,6 +30,11 @@ column = lambda k: np.array([r[k] for r in rows])  # noqa: E731
 label, view, world, role, seen = map(column, ("label", "view", "world", "role", "reviewed"))
 trust = column("trust").astype(float)
 names = sorted(SPECIES)
+# Locked photographs are described here and scored later, on the machine that knows their names.
+later = sorted(n for n in where if n.split("/")[0] in SETTINGS.get("later", []))
+json.dump(later, open("/kaggle/working/later.json", "w"))
+WAYS = dict(reviewed=["finds", "naturalis", "museums"], finds=["naturalis"], everything=[])
+ways = {w: wide.share(rows, SETTINGS.get("most", 10**6), out) & (role == "teach") for w, out in WAYS.items()}
 check = (role == "check") & np.isin(label, names) & (world == "finds")
 strangers = (role == "check") & ~np.isin(label, names)
 with open("/kaggle/working/names.json", "w") as f:
@@ -48,7 +53,10 @@ table = []
 for name, size in SETTINGS["encoders"]:
     x = joined(gpu.embed(name, gpu.visual(name, size), [where[r["name"]] for r in rows], size, gpu.three, SETTINGS["batch"], say=100))
     np.save(f"/kaggle/working/{name}-{size}.npy", x.astype(np.float16))
-    for teaches, some in (("reviewed", (role == "teach") & (seen == "1")), ("everything", role == "teach")):
+    if later:
+        y = joined(gpu.embed(name, gpu.visual(name, size), [where[n] for n in later], size, gpu.three, SETTINGS["batch"], say=100))
+        np.save(f"/kaggle/working/{name}-{size}-later.npy", y.astype(np.float16))
+    for teaches, some in ways.items():
         if teaches == "everything" and (seen == "1").all():
             continue
         fitted = wide.fit(x[some], label[some], view[some], world[some], trust[some])
@@ -59,5 +67,7 @@ for name, size in SETTINGS["encoders"]:
         row |= wide.refusal(found, other, theirs, off)
         table.append(row)
         print(json.dumps({k: round(v, 4) if isinstance(v, float) else v for k, v in row.items()}), round(time.time() - start), "s", flush=True)
-        np.savez(f"/kaggle/working/check-{name}-{size}-{teaches}.npz", found=found, other=other, theirs=theirs, off=off)
+        everyone = np.flatnonzero(role == "check")
+        inside, outside = wide.named(fitted, wide.scores(fitted, x[everyone]), names)
+        np.savez(f"/kaggle/working/check-{name}-{size}-{teaches}.npz", rows=everyone, inside=inside, outside=outside)
 json.dump(table, open("/kaggle/working/frozen.json", "w"), indent=1)

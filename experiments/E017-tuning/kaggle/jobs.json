@@ -37,29 +37,6 @@
       ]
     }
   },
-  "museum-crops": {
-    "machine": "cpu",
-    "hours": 9,
-    "script": "crops.py",
-    "modules": [
-      "skullbench/__init__.py",
-      "skullbench/photos.py",
-      "skullbench/common.py",
-      "skullid"
-    ],
-    "datasets": [
-      "museum",
-      "tools"
-    ],
-    "settings": {
-      "picks": "museum-picks.csv",
-      "part": 0,
-      "parts": 1,
-      "most": 1000000,
-      "threads": 4,
-      "long": 672
-    }
-  },
   "thumbs-more": {
     "machine": "cpu",
     "hours": 6,
@@ -389,6 +366,487 @@
         1.0
       ],
       "most": 60
+    }
+  },
+  "tune-a": {
+    "machine": "gpu",
+    "hours": 5,
+    "script": "tune.py",
+    "modules": [
+      "skullbench",
+      "skullid"
+    ],
+    "datasets": [
+      "bank",
+      "teach"
+    ],
+    "after": [
+      "crops-a",
+      "crops-b0",
+      "crops-b1",
+      "crops-b2",
+      "crops-b3",
+      "museum-0",
+      "museum-1",
+      "museum-2",
+      "museum-3"
+    ],
+    "settings": {
+      "encoder": "bioclip25",
+      "size": 224,
+      "blocks": 12,
+      "rate": 2e-05,
+      "decay": 0.8,
+      "heads": 0.001,
+      "scale": 20.0,
+      "weights": [
+        1.0,
+        0.5,
+        0.25
+      ],
+      "power": 0.5,
+      "finds": 0.6,
+      "listed": 2.0,
+      "batch": 32,
+      "steps": 4500,
+      "say": 200,
+      "check": 1500,
+      "seconds": 11000,
+      "amounts": [
+        1.0
+      ],
+      "most": 200
+    }
+  },
+  "tune-b": {
+    "machine": "gpu",
+    "hours": 5,
+    "script": "tune.py",
+    "modules": [
+      "skullbench",
+      "skullid"
+    ],
+    "datasets": [
+      "bank",
+      "teach"
+    ],
+    "after": [
+      "crops-a",
+      "crops-b0",
+      "crops-b1",
+      "crops-b2",
+      "crops-b3",
+      "museum-0",
+      "museum-1",
+      "museum-2",
+      "museum-3"
+    ],
+    "settings": {
+      "encoder": "bioclip2",
+      "size": 336,
+      "blocks": 12,
+      "rate": 2e-05,
+      "decay": 0.8,
+      "heads": 0.001,
+      "scale": 20.0,
+      "weights": [
+        1.0,
+        0.5,
+        0.25
+      ],
+      "power": 0.5,
+      "finds": 0.6,
+      "listed": 2.0,
+      "batch": 32,
+      "steps": 4500,
+      "say": 200,
+      "check": 1500,
+      "seconds": 11000,
+      "amounts": [
+        1.0
+      ],
+      "most": 200
+    }
+  },
+  "museum-0": {
+    "machine": "cpu",
+    "hours": 3,
+    "script": "local.py",
+    "modules": [
+      "skullbench/__init__.py",
+      "skullbench/photos.py",
+      "skullbench/cards.py",
+      "skullid"
+    ],
+    "datasets": [
+      "museum-photos",
+      "tools"
+    ],
+    "settings": {
+      "long": 672,
+      "part": 0,
+      "parts": 4
+    }
+  },
+  "museum-1": {
+    "machine": "cpu",
+    "hours": 3,
+    "script": "local.py",
+    "modules": [
+      "skullbench/__init__.py",
+      "skullbench/photos.py",
+      "skullbench/cards.py",
+      "skullid"
+    ],
+    "datasets": [
+      "museum-photos",
+      "tools"
+    ],
+    "settings": {
+      "long": 672,
+      "part": 1,
+      "parts": 4
+    }
+  },
+  "museum-2": {
+    "machine": "cpu",
+    "hours": 3,
+    "script": "local.py",
+    "modules": [
+      "skullbench/__init__.py",
+      "skullbench/photos.py",
+      "skullbench/cards.py",
+      "skullid"
+    ],
+    "datasets": [
+      "museum-photos",
+      "tools"
+    ],
+    "settings": {
+      "long": 672,
+      "part": 2,
+      "parts": 4
+    }
+  },
+  "museum-3": {
+    "machine": "cpu",
+    "hours": 3,
+    "script": "local.py",
+    "modules": [
+      "skullbench/__init__.py",
+      "skullbench/photos.py",
+      "skullbench/cards.py",
+      "skullid"
+    ],
+    "datasets": [
+      "museum-photos",
+      "tools"
+    ],
+    "settings": {
+      "long": 672,
+      "part": 3,
+      "parts": 4
+    }
+  },
+  "frozen-all": {
+    "machine": "gpu",
+    "hours": 4,
+    "script": "frozen.py",
+    "modules": [
+      "skullbench",
+      "skullid"
+    ],
+    "datasets": [
+      "bank",
+      "teach",
+      "unseen"
+    ],
+    "after": [
+      "crops-a",
+      "crops-b0",
+      "crops-b1",
+      "crops-b2",
+      "crops-b3",
+      "museum-0",
+      "museum-1",
+      "museum-2",
+      "museum-3"
+    ],
+    "settings": {
+      "batch": 16,
+      "most": 200,
+      "later": [
+        "tuning-confirmation-v1",
+        "tuning-strangers-v1",
+        "views-confirmation-v1",
+        "views-strangers-v1"
+      ],
+      "encoders": [
+        [
+          "bioclip25",
+          224
+        ],
+        [
+          "bioclip2",
+          336
+        ],
+        [
+          "bioclip25",
+          336
+        ],
+        [
+          "bioclip2",
+          224
+        ]
+      ]
+    }
+  },
+  "tune-c": {
+    "machine": "gpu",
+    "hours": 5,
+    "script": "tune.py",
+    "modules": [
+      "skullbench",
+      "skullid"
+    ],
+    "datasets": [
+      "bank",
+      "teach",
+      "unseen"
+    ],
+    "after": [
+      "crops-a",
+      "crops-b0",
+      "crops-b1",
+      "crops-b2",
+      "crops-b3",
+      "museum-0",
+      "museum-1",
+      "museum-2",
+      "museum-3"
+    ],
+    "settings": {
+      "encoder": "bioclip25",
+      "size": 224,
+      "blocks": 12,
+      "rate": 2e-05,
+      "decay": 0.8,
+      "heads": 0.001,
+      "scale": 20.0,
+      "weights": [
+        1.0,
+        0.5,
+        0.25
+      ],
+      "power": 0.5,
+      "finds": 0.6,
+      "listed": 2.0,
+      "batch": 32,
+      "steps": 4500,
+      "say": 200,
+      "check": 1500,
+      "seconds": 11000,
+      "amounts": [
+        1.0
+      ],
+      "most": 200,
+      "later": [
+        "tuning-confirmation-v1",
+        "tuning-strangers-v1",
+        "views-confirmation-v1",
+        "views-strangers-v1"
+      ]
+    }
+  },
+  "tune-d": {
+    "machine": "gpu",
+    "hours": 8,
+    "script": "tune.py",
+    "modules": [
+      "skullbench",
+      "skullid"
+    ],
+    "datasets": [
+      "bank",
+      "teach",
+      "unseen"
+    ],
+    "after": [
+      "crops-a",
+      "crops-b0",
+      "crops-b1",
+      "crops-b2",
+      "crops-b3",
+      "museum-0",
+      "museum-1",
+      "museum-2",
+      "museum-3"
+    ],
+    "settings": {
+      "encoder": "bioclip25",
+      "size": 336,
+      "blocks": 12,
+      "rate": 2e-05,
+      "decay": 0.8,
+      "heads": 0.001,
+      "scale": 20.0,
+      "weights": [
+        1.0,
+        0.5,
+        0.25
+      ],
+      "power": 0.5,
+      "finds": 0.6,
+      "listed": 2.0,
+      "batch": 16,
+      "steps": 9000,
+      "say": 400,
+      "check": 3000,
+      "seconds": 20000,
+      "amounts": [
+        1.0
+      ],
+      "most": 200,
+      "later": [
+        "tuning-confirmation-v1",
+        "tuning-strangers-v1",
+        "views-confirmation-v1",
+        "views-strangers-v1"
+      ],
+      "embed": 16
+    }
+  },
+  "sweep-0": {
+    "machine": "cpu",
+    "hours": 4,
+    "script": "sweep.py",
+    "modules": [
+      "skullbench",
+      "skullid"
+    ],
+    "datasets": [
+      "teach"
+    ],
+    "after": [
+      "tune-a"
+    ],
+    "settings": {
+      "changes": [
+        {},
+        {
+          "shrinkage": 0.3
+        },
+        {
+          "shrinkage": 0.45
+        },
+        {
+          "shrinkage": 0.75
+        },
+        {
+          "shrinkage": 0.9
+        }
+      ]
+    }
+  },
+  "sweep-1": {
+    "machine": "cpu",
+    "hours": 4,
+    "script": "sweep.py",
+    "modules": [
+      "skullbench",
+      "skullid"
+    ],
+    "datasets": [
+      "teach"
+    ],
+    "after": [
+      "tune-a"
+    ],
+    "settings": {
+      "changes": [
+        {
+          "finds": 0.3
+        },
+        {
+          "finds": 0.65
+        },
+        {
+          "finds": 0.8
+        },
+        {
+          "most": 60
+        },
+        {
+          "most": 1000
+        }
+      ]
+    }
+  },
+  "sweep-2": {
+    "machine": "cpu",
+    "hours": 4,
+    "script": "sweep.py",
+    "modules": [
+      "skullbench",
+      "skullid"
+    ],
+    "datasets": [
+      "teach"
+    ],
+    "after": [
+      "tune-a"
+    ],
+    "settings": {
+      "changes": [
+        {
+          "pull": 3e-05
+        },
+        {
+          "pull": 0.0003
+        },
+        {
+          "pull": 0.001
+        },
+        {
+          "pull": 0.01
+        },
+        {
+          "without": [
+            "naturalis"
+          ]
+        }
+      ]
+    }
+  },
+  "sweep-3": {
+    "machine": "cpu",
+    "hours": 4,
+    "script": "sweep.py",
+    "modules": [
+      "skullbench",
+      "skullid"
+    ],
+    "datasets": [
+      "teach"
+    ],
+    "after": [
+      "tune-a"
+    ],
+    "settings": {
+      "changes": [
+        {
+          "sharp": 8.0
+        },
+        {
+          "sharp": 12.0
+        },
+        {
+          "sharp": 24.0
+        },
+        {
+          "sharp": 32.0
+        }
+      ]
     }
   }
 }

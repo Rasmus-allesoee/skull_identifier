@@ -1,0 +1,109 @@
+"""Find the skull among the cards, rulers and loose jaws of a museum photograph. Needs scipy.
+
+The proposer of skullid follows whatever stands out. On a museum table that is the card with the species name on
+it, and an encoder that may read the name learns nothing about the skull. So the photograph is cut into the
+things that lie on its ground, a small picker chooses the cranium and everything else is painted over.
+"""
+
+import numpy as np
+from PIL import Image
+
+LONG = 640  # pixels on the long side while looking for things
+FEWEST = 0.045  # shortest long side of a thing, as a share of the photograph
+MOST = 9
+MARGIN = 0.06
+SURE = 0.8  # chance of being a cranium below which the photograph is left out
+
+
+def ground(a):
+    """Colour of the cloth or paper, as the commonest of coarse colours that is not a white card."""
+    coarse = (a // 16).reshape(-1, 3)
+    codes = coarse[:, 0] * 256 + coarse[:, 1] * 16 + coarse[:, 2]
+    count, all16 = np.bincount(codes, minlength=4096), np.arange(4096)
+    count[np.minimum(np.minimum(all16 // 256, all16 // 16 % 16), all16 % 16) >= 10] = 0
+    return np.median(a.reshape(-1, 3)[codes == count.argmax()], 0)
+
+
+def things(im):
+    """What lies on the ground, largest first, with a map of marks at reduced size and its scale."""
+    from scipy import ndimage as nd
+
+    small = im.copy()
+    small.thumbnail((LONG, LONG), Image.Resampling.BILINEAR)
+    a = np.asarray(small, np.int32)
+    base = ground(a)
+    dark = base.max() < 60
+    # Cloth is even, so little is needed to stand out. Paper has light lines that are wiped away.
+    solid = np.abs(a - base).max(2) > (38 if dark else 45)
+    solid = nd.binary_opening(solid, np.ones((2, 2) if dark else (6, 6)))
+    solid = nd.binary_closing(solid, np.ones((3, 3)))
+    # Holes are filled thing by thing. Rulers along two edges would swallow all that lies between.
+    marks, _ = nd.label(solid, np.ones((3, 3)))
+    found = []
+    for i, (ys, xs) in enumerate(nd.find_objects(marks), 1):
+        h, w = ys.stop - ys.start, xs.stop - xs.start
+        if max(h, w) < FEWEST * max(marks.shape):
+            continue
+        if max(h / marks.shape[0], w / marks.shape[1]) > 0.93:
+            continue  # rulers and the edge of the table
+        mine = nd.binary_fill_holes(marks[ys, xs] == i)
+        inside = a[ys, xs][mine]
+        found.append(
+            dict(
+                mark=i,
+                box=[xs.start, ys.start, xs.stop, ys.stop],
+                area=int(mine.sum()),
+                fill=float(mine.mean()),
+                colour=float(np.ptp(inside, axis=1).mean()),
+                white=float((inside.mean(1) > 170).mean()),
+            )
+        )
+    found.sort(key=lambda r: -r["area"])
+    return found[:MOST], marks, small.width / im.width, base
+
+
+def card(thing):
+    """Cards, boxes and stickers are flat, full and pale. They never need a closer look."""
+    return thing["fill"] > 0.88 and (thing["white"] > 0.45 or thing["colour"] < 18)
+
+
+def around(im, box, scale):
+    """A box at reduced size as a box on the photograph, with a margin."""
+    x0, y0, x1, y1 = (v / scale for v in box)
+    pad = MARGIN * max(x1 - x0, y1 - y0)
+    four = max(x0 - pad, 0), max(y0 - pad, 0), min(x1 + pad, im.width), min(y1 + pad, im.height)
+    return [int(v) for v in four]
+
+
+def alone(im, marks, mark, box, base):
+    """The crop of one thing, with everything else in it painted in the colour of the ground."""
+    from scipy import ndimage as nd
+
+    others = (marks > 0) & (marks != mark)
+    others = nd.binary_dilation(others, iterations=2) & (marks != mark)
+    hide = Image.fromarray(others.astype(np.uint8) * 255)
+    im = im.copy()
+    im.paste(
+        tuple(int(v) for v in base), (0, 0), hide.resize(im.size, Image.Resampling.NEAREST)
+    )
+    return im.crop(box)
+
+
+def pieces(im):
+    """(crop, box) of everything that could be bone."""
+    found, marks, scale, base = things(im)
+    for r in found:
+        if not card(r):
+            box = around(im, r["box"], scale)
+            yield alone(im, marks, r["mark"], box, base), box
+
+
+def cranium(im, encoder, picker):
+    """(crop, box, chance) of the likeliest cranium, or None when nothing is likely enough."""
+    best = None
+    for crop, box in pieces(im):
+        x = np.asarray(encoder(crop), np.float32)
+        chance = float(1 / (1 + np.exp(-(x @ picker["w"] / np.linalg.norm(x) + picker["b"]))))
+        if best is None or chance > best[2]:
+            best = crop, box, chance
+    return best if best and best[2] >= SURE else None

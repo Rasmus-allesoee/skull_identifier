@@ -153,6 +153,23 @@ def named(fitted, found, names, sharp=16.0):
     return np.stack(out, 1), other
 
 
+def share(rows, most, without=(), seed=0):
+    """True for rows to use. At most so many teach per species, side and world, and all others stay.
+
+    without names worlds whose unreviewed photographs do not teach, to see what a source is worth.
+    """
+    count, keep = {}, np.zeros(len(rows), bool)
+    for i in np.random.default_rng(seed).permutation(len(rows)):
+        r = rows[i]
+        if r["role"] != "teach":
+            keep[i] = True
+        elif r["world"] not in without or r["reviewed"] == "1":
+            k = r["label"], r["view"], r["world"]
+            count[k] = count.get(k, 0) + 1
+            keep[i] = count[k] <= most
+    return keep
+
+
 def tally(truth, views, guess, families, few=5):
     """Mean species recall per view over species with enough photographs, and their mean."""
     truth, views, guess = (np.asarray(a).astype(str) for a in (truth, views, guess))

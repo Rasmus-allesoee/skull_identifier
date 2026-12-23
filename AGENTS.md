@@ -37,10 +37,14 @@ including the current plan. A default is a starting point, never a veto on ideas
 
 - Distinguish search hits, media links, verified photographs, physical individuals
   and validated predictions. Record provenance, rights and uncertain labels.
-  Keep uploads private. Never silently treat website submissions as training data.
+  Keep uploads private. Never silently treat website submissions as training data. Read a server's
+  robots.txt before the first request and obey its waiting times.
 - Split by physical individual and duplicate group before augmentation. Screens,
   crops, scans and alternate views of one skull travel together. Keep labels,
   accession text, file names and evaluation metadata out of model inputs.
+- Look before anything learns. Judge a random sample of at least 96 crops of every source by eye
+  with skullbench.look and keep the verdicts. No source teaches or is scored until it passes. Cards with
+  names once reached an encoder because nobody had looked (E017).
 - For every new source, tabulate label against backdrop, provider and preparation
   before scoring. Record confounds on its card in datasets/, not only in a report.
   Check that the pictured animal and its locality match the name. Before using it as
