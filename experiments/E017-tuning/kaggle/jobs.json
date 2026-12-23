@@ -1,0 +1,394 @@
+{
+  "thumbs": {
+    "machine": "cpu",
+    "hours": 6,
+    "modules": [
+      "skullbench/__init__.py",
+      "skullbench/photos.py"
+    ],
+    "datasets": [
+      "leads"
+    ],
+    "settings": {
+      "part": 0,
+      "parts": 1,
+      "most": 1000000
+    }
+  },
+  "views": {
+    "machine": "gpu",
+    "hours": 2,
+    "modules": [
+      "skullbench/__init__.py",
+      "skullbench/photos.py",
+      "skullbench/gpu.py",
+      "skullid"
+    ],
+    "datasets": [
+      "leads"
+    ],
+    "after": [
+      "thumbs"
+    ],
+    "settings": {
+      "encoders": [
+        "bioclip2",
+        "dinov2-b"
+      ]
+    }
+  },
+  "museum-crops": {
+    "machine": "cpu",
+    "hours": 9,
+    "script": "crops.py",
+    "modules": [
+      "skullbench/__init__.py",
+      "skullbench/photos.py",
+      "skullbench/common.py",
+      "skullid"
+    ],
+    "datasets": [
+      "museum",
+      "tools"
+    ],
+    "settings": {
+      "picks": "museum-picks.csv",
+      "part": 0,
+      "parts": 1,
+      "most": 1000000,
+      "threads": 4,
+      "long": 672
+    }
+  },
+  "thumbs-more": {
+    "machine": "cpu",
+    "hours": 6,
+    "modules": [
+      "skullbench/__init__.py",
+      "skullbench/photos.py"
+    ],
+    "datasets": [
+      "leads"
+    ],
+    "settings": {
+      "part": 0,
+      "parts": 1,
+      "most": 1000000
+    },
+    "script": "thumbs.py"
+  },
+  "views-all": {
+    "machine": "gpu",
+    "hours": 2,
+    "modules": [
+      "skullbench/__init__.py",
+      "skullbench/photos.py",
+      "skullbench/gpu.py",
+      "skullid"
+    ],
+    "datasets": [
+      "leads"
+    ],
+    "after": [
+      "thumbs",
+      "thumbs-more"
+    ],
+    "settings": {
+      "encoders": [
+        "bioclip2",
+        "dinov2-b"
+      ]
+    },
+    "script": "views.py"
+  },
+  "test-crops": {
+    "machine": "cpu",
+    "hours": 9,
+    "script": "crops.py",
+    "modules": [
+      "skullbench/__init__.py",
+      "skullbench/photos.py",
+      "skullbench/common.py",
+      "skullid"
+    ],
+    "datasets": [
+      "candidates",
+      "tools"
+    ],
+    "settings": {
+      "picks": "candidates-picks.csv",
+      "part": 0,
+      "parts": 1,
+      "most": 1000000,
+      "threads": 24,
+      "long": 1200
+    }
+  },
+  "tune-pilot": {
+    "machine": "gpu",
+    "hours": 2,
+    "script": "tune.py",
+    "modules": [
+      "skullbench",
+      "skullid"
+    ],
+    "datasets": [
+      "bank",
+      "pilot"
+    ],
+    "settings": {
+      "encoder": "bioclip2",
+      "size": 224,
+      "blocks": 8,
+      "rate": 2e-05,
+      "decay": 0.8,
+      "heads": 0.001,
+      "scale": 20.0,
+      "weights": [
+        1.0,
+        0.5,
+        0.25
+      ],
+      "power": 0.5,
+      "finds": 0.6,
+      "listed": 2.0,
+      "batch": 64,
+      "steps": 600,
+      "say": 50,
+      "check": 300,
+      "seconds": 3600,
+      "amounts": [
+        0.5,
+        1.0
+      ],
+      "most": 60
+    }
+  },
+  "crops-a": {
+    "machine": "cpu",
+    "hours": 9,
+    "script": "crops.py",
+    "modules": [
+      "skullbench/__init__.py",
+      "skullbench/photos.py",
+      "skullbench/common.py",
+      "skullid"
+    ],
+    "datasets": [
+      "finds",
+      "tools"
+    ],
+    "settings": {
+      "picks": "finds-a.csv",
+      "part": 0,
+      "parts": 1,
+      "most": 1000000,
+      "threads": 24,
+      "long": 672
+    }
+  },
+  "crops-b0": {
+    "machine": "cpu",
+    "hours": 9,
+    "script": "crops.py",
+    "modules": [
+      "skullbench/__init__.py",
+      "skullbench/photos.py",
+      "skullbench/common.py",
+      "skullid"
+    ],
+    "datasets": [
+      "finds",
+      "tools"
+    ],
+    "settings": {
+      "picks": "finds-b.csv",
+      "part": 0,
+      "parts": 4,
+      "most": 1000000,
+      "threads": 24,
+      "long": 672
+    }
+  },
+  "crops-b1": {
+    "machine": "cpu",
+    "hours": 9,
+    "script": "crops.py",
+    "modules": [
+      "skullbench/__init__.py",
+      "skullbench/photos.py",
+      "skullbench/common.py",
+      "skullid"
+    ],
+    "datasets": [
+      "finds",
+      "tools"
+    ],
+    "settings": {
+      "picks": "finds-b.csv",
+      "part": 1,
+      "parts": 4,
+      "most": 1000000,
+      "threads": 24,
+      "long": 672
+    }
+  },
+  "crops-b2": {
+    "machine": "cpu",
+    "hours": 9,
+    "script": "crops.py",
+    "modules": [
+      "skullbench/__init__.py",
+      "skullbench/photos.py",
+      "skullbench/common.py",
+      "skullid"
+    ],
+    "datasets": [
+      "finds",
+      "tools"
+    ],
+    "settings": {
+      "picks": "finds-b.csv",
+      "part": 2,
+      "parts": 4,
+      "most": 1000000,
+      "threads": 24,
+      "long": 672
+    }
+  },
+  "crops-b3": {
+    "machine": "cpu",
+    "hours": 9,
+    "script": "crops.py",
+    "modules": [
+      "skullbench/__init__.py",
+      "skullbench/photos.py",
+      "skullbench/common.py",
+      "skullid"
+    ],
+    "datasets": [
+      "finds",
+      "tools"
+    ],
+    "settings": {
+      "picks": "finds-b.csv",
+      "part": 3,
+      "parts": 4,
+      "most": 1000000,
+      "threads": 24,
+      "long": 672
+    }
+  },
+  "frozen-small": {
+    "machine": "gpu",
+    "hours": 2,
+    "script": "frozen.py",
+    "modules": [
+      "skullbench",
+      "skullid"
+    ],
+    "datasets": [
+      "bank",
+      "pilot"
+    ],
+    "settings": {
+      "batch": 16,
+      "encoders": [
+        [
+          "bioclip2",
+          224
+        ],
+        [
+          "bioclip25",
+          224
+        ],
+        [
+          "bioclip2",
+          336
+        ],
+        [
+          "bioclip25",
+          336
+        ]
+      ]
+    }
+  },
+  "tune-huge": {
+    "machine": "gpu",
+    "hours": 3,
+    "script": "tune.py",
+    "modules": [
+      "skullbench",
+      "skullid"
+    ],
+    "datasets": [
+      "bank",
+      "pilot"
+    ],
+    "settings": {
+      "encoder": "bioclip25",
+      "size": 224,
+      "blocks": 8,
+      "rate": 2e-05,
+      "decay": 0.8,
+      "heads": 0.001,
+      "scale": 20.0,
+      "weights": [
+        1.0,
+        0.5,
+        0.25
+      ],
+      "power": 0.5,
+      "finds": 0.6,
+      "listed": 2.0,
+      "batch": 32,
+      "steps": 1200,
+      "say": 100,
+      "check": 600,
+      "seconds": 7000,
+      "amounts": [
+        1.0
+      ],
+      "most": 60
+    }
+  },
+  "tune-wide": {
+    "machine": "gpu",
+    "hours": 3,
+    "script": "tune.py",
+    "modules": [
+      "skullbench",
+      "skullid"
+    ],
+    "datasets": [
+      "bank",
+      "pilot"
+    ],
+    "settings": {
+      "encoder": "bioclip2",
+      "size": 336,
+      "blocks": 8,
+      "rate": 2e-05,
+      "decay": 0.8,
+      "heads": 0.001,
+      "scale": 20.0,
+      "weights": [
+        1.0,
+        0.5,
+        0.25
+      ],
+      "power": 0.5,
+      "finds": 0.6,
+      "listed": 2.0,
+      "batch": 32,
+      "steps": 1200,
+      "say": 100,
+      "check": 600,
+      "seconds": 7000,
+      "amounts": [
+        1.0
+      ],
+      "most": 60
+    }
+  }
+}

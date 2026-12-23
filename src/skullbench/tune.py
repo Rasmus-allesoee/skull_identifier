@@ -1,0 +1,286 @@
+"""Tune the last blocks of an encoder on named skulls, on all cards of one machine.
+
+torchrun --nproc_per_node=N -m skullbench.tune SETTINGS.json
+The table named in the settings has one row per photograph with name, label, genus, family, view, world, trust and
+role. Rows with the role teach are learned from, rows with the role check only measure progress. Three heads
+name species, genus and family on the same normalised vector that the identifier uses, so what is learned
+sits in the encoder and the heads can be thrown away.
+"""
+
+import csv
+import io
+import json
+import math
+import os
+import sys
+import time
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageEnhance, ImageOps
+
+from skullbench import gpu, wide
+from skullbench.photos import index, read
+from skullid.crop import closeups
+from skullid.species import SPECIES
+
+RANKS = ("label", "genus", "family")
+
+
+def changed(im, size, rng):
+    """One view of a skull as another person might have photographed it."""
+    way = rng.random()
+    if way < 0.35:
+        im = closeups(im)[rng.integers(2)]
+    elif way < 0.65:
+        share = np.sqrt(rng.uniform(0.35, 1.0))
+        w, h = (max(int(v * share), 16) for v in im.size)
+        x, y = (int(rng.integers(0, a - b + 1)) for a, b in zip(im.size, (w, h), strict=True))
+        im = im.crop((x, y, x + w, y + h))
+    im = im.copy()
+    im.thumbnail((int(size * 1.2),) * 2, Image.Resampling.BICUBIC)
+    if rng.random() < 0.5:
+        im = ImageOps.mirror(im)
+    turn = 90 * int(rng.integers(4)) if rng.random() < 0.4 else 0
+    if rng.random() < 0.5:
+        turn += rng.uniform(-20, 20)
+    if turn:
+        im = im.rotate(turn, Image.Resampling.BILINEAR, expand=True)
+    for change in (ImageEnhance.Brightness, ImageEnhance.Contrast, ImageEnhance.Color):
+        im = change(im).enhance(rng.uniform(0.6, 1.4))
+    if rng.random() < 0.15:
+        im = ImageOps.grayscale(im).convert("RGB")
+    if rng.random() < 0.25:
+        small = max(int(max(im.size) * rng.uniform(0.3, 0.8)), 32)
+        big = im.size
+        im.thumbnail((small, small), Image.Resampling.BILINEAR)
+        im = im.resize(big, Image.Resampling.BILINEAR)
+    return gpu.square(im, size)
+
+
+def chances(rows, power, finds, listed):
+    """How often each photograph is drawn. Common species count more, but less than their number."""
+    labels = np.array([r["label"] for r in rows])
+    places = np.array([r["world"] == "finds" for r in rows])
+    trust = np.array([float(r["trust"]) for r in rows])
+    out = np.zeros(len(rows))
+    for k in np.unique(labels):
+        mine = labels == k
+        both = [m for m in (mine & places, mine & ~places) if m.any()]
+        for m in both:
+            share = 1 if len(both) == 1 else finds if places[m][0] else 1 - finds
+            out[m] = share * trust[m] / trust[m].sum()
+        out[mine] *= trust[mine].sum() ** power * (listed if k in SPECIES else 1)
+    return out / out.sum()
+
+
+class Draws:
+    """Endless teaching photographs. Every worker and card has its own order."""
+
+    def __init__(self, rows, places, chance, targets, size, seed):
+        self.rows, self.places, self.chance = rows, places, chance
+        self.targets, self.size, self.seed = targets, size, seed
+
+    def __len__(self):
+        return 10**9
+
+    def __getitem__(self, i):
+        rng = np.random.default_rng([self.seed, i])
+        while True:
+            j = int(np.searchsorted(self.chance, rng.random()))
+            j = min(j, len(self.rows) - 1)
+            try:
+                with Image.open(io.BytesIO(read(self.places[j]))) as im:
+                    return changed(im.convert("RGB"), self.size, rng), self.targets[j]
+            except OSError:
+                continue
+
+
+def groups(model, last, rate, decay, heads):
+    """Later blocks learn faster than earlier ones. Everything before the first tuned block is still."""
+    v = model.visual
+    blocks = list(v.transformer.resblocks)
+    for p in v.parameters():
+        p.requires_grad = False
+    found = []
+    for i, b in enumerate(blocks[len(blocks) - last :]):
+        found.append((list(b.parameters()), rate * decay ** (last - 1 - i)))
+    end = [*v.ln_post.parameters(), *([v.proj] if v.proj is not None else [])]
+    found += [(end, rate), (list(model.heads.parameters()), heads)]
+    out = []
+    for some, r in found:
+        for p in some:
+            p.requires_grad = True
+        out.append(dict(params=[p for p in some if p.ndim > 1], lr=r, top=r, weight_decay=0.05))
+        out.append(dict(params=[p for p in some if p.ndim < 2], lr=r, top=r, weight_decay=0.0))
+    return [g for g in out if g["params"]]
+
+
+def build(settings, sizes):
+    import torch
+
+    class Named(torch.nn.Module):
+        def __init__(self):
+            super().__init__()
+            self.visual = gpu.visual(settings["encoder"], settings["size"])
+            width = self.visual.output_dim
+            self.heads = torch.nn.ParameterList(
+                [torch.nn.Parameter(torch.randn(n, width) * 0.02) for n in sizes]
+            )
+
+        def forward(self, x):
+            z = torch.nn.functional.normalize(self.visual(x), dim=-1)
+            unit = torch.nn.functional.normalize
+            return [settings["scale"] * z @ unit(h, dim=-1).T for h in self.heads]
+
+    return Named()
+
+
+def tuned(visual, path, amount=1.0):
+    """Move an encoder towards the tuned weights. Halfway is often steadier on new photographs."""
+    import torch
+
+    state = torch.load(path, map_location="cpu", weights_only=True)
+    now = dict(visual.named_parameters())
+    with torch.no_grad():
+        for k, v in state.items():
+            now[k].lerp_(v.to(now[k]), amount)
+    return visual
+
+
+def main(settings):
+    import torch
+    import torch.distributed as dist
+    from torch.nn.functional import cross_entropy
+    from torch.utils.data import DataLoader
+
+    rank, cards = int(os.environ["LOCAL_RANK"]), int(os.environ["WORLD_SIZE"])
+    fast = (
+        torch.cuda.is_available()
+    )  # without a card only a rehearsal with a toy encoder makes sense
+    if fast:
+        torch.cuda.set_device(rank)
+    here = torch.device("cuda", rank) if fast else torch.device("cpu")
+    half = lambda: torch.autocast(here.type, torch.float16 if fast else torch.bfloat16, fast)  # noqa: E731
+    dist.init_process_group("nccl" if fast else "gloo")
+    start, out = time.time(), Path(settings["out"])
+    say = lambda *a: rank == 0 and print(round(time.time() - start), "s", *a, flush=True)  # noqa: E731
+
+    rows = [r for r in csv.DictReader(open(settings["table"]))]
+    where = index(settings["images"])
+    rows = [r for r in rows if r["name"] in where]
+    teach = [r for r in rows if r["role"] == "teach"]
+    check = [r for r in rows if r["role"] == "check" and r["label"] in SPECIES]
+    names = [sorted({r[k] for r in teach}) for k in RANKS]
+    codes = [{n: i for i, n in enumerate(some)} for some in names]
+    targets = np.array([[c[r[k]] for k, c in zip(RANKS, codes, strict=True)] for r in teach])
+    say(len(teach), "teach", len(check), "check", "classes", [len(n) for n in names])
+
+    torch.manual_seed(0)
+    model = build(settings, [len(n) for n in names]).to(here)
+    if settings.get("checkpointing"):
+        model.visual.set_grad_checkpointing(True)
+    parts = groups(
+        model, settings["blocks"], settings["rate"], settings["decay"], settings["heads"]
+    )
+    best = torch.optim.AdamW(parts, betas=(0.9, 0.98))
+    many = torch.nn.parallel.DistributedDataParallel(
+        model, device_ids=[rank] if fast else None, gradient_as_bucket_view=True
+    )
+    scaler = torch.cuda.amp.GradScaler(init_scale=2.0**12, enabled=fast)
+    chance = np.cumsum(chances(teach, settings["power"], settings["finds"], settings["listed"]))
+    draws = Draws(
+        teach, [where[r["name"]] for r in teach], chance, targets, settings["size"], rank + 1
+    )
+    data = DataLoader(
+        draws, settings["batch"], num_workers=max((os.cpu_count() or 2) // cards, 1), pin_memory=True,
+        sampler=iter_forever(), persistent_workers=True, prefetch_factor=4,
+    )  # fmt: skip
+    steps, warm = settings["steps"], max(settings["steps"] // 20, 1)
+    seen, history = [0.0, 0.0], []
+
+    def progress():
+        """Names by the species head alone, on whole crops. Quicker and lower than the full recipe."""
+        listed = [i for i, n in enumerate(names[0]) if n in SPECIES]
+        model.eval()
+        guess = []
+        for x in DataLoader(
+            gpu.Pictures([where[r["name"]] for r in check], settings["size"]), 64, num_workers=2
+        ):
+            with torch.inference_mode(), half():
+                found = model(gpu.scaled(x[:, 0], settings["encoder"], here))[0]
+            guess += [names[0][listed[i]] for i in found[:, listed].argmax(1).tolist()]
+        model.train()
+        families = {r["label"]: r["family"] for r in rows}
+        return wide.tally(
+            [r["label"] for r in check], [r["view"] for r in check], guess, families
+        )
+
+    def save():
+        still = {
+            k: p.detach().half().cpu()
+            for k, p in model.visual.named_parameters()
+            if p.requires_grad
+        }
+        torch.save(still, out / "tuned.pt")
+        torch.save(
+            dict(names=names, heads=[h.detach().half().cpu() for h in model.heads]),
+            out / "heads.pt",
+        )
+        (out / "history.json").write_text(
+            json.dumps(dict(settings=settings, history=history), indent=1)
+        )
+
+    model.train()
+    for step, (x, y) in enumerate(data):
+        slow = min((step + 1) / warm, 1) * 0.5 * (1 + math.cos(math.pi * min(step / steps, 1)))
+        for g in best.param_groups:
+            g["lr"] = g["top"] * slow
+        y = y.to(here, non_blocking=True)
+        with half():
+            found = many(gpu.scaled(x, settings["encoder"], here))
+        losses = [
+            w * cross_entropy(f.float(), y[:, i], label_smoothing=0.1)
+            for i, (f, w) in enumerate(zip(found, settings["weights"], strict=True))
+        ]
+        scaler.scale(sum(losses)).backward()
+        scaler.unscale_(best)
+        torch.nn.utils.clip_grad_norm_([p for g in best.param_groups for p in g["params"]], 1.0)
+        scaler.step(best)
+        scaler.update()
+        best.zero_grad(set_to_none=True)
+        seen[0] += float(losses[0].detach())
+        seen[1] += float((found[0].argmax(1) == y[:, 0]).float().mean())
+        done = step + 1
+        if done % settings["say"] == 0:
+            speed = done * settings["batch"] * cards / (time.time() - start)
+            say(done, "of", steps, "loss", round(seen[0] / settings["say"], 3), "right",
+                round(seen[1] / settings["say"], 3), "images/s", round(speed))  # fmt: skip
+            seen = [0.0, 0.0]
+        late = torch.tensor(float(time.time() - start > settings["seconds"]), device=here)
+        dist.broadcast(late, 0)
+        if done % settings["check"] == 0 or done == steps or late:
+            if rank == 0:
+                history.append(dict(step=done, **progress()))
+                say("CHECK", json.dumps({k: round(v, 4) for k, v in history[-1].items()}))
+                save()
+            dist.barrier()
+            if done == steps or late:
+                break
+    say("finished", round(torch.cuda.max_memory_allocated() / 1e9, 1) if fast else 0, "GB")
+    dist.destroy_process_group()
+
+
+def iter_forever():
+    class Order:
+        def __iter__(self):
+            return iter(range(10**9))
+
+        def __len__(self):
+            return 10**9
+
+    return Order()
+
+
+if __name__ == "__main__":
+    main(json.loads(Path(sys.argv[1]).read_text()))

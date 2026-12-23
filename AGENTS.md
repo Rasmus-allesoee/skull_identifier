@@ -53,7 +53,7 @@ including the current plan. A default is a starting point, never a veto on ideas
   Cloud credits here, they belong to another project. Free GPU hours elsewhere are fine once
   the owner has made the account. See D017.
 - Raw records, images, user notes, credentials, weights and generated runs stay
-  local, apart from a private training copy under D017 that is deleted afterwards.
+  local, apart from private training copies and runs on Kaggle under D017.
   Review staged paths and contents before publishing.
 
 ## Implementation and Git

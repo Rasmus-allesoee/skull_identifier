@@ -33,7 +33,7 @@ def page(root, name, query, n, fetch=False):
     if not fetch:
         return None
     asked = dict(photos="true", per_page=PER_PAGE, page=n, order_by="created_at", order="desc")
-    url = API + "?" + urlencode(asked | query | dict(fields=FIELDS))
+    url = API + "?" + urlencode(asked | dict(fields=FIELDS) | query)
     cmd = [
         "curl",
         "-fsS",
@@ -67,6 +67,24 @@ def search(root, name, query, pages, fetch=False):
         if n * PER_PAGE >= total:
             break
     return found, total
+
+
+def sweep(root, name, query, above, below, fetch=False):
+    """Every result with an id between two numbers, oldest first, however many there are.
+
+    The public search stops at ten thousand results, so each page starts after the last id seen.
+    """
+    found, last, n = [], above, 1
+    while True:
+        band = dict(id_above=last, id_below=below, order_by="id", order="asc", page=1)
+        data = page(root, name, query | band, n, fetch)
+        if data is None:
+            raise FileNotFoundError(f"{name} page {n} is not cached")
+        found += data["results"]
+        # A page may hold a few less than asked for, so only the number still to come ends the band.
+        if not data["results"] or data["total_results"] <= len(data["results"]):
+            return found
+        last, n = data["results"][-1]["id"], n + 1
 
 
 def label_of(result, taxa):

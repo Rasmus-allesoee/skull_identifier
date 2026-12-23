@@ -1,0 +1,79 @@
+import gzip
+import json
+
+import pytest
+
+from skullaudit import commons, finds
+from skullbench import photos
+
+
+def test_sweep_goes_on_after_a_short_page(tmp_path):
+    """iNaturalist sometimes returns fewer results than asked for in the middle of a search."""
+    pages = [([3, 5], 5), ([8], 3), ([9, 12], 2)]
+    for n, (ids, left) in enumerate(pages, 1):
+        text = json.dumps(dict(total_results=left, results=[dict(id=i) for i in ids]))
+        (tmp_path / f"bones-{n}.json.gz").write_bytes(gzip.compress(text.encode()))
+    found = finds.sweep(tmp_path, "bones", {}, 0, 20)
+    assert [r["id"] for r in found] == [3, 5, 8, 9, 12]
+
+
+def test_sweep_refuses_a_gap(tmp_path):
+    with pytest.raises(FileNotFoundError):
+        finds.sweep(tmp_path, "bones", {}, 0, 20)
+
+
+def test_sweep_asks_for_the_first_page_after_the_last_id(tmp_path, monkeypatch):
+    """A moving start and a growing page number together would skip records."""
+    asked, left = [], [[3, 5], [8, 9]]
+
+    def answer(root, name, query, n, fetch):
+        asked.append((query["id_above"], query["page"]))
+        ids = left[len(asked) - 1]
+        return dict(
+            total_results=4 if len(asked) == 1 else 2, results=[dict(id=i) for i in ids]
+        )
+
+    monkeypatch.setattr(finds, "page", answer)
+    assert len(finds.sweep(tmp_path, "bones", {}, 0, 20, True)) == 4
+    assert asked == [(0, 1), (5, 1)]
+
+
+def test_a_server_that_asks_for_a_pause_gets_it(monkeypatch):
+    """Commons once answered 429 with a waiting time and the first version kept asking."""
+    clock, slept = [100.0], []
+    monkeypatch.setattr(photos.time, "time", lambda: clock[0])
+    monkeypatch.setattr(
+        photos.time, "sleep", lambda s: (slept.append(s), clock.__setitem__(0, clock[0] + s))
+    )
+    gate = photos.Gate(gap=1.0)
+    gate()
+    gate()
+    gate.shut(600)
+    gate()
+    assert slept == [1.0, 600.0]
+
+
+@pytest.mark.parametrize(
+    "told, wait", [("600", 600), (None, 60), ("Wed, 23 Dec", 60), ("99999", 1800)]
+)
+def test_patience_reads_the_waiting_time(told, wait):
+    answer = type("Answer", (), dict(headers={} if told is None else {"retry-after": told}))
+    assert photos.patience(answer) == wait
+
+
+def test_commons_titles_give_number_view_and_part():
+    p = commons.parts(
+        "File:Naturalis Biodiversity Center - ZMA.MAM.10365.c_lat_-_Mustela_erminea_L._-_skull.jpeg"
+    )
+    assert (p["number"], p["view"], p["part"]) == ("ZMA.MAM.10365.c", "lat", "skull")
+    assert commons.parts("File:Fox skull.jpg") is None
+
+
+def test_commons_is_asked_for_a_prepared_size():
+    url = "https://upload.wikimedia.org/wikipedia/commons/a/ab/Skull.jpeg"
+    small = (
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Skull.jpeg/1280px-Skull.jpeg"
+    )
+    assert commons.smaller(url, 1800) == small
+    assert commons.smaller(url, 1000).endswith("/960px-Skull.jpeg")
+    assert commons.smaller(url, 400) == url

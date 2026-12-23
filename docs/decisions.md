@@ -113,12 +113,17 @@ credits belong to another project. Offers were read on that day and change often
   [up to 12 hours](https://www.kaggle.com/docs/notebooks) and two T4 cards that
   [count as one hour](https://www.kaggle.com/product-feedback/361104). Two T4 have about the listed half-precision speed of the L4 behind
   the 20 hour estimate, so one week may be enough. That is arithmetic from data sheets, not a measurement.
-- **The training copy is private and temporary.** The owner approved the reference photographs for training. Keep the dataset private,
-  delete it after training and never publish it. The owner's own skulls stay local as a private test.
+- **The training copy is private and stays.** The owner approved the reference photographs for training and wants anything of later
+  use kept on Kaggle while storage is free. Keep every dataset and run private, never publish them, and delete only what is no longer needed. The owner's
+  own skulls stay local as a private test.
+- **Processor hours are unlimited there.** Bulk downloads from iNaturalist, sorting and cropping run on Kaggle too. `python -m skullbench.cloud` starts a
+  run, follows it and fetches the result. At most two graphics runs may wait at a time, and a queue of ten to twenty minutes is normal.
 - **Modal is the reserve.** It has [$30 of free compute a month](https://modal.com/pricing), but it needs a payment card and may interrupt a GPU job.
 - **Not usable or not certain.** SageMaker Studio Lab is closed to new customers, free Colab promises no GPU, Lightning AI does not state how many free
   hours it gives, and neither AWS nor Azure says whether trial credit covers GPU machines.
-- **The new Mac takes over when it arrives.** It keeps every photograph local and has no weekly limit. We found no published training speed for
-  its chip on a model like ours, so measure both on the same subset.
+- **The new Mac joins in January 2027.** It keeps every photograph local and has no weekly limit. We found no published training speed for
+  its chip on a model like ours, so measure it on the same subset then.
+- **More cloud may come.** The owner expects a subscription with ten dollars of Google credit a month. Ask before using any of it.
 
-Revisit after the speed test.
+Measured on 23 December 2026 with half of the blocks tuned at 224 pixels, one T4 trains on 49 photographs a second for BioCLIP 2 and 20 for BioCLIP 2.5.
+Revisit when E017 is done.
