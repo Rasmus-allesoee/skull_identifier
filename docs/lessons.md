@@ -101,3 +101,17 @@ Keep only findings that change how we work. Revise when stronger evidence arrive
 - **Give a measurement and the shipped code the same sign and the same path.** A margin meant opposite
   things in the two until they were compared. Check that both give identical scores before a
   single-use test. [E015](../experiments/E015-depth/README.md)
+- **Test an assumed limit before building around it.** We wrote that only photographs from below work. The E015 model had
+  never seen another side and still named 67% of species from above. [E016](../experiments/E016-views/README.md)
+- **A second photograph beats a better model.** Two views of one skull gained ten points on unseen finds, more than any change of
+  encoder, layer or data in this round. [E016](../experiments/E016-views/README.md)
+- **Eight museum skulls can outvote 200 finds.** When worlds count equally, eight foxes on grid paper pulled the fox average away from
+  what finders send. Look at how much each source weighs, not only at how many skulls it has. [E016](../experiments/E016-views/README.md)
+- **Let a class move as far as its data allows.** One strength for all species held foxes back and let scarce species drift. A
+  pull that weakens with the number of photographs helped both. [E016](../experiments/E016-views/README.md)
+- **Keep an arm without the repair in the confirmation.** It showed that the fox repairs brought foxes back to where E015 was, and
+  no further, which the headline alone would have hidden. [E016](../experiments/E016-views/README.md)
+- **Draw candidates in hash order once a model says they are likely.** Taking the best first had filled earlier sets with easy
+  pictures. [E016](../experiments/E016-views/README.md)
+- **Rebuild an old score with new shared code before trusting it.** The comparison with E015 exposed ten museum skulls that one version
+  used and the other did not. [E016](../experiments/E016-views/README.md)

@@ -1,0 +1,5 @@
+arm,below_species,below_family,below_hits,below_photographs,below_counted,below_won,below_lost,above_species,above_family,above_hits,above_photographs,above_counted,above_won,above_lost,side_species,side_family,side_hits,side_photographs,side_counted,side_won,side_lost,mean_species,mean_family,first_or_second,photographs
+E015 shipped,0.79591837,0.89965986,67,89,7,0,0,0.67443454,0.76185441,126,199,16,0,0,0.54820444,0.78189615,148,245,21,0,0,0.67285245,0.81447014,437,533
+"E015 recipe, all palates",0.7755102,0.89965986,68,89,7,3,2,0.68618893,0.78953142,130,199,16,9,5,0.56101815,0.78731189,149,245,21,13,12,0.6742391,0.82550106,447,533
+"one model, before the repairs",0.72789116,0.87585034,61,89,7,1,7,0.77653082,0.86719849,150,199,16,35,11,0.61630294,0.83331272,160,245,21,30,18,0.70690831,0.85878718,461,533
+E016,0.81122449,0.91156463,69,89,7,5,3,0.74017707,0.84368814,144,199,16,30,12,0.60829547,0.83032999,159,245,21,30,19,0.71989901,0.86186092,459,533

@@ -1,55 +1,55 @@
 # State · 23 December 2026
 
-**E015 complete · Thirty species with deep references and a small trained layer, confirmed once. Other views are next.**
+**E016 complete · One model names skulls from below, above and the side, confirmed once. Tuning the encoder is next.**
 The goal is reliable identification of unfamiliar skulls in user photographs, ranked species
 suggestions and a calibrated higher-taxon fallback.
 
 ## Current evidence
 
-- [E015](experiments/E015-depth/README.md) · 79% of species and 92% of families on 164 finds nobody had
-  seen, the right species among the first two for 88%. The E014 model gets 72 and 88%. D015.
-- More finds still pay, 67, 70, 73% at 8, 15 and 30 per species, and 77% at 60 for the eight largest.
-- Weak spots are red fox 5/12 and mink 4/10. Finder foxes fell from 60 to 47 of 84 in development.
-- No unseen finds were left for bats, stoat, polecat, weasel, mole and red squirrel. Nine more species had one to three.
-- "Another mammal" caught 72 of 145 unseen strangers while turning away 22 of 164 listed finds. Not
-  adopted. The shipped threshold catches 40, so **about seven in ten strangers still get a name.**
-- The owner's 13 listed cut-outs give 6 right from the photograph and 10 with the length, against 8 and 12.
-- Exact skull length names 44 of 48 weasels, stoats and polecats instead of 40. A rough guess is nearly neutral.
-- Stated shares matched the truth on listed species.
+- [E016](experiments/E016-views/README.md) · On 533 unseen photographs of the thirty shared names it gets 81% of species from
+  below, 74% from above and 61% from the side, families 86%. The E015 model gets 80, 67 and 55%. D016.
+- **A second photograph of the same skull adds about ten points**, 71 to 81% on unseen skulls. Nobody has to state the view.
+- 33 names. Moose, cattle and horse joined with 68 of 101 unseen right. Goat takes sheep and fallow deer is too rare, so both stay off.
+- Weak spots are the side view of otter 0/7, stone marten 2/7 and pine marten 1/5, and sheep, red deer, hare and rabbit.
+- Foxes are 32 of 42 on unseen photographs, the same as E015. Without the repairs they would be 24.
+- "Another mammal" refuses 172 of 284 strangers and turns away 92 of 634 listed finds. **Four in ten strangers still get a name.**
+- The owner's 13 listed cut-outs give 7 right from below, 12 from below and side together, and 13 with the length.
+- Exact length names 44 of 48 weasels, stoats and polecats from below instead of 36. Stated shares match the truth.
+- Still nearly untested on finds are stoat, weasel, polecat, mole, hedgehog, red squirrel and bats.
 
 ## Setup and data
 
-- No live jobs or cloud spend. About 20 GiB free. runs/weights holds 2.6 GB of encoders,
-  runs/features the vectors of every set, runs/models/north-30.npz the fitted model and
-  north-30-E014.npz the earlier one.
-- `python -m skullid PHOTO [--length MM] [--rough] [--box L,T,R,B]` names one photograph from below.
+- No live jobs or cloud spend. About 15 GiB free. runs/weights holds 2.6 GB of encoders, runs/features the vectors of
+  every set, runs/models/north-33.npz the fitted model and north-30.npz the one of E015.
+- `python -m skullid PHOTO [PHOTO...] [--length MM] [--rough] [--box L,T,R,B]` names one skull. Several photographs of it are joined.
 - src/skullid/ has the recipe (worlds.py), the trained layer (layer.py), crop and close-ups (crop.py), length
   (evidence.py), names and families (species.py) and the command. src/skullbench/ has locked sets, embeddings,
-  held-out scoring (north.py), style and rulers. src/skullaudit/ has the iNaturalist search
-  (finds.py) and the view model that ranks thumbnails (views.py).
+  held-out scoring for several views (sides.py) and for palates as in E015 (north.py), style and rulers. src/skullaudit/ has the
+  iNaturalist search (finds.py) and the models that sort thumbnails (views.py).
 - Use .venv for make check and .local/e006 with PYTHONPATH=src for models. The Mac has 16 GB and slows down
-  from heat, so run one large encoder at a time, about one image per second.
+  from heat, so run one large encoder at a time, one image in one to two seconds.
 - Cards with confounds: [references](datasets/naturalis-palatal.md) ·
   [panel](datasets/independent-palatal.md) · [confirmation](datasets/confirm-fox-squirrel.md) ·
   [fresh](datasets/fresh-palatal.md) · [thirty species](datasets/north-mammals.md) ·
-  [deep finds](datasets/deep-finds.md).
+  [deep finds](datasets/deep-finds.md) · [three views](datasets/skull-views.md).
 - The owner approved noncommercial and unlicensed photographs for local use on 22 December 2026.
   Never publish the photographs.
-- The owner's own skull photographs are a private test in agent_context/ and runs/E014/own. Never use
-  them as references. The other views in that folder are untested.
-- **Reserve.** Both E015 confirmation sets are spent and may join the references. data/raw/e015 and
-  data/previews/e015-* hold 24,834 thumbnails and 13,109 larger previews, most of them views from above or the side.
+- The owner's own skull photographs are a private test in agent_context/, runs/E014/own and runs/E016/own. Never use
+  them as references.
+- **Reserve.** Both E016 confirmation sets are spent and may join the references. E015 looked at the first 600 records of each common
+  species. 6,400 more marked records of fox, dog, cat, boar and roe deer are cached as metadata only. Naturalis has hundreds of side views of
+  weasel, polecat, stone marten, mole and fox that were never used.
 - Observation.org, Paris, Berkeley and Chicago refuse automated access. Leave them alone.
+- **Google Cloud needs the owner's yes.** Fine-tuning is estimated at 20 hours on one L4, about $17, with a cap of $40.
 
 ## Next prompt
 
-Start E016. Let the identifier name skulls seen from above and from the side as well as from below. Most
-finder photographs show those views, and they are the only supply left for stoat, weasel, polecat, martens, otter
-and red squirrel. First count usable skulls per species and view among the cached photographs. Lock an
-unseen set per view before scoring, with whole observers on one side and at least ten finds per species
-where they exist. Pool both spent E015 confirmations as references and keep the E015 setting as the baseline from below.
-Compare one model for all views with one per view, and measure what a second view of the same skull adds. Look
-closely at foxes against dogs and raccoon dogs. Test "another mammal" again on fresh strangers, and add moose, cattle,
-goat, horse and fallow deer as names if they have enough finds. Report every species, every view and the
-old species against E015. If the trained layer gains again, estimate what fine-tuning BioCLIP 2 on Google Cloud
-would cost and ask before spending anything.
+Start E017. Tune BioCLIP 2 itself and see whether it beats the frozen encoder. You may spend up to 40 dollars of my Google Cloud
+credits on it. First lock a new unseen set from fresh finders after 1 May 2024, with at least ten skulls per species
+and view where they exist, and prefer finders who show two or more sides. Use the marked records beyond the first 600 per species.
+Deepen the references for the weak side views, otter, martens, mink, sheep, red deer, hare and rabbit, with Naturalis side views
+for the mustelids, and test each source left in and left out. Try locally whether turning every skull the same way up helps.
+Then train the last blocks of BioCLIP 2 on three folds of finders, with automatic shutdown and the photographs in a private bucket
+that is deleted afterwards. Measure speed in the first hour, and stop after the first fold if it gains less than two points
+over the frozen E016 setting. Freeze one setting and confirm it once. Report every species and view, two photographs together,
+strangers, foxes and my own skulls against E016, and what was spent.

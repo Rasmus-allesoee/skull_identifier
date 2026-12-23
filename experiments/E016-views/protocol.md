@@ -111,8 +111,8 @@ one average per side, because three views together then name 86% instead of 83% 
 **Second view.** Averaging the similarities of two photographs names 80 to 86% of skulls, against 68 to 82% for
 the first photograph alone, in every pair of views.
 
-**New names.** Moose, cattle and horse together cost the thirty names 0.8 points and join. Goat brings the cost
-to 1.6 points, since it takes sheep, so it stays off by the rule although it has enough finds.
+**New names.** Moose, cattle and horse together cost the thirty names 0.7 points and join. Goat brings the cost
+to 1.5 points (0.8 and 1.6 before a rerun of the same table), since it takes sheep, so it stays off by the rule although it has enough finds.
 
 **Foxes.** They fail from below, 96 of 200, and much less from above, 37 of 50, or from the side, 33 of 54. Most
 become raccoon dogs. More averages per species do not help. A second layer among dogs, foxes and raccoon dogs does. Two more levers were

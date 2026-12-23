@@ -1,5 +1,9 @@
-"""Several views of one skull, on synthetic vectors."""
+"""Several views of one skull, on synthetic vectors, and the tables that E016 reports."""
 
+import csv
+import json
+from collections import Counter
+from pathlib import Path
 from types import SimpleNamespace
 
 import numpy as np
@@ -206,3 +210,71 @@ def test_the_command_takes_several_photographs_of_one_skull(tmp_path):
     assert args.photos == paths[:2]
     with pytest.raises(SystemExit):
         command.arguments([str(paths[0]), str(paths[1]), "--box", "1,2,3,4", *rest])
+
+
+def table(name):
+    with (Path("results/E016") / name).open() as f:
+        return list(csv.DictReader(f))
+
+
+def recall(rows, field):
+    """Mean over species with five or more photographs."""
+    groups = {}
+    for r in rows:
+        groups.setdefault(r["truth"], []).append(int(r[field]))
+    return np.mean([np.mean(v) for v in groups.values() if len(v) >= 5])
+
+
+def test_reported_confirmation_matches_its_table():
+    rows = [r for r in table("confirmation.csv") if r["truth"] in north.THIRTY]
+    reported = {
+        "E015 shipped": ((80, 67), (67, 126), (55, 148)),
+        "E016": ((81, 69), (74, 144), (61, 159)),
+    }
+    for arm, wanted in reported.items():
+        for side, (species, hits) in zip(sides.SIDES, wanted, strict=True):
+            mine = [r for r in rows if r["arm"] == arm and r["view"] == side]
+            assert round(100 * recall(mine, "hit")) == species
+            assert sum(int(r["hit"]) for r in mine) == hits
+    assert len({r["key"] for r in rows}) == 533
+
+
+def test_reported_strangers_and_joint_photographs_match_their_tables():
+    mine = [r for r in table("confirmation.csv") if r["arm"] == "E016"]
+    away = Counter((r["listed"], r["taught"]) for r in mine if r["named"] == "0")
+    assert away["1", "0"] == 92 and away["0", "1"] == 72 and away["0", "0"] == 100
+    joint = {r["views"]: r for r in table("joint.csv") if r["arm"] == "E016"}
+    pair = joint["above + side"]
+    assert [pair[k] for k in ("skulls", "alone_above", "alone_side", "together")] == [
+        "88",
+        "62",
+        "56",
+        "69",
+    ]
+
+
+def test_the_freeze_follows_its_written_rules():
+    frozen = json.loads(Path("experiments/E016-views/frozen.json").read_text())
+    arms = {(r["arm"], r["view"]): float(r["mean"]) for r in table("arms-bioclip2.bas.csv")}
+    assert arms["sides_layer", "not needed"] == max(arms.values())
+    cost = {r["added"]: float(r["mean"]) for r in table("subsets.csv")}
+    joined = " + ".join(frozen["names_added"])
+    assert cost["none"] - cost[joined] < 0.01
+    assert cost["none"] - min(cost.values()) > 0.01  # goat on top of them
+
+
+def test_the_owners_skulls_match_their_table():
+    rows = [r for r in table("own.csv") if r["arm"] == "E016" and r["listed"] == "1"]
+    count = Counter()
+    for r in rows:
+        count[r["views"], r["length"]] += int(r["hit"])
+    assert count["below", "none"] == 7 and count["below", "exact"] == 12
+    assert count["below + side", "none"] == 12 and count["below + side", "exact"] == 13
+
+
+def test_every_kept_photograph_shows_one_view():
+    review = Path("experiments/E016-views/review.csv")
+    with review.open() as f:
+        kept = [r for r in csv.DictReader(f) if r["status"] == "keep"]
+    assert len(kept) == 3258 and {r["view"] for r in kept} == set(sides.SIDES)
+    assert len({(r["label"], r["record"], r["photo"]) for r in kept}) == len(kept)

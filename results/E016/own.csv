@@ -1,0 +1,561 @@
+skull,arm,views,length,truth,guess,hit,accepted,family,listed
+SPEC-0003,E015,below,none,Felis catus,Felis catus,1,1,1,1
+SPEC-0003,E015,below,exact,Felis catus,Felis catus,1,1,1,1
+SPEC-0003,E015,above,none,Felis catus,Felis catus,1,0,1,1
+SPEC-0003,E015,above,exact,Felis catus,Felis catus,1,0,1,1
+SPEC-0003,E015,side,none,Felis catus,Felis catus,1,1,1,1
+SPEC-0003,E015,side,exact,Felis catus,Felis catus,1,1,1,1
+SPEC-0003,E015,below + above,none,Felis catus,Felis catus,1,1,1,1
+SPEC-0003,E015,below + above,exact,Felis catus,Felis catus,1,1,1,1
+SPEC-0003,E015,below + side,none,Felis catus,Felis catus,1,1,1,1
+SPEC-0003,E015,below + side,exact,Felis catus,Felis catus,1,1,1,1
+SPEC-0003,E015,above + side,none,Felis catus,Felis catus,1,1,1,1
+SPEC-0003,E015,above + side,exact,Felis catus,Felis catus,1,1,1,1
+SPEC-0003,E015,below + above + side,none,Felis catus,Felis catus,1,1,1,1
+SPEC-0003,E015,below + above + side,exact,Felis catus,Felis catus,1,1,1,1
+SPEC-0003,E016,below,none,Felis catus,Felis catus,1,1,1,1
+SPEC-0003,E016,below,exact,Felis catus,Felis catus,1,1,1,1
+SPEC-0003,E016,above,none,Felis catus,Felis catus,1,0,1,1
+SPEC-0003,E016,above,exact,Felis catus,Felis catus,1,1,1,1
+SPEC-0003,E016,side,none,Felis catus,Felis catus,1,1,1,1
+SPEC-0003,E016,side,exact,Felis catus,Felis catus,1,1,1,1
+SPEC-0003,E016,below + above,none,Felis catus,Felis catus,1,0,1,1
+SPEC-0003,E016,below + above,exact,Felis catus,Felis catus,1,1,1,1
+SPEC-0003,E016,below + side,none,Felis catus,Felis catus,1,1,1,1
+SPEC-0003,E016,below + side,exact,Felis catus,Felis catus,1,1,1,1
+SPEC-0003,E016,above + side,none,Felis catus,Felis catus,1,0,1,1
+SPEC-0003,E016,above + side,exact,Felis catus,Felis catus,1,1,1,1
+SPEC-0003,E016,below + above + side,none,Felis catus,Felis catus,1,0,1,1
+SPEC-0003,E016,below + above + side,exact,Felis catus,Felis catus,1,1,1,1
+SPEC-0007,E015,below,none,Lepus europaeus,Lepus europaeus,1,0,1,1
+SPEC-0007,E015,below,exact,Lepus europaeus,Lepus europaeus,1,0,1,1
+SPEC-0007,E015,above,none,Lepus europaeus,Phoca vitulina,0,0,0,1
+SPEC-0007,E015,above,exact,Lepus europaeus,Lepus europaeus,1,0,1,1
+SPEC-0007,E015,side,none,Lepus europaeus,Sciurus vulgaris,0,1,0,1
+SPEC-0007,E015,side,exact,Lepus europaeus,Lepus europaeus,1,1,1,1
+SPEC-0007,E015,below + above,none,Lepus europaeus,Lepus europaeus,1,0,1,1
+SPEC-0007,E015,below + above,exact,Lepus europaeus,Lepus europaeus,1,0,1,1
+SPEC-0007,E015,below + side,none,Lepus europaeus,Oryctolagus cuniculus,0,0,1,1
+SPEC-0007,E015,below + side,exact,Lepus europaeus,Lepus europaeus,1,0,1,1
+SPEC-0007,E015,above + side,none,Lepus europaeus,Sciurus vulgaris,0,0,0,1
+SPEC-0007,E015,above + side,exact,Lepus europaeus,Lepus europaeus,1,0,1,1
+SPEC-0007,E015,below + above + side,none,Lepus europaeus,Lepus europaeus,1,0,1,1
+SPEC-0007,E015,below + above + side,exact,Lepus europaeus,Lepus europaeus,1,0,1,1
+SPEC-0007,E016,below,none,Lepus europaeus,Phoca vitulina,0,0,0,1
+SPEC-0007,E016,below,exact,Lepus europaeus,Lepus europaeus,1,0,1,1
+SPEC-0007,E016,above,none,Lepus europaeus,Phoca vitulina,0,0,0,1
+SPEC-0007,E016,above,exact,Lepus europaeus,Lepus europaeus,1,1,1,1
+SPEC-0007,E016,side,none,Lepus europaeus,Oryctolagus cuniculus,0,1,1,1
+SPEC-0007,E016,side,exact,Lepus europaeus,Lepus europaeus,1,1,1,1
+SPEC-0007,E016,below + above,none,Lepus europaeus,Phoca vitulina,0,0,0,1
+SPEC-0007,E016,below + above,exact,Lepus europaeus,Lepus europaeus,1,0,1,1
+SPEC-0007,E016,below + side,none,Lepus europaeus,Lepus europaeus,1,0,1,1
+SPEC-0007,E016,below + side,exact,Lepus europaeus,Lepus europaeus,1,1,1,1
+SPEC-0007,E016,above + side,none,Lepus europaeus,Lepus europaeus,1,0,1,1
+SPEC-0007,E016,above + side,exact,Lepus europaeus,Lepus europaeus,1,1,1,1
+SPEC-0007,E016,below + above + side,none,Lepus europaeus,Lepus europaeus,1,0,1,1
+SPEC-0007,E016,below + above + side,exact,Lepus europaeus,Lepus europaeus,1,1,1,1
+SPEC-0008,E015,below,none,Martes foina,Meles meles,0,0,1,1
+SPEC-0008,E015,below,exact,Martes foina,Martes foina,1,0,1,1
+SPEC-0008,E015,above,none,Martes foina,Martes martes,0,1,1,1
+SPEC-0008,E015,above,exact,Martes foina,Martes martes,0,1,1,1
+SPEC-0008,E015,side,none,Martes foina,Martes foina,1,1,1,1
+SPEC-0008,E015,side,exact,Martes foina,Martes foina,1,1,1,1
+SPEC-0008,E015,below + above,none,Martes foina,Martes martes,0,0,1,1
+SPEC-0008,E015,below + above,exact,Martes foina,Martes martes,0,0,1,1
+SPEC-0008,E015,below + side,none,Martes foina,Martes foina,1,0,1,1
+SPEC-0008,E015,below + side,exact,Martes foina,Martes foina,1,0,1,1
+SPEC-0008,E015,above + side,none,Martes foina,Martes martes,0,0,1,1
+SPEC-0008,E015,above + side,exact,Martes foina,Martes martes,0,0,1,1
+SPEC-0008,E015,below + above + side,none,Martes foina,Martes martes,0,0,1,1
+SPEC-0008,E015,below + above + side,exact,Martes foina,Martes martes,0,0,1,1
+SPEC-0008,E016,below,none,Martes foina,Lutra lutra,0,0,1,1
+SPEC-0008,E016,below,exact,Martes foina,Martes foina,1,1,1,1
+SPEC-0008,E016,above,none,Martes foina,Martes martes,0,0,1,1
+SPEC-0008,E016,above,exact,Martes foina,Martes martes,0,1,1,1
+SPEC-0008,E016,side,none,Martes foina,Martes foina,1,1,1,1
+SPEC-0008,E016,side,exact,Martes foina,Martes foina,1,1,1,1
+SPEC-0008,E016,below + above,none,Martes foina,Martes foina,1,0,1,1
+SPEC-0008,E016,below + above,exact,Martes foina,Martes foina,1,1,1,1
+SPEC-0008,E016,below + side,none,Martes foina,Martes foina,1,1,1,1
+SPEC-0008,E016,below + side,exact,Martes foina,Martes foina,1,1,1,1
+SPEC-0008,E016,above + side,none,Martes foina,Martes foina,1,1,1,1
+SPEC-0008,E016,above + side,exact,Martes foina,Martes foina,1,1,1,1
+SPEC-0008,E016,below + above + side,none,Martes foina,Martes foina,1,1,1,1
+SPEC-0008,E016,below + above + side,exact,Martes foina,Martes foina,1,1,1,1
+SPEC-0009,E015,below,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E015,below,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E015,above,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E015,above,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E015,side,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E015,side,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E015,below + above,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E015,below + above,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E015,below + side,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E015,below + side,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E015,above + side,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E015,above + side,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E015,below + above + side,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E015,below + above + side,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E016,below,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E016,below,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E016,above,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E016,above,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E016,side,none,Meles meles,Martes martes,0,1,1,1
+SPEC-0009,E016,side,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E016,below + above,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E016,below + above,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E016,below + side,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E016,below + side,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E016,above + side,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E016,above + side,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E016,below + above + side,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0009,E016,below + above + side,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E015,below,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E015,below,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E015,above,none,Meles meles,Meles meles,1,0,1,1
+SPEC-0010,E015,above,exact,Meles meles,Meles meles,1,0,1,1
+SPEC-0010,E015,side,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E015,side,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E015,below + above,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E015,below + above,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E015,below + side,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E015,below + side,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E015,above + side,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E015,above + side,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E015,below + above + side,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E015,below + above + side,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E016,below,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E016,below,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E016,above,none,Meles meles,Meles meles,1,0,1,1
+SPEC-0010,E016,above,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E016,side,none,Meles meles,Martes martes,0,1,1,1
+SPEC-0010,E016,side,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E016,below + above,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E016,below + above,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E016,below + side,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E016,below + side,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E016,above + side,none,Meles meles,Meles meles,1,0,1,1
+SPEC-0010,E016,above + side,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E016,below + above + side,none,Meles meles,Meles meles,1,1,1,1
+SPEC-0010,E016,below + above + side,exact,Meles meles,Meles meles,1,1,1,1
+SPEC-0012,E015,below,none,Mustela nivalis,Mustela nivalis,1,1,1,1
+SPEC-0012,E015,below,exact,Mustela nivalis,Mustela nivalis,1,1,1,1
+SPEC-0012,E015,above,none,Mustela nivalis,Martes martes,0,0,1,1
+SPEC-0012,E015,above,exact,Mustela nivalis,Mustela nivalis,1,0,1,1
+SPEC-0012,E015,side,none,Mustela nivalis,Martes foina,0,0,1,1
+SPEC-0012,E015,side,exact,Mustela nivalis,Mustela nivalis,1,0,1,1
+SPEC-0012,E015,below + above,none,Mustela nivalis,Martes foina,0,0,1,1
+SPEC-0012,E015,below + above,exact,Mustela nivalis,Mustela nivalis,1,0,1,1
+SPEC-0012,E015,below + side,none,Mustela nivalis,Mustela nivalis,1,1,1,1
+SPEC-0012,E015,below + side,exact,Mustela nivalis,Mustela nivalis,1,1,1,1
+SPEC-0012,E015,above + side,none,Mustela nivalis,Martes foina,0,0,1,1
+SPEC-0012,E015,above + side,exact,Mustela nivalis,Mustela nivalis,1,0,1,1
+SPEC-0012,E015,below + above + side,none,Mustela nivalis,Martes foina,0,0,1,1
+SPEC-0012,E015,below + above + side,exact,Mustela nivalis,Mustela nivalis,1,0,1,1
+SPEC-0012,E016,below,none,Mustela nivalis,Neogale vison,0,1,1,1
+SPEC-0012,E016,below,exact,Mustela nivalis,Mustela nivalis,1,1,1,1
+SPEC-0012,E016,above,none,Mustela nivalis,Martes foina,0,0,1,1
+SPEC-0012,E016,above,exact,Mustela nivalis,Mustela nivalis,1,0,1,1
+SPEC-0012,E016,side,none,Mustela nivalis,Neogale vison,0,1,1,1
+SPEC-0012,E016,side,exact,Mustela nivalis,Mustela nivalis,1,1,1,1
+SPEC-0012,E016,below + above,none,Mustela nivalis,Martes foina,0,0,1,1
+SPEC-0012,E016,below + above,exact,Mustela nivalis,Mustela nivalis,1,1,1,1
+SPEC-0012,E016,below + side,none,Mustela nivalis,Neogale vison,0,1,1,1
+SPEC-0012,E016,below + side,exact,Mustela nivalis,Mustela nivalis,1,1,1,1
+SPEC-0012,E016,above + side,none,Mustela nivalis,Mustela putorius,0,1,1,1
+SPEC-0012,E016,above + side,exact,Mustela nivalis,Mustela nivalis,1,1,1,1
+SPEC-0012,E016,below + above + side,none,Mustela nivalis,Neogale vison,0,1,1,1
+SPEC-0012,E016,below + above + side,exact,Mustela nivalis,Mustela nivalis,1,1,1,1
+SPEC-0013,E015,below,none,Phoca vitulina,Meles meles,0,0,0,1
+SPEC-0013,E015,below,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0013,E015,above,none,Phoca vitulina,Meles meles,0,0,0,1
+SPEC-0013,E015,above,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0013,E015,side,none,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0013,E015,side,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0013,E015,below + above,none,Phoca vitulina,Meles meles,0,0,0,1
+SPEC-0013,E015,below + above,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0013,E015,below + side,none,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0013,E015,below + side,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0013,E015,above + side,none,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0013,E015,above + side,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0013,E015,below + above + side,none,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0013,E015,below + above + side,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0013,E016,below,none,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0013,E016,below,exact,Phoca vitulina,Phoca vitulina,1,1,1,1
+SPEC-0013,E016,above,none,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0013,E016,above,exact,Phoca vitulina,Phoca vitulina,1,1,1,1
+SPEC-0013,E016,side,none,Phoca vitulina,Phoca vitulina,1,1,1,1
+SPEC-0013,E016,side,exact,Phoca vitulina,Phoca vitulina,1,1,1,1
+SPEC-0013,E016,below + above,none,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0013,E016,below + above,exact,Phoca vitulina,Phoca vitulina,1,1,1,1
+SPEC-0013,E016,below + side,none,Phoca vitulina,Phoca vitulina,1,1,1,1
+SPEC-0013,E016,below + side,exact,Phoca vitulina,Phoca vitulina,1,1,1,1
+SPEC-0013,E016,above + side,none,Phoca vitulina,Phoca vitulina,1,1,1,1
+SPEC-0013,E016,above + side,exact,Phoca vitulina,Phoca vitulina,1,1,1,1
+SPEC-0013,E016,below + above + side,none,Phoca vitulina,Phoca vitulina,1,1,1,1
+SPEC-0013,E016,below + above + side,exact,Phoca vitulina,Phoca vitulina,1,1,1,1
+SPEC-0014,E015,below,none,Phoca vitulina,Meles meles,0,0,0,1
+SPEC-0014,E015,below,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0014,E015,above,none,Phoca vitulina,Meles meles,0,0,0,1
+SPEC-0014,E015,above,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0014,E015,side,none,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0014,E015,side,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0014,E015,below + above,none,Phoca vitulina,Meles meles,0,0,0,1
+SPEC-0014,E015,below + above,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0014,E015,below + side,none,Phoca vitulina,Meles meles,0,0,0,1
+SPEC-0014,E015,below + side,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0014,E015,above + side,none,Phoca vitulina,Meles meles,0,0,0,1
+SPEC-0014,E015,above + side,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0014,E015,below + above + side,none,Phoca vitulina,Meles meles,0,0,0,1
+SPEC-0014,E015,below + above + side,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0014,E016,below,none,Phoca vitulina,Meles meles,0,0,0,1
+SPEC-0014,E016,below,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0014,E016,above,none,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0014,E016,above,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0014,E016,side,none,Phoca vitulina,Nyctereutes procyonoides,0,1,0,1
+SPEC-0014,E016,side,exact,Phoca vitulina,Phoca vitulina,1,1,1,1
+SPEC-0014,E016,below + above,none,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0014,E016,below + above,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0014,E016,below + side,none,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0014,E016,below + side,exact,Phoca vitulina,Phoca vitulina,1,1,1,1
+SPEC-0014,E016,above + side,none,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0014,E016,above + side,exact,Phoca vitulina,Phoca vitulina,1,1,1,1
+SPEC-0014,E016,below + above + side,none,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0014,E016,below + above + side,exact,Phoca vitulina,Phoca vitulina,1,1,1,1
+SPEC-0015,E015,below,none,Phoca vitulina,Meles meles,0,0,0,1
+SPEC-0015,E015,below,exact,Phoca vitulina,Canis familiaris,0,0,0,1
+SPEC-0015,E015,above,none,Phoca vitulina,Martes martes,0,0,0,1
+SPEC-0015,E015,above,exact,Phoca vitulina,Canis familiaris,0,0,0,1
+SPEC-0015,E015,side,none,Phoca vitulina,Martes foina,0,0,0,1
+SPEC-0015,E015,side,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0015,E015,below + above,none,Phoca vitulina,Meles meles,0,0,0,1
+SPEC-0015,E015,below + above,exact,Phoca vitulina,Canis familiaris,0,0,0,1
+SPEC-0015,E015,below + side,none,Phoca vitulina,Meles meles,0,0,0,1
+SPEC-0015,E015,below + side,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0015,E015,above + side,none,Phoca vitulina,Martes martes,0,0,0,1
+SPEC-0015,E015,above + side,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0015,E015,below + above + side,none,Phoca vitulina,Meles meles,0,0,0,1
+SPEC-0015,E015,below + above + side,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0015,E016,below,none,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0015,E016,below,exact,Phoca vitulina,Phoca vitulina,1,1,1,1
+SPEC-0015,E016,above,none,Phoca vitulina,Lutra lutra,0,0,0,1
+SPEC-0015,E016,above,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0015,E016,side,none,Phoca vitulina,Martes martes,0,1,0,1
+SPEC-0015,E016,side,exact,Phoca vitulina,Phoca vitulina,1,1,1,1
+SPEC-0015,E016,below + above,none,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0015,E016,below + above,exact,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0015,E016,below + side,none,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0015,E016,below + side,exact,Phoca vitulina,Phoca vitulina,1,1,1,1
+SPEC-0015,E016,above + side,none,Phoca vitulina,Martes martes,0,0,0,1
+SPEC-0015,E016,above + side,exact,Phoca vitulina,Phoca vitulina,1,1,1,1
+SPEC-0015,E016,below + above + side,none,Phoca vitulina,Phoca vitulina,1,0,1,1
+SPEC-0015,E016,below + above + side,exact,Phoca vitulina,Phoca vitulina,1,1,1,1
+SPEC-0016,E015,below,none,Talpa europaea,Martes martes,0,0,0,1
+SPEC-0016,E015,below,exact,Talpa europaea,Talpa europaea,1,0,1,1
+SPEC-0016,E015,above,none,Talpa europaea,Talpa europaea,1,0,1,1
+SPEC-0016,E015,above,exact,Talpa europaea,Talpa europaea,1,0,1,1
+SPEC-0016,E015,side,none,Talpa europaea,Vulpes vulpes,0,0,0,1
+SPEC-0016,E015,side,exact,Talpa europaea,Talpa europaea,1,0,1,1
+SPEC-0016,E015,below + above,none,Talpa europaea,Martes martes,0,0,0,1
+SPEC-0016,E015,below + above,exact,Talpa europaea,Talpa europaea,1,0,1,1
+SPEC-0016,E015,below + side,none,Talpa europaea,Vulpes vulpes,0,0,0,1
+SPEC-0016,E015,below + side,exact,Talpa europaea,Talpa europaea,1,0,1,1
+SPEC-0016,E015,above + side,none,Talpa europaea,Talpa europaea,1,0,1,1
+SPEC-0016,E015,above + side,exact,Talpa europaea,Talpa europaea,1,0,1,1
+SPEC-0016,E015,below + above + side,none,Talpa europaea,Talpa europaea,1,0,1,1
+SPEC-0016,E015,below + above + side,exact,Talpa europaea,Talpa europaea,1,0,1,1
+SPEC-0016,E016,below,none,Talpa europaea,Talpa europaea,1,0,1,1
+SPEC-0016,E016,below,exact,Talpa europaea,Talpa europaea,1,1,1,1
+SPEC-0016,E016,above,none,Talpa europaea,Talpa europaea,1,1,1,1
+SPEC-0016,E016,above,exact,Talpa europaea,Talpa europaea,1,1,1,1
+SPEC-0016,E016,side,none,Talpa europaea,Talpa europaea,1,1,1,1
+SPEC-0016,E016,side,exact,Talpa europaea,Talpa europaea,1,1,1,1
+SPEC-0016,E016,below + above,none,Talpa europaea,Talpa europaea,1,0,1,1
+SPEC-0016,E016,below + above,exact,Talpa europaea,Talpa europaea,1,1,1,1
+SPEC-0016,E016,below + side,none,Talpa europaea,Talpa europaea,1,1,1,1
+SPEC-0016,E016,below + side,exact,Talpa europaea,Talpa europaea,1,1,1,1
+SPEC-0016,E016,above + side,none,Talpa europaea,Talpa europaea,1,1,1,1
+SPEC-0016,E016,above + side,exact,Talpa europaea,Talpa europaea,1,1,1,1
+SPEC-0016,E016,below + above + side,none,Talpa europaea,Talpa europaea,1,1,1,1
+SPEC-0016,E016,below + above + side,exact,Talpa europaea,Talpa europaea,1,1,1,1
+SPEC-0018,E015,below,none,Vulpes vulpes,Vulpes vulpes,1,0,1,1
+SPEC-0018,E015,below,exact,Vulpes vulpes,Vulpes vulpes,1,0,1,1
+SPEC-0018,E015,above,none,Vulpes vulpes,Vulpes vulpes,1,0,1,1
+SPEC-0018,E015,above,exact,Vulpes vulpes,Vulpes vulpes,1,0,1,1
+SPEC-0018,E015,side,none,Vulpes vulpes,Vulpes vulpes,1,1,1,1
+SPEC-0018,E015,side,exact,Vulpes vulpes,Vulpes vulpes,1,1,1,1
+SPEC-0018,E015,below + above,none,Vulpes vulpes,Vulpes vulpes,1,0,1,1
+SPEC-0018,E015,below + above,exact,Vulpes vulpes,Vulpes vulpes,1,0,1,1
+SPEC-0018,E015,below + side,none,Vulpes vulpes,Vulpes vulpes,1,0,1,1
+SPEC-0018,E015,below + side,exact,Vulpes vulpes,Vulpes vulpes,1,0,1,1
+SPEC-0018,E015,above + side,none,Vulpes vulpes,Vulpes vulpes,1,1,1,1
+SPEC-0018,E015,above + side,exact,Vulpes vulpes,Vulpes vulpes,1,1,1,1
+SPEC-0018,E015,below + above + side,none,Vulpes vulpes,Vulpes vulpes,1,0,1,1
+SPEC-0018,E015,below + above + side,exact,Vulpes vulpes,Vulpes vulpes,1,0,1,1
+SPEC-0018,E016,below,none,Vulpes vulpes,Vulpes vulpes,1,0,1,1
+SPEC-0018,E016,below,exact,Vulpes vulpes,Vulpes vulpes,1,1,1,1
+SPEC-0018,E016,above,none,Vulpes vulpes,Vulpes vulpes,1,0,1,1
+SPEC-0018,E016,above,exact,Vulpes vulpes,Vulpes vulpes,1,1,1,1
+SPEC-0018,E016,side,none,Vulpes vulpes,Martes martes,0,1,0,1
+SPEC-0018,E016,side,exact,Vulpes vulpes,Vulpes vulpes,1,1,1,1
+SPEC-0018,E016,below + above,none,Vulpes vulpes,Vulpes vulpes,1,0,1,1
+SPEC-0018,E016,below + above,exact,Vulpes vulpes,Vulpes vulpes,1,1,1,1
+SPEC-0018,E016,below + side,none,Vulpes vulpes,Vulpes vulpes,1,1,1,1
+SPEC-0018,E016,below + side,exact,Vulpes vulpes,Vulpes vulpes,1,1,1,1
+SPEC-0018,E016,above + side,none,Vulpes vulpes,Vulpes vulpes,1,1,1,1
+SPEC-0018,E016,above + side,exact,Vulpes vulpes,Vulpes vulpes,1,1,1,1
+SPEC-0018,E016,below + above + side,none,Vulpes vulpes,Vulpes vulpes,1,0,1,1
+SPEC-0018,E016,below + above + side,exact,Vulpes vulpes,Vulpes vulpes,1,1,1,1
+SPEC-0001,E015,below,none,Nyctereutes procyonoides,Vulpes vulpes,0,1,1,1
+SPEC-0001,E015,below,exact,Nyctereutes procyonoides,Vulpes vulpes,0,1,1,1
+SPEC-0001,E015,above,none,Nyctereutes procyonoides,Meles meles,0,0,0,1
+SPEC-0001,E015,above,exact,Nyctereutes procyonoides,Meles meles,0,0,0,1
+SPEC-0001,E015,side,none,Nyctereutes procyonoides,Meles meles,0,0,0,1
+SPEC-0001,E015,side,exact,Nyctereutes procyonoides,Meles meles,0,0,0,1
+SPEC-0001,E015,below + above,none,Nyctereutes procyonoides,Vulpes vulpes,0,0,1,1
+SPEC-0001,E015,below + above,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1,0,1,1
+SPEC-0001,E015,below + side,none,Nyctereutes procyonoides,Vulpes vulpes,0,0,1,1
+SPEC-0001,E015,below + side,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1,0,1,1
+SPEC-0001,E015,above + side,none,Nyctereutes procyonoides,Meles meles,0,0,0,1
+SPEC-0001,E015,above + side,exact,Nyctereutes procyonoides,Meles meles,0,0,0,1
+SPEC-0001,E015,below + above + side,none,Nyctereutes procyonoides,Vulpes vulpes,0,0,1,1
+SPEC-0001,E015,below + above + side,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1,0,1,1
+SPEC-0001,E016,below,none,Nyctereutes procyonoides,Vulpes vulpes,0,0,1,1
+SPEC-0001,E016,below,exact,Nyctereutes procyonoides,Vulpes vulpes,0,1,1,1
+SPEC-0001,E016,above,none,Nyctereutes procyonoides,Phoca vitulina,0,0,0,1
+SPEC-0001,E016,above,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1,0,1,1
+SPEC-0001,E016,side,none,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,1
+SPEC-0001,E016,side,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,1
+SPEC-0001,E016,below + above,none,Nyctereutes procyonoides,Vulpes vulpes,0,0,1,1
+SPEC-0001,E016,below + above,exact,Nyctereutes procyonoides,Vulpes vulpes,0,0,1,1
+SPEC-0001,E016,below + side,none,Nyctereutes procyonoides,Nyctereutes procyonoides,1,0,1,1
+SPEC-0001,E016,below + side,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,1
+SPEC-0001,E016,above + side,none,Nyctereutes procyonoides,Nyctereutes procyonoides,1,0,1,1
+SPEC-0001,E016,above + side,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,1
+SPEC-0001,E016,below + above + side,none,Nyctereutes procyonoides,Nyctereutes procyonoides,1,0,1,1
+SPEC-0001,E016,below + above + side,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,1
+SPEC-0020,E015,below,none,Nyctereutes procyonoides,Canis familiaris,0,0,1,1
+SPEC-0020,E015,below,exact,Nyctereutes procyonoides,Meles meles,0,0,0,1
+SPEC-0020,E015,above,none,Nyctereutes procyonoides,Meles meles,0,0,0,1
+SPEC-0020,E015,above,exact,Nyctereutes procyonoides,Meles meles,0,0,0,1
+SPEC-0020,E015,side,none,Nyctereutes procyonoides,Vulpes vulpes,0,1,1,1
+SPEC-0020,E015,side,exact,Nyctereutes procyonoides,Vulpes vulpes,0,1,1,1
+SPEC-0020,E015,below + above,none,Nyctereutes procyonoides,Meles meles,0,0,0,1
+SPEC-0020,E015,below + above,exact,Nyctereutes procyonoides,Meles meles,0,0,0,1
+SPEC-0020,E015,below + side,none,Nyctereutes procyonoides,Vulpes vulpes,0,0,1,1
+SPEC-0020,E015,below + side,exact,Nyctereutes procyonoides,Vulpes vulpes,0,0,1,1
+SPEC-0020,E015,above + side,none,Nyctereutes procyonoides,Vulpes vulpes,0,0,1,1
+SPEC-0020,E015,above + side,exact,Nyctereutes procyonoides,Meles meles,0,0,0,1
+SPEC-0020,E015,below + above + side,none,Nyctereutes procyonoides,Vulpes vulpes,0,0,1,1
+SPEC-0020,E015,below + above + side,exact,Nyctereutes procyonoides,Meles meles,0,0,0,1
+SPEC-0020,E016,below,none,Nyctereutes procyonoides,Vulpes vulpes,0,0,1,1
+SPEC-0020,E016,below,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,1
+SPEC-0020,E016,above,none,Nyctereutes procyonoides,Phoca vitulina,0,0,0,1
+SPEC-0020,E016,above,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,1
+SPEC-0020,E016,side,none,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,1
+SPEC-0020,E016,side,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,1
+SPEC-0020,E016,below + above,none,Nyctereutes procyonoides,Phoca vitulina,0,0,0,1
+SPEC-0020,E016,below + above,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1,0,1,1
+SPEC-0020,E016,below + side,none,Nyctereutes procyonoides,Nyctereutes procyonoides,1,0,1,1
+SPEC-0020,E016,below + side,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,1
+SPEC-0020,E016,above + side,none,Nyctereutes procyonoides,Nyctereutes procyonoides,1,0,1,1
+SPEC-0020,E016,above + side,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,1
+SPEC-0020,E016,below + above + side,none,Nyctereutes procyonoides,Nyctereutes procyonoides,1,0,1,1
+SPEC-0020,E016,below + above + side,exact,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,1
+SPEC-0019,E015,below,none,Phocoena phocoena,Sus scrofa,0,0,0,0
+SPEC-0019,E015,below,exact,Phocoena phocoena,Ovis aries,0,0,0,0
+SPEC-0019,E015,above,none,Phocoena phocoena,Sus scrofa,0,0,0,0
+SPEC-0019,E015,above,exact,Phocoena phocoena,Phoca vitulina,0,0,0,0
+SPEC-0019,E015,side,none,Phocoena phocoena,Sus scrofa,0,0,0,0
+SPEC-0019,E015,side,exact,Phocoena phocoena,Ovis aries,0,0,0,0
+SPEC-0019,E015,below + above,none,Phocoena phocoena,Sus scrofa,0,0,0,0
+SPEC-0019,E015,below + above,exact,Phocoena phocoena,Ovis aries,0,0,0,0
+SPEC-0019,E015,below + side,none,Phocoena phocoena,Sus scrofa,0,0,0,0
+SPEC-0019,E015,below + side,exact,Phocoena phocoena,Ovis aries,0,0,0,0
+SPEC-0019,E015,above + side,none,Phocoena phocoena,Sus scrofa,0,0,0,0
+SPEC-0019,E015,above + side,exact,Phocoena phocoena,Ovis aries,0,0,0,0
+SPEC-0019,E015,below + above + side,none,Phocoena phocoena,Sus scrofa,0,0,0,0
+SPEC-0019,E015,below + above + side,exact,Phocoena phocoena,Ovis aries,0,0,0,0
+SPEC-0019,E016,below,none,Phocoena phocoena,Bos taurus,0,0,0,0
+SPEC-0019,E016,below,exact,Phocoena phocoena,Phoca vitulina,0,1,0,0
+SPEC-0019,E016,above,none,Phocoena phocoena,Phoca vitulina,0,0,0,0
+SPEC-0019,E016,above,exact,Phocoena phocoena,Phoca vitulina,0,1,0,0
+SPEC-0019,E016,side,none,Phocoena phocoena,Phoca vitulina,0,0,0,0
+SPEC-0019,E016,side,exact,Phocoena phocoena,Phoca vitulina,0,0,0,0
+SPEC-0019,E016,below + above,none,Phocoena phocoena,Phoca vitulina,0,0,0,0
+SPEC-0019,E016,below + above,exact,Phocoena phocoena,Phoca vitulina,0,1,0,0
+SPEC-0019,E016,below + side,none,Phocoena phocoena,Phoca vitulina,0,0,0,0
+SPEC-0019,E016,below + side,exact,Phocoena phocoena,Phoca vitulina,0,0,0,0
+SPEC-0019,E016,above + side,none,Phocoena phocoena,Phoca vitulina,0,0,0,0
+SPEC-0019,E016,above + side,exact,Phocoena phocoena,Phoca vitulina,0,0,0,0
+SPEC-0019,E016,below + above + side,none,Phocoena phocoena,Phoca vitulina,0,0,0,0
+SPEC-0019,E016,below + above + side,exact,Phocoena phocoena,Phoca vitulina,0,0,0,0
+SPEC-0002,E015,below,none,Alca torda,Vulpes vulpes,0,0,0,0
+SPEC-0002,E015,below,exact,Alca torda,Martes martes,0,0,0,0
+SPEC-0002,E015,above,none,Alca torda,Vulpes vulpes,0,0,0,0
+SPEC-0002,E015,above,exact,Alca torda,Lepus europaeus,0,0,0,0
+SPEC-0002,E015,side,none,Alca torda,Lepus europaeus,0,0,0,0
+SPEC-0002,E015,side,exact,Alca torda,Lepus europaeus,0,0,0,0
+SPEC-0002,E015,below + above,none,Alca torda,Vulpes vulpes,0,0,0,0
+SPEC-0002,E015,below + above,exact,Alca torda,Martes martes,0,0,0,0
+SPEC-0002,E015,below + side,none,Alca torda,Lepus europaeus,0,0,0,0
+SPEC-0002,E015,below + side,exact,Alca torda,Lepus europaeus,0,0,0,0
+SPEC-0002,E015,above + side,none,Alca torda,Lepus europaeus,0,0,0,0
+SPEC-0002,E015,above + side,exact,Alca torda,Lepus europaeus,0,0,0,0
+SPEC-0002,E015,below + above + side,none,Alca torda,Lepus europaeus,0,0,0,0
+SPEC-0002,E015,below + above + side,exact,Alca torda,Lepus europaeus,0,0,0,0
+SPEC-0002,E016,below,none,Alca torda,Phoca vitulina,0,0,0,0
+SPEC-0002,E016,below,exact,Alca torda,Lepus europaeus,0,0,0,0
+SPEC-0002,E016,above,none,Alca torda,Vulpes vulpes,0,0,0,0
+SPEC-0002,E016,above,exact,Alca torda,Lepus europaeus,0,0,0,0
+SPEC-0002,E016,side,none,Alca torda,Oryctolagus cuniculus,0,0,0,0
+SPEC-0002,E016,side,exact,Alca torda,Oryctolagus cuniculus,0,0,0,0
+SPEC-0002,E016,below + above,none,Alca torda,Phoca vitulina,0,0,0,0
+SPEC-0002,E016,below + above,exact,Alca torda,Lepus europaeus,0,0,0,0
+SPEC-0002,E016,below + side,none,Alca torda,Phoca vitulina,0,0,0,0
+SPEC-0002,E016,below + side,exact,Alca torda,Lepus europaeus,0,0,0,0
+SPEC-0002,E016,above + side,none,Alca torda,Phoca vitulina,0,0,0,0
+SPEC-0002,E016,above + side,exact,Alca torda,Oryctolagus cuniculus,0,0,0,0
+SPEC-0002,E016,below + above + side,none,Alca torda,Phoca vitulina,0,0,0,0
+SPEC-0002,E016,below + above + side,exact,Alca torda,Lepus europaeus,0,0,0,0
+SPEC-0004,E015,below,none,Gavia sp.,Vulpes vulpes,0,0,0,0
+SPEC-0004,E015,below,exact,Gavia sp.,Lepus europaeus,0,0,0,0
+SPEC-0004,E015,above,none,Gavia sp.,Martes martes,0,0,0,0
+SPEC-0004,E015,above,exact,Gavia sp.,Lepus europaeus,0,0,0,0
+SPEC-0004,E015,side,none,Gavia sp.,Sciurus vulgaris,0,0,0,0
+SPEC-0004,E015,side,exact,Gavia sp.,Lepus europaeus,0,0,0,0
+SPEC-0004,E015,below + above,none,Gavia sp.,Lepus europaeus,0,0,0,0
+SPEC-0004,E015,below + above,exact,Gavia sp.,Lepus europaeus,0,0,0,0
+SPEC-0004,E015,below + side,none,Gavia sp.,Lepus europaeus,0,0,0,0
+SPEC-0004,E015,below + side,exact,Gavia sp.,Lepus europaeus,0,0,0,0
+SPEC-0004,E015,above + side,none,Gavia sp.,Lepus europaeus,0,0,0,0
+SPEC-0004,E015,above + side,exact,Gavia sp.,Lepus europaeus,0,0,0,0
+SPEC-0004,E015,below + above + side,none,Gavia sp.,Lepus europaeus,0,0,0,0
+SPEC-0004,E015,below + above + side,exact,Gavia sp.,Lepus europaeus,0,0,0,0
+SPEC-0004,E016,below,none,Gavia sp.,Vulpes vulpes,0,0,0,0
+SPEC-0004,E016,below,exact,Gavia sp.,Lepus europaeus,0,0,0,0
+SPEC-0004,E016,above,none,Gavia sp.,Vulpes vulpes,0,0,0,0
+SPEC-0004,E016,above,exact,Gavia sp.,Lepus europaeus,0,0,0,0
+SPEC-0004,E016,side,none,Gavia sp.,Oryctolagus cuniculus,0,0,0,0
+SPEC-0004,E016,side,exact,Gavia sp.,Lepus europaeus,0,0,0,0
+SPEC-0004,E016,below + above,none,Gavia sp.,Vulpes vulpes,0,0,0,0
+SPEC-0004,E016,below + above,exact,Gavia sp.,Lepus europaeus,0,0,0,0
+SPEC-0004,E016,below + side,none,Gavia sp.,Phoca vitulina,0,0,0,0
+SPEC-0004,E016,below + side,exact,Gavia sp.,Lepus europaeus,0,0,0,0
+SPEC-0004,E016,above + side,none,Gavia sp.,Phoca vitulina,0,0,0,0
+SPEC-0004,E016,above + side,exact,Gavia sp.,Lepus europaeus,0,0,0,0
+SPEC-0004,E016,below + above + side,none,Gavia sp.,Phoca vitulina,0,0,0,0
+SPEC-0004,E016,below + above + side,exact,Gavia sp.,Lepus europaeus,0,0,0,0
+SPEC-0005,E015,below,none,Haematopus ostralegus,Martes foina,0,0,0,0
+SPEC-0005,E015,below,exact,Haematopus ostralegus,Lepus europaeus,0,0,0,0
+SPEC-0005,E015,above,none,Haematopus ostralegus,Martes martes,0,0,0,0
+SPEC-0005,E015,above,exact,Haematopus ostralegus,Lepus europaeus,0,0,0,0
+SPEC-0005,E015,side,none,Haematopus ostralegus,Sus scrofa,0,0,0,0
+SPEC-0005,E015,side,exact,Haematopus ostralegus,Lepus europaeus,0,0,0,0
+SPEC-0005,E015,below + above,none,Haematopus ostralegus,Martes martes,0,0,0,0
+SPEC-0005,E015,below + above,exact,Haematopus ostralegus,Lepus europaeus,0,0,0,0
+SPEC-0005,E015,below + side,none,Haematopus ostralegus,Sus scrofa,0,0,0,0
+SPEC-0005,E015,below + side,exact,Haematopus ostralegus,Lepus europaeus,0,0,0,0
+SPEC-0005,E015,above + side,none,Haematopus ostralegus,Sus scrofa,0,0,0,0
+SPEC-0005,E015,above + side,exact,Haematopus ostralegus,Lepus europaeus,0,0,0,0
+SPEC-0005,E015,below + above + side,none,Haematopus ostralegus,Sus scrofa,0,0,0,0
+SPEC-0005,E015,below + above + side,exact,Haematopus ostralegus,Lepus europaeus,0,0,0,0
+SPEC-0005,E016,below,none,Haematopus ostralegus,Phoca vitulina,0,0,0,0
+SPEC-0005,E016,below,exact,Haematopus ostralegus,Lepus europaeus,0,0,0,0
+SPEC-0005,E016,above,none,Haematopus ostralegus,Phoca vitulina,0,0,0,0
+SPEC-0005,E016,above,exact,Haematopus ostralegus,Lepus europaeus,0,0,0,0
+SPEC-0005,E016,side,none,Haematopus ostralegus,Equus caballus,0,0,0,0
+SPEC-0005,E016,side,exact,Haematopus ostralegus,Lepus europaeus,0,0,0,0
+SPEC-0005,E016,below + above,none,Haematopus ostralegus,Phoca vitulina,0,0,0,0
+SPEC-0005,E016,below + above,exact,Haematopus ostralegus,Lepus europaeus,0,0,0,0
+SPEC-0005,E016,below + side,none,Haematopus ostralegus,Phoca vitulina,0,0,0,0
+SPEC-0005,E016,below + side,exact,Haematopus ostralegus,Lepus europaeus,0,0,0,0
+SPEC-0005,E016,above + side,none,Haematopus ostralegus,Phoca vitulina,0,0,0,0
+SPEC-0005,E016,above + side,exact,Haematopus ostralegus,Lepus europaeus,0,0,0,0
+SPEC-0005,E016,below + above + side,none,Haematopus ostralegus,Phoca vitulina,0,0,0,0
+SPEC-0005,E016,below + above + side,exact,Haematopus ostralegus,Lepus europaeus,0,0,0,0
+SPEC-0006,E015,below,none,Larus sp.,Vulpes vulpes,0,0,0,0
+SPEC-0006,E015,below,exact,Larus sp.,Lutra lutra,0,0,0,0
+SPEC-0006,E015,above,none,Larus sp.,Vulpes vulpes,0,0,0,0
+SPEC-0006,E015,above,exact,Larus sp.,Lutra lutra,0,0,0,0
+SPEC-0006,E015,side,none,Larus sp.,Lepus europaeus,0,0,0,0
+SPEC-0006,E015,side,exact,Larus sp.,Lepus europaeus,0,0,0,0
+SPEC-0006,E015,below + above,none,Larus sp.,Vulpes vulpes,0,0,0,0
+SPEC-0006,E015,below + above,exact,Larus sp.,Lutra lutra,0,0,0,0
+SPEC-0006,E015,below + side,none,Larus sp.,Vulpes vulpes,0,0,0,0
+SPEC-0006,E015,below + side,exact,Larus sp.,Lutra lutra,0,0,0,0
+SPEC-0006,E015,above + side,none,Larus sp.,Sus scrofa,0,0,0,0
+SPEC-0006,E015,above + side,exact,Larus sp.,Lepus europaeus,0,0,0,0
+SPEC-0006,E015,below + above + side,none,Larus sp.,Vulpes vulpes,0,0,0,0
+SPEC-0006,E015,below + above + side,exact,Larus sp.,Lutra lutra,0,0,0,0
+SPEC-0006,E016,below,none,Larus sp.,Phoca vitulina,0,0,0,0
+SPEC-0006,E016,below,exact,Larus sp.,Vulpes vulpes,0,0,0,0
+SPEC-0006,E016,above,none,Larus sp.,Phoca vitulina,0,0,0,0
+SPEC-0006,E016,above,exact,Larus sp.,Vulpes vulpes,0,0,0,0
+SPEC-0006,E016,side,none,Larus sp.,Phoca vitulina,0,0,0,0
+SPEC-0006,E016,side,exact,Larus sp.,Lepus europaeus,0,0,0,0
+SPEC-0006,E016,below + above,none,Larus sp.,Phoca vitulina,0,0,0,0
+SPEC-0006,E016,below + above,exact,Larus sp.,Vulpes vulpes,0,0,0,0
+SPEC-0006,E016,below + side,none,Larus sp.,Phoca vitulina,0,0,0,0
+SPEC-0006,E016,below + side,exact,Larus sp.,Vulpes vulpes,0,0,0,0
+SPEC-0006,E016,above + side,none,Larus sp.,Phoca vitulina,0,0,0,0
+SPEC-0006,E016,above + side,exact,Larus sp.,Lepus europaeus,0,0,0,0
+SPEC-0006,E016,below + above + side,none,Larus sp.,Phoca vitulina,0,0,0,0
+SPEC-0006,E016,below + above + side,exact,Larus sp.,Vulpes vulpes,0,0,0,0
+SPEC-0011,E015,below,none,Morus bassanus,Lepus europaeus,0,0,0,0
+SPEC-0011,E015,below,exact,Morus bassanus,Vulpes vulpes,0,0,0,0
+SPEC-0011,E015,above,none,Morus bassanus,Lepus europaeus,0,0,0,0
+SPEC-0011,E015,above,exact,Morus bassanus,Vulpes vulpes,0,0,0,0
+SPEC-0011,E015,side,none,Morus bassanus,Sciurus vulgaris,0,0,0,0
+SPEC-0011,E015,side,exact,Morus bassanus,Phoca vitulina,0,0,0,0
+SPEC-0011,E015,below + above,none,Morus bassanus,Lepus europaeus,0,0,0,0
+SPEC-0011,E015,below + above,exact,Morus bassanus,Vulpes vulpes,0,0,0,0
+SPEC-0011,E015,below + side,none,Morus bassanus,Vulpes vulpes,0,0,0,0
+SPEC-0011,E015,below + side,exact,Morus bassanus,Phoca vitulina,0,0,0,0
+SPEC-0011,E015,above + side,none,Morus bassanus,Vulpes vulpes,0,0,0,0
+SPEC-0011,E015,above + side,exact,Morus bassanus,Vulpes vulpes,0,0,0,0
+SPEC-0011,E015,below + above + side,none,Morus bassanus,Vulpes vulpes,0,0,0,0
+SPEC-0011,E015,below + above + side,exact,Morus bassanus,Vulpes vulpes,0,0,0,0
+SPEC-0011,E016,below,none,Morus bassanus,Phoca vitulina,0,0,0,0
+SPEC-0011,E016,below,exact,Morus bassanus,Phoca vitulina,0,0,0,0
+SPEC-0011,E016,above,none,Morus bassanus,Vulpes vulpes,0,0,0,0
+SPEC-0011,E016,above,exact,Morus bassanus,Phoca vitulina,0,0,0,0
+SPEC-0011,E016,side,none,Morus bassanus,Vulpes vulpes,0,0,0,0
+SPEC-0011,E016,side,exact,Morus bassanus,Phoca vitulina,0,0,0,0
+SPEC-0011,E016,below + above,none,Morus bassanus,Vulpes vulpes,0,0,0,0
+SPEC-0011,E016,below + above,exact,Morus bassanus,Phoca vitulina,0,0,0,0
+SPEC-0011,E016,below + side,none,Morus bassanus,Vulpes vulpes,0,0,0,0
+SPEC-0011,E016,below + side,exact,Morus bassanus,Phoca vitulina,0,0,0,0
+SPEC-0011,E016,above + side,none,Morus bassanus,Vulpes vulpes,0,0,0,0
+SPEC-0011,E016,above + side,exact,Morus bassanus,Phoca vitulina,0,0,0,0
+SPEC-0011,E016,below + above + side,none,Morus bassanus,Vulpes vulpes,0,0,0,0
+SPEC-0011,E016,below + above + side,exact,Morus bassanus,Phoca vitulina,0,0,0,0
+SPEC-0017,E015,below,none,Uria aalge,Vulpes vulpes,0,0,0,0
+SPEC-0017,E015,below,exact,Uria aalge,Lutra lutra,0,0,0,0
+SPEC-0017,E015,above,none,Uria aalge,Talpa europaea,0,0,0,0
+SPEC-0017,E015,above,exact,Uria aalge,Lutra lutra,0,0,0,0
+SPEC-0017,E015,side,none,Uria aalge,Vulpes vulpes,0,0,0,0
+SPEC-0017,E015,side,exact,Uria aalge,Lepus europaeus,0,0,0,0
+SPEC-0017,E015,below + above,none,Uria aalge,Vulpes vulpes,0,0,0,0
+SPEC-0017,E015,below + above,exact,Uria aalge,Lutra lutra,0,0,0,0
+SPEC-0017,E015,below + side,none,Uria aalge,Vulpes vulpes,0,0,0,0
+SPEC-0017,E015,below + side,exact,Uria aalge,Lepus europaeus,0,0,0,0
+SPEC-0017,E015,above + side,none,Uria aalge,Vulpes vulpes,0,0,0,0
+SPEC-0017,E015,above + side,exact,Uria aalge,Lepus europaeus,0,0,0,0
+SPEC-0017,E015,below + above + side,none,Uria aalge,Vulpes vulpes,0,0,0,0
+SPEC-0017,E015,below + above + side,exact,Uria aalge,Lepus europaeus,0,0,0,0
+SPEC-0017,E016,below,none,Uria aalge,Vulpes vulpes,0,0,0,0
+SPEC-0017,E016,below,exact,Uria aalge,Lutra lutra,0,0,0,0
+SPEC-0017,E016,above,none,Uria aalge,Vulpes vulpes,0,0,0,0
+SPEC-0017,E016,above,exact,Uria aalge,Lutra lutra,0,0,0,0
+SPEC-0017,E016,side,none,Uria aalge,Oryctolagus cuniculus,0,0,0,0
+SPEC-0017,E016,side,exact,Uria aalge,Lepus europaeus,0,0,0,0
+SPEC-0017,E016,below + above,none,Uria aalge,Vulpes vulpes,0,0,0,0
+SPEC-0017,E016,below + above,exact,Uria aalge,Lutra lutra,0,0,0,0
+SPEC-0017,E016,below + side,none,Uria aalge,Phoca vitulina,0,0,0,0
+SPEC-0017,E016,below + side,exact,Uria aalge,Lepus europaeus,0,0,0,0
+SPEC-0017,E016,above + side,none,Uria aalge,Vulpes vulpes,0,0,0,0
+SPEC-0017,E016,above + side,exact,Uria aalge,Lepus europaeus,0,0,0,0
+SPEC-0017,E016,below + above + side,none,Uria aalge,Vulpes vulpes,0,0,0,0
+SPEC-0017,E016,below + above + side,exact,Uria aalge,Lepus europaeus,0,0,0,0

@@ -95,3 +95,13 @@ doubling them still gains two to three points. Similarity stays the refusal rule
 known outside species is the challenger, to be judged on fresh strangers. iNaturalist has almost no more
 palates of stoat, weasel, polecat, martens and red squirrel, so those need other views or museums.
 Do not claim a gain for careful studio photographs. Revisit when other views join or the encoder is tuned.
+
+**D016 · One model for every side, and ask for a second photograph** —
+[E016](../experiments/E016-views/README.md). Extends D015 and replaces D010's separate references per view. It is the
+reference to beat, confirmed on unseen finds at 81% of species from below, 74% from above and 61% from the
+side over the thirty shared names. Keep one average per species and side in one shared space, and never ask the user for the
+view. Average the similarities of several photographs. The product should ask for a second photograph from another side, since that
+gains about ten points. Finds count for half of every average, the pull towards it follows the number of
+photographs, and dogs, foxes and raccoon dogs get a second layer. Moose, cattle and horse are names. Goat stays off until
+it no longer costs sheep. "Another mammal" replaces low similarity as the refusal, without any claim that strangers are safely
+recognised. Revisit when BioCLIP 2 is tuned or the side views of mustelids are deeper.
