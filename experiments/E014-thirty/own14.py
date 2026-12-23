@@ -16,10 +16,12 @@ from naturalis14 import OUT
 from PIL import Image, ImageOps
 
 from skullbench.common import digest, write
-from skullid.identify import MODEL, Identifier, answer
-from skullid.species import SPECIES, family
+from skullbench.north import THIRTY as SPECIES
+from skullid.identify import Identifier, answer
+from skullid.species import family
 
 OWN = OUT / "own"
+MODEL = Path("runs/models/north-30.npz")
 SIDE = 1600
 # Cut-out file stem to specimen record. Birds and the porpoise are not on the list.
 FILES = {

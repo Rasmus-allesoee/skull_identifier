@@ -18,11 +18,12 @@ from mix15 import E014, ENOUGH, RESULTS, everything
 from skullbench import sets
 from skullbench.common import write
 from skullbench.features import DEEP_TEST, ENDS, OUTSIDE_TEST, vectors
+from skullbench.north import THIRTY as SPECIES
 from skullbench.north import macro, tally
 from skullid import worlds
 from skullid.evidence import OTHER
 from skullid.identify import answer, load
-from skullid.species import SPECIES, family
+from skullid.species import family
 from skullid.whiten import unit
 
 OUT = RESULTS / "confirmation.csv"

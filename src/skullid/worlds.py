@@ -96,7 +96,27 @@ def fit(x, labels, worlds, rendered, views, shrinkage, mode="frozen", model=None
     return dict(centre=model[0], matrix=model[1], names=names, directions=directions)
 
 
+def added(scores, sharpness):
+    """Several similarities as one, so that their probabilities add up. The last axis goes."""
+    top = scores.max(-1, keepdims=True)
+    return top[..., 0] + np.log(np.exp(sharpness * (scores - top)).sum(-1)) / sharpness
+
+
+def compare(fitted, z):
+    """Similarities of style-free vectors to every direction.
+
+    A file may hold a second set of directions for one group of close relatives. The first set then
+    decides how likely the group is as a whole, and the second one divides that among them.
+    """
+    found = z @ fitted["directions"].T + fitted.get("offsets", 0)
+    if "within" in fitted:
+        at, sharpness = np.asarray(fitted["group"], int), float(fitted["blend"])
+        split = z @ fitted["within"].T + fitted["within_offsets"]
+        gap = added(found[:, at], sharpness) - added(split, sharpness)
+        found[:, at] = split + gap[:, None]
+    return found
+
+
 def scores(fitted, x):
-    """Similarity of each photograph to each species, in the order of names."""
-    z = whiten.apply((fitted["centre"], fitted["matrix"]), x)
-    return z @ fitted["directions"].T + fitted.get("offsets", 0)
+    """Similarity of each photograph to each direction, in the order of names."""
+    return compare(fitted, whiten.apply((fitted["centre"], fitted["matrix"]), x))

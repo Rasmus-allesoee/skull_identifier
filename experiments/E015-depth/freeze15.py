@@ -15,7 +15,7 @@ from select15 import full, rounds
 
 from skullbench import sets
 from skullbench.common import digest, orientations, rows, write
-from skullid.species import SPECIES
+from skullbench.north import THIRTY as SPECIES
 
 HERE = Path(__file__).resolve().parent
 OUT = Path("runs/E015")

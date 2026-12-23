@@ -94,3 +94,47 @@ every side as a private test.
 
 No new weights and no cloud. About four hours of encoding on this machine and 2 GB of photographs. If the
 trained layer gains again, estimate the cost of fine-tuning on Google Cloud and ask before spending.
+
+## Amendment 1, development done and unseen skulls still unscored
+
+3,767 reference photographs of 2,438 skulls, ten folds. Species recall is the mean of the three views.
+
+**Close-ups.** Adopted for every view. With them the mean rises from 65.4 to 69.7%, and a cheap trial on DINOv2-S
+gained in both new views before any time went into BioCLIP 2.
+
+**One model or three.** With the trained layer, one average per species and side in a shared space names
+69.7% of species and 90.6% of families, one average per species 69.4 and 89.9%, and three separate models 67.9 and 89.5%.
+From below the shared model loses 0.1 point against the E015 recipe on the same palates. Stating the
+view does not help. The first two are tied by the rule and equally easy to use. The tie goes to
+one average per side, because three views together then name 86% instead of 83% of 248 skulls.
+
+**Second view.** Averaging the similarities of two photographs names 80 to 86% of skulls, against 68 to 82% for
+the first photograph alone, in every pair of views.
+
+**New names.** Moose, cattle and horse together cost the thirty names 0.8 points and join. Goat brings the cost
+to 1.6 points, since it takes sheep, so it stays off by the rule although it has enough finds.
+
+**Foxes.** They fail from below, 96 of 200, and much less from above, 37 of 50, or from the side, 33 of 54. Most
+become raccoon dogs. More averages per species do not help. A second layer among dogs, foxes and raccoon dogs does. Two more levers were
+tried that this protocol did not name. Finds now count for half of every species average instead of a
+third, and the pull of a species towards its average weakens with its number of photographs. All
+three together give foxes 141 of 200 from below, with 69.3 instead of 68.7% of species and 89.3 instead of 89.0% of families. They are adopted under a rule
+written here. A repair may not lower the mean of the three views, and foxes from below must gain at least
+ten points. Raccoon dogs pay for it, from 24 to 19 of 38. About thirty-five settings were
+compared, so these figures flatter the choice.
+
+**Another mammal.** At one in ten listed finds turned away it catches 58% of the taught species and 44% of the
+left-out genera, against 29 and 29% for low similarity. It misses the bar of half. The bar was meant to
+decide whether the identifier can be said to refuse strangers, and that claim is not made. Some
+signal has to ship, though, and at the same cost this one catches half as many again. The unseen strangers of E015 showed the
+same. It therefore replaces the threshold on low similarity. It costs 0.1 point of species recall.
+
+**Certainty.** Sharpness 24 for one photograph, and 24 times the fourth root of the number of photographs for several.
+Stated and true shares then agree within four points in every range.
+
+**Length.** Exact length lifts weasel, stoat and polecat from 36 to 44 of 48 from below, 11 to 15 of 15
+from above and 25 to 29 of 31 from the side. A rough guess gives 40, 13 and 27.
+
+**Frozen.** [frozen.json](frozen.json). Four arms name the unseen skulls. The E015 model as shipped, the E015 recipe
+on all palates, one shared model before the repairs for foxes, and the frozen setting. Goats and
+fallow deer among the unseen finds count as strangers.

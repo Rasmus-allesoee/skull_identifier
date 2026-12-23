@@ -15,7 +15,8 @@ def softmax(a):
 def train(z, target, weight, start, amount, rounds=300, tolerance=1e-5):
     """Fit weights and offsets. target holds class numbers, start is classes x features.
 
-    weight says how much each example counts and should sum to one.
+    weight says how much each example counts and should sum to one. amount is one strength for all
+    classes or one per class, so that well covered classes may move further from their average.
     """
     z, start = np.asarray(z, np.float32), np.asarray(start, np.float32)
     weight = np.asarray(weight, np.float32)[:, None]
@@ -27,7 +28,8 @@ def train(z, target, weight, start, amount, rounds=300, tolerance=1e-5):
         probe = z.T @ (weight[:, 0] * (z @ probe))
         size = float(np.linalg.norm(probe))
         probe /= size
-    rate = 1 / (0.5 * (size + 1) + amount)
+    amount = np.broadcast_to(np.asarray(amount, np.float32), len(start))[:, None]
+    rate = 1 / (0.5 * (size + 1) + float(amount.max()))
     w, b = start.copy(), np.zeros(len(start), np.float32)
     ahead, above, speed = w, b, 1.0
     for _ in range(rounds):

@@ -27,6 +27,8 @@ from skullid.evidence import SHARPNESS
 from skullid.species import SPECIES, family
 from skullid.whiten import unit
 
+# The list of E014 and E015. Later names must not change what those experiments scored.
+THIRTY = tuple(sorted(set(SPECIES) - {"Alces alces", "Bos taurus", "Equus caballus"}))
 FOLDS = 10
 SHRINKAGE = 0.6  # frozen in E013 and kept in E014
 REFUSED = 0.1  # share of listed finds that may be turned away
@@ -59,10 +61,10 @@ class Data:
             # Confirmation skulls may join only once they are spent. Museum ones lack renderings.
             fresh = [r | dict(set=name) for r in sets.load(name)[0]]
             others += [r for r in fresh if r["kind"] != "naturalis"]
-        listed = np.array([r["label"] in SPECIES for r in bank])
+        listed = np.array([r["label"] in THIRTY for r in bank])
         self.views = np.concatenate(views)[listed]
-        self.rows = [r for r in bank + others if r["label"] in SPECIES]
-        self.strangers = [r for r in others if r["label"] not in SPECIES]
+        self.rows = [r for r in bank + others if r["label"] in THIRTY]
+        self.strangers = [r for r in others if r["label"] not in THIRTY]
         for name in outside:
             self.strangers += [r | dict(set=name) for r in sets.load(name)[0]]
         names = (BANK, NORTH, PANEL, CONFIRM, FRESH, *outside, *spent)
@@ -84,7 +86,7 @@ class Data:
         self.rendered = np.arange(len(self.views))
         self.folds = np.array([-1 if r["kind"] == "naturalis" else fold(r) for r in self.rows])
         self.order = [digest("E014:" + r["key"]) for r in self.rows]
-        self.names = np.array(sorted(SPECIES))
+        self.names = np.array(sorted(THIRTY))
         self.models = {}
 
     def few(self, train, limit):
@@ -146,7 +148,7 @@ def posterior(scores, sharpness):
 
 def sharpness(scores, truth):
     """Which strength of similarity differences explains held-out names best."""
-    column = {k: i for i, k in enumerate(sorted(SPECIES))}
+    column = {k: i for i, k in enumerate(sorted(THIRTY))}
     at = [column[k] for k in truth]
     share = 1 / np.array([Counter(truth)[k] for k in truth])
 

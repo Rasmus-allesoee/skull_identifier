@@ -1,8 +1,9 @@
-"""Name the skull in one photograph taken from below. Needs no benchmark data.
+"""Name one skull from photographs taken from below, from above or from the side.
 
-The model file holds the fitted recipe: centre, matrix, one direction per species, how
-sharply similarities differ, and how well the best name must fit to count as listed. It may
-also know species off the list, which only ever answer together as another mammal.
+The model file holds the fitted recipe: centre, matrix, directions, how sharply similarities
+differ, and how well the best name must fit to count as listed. A species may have one
+direction per side, whose shares add up, so nobody has to say which side a photograph shows. The
+file may also know species off the list, which only ever answer together as another mammal.
 Length is optional and only used when the file carries skull lengths.
 """
 
@@ -19,18 +20,21 @@ from skullid.encoders import SPECS, Encoder
 from skullid.evidence import OTHER, length_terms, posterior, together
 from skullid.species import common, family
 
-MODEL = Path("runs/models/north-30.npz")
+MODEL = Path("runs/models/north-33.npz")
 WEIGHTS = Path("runs/weights/bioclip2.onnx")
 ENCODER = "bioclip2"
 ARRAYS = ("centre", "matrix", "names", "directions")
-OPTIONAL = ("offsets",)  # only a trained layer has them
+# From a trained layer, which side a direction describes, and a second layer for close relatives.
+OPTIONAL = ("offsets", "sides", "within", "within_offsets", "group", "blend")
 
 
 def save(path, fitted, **settings):
     """One file with the arrays and a readable settings record."""
     path.parent.mkdir(parents=True, exist_ok=True)
     arrays = {k: np.asarray(fitted[k]) for k in ARRAYS + OPTIONAL if k in fitted}
-    arrays["names"] = arrays["names"].astype(str)
+    for k in ("names", "sides"):
+        if k in arrays:
+            arrays[k] = arrays[k].astype(str)
     settings = settings | dict(encoder=ENCODER, encoder_sha=SPECS[ENCODER].sha)
     np.savez_compressed(path, settings=json.dumps(settings, sort_keys=True), **arrays)
 
@@ -52,6 +56,7 @@ class Answer:
     fit: float
     used_length: bool
     other: float = 0.0  # share of all known species off the list together
+    sides: tuple = ()  # the side each photograph seems to show, when the file knows sides
 
     def text(self, top=3):
         lines = []
@@ -73,24 +78,44 @@ def fit_of(scores, settings):
     return float(top[-1] - top[-2] if settings.get("refusal") == "gap" else top[-1])
 
 
-def answer(fitted, settings, vector, mm=None, how="exact"):
-    """Turn one image vector, and a length if there is one, into ranked names."""
+def by_name(fitted, settings, vector):
+    """One similarity per listed name and one for all others, and the side that seems to be shown."""
     scores = worlds.scores(fitted, np.asarray(vector)[None])[0]
-    outside = set(settings.get("outside", ()))
-    pairs = list(zip(map(str, fitted["names"]), map(float, scores), strict=True))
-    named = {k: s for k, s in pairs if k not in outside}
-    best = fit_of(np.array(list(named.values())), settings)
-    if outside:
-        away = together([s for k, s in pairs if k in outside], settings["sharpness"])
-        named[OTHER] = away + settings.get("margin", 0.0)
+    blend, outside = (
+        float(fitted.get("blend", settings["sharpness"])),
+        set(settings.get("outside", ())),
+    )
+    names, seen = {}, {}
+    sides = fitted.get("sides", [""] * len(scores))
+    for k, side, v in zip(
+        map(str, fitted["names"]), map(str, sides), map(float, scores), strict=True
+    ):
+        names.setdefault(OTHER if k in outside else k, []).append(v)
+        seen.setdefault(side, []).append(v)
+    side = max(seen, key=lambda k: together(seen[k], blend))
+    return {k: together(v, blend) for k, v in names.items()}, side
+
+
+def answer(fitted, settings, vectors, mm=None, how="exact"):
+    """Turn the image vectors of one skull, and a length if there is one, into ranked names.
+
+    vectors is one vector or a list with one per photograph. Several are averaged as similarities.
+    Together they are more certain than one, though less than independent photographs would be.
+    """
+    found = [by_name(fitted, settings, v) for v in np.atleast_2d(np.asarray(vectors, float))]
+    named = {k: float(np.mean([one[k] for one, _ in found])) for k in found[0][0]}
+    best = fit_of(np.array([s for k, s in named.items() if k != OTHER]), settings)
+    if OTHER in named:
+        named[OTHER] += settings.get("margin", 0.0)
     lengths = settings.get("lengths")
     terms = length_terms(lengths, mm, how) if lengths and mm is not None else None
-    found = posterior(named, settings["sharpness"], terms)
-    other = found.pop(OTHER, 0.0)
-    ranked = sorted(found.items(), key=lambda item: (-item[1], item[0]))
+    sharp = settings["sharpness"] * len(found) ** settings.get("agreement", 0.0)
+    share = posterior(named, sharp, terms)
+    other = share.pop(OTHER, 0.0)
+    ranked = sorted(share.items(), key=lambda item: (-item[1], item[0]))
     kin = {}
-    for k, share in ranked:
-        kin[family(k)] = kin.get(family(k), 0) + share
+    for k, part in ranked:
+        kin[family(k)] = kin.get(family(k), 0) + part
     return Answer(
         species=ranked,
         families=sorted(kin.items(), key=lambda item: (-item[1], item[0])),
@@ -98,11 +123,12 @@ def answer(fitted, settings, vector, mm=None, how="exact"):
         fit=best,
         used_length=terms is not None,
         other=other,
+        sides=tuple(side for _, side in found if side),
     )
 
 
 class Identifier:
-    """Load once, then name as many photographs as needed."""
+    """Load once, then name as many skulls as needed."""
 
     def __init__(self, model=MODEL, weights=WEIGHTS, threads=3):
         self.fitted, self.settings = load(model)
@@ -126,7 +152,15 @@ class Identifier:
             return whole
         return worlds.blend(whole, [self.encode(im) for im in closeups(crop)])
 
-    def __call__(self, path, box=None, mm=None, how="exact"):
-        with Image.open(path) as im:
-            crop, box = self.crop(im, box)
-        return answer(self.fitted, self.settings, self.vector(crop), mm, how), box
+    def __call__(self, paths, box=None, mm=None, how="exact"):
+        """Name the one skull shown in one or more photographs. Returns the answer and the boxes."""
+        paths = [paths] if isinstance(paths, (str, Path)) else list(paths)
+        if box is not None and len(paths) > 1:
+            raise ValueError("A box needs a single photograph")
+        vectors, boxes = [], []
+        for path in paths:
+            with Image.open(path) as im:
+                crop, used = self.crop(im, box)
+            vectors.append(self.vector(crop))
+            boxes.append(used)
+        return answer(self.fitted, self.settings, vectors, mm, how), boxes

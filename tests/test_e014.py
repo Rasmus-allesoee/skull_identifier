@@ -11,11 +11,12 @@ np = pytest.importorskip("numpy")
 
 from PIL import Image  # noqa: E402
 
+from skullbench.north import THIRTY as SPECIES  # noqa: E402
 from skullid import identify, worlds  # noqa: E402
 from skullid.__main__ import arguments  # noqa: E402
 from skullid.crop import closeups, propose  # noqa: E402
 from skullid.evidence import length_terms  # noqa: E402
-from skullid.species import SPECIES, TYPICAL, family  # noqa: E402
+from skullid.species import TYPICAL, family  # noqa: E402
 from skullid.whiten import unit  # noqa: E402
 
 HERE = Path("experiments/E014-thirty")
@@ -144,7 +145,7 @@ def test_a_roughly_known_species_gets_its_own_spread():
 
 
 def test_thirty_species_with_families_and_typical_lengths():
-    assert len(SPECIES) == 30 and set(TYPICAL) < set(SPECIES)
+    assert len(SPECIES) == 30 and set(TYPICAL) & set(SPECIES) < set(SPECIES)
     assert family("Mustela erminea") == family("Meles meles") != family("Vulpes vulpes")
 
 

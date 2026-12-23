@@ -14,9 +14,10 @@ from mix14 import RESULTS, Data, chosen
 
 from skullbench.common import digest, rows, write
 from skullbench.north import FOLDS
+from skullbench.north import THIRTY as SPECIES
 from skullid import worlds
 from skullid.evidence import ERROR, fit_lengths, length_terms
-from skullid.species import SPECIES, TYPICAL, family
+from skullid.species import TYPICAL, family
 
 SMALL = ("Mustela nivalis", "Mustela erminea", "Mustela putorius")
 OTHERS = ("Neogale vison", "Martes foina", "Martes martes", "Talpa europaea")
@@ -33,7 +34,7 @@ def size_of():
 def lengths(size, labels):
     """Measured species with their shared spread, all others from rough adult values."""
     model = fit_lengths(size, labels) | dict(regional=REGIONAL)
-    own = {k: s for k, (_, s) in TYPICAL.items() if k not in model["centres"]}
+    own = {k: TYPICAL[k][1] for k in SPECIES if k not in model["centres"]}
     model["centres"] |= {k: math.log(TYPICAL[k][0]) for k in own}
     if set(model["centres"]) != set(SPECIES):
         raise ValueError("A species has no length")

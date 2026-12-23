@@ -6,7 +6,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from statistics import mean
 
-from skullid.species import SPECIES
+from skullbench.north import THIRTY as SPECIES
 
 RESULTS = Path("results/E014")
 

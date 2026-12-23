@@ -5,7 +5,11 @@ from types import SimpleNamespace
 import numpy as np
 import pytest
 
-from skullbench import sides
+from skullbench import north, sides
+from skullid import __main__ as command
+from skullid import identify, layer, worlds
+from skullid.evidence import OTHER, posterior
+from skullid.species import SPECIES, TYPICAL, family
 from skullid.whiten import unit
 
 
@@ -84,3 +88,121 @@ def test_photographs_of_one_skull_share_a_fold():
     f = dict(kind="field", catalog="observer 1", record="123456789", label="x", key="k")
     assert sides.fold(f) == sides.fold(f | dict(record="2", label="y"))
     assert sides.skull(f) == "x:456789"
+
+
+def test_finds_can_count_for_a_stated_share():
+    assert np.allclose(sides.shares(["finds", "museums", "naturalis"]), 1 / 3)
+    assert np.allclose(sides.shares(["finds", "museums", "naturalis"], 0.5), [0.5, 0.25, 0.25])
+    assert np.allclose(sides.shares(["finds"], 0.5), 1)
+    data = world(0)
+    ready = sides.prepare(data, np.ones(len(data.x), bool))
+    weight = sides.examples(ready, 0.5)
+    mine = np.array([k == ("a a", "below") for k in ready["own"]])
+    finds = weight[mine & (ready["spots"] == "finds")].sum()
+    assert np.isclose(finds, weight[mine].sum() / 2) and np.isclose(weight.sum(), 1)
+
+
+def test_the_pull_is_weaker_where_there_are_more_photographs():
+    ready = dict(
+        own=[("a", "side")] * 200 + [("b", "side")] * 10,
+        keys=[("a", "side"), ("b", "side"), ("c", "side")],
+    )
+    assert np.allclose(sides.pull(ready, 0.0001), [0.00005, 0.001, 0.003])
+
+
+def test_a_strong_pull_on_one_class_keeps_only_that_class_at_its_average():
+    data = world(0)
+    ready = sides.prepare(data, np.ones(len(data.x), bool))
+    at = {k: i for i, k in enumerate(ready["keys"])}
+    amount = np.full(len(at), 0.0001)
+    amount[0] = 100.0
+    target = np.array([at[k] for k in ready["own"]])
+    weight = np.full(len(target), 1 / len(target))
+    w, _ = layer.train(ready["z"], target, weight, ready["directions"], amount, rounds=2000)
+    moved = np.linalg.norm(w - ready["directions"], axis=1)
+    assert moved[0] < 0.01 * moved[1:].min()
+
+
+def final(relatives=("a a", "b b")):
+    data = world(0)
+    ready = sides.prepare(data, np.ones(len(data.x), bool))
+    return data, sides.adopted(ready, dict(finds=0.5, pull=0.001, split=0.0001), relatives)
+
+
+def test_a_second_layer_divides_relatives_without_changing_their_sum():
+    data, fitted = final()
+    first = {k: v for k, v in fitted.items() if k != "within"}
+    before, after = sides.scores(first, data.x), sides.scores(fitted, data.x)
+    at = fitted["group"]
+    assert not np.allclose(before[:, at], after[:, at])
+    assert np.allclose(worlds.added(before[:, at], 16.0), worlds.added(after[:, at], 16.0))
+    rest = np.setdiff1d(np.arange(before.shape[1]), at)
+    assert np.allclose(before[:, rest], after[:, rest])
+
+
+def shipped(tmp_path):
+    data, fitted = final()
+    names = dict(
+        zip(
+            ["a a", "b b", "c c"],
+            ["Vulpes vulpes", "Canis familiaris", "Lutra lutra"],
+            strict=True,
+        )
+    )
+    arrays = sides.export(fitted)
+    arrays["names"] = np.array([names[k] for k in arrays["names"]])
+    known = dict(sharpness=24.0, agreement=0.25, threshold=-9.0)
+    identify.save(tmp_path / "m.npz", arrays, **known)
+    return data, fitted, names, identify.load(tmp_path / "m.npz")
+
+
+def test_the_model_file_gives_the_development_scores(tmp_path):
+    data, fitted, names, (stored, settings) = shipped(tmp_path)
+    found = sides.by_species(fitted, sides.scores(fitted, data.x[::7]), data.names)
+    for row, x in zip(found, data.x[::7], strict=True):
+        named, _ = identify.by_name(stored, settings, x)
+        assert np.allclose([named[names[k]] for k in data.names], row)
+
+
+def test_two_photographs_are_joined_and_make_the_answer_more_certain(tmp_path):
+    _, _, names, (stored, settings) = shipped(tmp_path)
+    fresh = world(1)
+    pick = lambda side: fresh.x[(fresh.labels == "c c") & (fresh.sides == side)][0]  # noqa: E731
+    one = identify.answer(stored, settings, pick("above"))
+    two = identify.answer(stored, settings, [pick("above"), pick("side")])
+    assert one.sides == ("above",) and two.sides == ("above", "side")
+    assert two.species[0][0] == names["c c"]
+    apart = [identify.by_name(stored, settings, pick(s))[0] for s in ("above", "side")]
+    mean = {k: (apart[0][k] + apart[1][k]) / 2 for k in apart[0]}
+    assert dict(two.species) == pytest.approx(posterior(mean, 24.0 * 2**0.25))
+
+
+def test_outside_species_are_summed_for_each_photograph_first():
+    fitted = dict(centre=np.zeros(3), matrix=np.eye(3), directions=np.eye(3))
+    fitted |= dict(names=np.array(["Lutra lutra", "Lontra canadensis", "Taxidea taxus"]))
+    settings = dict(
+        sharpness=8.0, threshold=-9.0, outside=["Lontra canadensis", "Taxidea taxus"]
+    )
+    photos = unit(np.array([[0.2, 1.0, 0.1], [0.2, 0.1, 1.0]]))
+    named = [identify.by_name(fitted, settings, x)[0] for x in photos]
+    assert named[0][OTHER] == pytest.approx(named[1][OTHER])
+    found = identify.answer(fitted, settings, photos)
+    assert not found.listed and found.other > 0.9
+
+
+def test_new_names_do_not_change_the_earlier_list():
+    assert len(SPECIES) == 33 and len(north.THIRTY) == 30
+    assert set(TYPICAL) < set(SPECIES)
+    assert family("Alces alces") == family("Cervus elaphus")
+    assert family("Bos taurus") == family("Ovis aries") and family("Equus caballus") == "horses"
+
+
+def test_the_command_takes_several_photographs_of_one_skull(tmp_path):
+    paths = [tmp_path / n for n in ("below.jpg", "side.jpg", "model", "weights")]
+    for p in paths:
+        p.write_bytes(b"x")
+    rest = ["--model", str(paths[2]), "--weights", str(paths[3])]
+    args = command.arguments([str(paths[0]), str(paths[1]), *rest])
+    assert args.photos == paths[:2]
+    with pytest.raises(SystemExit):
+        command.arguments([str(paths[0]), str(paths[1]), "--box", "1,2,3,4", *rest])

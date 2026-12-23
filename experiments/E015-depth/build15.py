@@ -12,14 +12,17 @@ import numpy as np
 from mix15 import SHARP, everything
 
 from skullbench.common import digest, rows
+from skullbench.north import THIRTY as SPECIES
 from skullid import layer, whiten, worlds
 from skullid.evidence import OTHER, fit_lengths
-from skullid.identify import MODEL, save
-from skullid.species import SPECIES, TYPICAL
+from skullid.identify import save
+from skullid.species import TYPICAL
 
 HERE = Path(__file__).resolve().parent
 CHOSEN = HERE / "frozen.json"
 REGIONAL = 0.09  # shift of species means between museums, estimated in E013
+
+MODEL = Path("runs/models/north-30.npz")  # the thirty names of E014 and E015
 
 
 def fitted(data, setting):
@@ -49,7 +52,7 @@ def lengths(data, without=None):
     known = {r["key"]: float(r["length_mm"]) for r in rows("results/E014/lengths.csv")}
     held = [r for r in data.rows if r["key"] in known and r["key"] != without]
     model = fit_lengths([known[r["key"]] for r in held], [r["label"] for r in held])
-    own = {k: s for k, (_, s) in TYPICAL.items() if k not in model["centres"]}
+    own = {k: TYPICAL[k][1] for k in SPECIES if k not in model["centres"]}
     model["centres"] |= {k: math.log(TYPICAL[k][0]) for k in own} | {OTHER: math.log(120)}
     if set(model["centres"]) != {*SPECIES, OTHER}:
         raise ValueError("A species has no length")

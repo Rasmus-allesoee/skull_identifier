@@ -17,8 +17,9 @@ import numpy as np
 from skullbench import features as f
 from skullbench import sides
 from skullbench.common import write
+from skullbench.north import THIRTY
 from skullbench.sides import FEW, SIDES, Photos
-from skullid.species import SPECIES, family
+from skullid.species import family
 
 RESULTS = Path("results/E016")
 SCORES = Path("runs/E016/scores")
@@ -34,7 +35,6 @@ NEW = {
     "Dama dama": "deer",
     "Equus caballus": "horses",
 }
-THIRTY = tuple(sorted(set(SPECIES) - set(NEW)))
 OLD = ("Vulpes vulpes", "Martes foina", "Martes martes", "Mustela nivalis", "Sciurus vulgaris")
 
 

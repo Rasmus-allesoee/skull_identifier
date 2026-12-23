@@ -14,8 +14,8 @@ from own14 import OWN
 from PIL import Image, ImageChops
 
 from skullbench.common import write
+from skullbench.north import THIRTY as SPECIES
 from skullid.identify import Identifier, answer
-from skullid.species import SPECIES
 
 GROUNDS = dict(black=(0, 0, 0), grey=(128, 128, 128), white=(255, 255, 255), earth=(96, 78, 58))
 

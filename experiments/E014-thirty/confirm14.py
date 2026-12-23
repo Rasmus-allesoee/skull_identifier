@@ -24,8 +24,9 @@ from mix14 import (
 from skullbench import sets
 from skullbench.common import write
 from skullbench.features import ENDS, NORTH_TEST, STRANGERS_TEST, vectors
+from skullbench.north import THIRTY as SPECIES
 from skullid import worlds
-from skullid.species import SPECIES, family
+from skullid.species import family
 from skullid.whiten import unit
 
 OUT = RESULTS / "confirmation.csv"

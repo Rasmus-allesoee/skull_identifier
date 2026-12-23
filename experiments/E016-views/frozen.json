@@ -1,0 +1,39 @@
+{
+  "encoder": "bioclip2",
+  "input": "rgb",
+  "close": true,
+  "shrinkage": 0.6,
+  "directions": "one per species and side",
+  "finds": 0.5,
+  "pull": 0.0001,
+  "split": 0.0001,
+  "split_among": ["Vulpes vulpes", "Canis familiaris", "Nyctereutes procyonoides"],
+  "blend": 16.0,
+  "sharpness": 24.0,
+  "agreement": 0.25,
+  "teach": true,
+  "margin": -0.0388873,
+  "refusal": "similarity",
+  "threshold": -9.0,
+  "length": "optional",
+  "names_added": ["Alces alces", "Bos taurus", "Equus caballus"],
+  "references": [
+    "naturalis-palatal-images-v1",
+    "independent-palatal-v1",
+    "confirm-fox-squirrel-v1",
+    "fresh-palatal-v1",
+    "north-references-v1",
+    "north-confirmation-v1",
+    "deep-references-v1",
+    "deep-confirmation-v1",
+    "views-references-v1",
+    "views-museum-v1"
+  ],
+  "outside": [
+    "strangers-tuning-v1",
+    "strangers-confirmation-v1",
+    "outside-references-v1",
+    "outside-confirmation-v1",
+    "views-outside-v1"
+  ]
+}

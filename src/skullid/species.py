@@ -2,10 +2,13 @@
 
 # Scientific name, English name, family in plain words.
 SPECIES = {
+    "Alces alces": ("moose", "deer"),
+    "Bos taurus": ("cattle", "cattle, sheep and goats"),
     "Canis familiaris": ("dog", "dogs"),
     "Capreolus capreolus": ("roe deer", "deer"),
     "Castor fiber": ("Eurasian beaver", "beavers"),
     "Cervus elaphus": ("red deer", "deer"),
+    "Equus caballus": ("horse", "horses"),
     "Erinaceus europaeus": ("hedgehog", "hedgehogs"),
     "Felis catus": ("cat", "cats"),
     "Halichoerus grypus": ("grey seal", "seals"),
@@ -46,10 +49,13 @@ def family(name):
 # Typical adult skull length in mm, rounded from general knowledge and not from a cited
 # source. Only a loose guide where no skull was measured, hence the wide spread beside it.
 TYPICAL = {
+    "Alces alces": (560, 0.12),
+    "Bos taurus": (480, 0.15),
     "Canis familiaris": (190, 0.30),
     "Capreolus capreolus": (195, 0.10),
     "Castor fiber": (140, 0.12),
     "Cervus elaphus": (360, 0.15),
+    "Equus caballus": (540, 0.18),
     "Felis catus": (92, 0.10),
     "Halichoerus grypus": (240, 0.20),
     "Lepus europaeus": (98, 0.10),

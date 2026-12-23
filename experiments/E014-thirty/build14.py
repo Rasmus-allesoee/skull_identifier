@@ -3,12 +3,16 @@
 build14.py. Settings come from frozen.json. The file stays local with the other weights.
 """
 
+from pathlib import Path
+
 import numpy as np
 from gain14 import lengths
 from mix14 import RESULTS, Data, chosen
 
 from skullbench.common import digest, rows
-from skullid.identify import MODEL, save
+from skullid.identify import save
+
+MODEL = Path("runs/models/north-30.npz")  # the thirty names of E014 and E015
 
 
 def fitted(data, setting):

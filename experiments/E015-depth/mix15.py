@@ -18,8 +18,8 @@ import numpy as np
 from skullbench.common import digest, write
 from skullbench.features import DEEP, NORTH_TEST, OUTSIDE, STRANGERS, STRANGERS_TEST
 from skullbench.north import FOLDS, Data, fold, macro, tally
+from skullbench.north import THIRTY as SPECIES
 from skullid import layer, whiten, worlds
-from skullid.species import SPECIES
 
 RESULTS = Path("results/E015")
 CACHE = Path("runs/E015")

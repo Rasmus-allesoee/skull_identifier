@@ -64,7 +64,7 @@ def table(names, labels, scores, groups):
 
 
 if __name__ == "__main__":
-    data, everything = photos(), []
+    data, everything = photos(close=()) if "none" in sys.argv[1] else photos(), []
     for name in [a for a in sys.argv[1:] if not a.startswith("--")]:
         with stored(name).open("rb") as h:
             scores = pickle.load(h)["free"]
