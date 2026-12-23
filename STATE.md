@@ -32,7 +32,7 @@ suggestions and a calibrated higher-taxon fallback.
   [panel](datasets/independent-palatal.md) · [confirmation](datasets/confirm-fox-squirrel.md) ·
   [fresh](datasets/fresh-palatal.md) · [thirty species](datasets/north-mammals.md) ·
   [deep finds](datasets/deep-finds.md) · [three views](datasets/skull-views.md).
-- The owner approved noncommercial and unlicensed photographs for local use on 22 December 2026.
+- The owner approved all collected photographs for local use on 22 December 2026 and for training on 23 December.
   Never publish the photographs.
 - The owner's own skull photographs are a private test in agent_context/, runs/E014/own and runs/E016/own. Never use
   them as references.
@@ -40,16 +40,23 @@ suggestions and a calibrated higher-taxon fallback.
   species. 6,400 more marked records of fox, dog, cat, boar and roe deer are cached as metadata only. Naturalis has hundreds of side views of
   weasel, polecat, stone marten, mole and fox that were never used.
 - Observation.org, Paris, Berkeley and Chicago refuse automated access. Leave them alone.
-- **Google Cloud needs the owner's yes.** Fine-tuning is estimated at 20 hours on one L4, about $17, with a cap of $40.
+- **No Google Cloud.** The owner said no on 23 December 2026. Fine-tuning is estimated at 20 hours on one L4, not measured.
+  Free Kaggle GPU hours are proposed and a faster Mac arrives in early January 2027. D017. No account, token or upload exists yet.
 
 ## Next prompt
 
-Start E017. Tune BioCLIP 2 itself and see whether it beats the frozen encoder. You may spend up to 40 dollars of my Google Cloud
-credits on it. First lock a new unseen set from fresh finders after 1 May 2024, with at least ten skulls per species
+Start E017. Tune BioCLIP 2 itself and see whether it beats the frozen encoder, without spending anything.
+
+First the data, on this Mac. Lock a new unseen set from fresh finders after 1 May 2024, with at least ten skulls per species
 and view where they exist, and prefer finders who show two or more sides. Use the marked records beyond the first 600 per species.
 Deepen the references for the weak side views, otter, martens, mink, sheep, red deer, hare and rabbit, with Naturalis side views
-for the mustelids, and test each source left in and left out. Try locally whether turning every skull the same way up helps.
-Then train the last blocks of BioCLIP 2 on three folds of finders, with automatic shutdown and the photographs in a private bucket
-that is deleted afterwards. Measure speed in the first hour, and stop after the first fold if it gains less than two points
-over the frozen E016 setting. Freeze one setting and confirm it once. Report every species and view, two photographs together,
-strangers, foxes and my own skulls against E016, and what was spent.
+for the mustelids, and test each source left in and left out. Try whether turning every skull the same way up helps.
+
+Then the training, with one script that runs on Kaggle's two T4 cards and on the new Mac. Measure the speed of both on the same small
+subset before anything long. On Kaggle use a private dataset with every reference photograph, but not my own skulls, which stay
+a private test. Keep each run under 12 hours with checkpoints, and delete the dataset afterwards. Train the last blocks of
+BioCLIP 2 on three folds of finders, and stop after the first fold if it gains less than two points over the frozen E016 setting on the
+same photographs.
+
+Freeze one setting and confirm it once. Report every species and view, two photographs together, strangers, foxes and my own skulls
+against E016.

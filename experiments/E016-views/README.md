@@ -178,7 +178,7 @@ five settings, ten passes over 4,569 photographs with two close-ups each, one fi
 - **Risks.** 4,569 photographs are few for 300 million weights, so it may overfit to photo styles. The photographs are
   other people's work and would sit in a private bucket that is deleted afterwards.
 
-Nothing has been spent, and nothing will be without the owner's yes.
+Nothing has been spent. The owner declined Google Cloud on 23 December 2026, so tuning goes to free GPU hours or the new Mac. See [D017](../../docs/decisions.md).
 
 ## Limits
 

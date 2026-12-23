@@ -49,11 +49,12 @@ including the current plan. A default is a starting point, never a veto on ideas
 - Explore on development data. Use a reserved test only for milestone estimates.
   Log the reason and version in that experiment. If test evidence guides design,
   reclassify it as development data and obtain a fresh test before final claims.
-- Prefer local work. Estimate disk and compute before scaling. Keep Google Cloud
-  credits for work that needs them, with a cost bound, automatic shutdown,
-  failure cleanup and a check for billable disks. Confirm actual paid spend first.
+- Prefer local work. Estimate disk and compute before scaling. Never spend Google
+  Cloud credits here, they belong to another project. Free GPU hours elsewhere are fine once
+  the owner has made the account. See D017.
 - Raw records, images, user notes, credentials, weights and generated runs stay
-  local. Review staged paths and contents before publishing.
+  local, apart from a private training copy under D017 that is deleted afterwards.
+  Review staged paths and contents before publishing.
 
 ## Implementation and Git
 
