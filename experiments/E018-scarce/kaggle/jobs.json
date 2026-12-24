@@ -1651,5 +1651,981 @@
    "pasted": "bioclip25",
    "weights": "skull-tune-c"
   }
+ },
+ "joint": {
+  "machine": "gpu",
+  "hours": 0.5,
+  "script": "joint.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "table"
+  ],
+  "after": [
+   "frozen-all",
+   "gap-paste",
+   "gap-tuned",
+   "tune-c",
+   "tune-pasted",
+   "tune-museum",
+   "tune-moved",
+   "paste-0",
+   "paste-1",
+   "paste-2",
+   "paste-3"
+  ],
+  "settings": {
+   "runs": {
+    "frozen": [
+     [
+      "skull-frozen-all/**/names.json",
+      "skull-frozen-all/**/bioclip25-224.npy"
+     ],
+     [
+      "skull-frozen-all/**/later.json",
+      "skull-frozen-all/**/bioclip25-224-later.npy"
+     ],
+     [
+      "skull-gap-paste/**/pasted-names.json",
+      "skull-gap-paste/**/pasted-bioclip25.npy"
+     ]
+    ],
+    "c": [
+     [
+      "skull-tune-c/**/names.json",
+      "skull-tune-c/**/tuned-1.0.npy"
+     ],
+     [
+      "skull-tune-c/**/later.json",
+      "skull-tune-c/**/tuned-1.0-later.npy"
+     ],
+     [
+      "skull-gap-tuned/**/pasted-names.json",
+      "skull-gap-tuned/**/pasted-bioclip25.npy"
+     ]
+    ],
+    "pasted": [
+     [
+      "skull-tune-pasted/**/names.json",
+      "skull-tune-pasted/**/tuned-1.0.npy"
+     ]
+    ],
+    "museum": [
+     [
+      "skull-tune-museum/**/names.json",
+      "skull-tune-museum/**/tuned-1.0.npy"
+     ]
+    ],
+    "moved": [
+     [
+      "skull-tune-moved/**/names.json",
+      "skull-tune-moved/**/tuned-1.0.npy"
+     ]
+    ],
+    "half": [
+     [
+      "skull-tune-moved/**/names.json",
+      "skull-tune-moved/**/tuned-0.5.npy"
+     ]
+    ]
+   },
+   "arms": [
+    {
+     "name": "gap museum: frozen",
+     "join": {
+      "frozen": 1
+     },
+     "over": [
+      "frozen",
+      "museum"
+     ],
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ]
+    },
+    {
+     "name": "gap museum: tuned",
+     "join": {
+      "museum": 1
+     },
+     "over": [
+      "frozen",
+      "museum"
+     ],
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ]
+    },
+    {
+     "name": "gap museum: both",
+     "join": {
+      "frozen": 0.5,
+      "museum": 0.5
+     },
+     "over": [
+      "frozen",
+      "museum"
+     ],
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ]
+    },
+    {
+     "name": "gap paste: frozen",
+     "join": {
+      "frozen": 1
+     },
+     "over": [
+      "frozen",
+      "pasted",
+      "moved"
+     ],
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "pasted": 4
+    },
+    {
+     "name": "gap paste: pasted",
+     "join": {
+      "pasted": 1
+     },
+     "over": [
+      "frozen",
+      "pasted",
+      "moved"
+     ],
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "pasted": 4
+    },
+    {
+     "name": "gap paste: moved",
+     "join": {
+      "moved": 1
+     },
+     "over": [
+      "frozen",
+      "pasted",
+      "moved"
+     ],
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "pasted": 4
+    },
+    {
+     "name": "gap paste: half",
+     "join": {
+      "half": 1
+     },
+     "over": [
+      "frozen",
+      "pasted",
+      "moved"
+     ],
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "pasted": 4
+    },
+    {
+     "name": "gap paste: frozen+pasted",
+     "join": {
+      "frozen": 0.5,
+      "pasted": 0.5
+     },
+     "over": [
+      "frozen",
+      "pasted",
+      "moved"
+     ],
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "pasted": 4
+    },
+    {
+     "name": "gap paste: frozen.7+pasted",
+     "join": {
+      "frozen": 0.7,
+      "pasted": 0.3
+     },
+     "over": [
+      "frozen",
+      "pasted",
+      "moved"
+     ],
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "pasted": 4
+    },
+    {
+     "name": "gap paste: frozen+moved",
+     "join": {
+      "frozen": 0.5,
+      "moved": 0.5
+     },
+     "over": [
+      "frozen",
+      "pasted",
+      "moved"
+     ],
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "pasted": 4
+    },
+    {
+     "name": "gap paste: frozen+half",
+     "join": {
+      "frozen": 0.5,
+      "half": 0.5
+     },
+     "over": [
+      "frozen",
+      "pasted",
+      "moved"
+     ],
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "pasted": 4
+    },
+    {
+     "name": "all: tuned",
+     "join": {
+      "c": 1
+     },
+     "over": [
+      "frozen",
+      "c"
+     ]
+    },
+    {
+     "name": "all: frozen",
+     "join": {
+      "frozen": 1
+     },
+     "over": [
+      "frozen",
+      "c"
+     ]
+    },
+    {
+     "name": "all: both",
+     "join": {
+      "frozen": 0.5,
+      "c": 0.5
+     },
+     "over": [
+      "frozen",
+      "c"
+     ]
+    },
+    {
+     "name": "all: tuned.7",
+     "join": {
+      "frozen": 0.3,
+      "c": 0.7
+     },
+     "over": [
+      "frozen",
+      "c"
+     ]
+    },
+    {
+     "name": "all: tuned paste",
+     "join": {
+      "c": 1
+     },
+     "over": [
+      "frozen",
+      "c"
+     ],
+     "pasted": 4
+    },
+    {
+     "name": "all: both paste",
+     "join": {
+      "frozen": 0.5,
+      "c": 0.5
+     },
+     "over": [
+      "frozen",
+      "c"
+     ],
+     "pasted": 4
+    },
+    {
+     "name": "all: tuned.7 paste",
+     "join": {
+      "frozen": 0.3,
+      "c": 0.7
+     },
+     "over": [
+      "frozen",
+      "c"
+     ],
+     "pasted": 4
+    },
+    {
+     "name": "all: tuned.3 paste",
+     "join": {
+      "frozen": 0.7,
+      "c": 0.3
+     },
+     "over": [
+      "frozen",
+      "c"
+     ],
+     "pasted": 4
+    }
+   ],
+   "three": [
+    "Vulpes vulpes",
+    "Meles meles",
+    "Martes foina"
+   ],
+   "watch": [
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Martes foina",
+    "Neogale vison",
+    "Sciurus vulgaris",
+    "Talpa europaea",
+    "Erinaceus europaeus",
+    "Vulpes vulpes",
+    "Meles meles"
+   ],
+   "most": 200
+  }
+ },
+ "describe-c": {
+  "machine": "gpu",
+  "hours": 0.4,
+  "script": "describe.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "fresh"
+  ],
+  "after": [
+   "tune-c"
+  ],
+  "settings": {
+   "encoder": "bioclip25",
+   "size": 224,
+   "folders": [
+    "fresh"
+   ],
+   "runs": [
+    "tune-c"
+   ]
+  }
+ },
+ "family": {
+  "machine": "gpu",
+  "hours": 0.5,
+  "script": "family.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "full"
+  ],
+  "after": [
+   "tune-c",
+   "gap-tuned",
+   "describe-c",
+   "paste-0",
+   "paste-1",
+   "paste-2",
+   "paste-3"
+  ],
+  "settings": {
+   "vectors": [
+    [
+     "skull-tune-c/**/names.json",
+     "skull-tune-c/**/tuned-1.0.npy"
+    ],
+    [
+     "skull-tune-c/**/later.json",
+     "skull-tune-c/**/tuned-1.0-later.npy"
+    ],
+    [
+     "skull-gap-tuned/**/pasted-names.json",
+     "skull-gap-tuned/**/pasted-bioclip25.npy"
+    ],
+    [
+     "skull-describe-c/**/names.json",
+     "skull-describe-c/**/tune-c.npy"
+    ]
+   ],
+   "arms": [
+    {
+     "name": "E017"
+    },
+    {
+     "name": "fresh",
+     "fresh": 1
+    },
+    {
+     "name": "expert",
+     "expert": 1.0
+    },
+    {
+     "name": "fresh expert",
+     "fresh": 1,
+     "expert": 1.0
+    },
+    {
+     "name": "fresh expert half",
+     "fresh": 1,
+     "expert": 0.5
+    },
+    {
+     "name": "fresh expert finds.3",
+     "fresh": 1,
+     "expert": 1.0,
+     "expert_fit": {
+      "finds": 0.3
+     }
+    },
+    {
+     "name": "fresh expert finds.8",
+     "fresh": 1,
+     "expert": 1.0,
+     "expert_fit": {
+      "finds": 0.8
+     }
+    },
+    {
+     "name": "fresh expert shrink.3",
+     "fresh": 1,
+     "expert": 1.0,
+     "expert_fit": {
+      "shrinkage": 0.3
+     }
+    },
+    {
+     "name": "fresh expert shrink.9",
+     "fresh": 1,
+     "expert": 1.0,
+     "expert_fit": {
+      "shrinkage": 0.9
+     }
+    },
+    {
+     "name": "fresh expert pasted",
+     "fresh": 1,
+     "expert": 1.0,
+     "pasted": 4
+    },
+    {
+     "name": "fresh expert half pasted",
+     "fresh": 1,
+     "expert": 0.5,
+     "pasted": 4
+    },
+    {
+     "name": "fresh pasted",
+     "fresh": 1,
+     "pasted": 4,
+     "pasted_first": 1
+    },
+    {
+     "name": "expert pasted",
+     "expert": 1.0,
+     "pasted": 4
+    },
+    {
+     "name": "fresh expert averages",
+     "fresh": 1,
+     "expert": 1.0,
+     "expert_fit": {
+      "pull": 1.0
+     }
+    },
+    {
+     "name": "fresh expert averages pasted",
+     "fresh": 1,
+     "expert": 1.0,
+     "pasted": 4,
+     "expert_fit": {
+      "pull": 1.0
+     }
+    }
+   ],
+   "most": 200,
+   "watch": [
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Martes foina",
+    "Neogale vison",
+    "Sciurus vulgaris",
+    "Sciurus carolinensis",
+    "Vulpes vulpes",
+    "Canis familiaris",
+    "Lepus europaeus",
+    "Oryctolagus cuniculus"
+   ],
+   "scarce": [
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Sciurus vulgaris"
+   ]
+  }
+ },
+ "prior": {
+  "machine": "gpu",
+  "hours": 0.5,
+  "script": "joint.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "table"
+  ],
+  "after": [
+   "frozen-all",
+   "gap-paste",
+   "gap-tuned",
+   "tune-c",
+   "tune-pasted",
+   "tune-museum",
+   "tune-moved",
+   "paste-0",
+   "paste-1",
+   "paste-2",
+   "paste-3"
+  ],
+  "settings": {
+   "runs": {
+    "frozen": [
+     [
+      "skull-frozen-all/**/names.json",
+      "skull-frozen-all/**/bioclip25-224.npy"
+     ],
+     [
+      "skull-frozen-all/**/later.json",
+      "skull-frozen-all/**/bioclip25-224-later.npy"
+     ],
+     [
+      "skull-gap-paste/**/pasted-names.json",
+      "skull-gap-paste/**/pasted-bioclip25.npy"
+     ]
+    ],
+    "c": [
+     [
+      "skull-tune-c/**/names.json",
+      "skull-tune-c/**/tuned-1.0.npy"
+     ],
+     [
+      "skull-tune-c/**/later.json",
+      "skull-tune-c/**/tuned-1.0-later.npy"
+     ],
+     [
+      "skull-gap-tuned/**/pasted-names.json",
+      "skull-gap-tuned/**/pasted-bioclip25.npy"
+     ]
+    ],
+    "pasted": [
+     [
+      "skull-tune-pasted/**/names.json",
+      "skull-tune-pasted/**/tuned-1.0.npy"
+     ]
+    ],
+    "museum": [
+     [
+      "skull-tune-museum/**/names.json",
+      "skull-tune-museum/**/tuned-1.0.npy"
+     ]
+    ],
+    "moved": [
+     [
+      "skull-tune-moved/**/names.json",
+      "skull-tune-moved/**/tuned-1.0.npy"
+     ]
+    ],
+    "half": [
+     [
+      "skull-tune-moved/**/names.json",
+      "skull-tune-moved/**/tuned-0.5.npy"
+     ]
+    ]
+   },
+   "arms": [
+    {
+     "name": "gap museum: frozen prior0",
+     "join": {
+      "frozen": 1
+     },
+     "over": [
+      "frozen",
+      "museum"
+     ],
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "fit": {
+      "prior": 0
+     }
+    },
+    {
+     "name": "gap museum: frozen prior0.5",
+     "join": {
+      "frozen": 1
+     },
+     "over": [
+      "frozen",
+      "museum"
+     ],
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "fit": {
+      "prior": 0.5
+     }
+    },
+    {
+     "name": "gap museum: frozen prior1.0",
+     "join": {
+      "frozen": 1
+     },
+     "over": [
+      "frozen",
+      "museum"
+     ],
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "fit": {
+      "prior": 1.0
+     }
+    },
+    {
+     "name": "gap museum: tuned prior0",
+     "join": {
+      "museum": 1
+     },
+     "over": [
+      "frozen",
+      "museum"
+     ],
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "fit": {
+      "prior": 0
+     }
+    },
+    {
+     "name": "gap museum: tuned prior0.5",
+     "join": {
+      "museum": 1
+     },
+     "over": [
+      "frozen",
+      "museum"
+     ],
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "fit": {
+      "prior": 0.5
+     }
+    },
+    {
+     "name": "gap museum: tuned prior1.0",
+     "join": {
+      "museum": 1
+     },
+     "over": [
+      "frozen",
+      "museum"
+     ],
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "fit": {
+      "prior": 1.0
+     }
+    },
+    {
+     "name": "gap paste: frozen prior1",
+     "join": {
+      "frozen": 1
+     },
+     "over": [
+      "frozen",
+      "pasted",
+      "moved"
+     ],
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "pasted": 4,
+     "fit": {
+      "prior": 1.0
+     }
+    },
+    {
+     "name": "gap paste: pasted prior1",
+     "join": {
+      "pasted": 1
+     },
+     "over": [
+      "frozen",
+      "pasted",
+      "moved"
+     ],
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "pasted": 4,
+     "fit": {
+      "prior": 1.0
+     }
+    },
+    {
+     "name": "gap paste: half prior1",
+     "join": {
+      "half": 1
+     },
+     "over": [
+      "frozen",
+      "pasted",
+      "moved"
+     ],
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "pasted": 4,
+     "fit": {
+      "prior": 1.0
+     }
+    },
+    {
+     "name": "all: tuned prior0.5",
+     "join": {
+      "c": 1
+     },
+     "over": [
+      "frozen",
+      "c"
+     ],
+     "fit": {
+      "prior": 0.5
+     }
+    },
+    {
+     "name": "all: tuned prior1.0",
+     "join": {
+      "c": 1
+     },
+     "over": [
+      "frozen",
+      "c"
+     ],
+     "fit": {
+      "prior": 1.0
+     }
+    },
+    {
+     "name": "all: tuned prior1 paste",
+     "join": {
+      "c": 1
+     },
+     "over": [
+      "frozen",
+      "c"
+     ],
+     "pasted": 4,
+     "fit": {
+      "prior": 1.0
+     }
+    },
+    {
+     "name": "all: tuned prior1 pull",
+     "join": {
+      "c": 1
+     },
+     "over": [
+      "frozen",
+      "c"
+     ],
+     "fit": {
+      "prior": 1.0,
+      "pull": 1e-06
+     }
+    },
+    {
+     "name": "gap museum: tuned prior1 pull",
+     "join": {
+      "museum": 1
+     },
+     "over": [
+      "frozen",
+      "museum"
+     ],
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "fit": {
+      "prior": 1.0,
+      "pull": 1e-06
+     }
+    }
+   ],
+   "three": [
+    "Vulpes vulpes",
+    "Meles meles",
+    "Martes foina"
+   ],
+   "watch": [
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Martes foina",
+    "Neogale vison",
+    "Sciurus vulgaris",
+    "Talpa europaea",
+    "Erinaceus europaeus",
+    "Vulpes vulpes",
+    "Meles meles"
+   ],
+   "most": 200
+  }
+ },
+ "tune-fair": {
+  "machine": "gpu",
+  "hours": 1.9,
+  "script": "tune.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "table",
+   "unseen"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "paste-0",
+   "paste-1",
+   "paste-2",
+   "paste-3",
+   "moved-0",
+   "moved-1",
+   "moved-2",
+   "moved-3"
+  ],
+  "settings": {
+   "encoder": "bioclip25",
+   "size": 224,
+   "blocks": 12,
+   "rate": 2e-05,
+   "decay": 0.8,
+   "heads": 0.001,
+   "scale": 20.0,
+   "weights": [
+    1.0,
+    0.5,
+    0.25
+   ],
+   "power": 0.5,
+   "finds": 0.6,
+   "listed": 2.0,
+   "batch": 32,
+   "steps": 2000,
+   "say": 200,
+   "check": 1000,
+   "seconds": 11000,
+   "amounts": [
+    1.0
+   ],
+   "most": 200,
+   "rows": "gap.csv",
+   "away": [
+    "Vulpes vulpes",
+    "Meles meles",
+    "Martes foina"
+   ],
+   "pasted": 4,
+   "enough": 60,
+   "trust": "0.5",
+   "moved": 0.2,
+   "prior": 1,
+   "fit": {
+    "prior": 1.0
+   }
+  }
  }
 }

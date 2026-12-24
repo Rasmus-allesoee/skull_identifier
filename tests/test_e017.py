@@ -126,3 +126,28 @@ def test_recall_counts_every_species_once_and_leaves_out_rare_ones():
     low, high = tell.interval([found], np.random.default_rng(0), 5, 50)
     assert low == high == 0.5
     assert tell.sign(0, 0) == 1 and tell.sign(10, 0) < 0.01 < tell.sign(6, 4)
+
+
+def test_shortage_among_finds_is_explained_away():
+    """A species that only museums have must not be pushed away from finds by those who photograph its look-alike."""
+    where, logs = wide.odds(
+        np.array([0, 0, 1, 1, 2]), np.array([True, True, False, True, False]), np.ones(5), 3
+    )
+    assert where.tolist() == [1, 1, 0, 1, 0]
+    assert logs[1].tolist() == [0.0, np.log(0.5), -30.0]
+    assert logs[0].tolist() == [-30.0, 0.0, 0.0]
+
+
+def test_every_kind_of_photograph_has_its_own_rivals():
+    from skullbench import tune
+
+    rows = [
+        dict(name="finds/1.jpg", world="finds"),
+        dict(name="pasted/2.jpg", world="finds"),
+        dict(name="museum/3.jpg", world="naturalis"),
+    ]
+    kinds = [tune.kind(r) for r in rows]
+    assert kinds == ["finds", "pasted", "museum"]
+    at, share = tune.shares(np.array([0, 1, 1]), kinds, np.array([0.5, 0.2, 0.3]), 3)
+    assert at.tolist() == [0, 2, 1]
+    assert share.tolist() == [[1, 0, 0], [0, 1, 0], [0, 1, 0]]

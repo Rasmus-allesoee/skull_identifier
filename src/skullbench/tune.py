@@ -74,6 +74,37 @@ def chances(rows, power, finds, listed):
     return out / out.sum()
 
 
+def kind(row):
+    """Finds, museum photographs and pasted pictures differ in look, and each kind lacks some species."""
+    pasted = row["name"].split("/")[0] in ("pasted", "moved")
+    return "pasted" if pasted else "finds" if row["world"] == "finds" else "museum"
+
+
+def shares(targets, kinds, chance, size):
+    """(kind of every photograph, how often each class is drawn within its kind), from the chances of being drawn.
+
+    A find of a mink then competes only with species that have finds. Without this the encoder learns that whatever looks
+    like a find cannot be a stoat, because hardly any stoat was found by the people who photograph mink.
+    """
+    names, at = np.unique(kinds, return_inverse=True)
+    mass = np.zeros((len(names), size))
+    np.add.at(mass, (at, targets), chance)
+    return at, mass / mass.sum(1, keepdims=True)
+
+
+def named_loss(found, target, kinds, share, smooth=0.1):
+    """Cross entropy, among the classes that a kind of photograph really has when share is given."""
+    import torch
+    from torch.nn.functional import cross_entropy, log_softmax
+
+    if share is None:
+        return cross_entropy(found, target, label_smoothing=smooth)
+    known = share[kinds]
+    aim = smooth * known
+    aim[torch.arange(len(target), device=target.device), target] += 1 - smooth
+    return -(aim * log_softmax(found + known.clamp_min(1e-13).log(), 1)).sum(1).mean()
+
+
 class Draws:
     """Endless teaching photographs. Every worker and card has its own order."""
 
@@ -151,7 +182,6 @@ def tuned(visual, path, amount=1.0):
 def main(settings):
     import torch
     import torch.distributed as dist
-    from torch.nn.functional import cross_entropy
     from torch.utils.data import DataLoader
 
     rank, cards = int(os.environ["LOCAL_RANK"]), int(os.environ["WORLD_SIZE"])
@@ -188,7 +218,18 @@ def main(settings):
         model, device_ids=[rank] if fast else None, gradient_as_bucket_view=True
     )
     scaler = torch.cuda.amp.GradScaler(init_scale=2.0**12, enabled=fast)
-    chance = np.cumsum(chances(teach, settings["power"], settings["finds"], settings["listed"]))
+    chance = chances(teach, settings["power"], settings["finds"], settings["listed"])
+    looks = [kind(r) for r in teach]
+    prior = None
+    if settings.get("prior"):
+        found = [shares(targets[:, i], looks, chance, len(n)) for i, n in enumerate(names)]
+        prior = [torch.tensor(s, dtype=torch.float32, device=here) for _, s in found]
+        say(
+            "kinds",
+            {k: int((s > 0).sum()) for k, s in zip(np.unique(looks), found[0][1], strict=True)},
+        )
+    targets = np.column_stack([targets, np.unique(looks, return_inverse=True)[1]])
+    chance = np.cumsum(chance)
     draws = Draws(
         teach, [where[r["name"]] for r in teach], chance, targets, settings["size"], rank + 1
     )
@@ -240,7 +281,7 @@ def main(settings):
         with half():
             found = many(gpu.scaled(x, settings["encoder"], here))
         losses = [
-            w * cross_entropy(f.float(), y[:, i], label_smoothing=0.1)
+            w * named_loss(f.float(), y[:, i], y[:, -1], prior[i] if prior else None)
             for i, (f, w) in enumerate(zip(found, settings["weights"], strict=True))
         ]
         scaler.scale(sum(losses)).backward()

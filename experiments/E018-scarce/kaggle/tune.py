@@ -109,7 +109,7 @@ for amount in SETTINGS["amounts"]:
     if later:
         np.save(f"/kaggle/working/tuned-{amount}-later.npy", described(visual, later).astype(np.float16))
     some = role == "teach"
-    fitted = wide.fit(x[some], label[some], view[some], world[some], trust[some])
+    fitted = wide.fit(x[some], label[some], view[some], world[some], trust[some], **SETTINGS.get("fit", {}))
     found, other = wide.named(fitted, wide.scores(fitted, x[check]), names)
     guess = np.array(names)[found.argmax(1)]
     theirs, off = wide.named(fitted, wide.scores(fitted, x[strangers]), names)

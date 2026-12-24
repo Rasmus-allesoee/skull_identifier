@@ -49,6 +49,31 @@ as a hint about the name.
 four per other species, twice each. They make up 40% of what the encoder sees of a species' finds, and the naming layer does not see them. Everything else
 is as in the second run, and the same rule decides. Weights halfway to the untrained encoder are scored too, as a second reading that does not decide.
 
+**Third tuned run, 24 December.** It names 75 of the 339, against 4 without pasting and 280 with finds, and the other species lose 3.1 points. Halfway weights name
+121 and cost 3.8 points. It **fails**, and a neutral pasted look was not the cure. Laying the untrained and the tuned vectors end to end gives
+no more than the better of the two, and 0.6 points when all finds teach. Pasting stays out of the encoder.
+
+**What is left to test, written before it was scored.** Of 44 spent finds of stoat, weasel, polecat, pine marten and red squirrel the encoder of E017 names 7, and
+nearly every miss is the look-alike that finders photograph often. In E017 that look-alike had almost no museum skulls, 10 of mink against 397 of stoat, so
+ground and light gave the name away. The new teachers hold 110 mink, 123 martens and long-tailed weasels from America and red squirrels from Tallinn.
+
+- First without tuning, on the encoder of E017. New teachers, a second naming step that only knows one family, and both.
+- Then the fourth and last tuned run, the recipe of E017 with the new teachers, and with a family step or pasted pictures only if those helped untuned.
+- It passes if at least a third of the 37 missed scarce finds are named, that is 20 of the 44, and the other species lose less than one point against E017 on
+  the same finds. Then one model is trained on everything and takes the locked test.
+- If it fails, no model is trained, the locked sets stay locked for a later experiment and the identifier of E017 stays.
+
+**Changed at 22:25 on 24 December, before the fourth run started.** Untuned, the new teachers and the family step name 8 to 11 of the 44, so they are no cure.
+Another cause showed up. A find of a mink competes with stoat while the model learns, although finds of stoat hardly exist, so the model learns that whatever looks like a find
+is no stoat. The remedy lets a photograph compete only with species that its own kind has, finds, museum photographs or pasted pictures. In the naming step alone it
+lifts the untrained encoder with pasted skulls from 138 to 180 of the 339 and the second tuned run from 74 to 93. The others lose 0.6 points in the first and gain
+1.2 in the second.
+
+The fourth run therefore builds the remedy into the training and goes back to fox, badger and stone marten, because 339 finds can show what 44 cannot. It has
+2,000 steps, pasted museum skulls, a fifth of a species' finds cut out and pasted as well, and the remedy in the naming step. **The first rule decides**, against museum skulls
+alone at the same number of steps. At least 92 of the 276 lost finds must come back, that is 96 named, and the others may not fall below 0.838. The test on 44 scarce finds above
+was not run and does not decide.
+
 ## Locked before training
 
 New finds by people who appear in no earlier set, of every listed species where they exist, and every scarce skull that can be found from sources that

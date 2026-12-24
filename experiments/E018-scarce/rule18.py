@@ -16,9 +16,9 @@ NAMES = sorted(SPECIES)
 table = {r["name"]: r for r in csv.DictReader(open("runs/E018/upload/gap/gap.csv"))}
 
 
-def named(folder):
+def named(folder, amount="1.0"):
     """Truth, view and answer for every find of a listed species in one run."""
-    z = np.load(f"runs/E018/{folder}/check-1.0.npz")
+    z = np.load(f"runs/E018/{folder}/check-{amount}.npz")
     names = json.load(open(f"runs/E018/{folder}/names.json"))
     rows = [table[names[i]] for i in z["rows"]]
     keep = np.array([r["world"] == "finds" and r["label"] in NAMES for r in rows])

@@ -83,8 +83,22 @@ def style(x, at, weight, shrinkage):
     return means.mean(0), (matrix / matrix.norm()).float()
 
 
-def train(z, target, weight, start, amount, rounds=300, tolerance=1e-5):
-    """skullid.layer.train on the graphics card."""
+def odds(target, places, weight, size, strength=1.0, least=-30.0):
+    """How common each class is among photographs of the same kind, as a log per row and class.
+
+    A find of a mink says nothing about whether a find can be a stoat, when stoats are only in museums. Added to the
+    scores while a layer learns, this explains the shortage, so the scores themselves do not have to.
+    """
+    spots, where = np.unique(places, return_inverse=True)
+    mass = np.zeros((len(spots), size))
+    np.add.at(mass, (where, target), weight)
+    with np.errstate(divide="ignore"):
+        logs = np.log(mass / mass.max(1, keepdims=True))
+    return where, np.maximum(strength * logs, least)
+
+
+def train(z, target, weight, start, amount, rounds=300, tolerance=1e-5, prior=None):
+    """skullid.layer.train on the graphics card. prior holds what odds() found."""
     import torch
 
     weight = tensor(weight)[:, None]
@@ -95,11 +109,16 @@ def train(z, target, weight, start, amount, rounds=300, tolerance=1e-5):
         size = float(probe.norm())
         probe /= size
     amount = tensor(amount)[:, None]
+    if prior is not None:
+        known = torch.as_tensor(prior[0], device=z.device), tensor(prior[1])
     rate = 1 / (0.5 * (size + 1) + float(amount.max()))
     w, b = start.clone(), torch.zeros(len(start), device=z.device)
     ahead, above, speed, line = w, b, 1.0, torch.arange(len(z), device=z.device)
     for _ in range(rounds):
-        gap = (z @ ahead.T + above).softmax(1)
+        gap = z @ ahead.T + above
+        if prior is not None:
+            gap += known[1][known[0]]
+        gap = gap.softmax(1)
         gap[line, target] -= 1
         gap *= weight
         new = ahead - rate * (gap.T @ z + amount * (ahead - start))
@@ -115,8 +134,8 @@ def train(z, target, weight, start, amount, rounds=300, tolerance=1e-5):
 
 
 def fit(
-    x, labels, views, places, trust=None, shrinkage=0.6, pull=PULL, finds=FINDS, sharp=16.0
-):
+    x, labels, views, places, trust=None, shrinkage=0.6, pull=PULL, finds=FINDS, sharp=16.0, prior=0.0
+):  # fmt: skip
     """Everything needed to name a photograph, from vectors and what is known about them."""
     x, places = tensor(x), np.asarray(places).astype(str)
     trust = np.ones(len(x)) if trust is None else np.asarray(trust, float)
@@ -132,7 +151,8 @@ def fit(
     target = np.array([order[k] for k in keys])[at]
     count = np.bincount(target, trust, minlength=len(found))
     amount = np.minimum(pull * COMMON / np.maximum(count, 1), MOST)
-    w, b = train(z, target, weight, sharp * tensor(start), amount)
+    known = odds(target, places == "finds", weight, len(found), prior) if prior else None
+    w, b = train(z, target, weight, sharp * tensor(start), amount, prior=known)
     return dict(style=model, keys=found, directions=w / sharp, offsets=b / sharp)
 
 
