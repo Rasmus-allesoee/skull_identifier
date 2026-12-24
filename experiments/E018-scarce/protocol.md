@@ -100,14 +100,25 @@ else, whether a model that cannot use the ground names finds better, and they ar
 
 - **Teachers.** Those of E017, 408 and 436 new museum photographs, 258 of them stoats from Vancouver on the cloth of the 110 mink. American ermine teaches as stoat, one species until
   2021, which gives stoat 31 finds instead of 2.
-- **Ground.** 11,657 finds and 5,500 museum skulls are cut out and laid on other finders' grounds and on plain ones of any colour. They make up about half of what
-  the encoder sees of a species. The naming layer uses them only for species with fewer than 60 finds.
-- **Correction.** A photograph competes only with species that its own kind has, as in the fourth run.
+- **Ground.** Every skull with a clear outline is laid on another ground each time it is drawn, on that of another finder or on an even one of any colour. Finds keep their own
+  ground in 40% of the draws and museum skulls in 20%. Changed before anything was trained, see below.
+- **Correction.** A photograph competes only with species that its own kind has. There are two kinds now, finds and museum skulls, whatever ground they lie on.
 - **Steps.** 6,000 instead of 4,500, since the task is harder.
 - **It passes** if the mean over species and sides is not below the 0.809 of E017, at least 14 of the 44 scarce finds are right instead of 7, and at least 222 of the
   319 are right on another finder's ground instead of 180. All three must hold.
 - Then the same settings teach one model with the spent tests as well, and it takes the locked test once, against E017. The ground test and the owner's skulls are reported beside it.
 - If it fails, what failed decides the next run, every run is reported, and the locked test stays closed.
+
+**Changed on 25 December, before anything of this part was trained.** The ground test on the second and fourth run shows that pasting barely helped against the ground. On another
+finder's ground they get 142 and 157 of 277 where their own ground gives 223 and 221. Three things differ from the first plan:
+
+- BiRefNet-lite replaces the small outline model. On 21 random finds it kept whole skulls and dropped fingers and rulers, where the small model lost parts or was unsure of half.
+- The outline and the empty ground are stored, and the picture is put together while the encoder learns. Nothing is seen twice, instead of three or four times.
+- The skull alone on grey is a second way of looking at a photograph, for teachers and for tests. The photograph, the skull alone and both together are scored on development
+  finds, and the best of the three is frozen with everything else.
+
+Beside the long run, a short one of 2,000 steps goes without finds of fox, badger and stone marten. It is compared with the 155 of 339 of the fourth run and decides nothing about
+the three conditions, but it shows with 339 finds what 44 scarce ones cannot.
 
 ## Locked before training
 

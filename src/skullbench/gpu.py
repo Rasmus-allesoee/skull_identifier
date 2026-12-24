@@ -10,6 +10,7 @@ import time
 import numpy as np
 from PIL import Image, ImageOps
 
+from skullbench import ground
 from skullbench.photos import read
 from skullid.crop import closeups
 from skullid.encoders import CLIP, IMAGENET
@@ -57,8 +58,21 @@ def three(im):
     return [im, *closeups(im)]
 
 
+class Seen:
+    """Looks at a skull alone when an outline comes with the photograph, and at the photograph otherwise."""
+
+    def __init__(self, make):
+        self.make = make
+
+    def __call__(self, im, alpha=None):
+        return self.make(im) if alpha is None else ground.views(im, alpha)
+
+
 class Pictures:
-    """One stack of images per photograph, as bytes. make lists the images to cut from it."""
+    """One stack of images per photograph, as bytes. make lists the images to cut from it.
+
+    A place is where a photograph lies, or a pair of that and its outline.
+    """
 
     def __init__(self, places, size=224, make=whole):
         self.places, self.size, self.make = places, size, make
@@ -67,9 +81,14 @@ class Pictures:
         return len(self.places)
 
     def __getitem__(self, i):
+        place, more = self.places[i], ()
         try:
-            with Image.open(io.BytesIO(read(self.places[i]))) as im:
-                found = [square(x, self.size) for x in self.make(im.convert("RGB"))]
+            if len(place) == 2:
+                place, mask = place
+                if mask:
+                    more = (Image.open(io.BytesIO(read(mask))).convert("L"),)
+            with Image.open(io.BytesIO(read(place))) as im:
+                found = [square(x, self.size) for x in self.make(im.convert("RGB"), *more)]
         except OSError:  # a broken file becomes black and is told apart by its flat vector
             found = [np.zeros((self.size, self.size, 3), np.uint8) for _ in self.make(blank())]
         return np.stack(found)

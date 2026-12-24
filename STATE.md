@@ -1,4 +1,4 @@
-# State · 24 December 2026
+# State · 25 December 2026
 
 **E018 under way, see below. E017 is still the default model, confirmed once.**
 The goal is reliable identification of unfamiliar skulls in user photographs, ranked species
@@ -12,15 +12,16 @@ Rules, results and counts are in the [protocol](experiments/E018-scarce/protocol
 - **The model leans on the ground.** With another finder's ground 264 right answers of 319 fall to 180. The next training must break that.
 - **What helps.** A photograph competes only with species that its own kind has, `prior` in skullbench.tune and skullbench.wide.
 - **Locked and unscored:** scarce-finds-v1, scarce-collections-v1 and scarce-strangers-v1. Teachers: scarce-teachers-v1 and -v2.
-- **On Kaggle since 24 December, 23:55:** swap-finds-0 to -2 and swap-museum-0 and -1 lay 17,000 teaching skulls on other grounds. ground-fair repeats the ground
-  test on the second and fourth run. A TPU probe named tpu has been in the queue since 17:52.
+- **Pasting barely helped against the ground.** On another finder's ground the second and fourth run get 142 and 157 of 277 where their own ground gives 223 and 221.
+- **On Kaggle on 25 December:** swap-museum-0 and -1 paste museum skulls for the naming step. swap-finds-0 to -2 are not needed any more. outline-probe measures the
+  outline model, and a TPU probe named tpu has been in the queue since 24 December, 17:52.
 
 Next steps:
 
-1. Look at a sample of at least 96 swapped pictures of each kind. Read ground-fair.
-2. Give experiments/E018-scarce/kaggle/tune.py a mix of real finds, moved finds and pasted museum skulls per species. Let `same` turn Mustela richardsonii into Mustela
-   erminea. The table is full.csv, the pictures of new teachers are in the datasets fresh and fresh2. Use 6,000 steps and `prior`.
-3. Run it when the GPU quota resets on 26 December at 01:00, about 3 of 30 hours. Judge it by the three conditions in the protocol.
+1. Read outline-probe, set size and engine in outline-0 to -4 and start them with ways. Judge at least 96 outlines and swapped pictures of finds and museum skulls by eye.
+2. Rehearse free-try, then start free-a and free-gap when the GPU quota resets on 26 December at 01:00, about 6 of 30 hours. free.py scores the photograph, the skull
+   alone and both together, and repeats the ground test.
+3. Judge free-a by the three conditions in the protocol and free-gap against the 155 of 339 of the fourth run.
 4. If it passes, train once more with the spent tests, export, freeze sharpness, agreement and margin, commit the freeze and confirm once against E017.
 5. Report every species and view, two photographs, strangers, the ground test and the owner's skulls. Then README, index, D019, lessons and a new brief.
 

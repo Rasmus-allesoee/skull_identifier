@@ -19,7 +19,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageEnhance, ImageOps
 
-from skullbench import gpu, wide
+from skullbench import gpu, ground, wide
 from skullbench.photos import index, read
 from skullid.crop import closeups
 from skullid.species import SPECIES
@@ -105,12 +105,48 @@ def named_loss(found, target, kinds, share, smooth=0.1):
     return -(aim * log_softmax(found + known.clamp_min(1e-13).log(), 1)).sum(1).mean()
 
 
+class Grounds:
+    """Outlines of skulls and empty grounds of finds, and how often a skull keeps its own ground.
+
+    mix gives the shares of its own, an even and another finder's ground, for finds and for museum skulls. Skulls without a
+    believed outline keep their own ground.
+    """
+
+    def __init__(self, folder, where, mix):
+        outlines, empty = (
+            [r for r in csv.DictReader(open(Path(folder) / n)) if r["file"] in where]
+            for n in ("outlines.csv", "grounds.csv")
+        )
+        self.mix = {k: np.cumsum(v) / np.sum(v) for k, v in mix.items()}
+        self.alpha = {r["name"]: where[r["file"]] for r in outlines if ground.believed(r)}
+        self.empty = [
+            (where[r["file"]], [float(r[k]) for k in ("red", "green", "blue", "spread")])
+            for r in empty
+        ]
+
+    def view(self, im, row, size, rng):
+        """The skull on a ground drawn for it, or None when it keeps its own."""
+        mine = "finds" if row["world"] == "finds" else "museum"
+        way = ground.WAYS[int(np.searchsorted(self.mix[mine], rng.random(), side="right"))]
+        if way == "own" or row["name"] not in self.alpha:
+            return None
+        alpha = Image.open(io.BytesIO(read(self.alpha[row["name"]]))).convert("L")
+        other = wanted = None
+        if way == "other":
+            place, wanted = self.empty[rng.integers(len(self.empty))]
+            other = Image.open(io.BytesIO(read(place))).convert("RGB")
+        # A museum skull takes on more of the colour of what finders photograph.
+        pull = (0.0, 0.6) if mine == "finds" else (0.3, 1.0)
+        out = ground.swapped(im, alpha, rng, size, other, wanted, pull)
+        return gpu.square(ground.weathered(out, rng), size)
+
+
 class Draws:
     """Endless teaching photographs. Every worker and card has its own order."""
 
-    def __init__(self, rows, places, chance, targets, size, seed):
+    def __init__(self, rows, places, chance, targets, size, seed, grounds=None):
         self.rows, self.places, self.chance = rows, places, chance
-        self.targets, self.size, self.seed = targets, size, seed
+        self.targets, self.size, self.seed, self.grounds = targets, size, seed, grounds
 
     def __len__(self):
         return 10**9
@@ -122,7 +158,9 @@ class Draws:
             j = min(j, len(self.rows) - 1)
             try:
                 with Image.open(io.BytesIO(read(self.places[j]))) as im:
-                    return changed(im.convert("RGB"), self.size, rng), self.targets[j]
+                    im = im.convert("RGB")
+                    out = self.grounds and self.grounds.view(im, self.rows[j], self.size, rng)
+                    return changed(im, self.size, rng) if out is None else out, self.targets[j]
             except OSError:
                 continue
 
@@ -206,7 +244,7 @@ def main(settings):
     targets = np.array([[c[r[k]] for k, c in zip(RANKS, codes, strict=True)] for r in teach])
     say(len(teach), "teach", len(check), "check", "classes", [len(n) for n in names])
 
-    torch.manual_seed(0)
+    torch.manual_seed(settings.get("seed", 0))
     model = build(settings, [len(n) for n in names]).to(here)
     if settings.get("checkpointing"):
         model.visual.set_grad_checkpointing(True)
@@ -230,9 +268,14 @@ def main(settings):
         )
     targets = np.column_stack([targets, np.unique(looks, return_inverse=True)[1]])
     chance = np.cumsum(chance)
+    grounds = None
+    if settings.get("mix"):
+        grounds = Grounds(settings["outlines"], where, settings["mix"])
+        say(len(grounds.alpha), "outlines", len(grounds.empty), "empty grounds")
     draws = Draws(
-        teach, [where[r["name"]] for r in teach], chance, targets, settings["size"], rank + 1
-    )
+        teach, [where[r["name"]] for r in teach], chance, targets, settings["size"],
+        rank + 1 + 100 * settings.get("seed", 0), grounds,
+    )  # fmt: skip
     data = DataLoader(
         draws, settings["batch"], num_workers=max((os.cpu_count() or 2) // cards, 1), pin_memory=True,
         sampler=iter_forever(), persistent_workers=True, prefetch_factor=4,

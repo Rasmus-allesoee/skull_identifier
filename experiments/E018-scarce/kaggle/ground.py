@@ -78,6 +78,16 @@ if __name__ == "__main__":
         done = {n: p for n, p in pool.map(made, [r["name"] for r in some], chunksize=4) if p}
     some = [r for r in some if r["name"] in done]
     print(len(some), "finds with a clear outline", round(time.time() - start), "s", flush=True)
+    if not SETTINGS["runs"]:  # only the pictures are wanted, so that a training can look at them itself
+        from skullbench.ground import stem
+        from skullbench.photos import Shards
+
+        shards = Shards("/kaggle/working/ways")
+        for r in some:
+            for way, p in zip(WAYS, done[r["name"]], strict=True):
+                shards.add(f"ways/{stem(r['name'])}-{way.split()[-1]}.jpg", open(p, "rb").read())
+        shards.close()
+        raise SystemExit
     from skullbench import gpu, wide
     from skullbench.tune import tuned
 

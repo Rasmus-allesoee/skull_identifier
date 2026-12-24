@@ -1,0 +1,120 @@
+"""A skull on another ground keeps its shape and loses everything that lay around it."""
+
+import csv
+
+import numpy as np
+from PIL import Image
+
+from skullbench import ground
+
+
+def skull(size=(300, 200)):
+    ys, xs = np.mgrid[: size[1], : size[0]]
+    solid = ((xs - 150) / 110) ** 2 + ((ys - 100) / 70) ** 2 < 1
+    a = np.zeros((size[1], size[0], 3), np.uint8)
+    a[..., 1] = 255  # a green ground that must never be seen again
+    a[solid] = (200, 180, 150)
+    return Image.fromarray(a), Image.fromarray((solid * 255).astype(np.uint8))
+
+
+def test_own_ground_is_gone_on_any_other():
+    im, alpha = skull()
+    other = Image.new("RGB", (240, 180), (90, 60, 40))
+    for seed in range(40):
+        rng = np.random.default_rng(seed)
+        under = other if seed % 2 else None
+        out = np.asarray(
+            ground.swapped(im, alpha, rng, 224, under, [120.0, 110.0, 90.0, 30.0]), int
+        )
+        if seed % 2:
+            assert not ((out[..., 1] > 200) & (out[..., 0] < 60)).any()
+        assert out.shape[2] == 3 and max(out.shape) <= 400
+
+
+def test_the_same_seed_gives_the_same_picture():
+    im, alpha = skull()
+    a, b = (np.asarray(ground.swapped(im, alpha, np.random.default_rng(3), 224)) for _ in "ab")
+    assert (a == b).all()
+
+
+def test_a_skull_alone_is_cut_close_and_square():
+    im, alpha = skull()
+    views = ground.views(im, alpha, (10, 20, 30))
+    assert len(views) == 3 and all(v.width == v.height for v in views)
+    whole = np.asarray(views[0], int)
+    assert (whole[0, 0] == [10, 20, 30]).all()
+    assert (np.abs(whole - [200, 180, 150]).max(2) < 5).mean() > 0.4
+
+
+def test_only_a_clear_single_outline_is_believed():
+    _, alpha = skull()
+    assert ground.believed(ground.outline(alpha))
+    assert not ground.believed(ground.outline(alpha.point(lambda v: v // 2)))
+    two = np.asarray(alpha).copy()
+    two[:, 140:160] = 0
+    assert not ground.believed(ground.outline(Image.fromarray(two)))
+    assert not ground.believed(ground.outline(Image.new("L", (50, 50))))
+
+
+def test_colour_moves_towards_the_skull_that_lay_there():
+    im, alpha = skull()
+    own = ground.tint(im, alpha)
+    out = ground.dyed(im, own, [80.0, 90.0, 100.0, own[3]], 1.0)
+    assert np.allclose(ground.tint(out, alpha)[:3], [80, 90, 100], atol=2)
+
+
+def test_teachers_draw_grounds_only_with_a_believed_outline(tmp_path):
+    from skullbench import tune
+
+    im, alpha = skull()
+    im.save(tmp_path / "a.jpg")
+    alpha.save(tmp_path / "a.png")
+    place = lambda n: (str(tmp_path / n), 0, (tmp_path / n).stat().st_size)  # noqa: E731
+    where = {
+        "x/a.jpg": place("a.jpg"),
+        "outline/x_a.png": place("a.png"),
+        "empty/x_a.jpg": place("a.jpg"),
+    }
+    good = dict(name="x/a.jpg", file="outline/x_a.png", **ground.outline(alpha))
+    for n, rows in (
+        ("outlines.csv", [good, good | dict(name="x/b.jpg", unsure=0.9)]),
+        (
+            "grounds.csv",
+            [dict(name="x/a.jpg", file="empty/x_a.jpg", red=1, green=2, blue=3, spread=4)],
+        ),
+    ):
+        with open(tmp_path / n, "w") as f:
+            out = csv.DictWriter(f, list(rows[0]))
+            out.writeheader()
+            out.writerows(rows)
+    some = tune.Grounds(tmp_path, where, dict(finds=[0.4, 0.3, 0.3], museum=[0, 0, 1]))
+    assert set(some.alpha) == {"x/a.jpg"} and len(some.empty) == 1
+    rng = np.random.default_rng(0)
+    kept = [
+        some.view(im, dict(name="x/a.jpg", world="finds"), 64, rng) is None for _ in range(300)
+    ]
+    assert 0.3 < np.mean(kept) < 0.5
+    assert all(
+        some.view(im, dict(name="x/a.jpg", world="museums"), 64, rng) is not None
+        for _ in range(20)
+    )
+    assert some.view(im, dict(name="x/b.jpg", world="finds"), 64, rng) is None
+
+
+def test_a_photograph_with_an_outline_is_seen_alone(tmp_path):
+    import io
+
+    from skullbench import gpu
+
+    im, alpha = skull()
+    for n, x in (("a.jpg", im), ("a.png", alpha)):
+        held = io.BytesIO()
+        x.save(held, "JPEG" if n.endswith("jpg") else "PNG")
+        (tmp_path / n).write_bytes(held.getvalue())
+    place = lambda n: (str(tmp_path / n), 0, (tmp_path / n).stat().st_size)  # noqa: E731
+    places = [(place("a.jpg"), place("a.png")), (place("a.jpg"), None), place("a.jpg")]
+    alone, plain, bare = (gpu.Pictures(places, 64, gpu.Seen(gpu.three))[i] for i in range(3))
+    assert alone.shape == plain.shape == (3, 64, 64, 3)
+    assert (plain == bare).all()
+    green = lambda a: ((a[..., 1] > 200) & (a[..., 0] < 60)).mean()  # noqa: E731
+    assert green(plain) > 0.2 and green(alone) == 0
