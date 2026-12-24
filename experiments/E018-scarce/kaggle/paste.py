@@ -16,18 +16,18 @@ subprocess.run("pip install -q onnxruntime", shell=True, check=True)
 import numpy as np  # noqa: E402
 from PIL import Image  # noqa: E402
 
-from skullbench.paste import LONG, chance, cutout, lifted, paste, seat  # noqa: E402
+from skullbench.paste import LONG, chance, cutout, lifted, paste, plainly, seat  # noqa: E402
 from skullbench.photos import Shards, index, read  # noqa: E402
 from skullid.crop import Masker  # noqa: E402
 from skullid.species import SPECIES  # noqa: E402
 
 SETTINGS = json.loads(os.environ["JOB"])
-rows = list(csv.DictReader(open(glob.glob("/kaggle/input/**/gap.csv", recursive=True)[0])))
+rows = list(csv.DictReader(open(glob.glob(f"/kaggle/input/**/{SETTINGS.get('table', 'gap.csv')}", recursive=True)[0])))
 where = index("/kaggle/input")
 rows = [r for r in rows if r["name"] in where and r["role"] == "teach"]
 finds = {v: [r for r in rows if r["world"] == "finds" and r["view"] == v and r["reviewed"] == "1"] for v in ("below", "above", "side")}
 masker = None
-NAME = ("moved" if SETTINGS.get("finds") else "pasted") + f"-{SETTINGS['part']}"
+NAME = (SETTINGS.get("name") or ("moved" if SETTINGS.get("finds") else "pasted")) + f"-{SETTINGS['part']}"
 
 
 def opened(r):
@@ -46,8 +46,15 @@ def work(r):
         alpha = lifted(im, masker) if r["world"] == "finds" else cutout(im, masker)
         if alpha is None or (np.asarray(alpha) > 128).mean() < 0.12:
             return r["name"], out
+        # The last versions lie on an even ground, so that neither cloth nor grass stands for a kind of skull.
+        for _ in range(SETTINGS.get("plain", 0)):
+            made = plainly(im, alpha, rng, r["view"] == "side")
+            if made:
+                held = io.BytesIO()
+                made.save(held, "JPEG", quality=int(rng.integers(75, 95)))
+                out.append(("plain", held.getvalue()))
         for _ in range(SETTINGS["versions"] * 5):
-            if len(out) == SETTINGS["versions"]:
+            if len(out) == SETTINGS["versions"] + SETTINGS.get("plain", 0):
                 break
             f = finds[r["view"]][rng.integers(len(finds[r["view"]]))]
             find = opened(f)

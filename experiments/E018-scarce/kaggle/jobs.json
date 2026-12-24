@@ -2627,5 +2627,311 @@
     "prior": 1.0
    }
   }
+ },
+ "crops-third": {
+  "machine": "cpu",
+  "hours": 2,
+  "script": "web.py",
+  "modules": [
+   "skullaudit/__init__.py",
+   "skullaudit/robots.py",
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/common.py",
+   "skullbench/cards.py",
+   "skullid"
+  ],
+  "datasets": [
+   "kept",
+   "tools"
+  ],
+  "settings": {
+   "table": "third-kept.csv",
+   "part": 0,
+   "parts": 1,
+   "threads": 24,
+   "lanes": {
+    "beaty.b-cdn.net": 3
+   },
+   "gap": 0.3,
+   "least": 200,
+   "long": 1200,
+   "quality": 92,
+   "seconds": 12000,
+   "crop": true
+  }
+ },
+ "ground": {
+  "machine": "gpu",
+  "hours": 0.4,
+  "script": "ground.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "table",
+   "unseen",
+   "tools"
+  ],
+  "after": [
+   "tune-c"
+  ],
+  "settings": {
+   "most": 16,
+   "sets": [
+    "views-confirmation-v1",
+    "tuning-confirmation-v1"
+   ],
+   "runs": [
+    "skull-tune-c"
+   ]
+  }
+ },
+ "ground-fair": {
+  "machine": "gpu",
+  "hours": 0.3,
+  "script": "ground.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "table",
+   "unseen",
+   "tools"
+  ],
+  "after": [
+   "tune-pasted",
+   "tune-fair"
+  ],
+  "settings": {
+   "most": 16,
+   "sets": [
+    "views-confirmation-v1",
+    "tuning-confirmation-v1"
+   ],
+   "runs": [
+    "skull-tune-pasted",
+    "skull-tune-fair"
+   ],
+   "without": [
+    "Vulpes vulpes",
+    "Meles meles",
+    "Martes foina"
+   ]
+  }
+ },
+ "swap-finds-0": {
+  "machine": "cpu",
+  "hours": 5,
+  "script": "paste.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/paste.py",
+   "skullbench/photos.py",
+   "skullid"
+  ],
+  "datasets": [
+   "full",
+   "bank",
+   "tools",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3"
+  ],
+  "settings": {
+   "table": "full.csv",
+   "species": [],
+   "finds": true,
+   "name": "moved",
+   "versions": 2,
+   "plain": 1,
+   "most": 200,
+   "strangers": 12,
+   "part": 0,
+   "parts": 3,
+   "seed": 31
+  }
+ },
+ "swap-finds-1": {
+  "machine": "cpu",
+  "hours": 5,
+  "script": "paste.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/paste.py",
+   "skullbench/photos.py",
+   "skullid"
+  ],
+  "datasets": [
+   "full",
+   "bank",
+   "tools",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3"
+  ],
+  "settings": {
+   "table": "full.csv",
+   "species": [],
+   "finds": true,
+   "name": "moved",
+   "versions": 2,
+   "plain": 1,
+   "most": 200,
+   "strangers": 12,
+   "part": 1,
+   "parts": 3,
+   "seed": 31
+  }
+ },
+ "swap-finds-2": {
+  "machine": "cpu",
+  "hours": 5,
+  "script": "paste.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/paste.py",
+   "skullbench/photos.py",
+   "skullid"
+  ],
+  "datasets": [
+   "full",
+   "bank",
+   "tools",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3"
+  ],
+  "settings": {
+   "table": "full.csv",
+   "species": [],
+   "finds": true,
+   "name": "moved",
+   "versions": 2,
+   "plain": 1,
+   "most": 200,
+   "strangers": 12,
+   "part": 2,
+   "parts": 3,
+   "seed": 31
+  }
+ },
+ "swap-museum-0": {
+  "machine": "cpu",
+  "hours": 5,
+  "script": "paste.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/paste.py",
+   "skullbench/photos.py",
+   "skullid"
+  ],
+  "datasets": [
+   "full",
+   "bank",
+   "tools",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3"
+  ],
+  "settings": {
+   "table": "full.csv",
+   "species": [],
+   "finds": false,
+   "name": "pasted",
+   "versions": 3,
+   "plain": 1,
+   "most": 200,
+   "strangers": 30,
+   "part": 0,
+   "parts": 2,
+   "seed": 32
+  }
+ },
+ "swap-museum-1": {
+  "machine": "cpu",
+  "hours": 5,
+  "script": "paste.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/paste.py",
+   "skullbench/photos.py",
+   "skullid"
+  ],
+  "datasets": [
+   "full",
+   "bank",
+   "tools",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3"
+  ],
+  "settings": {
+   "table": "full.csv",
+   "species": [],
+   "finds": false,
+   "name": "pasted",
+   "versions": 3,
+   "plain": 1,
+   "most": 200,
+   "strangers": 30,
+   "part": 1,
+   "parts": 2,
+   "seed": 32
+  }
  }
 }

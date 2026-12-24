@@ -34,7 +34,8 @@ Repairs are first tried on the frozen BioCLIP 2.5, where a run takes seconds, an
 - Only then is one model trained on everything, with the spent tests of E016 and E017 among its teachers.
 - Goat joins the names if sheep then loses no more than one find in twenty and the mean does not fall by a point.
 - American ermine was one species with the stoat until 2021. It may teach as stoat if the scarce species gain and the mean loses less than one point.
-- At most four tuned runs are compared, and the number is reported.
+- At most four tuned runs are compared, and the number is reported. The owner lifted this limit on 24 December at 23:00, while the fourth run was
+  training and before it had a result. The other rules stay, and every run is still reported.
 
 **Untrained result, 24 December.** Museum skulls alone name 3 of 339 finds of the three species, against 244 with their finds. Moving vectors names at most 33.
 Pasting every museum skull into four finds brings back 127, 57 foxes and 70 badgers and no stone marten, and costs the other species 0.4 points. That passes, so
@@ -73,6 +74,40 @@ The fourth run therefore builds the remedy into the training and goes back to fo
 2,000 steps, pasted museum skulls, a fifth of a species' finds cut out and pasted as well, and the remedy in the naming step. **The first rule decides**, against museum skulls
 alone at the same number of steps. At least 92 of the 276 lost finds must come back, that is 96 named, and the others may not fall below 0.838. The test on 44 scarce finds above
 was not run and does not decide.
+
+**Fourth tuned run, 24 December.** It names 155 of the 339, 151 of the 276 lost, more than twice any run before. The others reach 0.833 where the rule asks for 0.838, a
+loss of 1.5 points. It **fails** by half a point. The correction works, its price is slightly too high at 2,000 steps, and the rule is not bent.
+
+## How much the ground decides, 24 December
+
+The owner asked whether the model leans on the background. It does. 319 spent finds with a clear outline, the encoder of E017 before it saw their finders, and nothing changed but
+the ground:
+
+| Ground | Right |
+| --- | ---: |
+| its own | 264 |
+| plain grey | 219 |
+| plain black | 211 |
+| another finder's | 180 |
+| its own, with the skull taken out | 50 |
+
+The cut-out is the same in the three middle rows, so grey against another finder's ground, 39 finds, is the ground alone. Part of the first drop is the cutting itself.
+
+## Second part, planned before any of it was trained or scored
+
+The owner lifted the limit of four runs and asked for the strongest model. Pasting as a repair for museum skulls stays failed under its own rule. The next runs ask something
+else, whether a model that cannot use the ground names finds better, and they are judged against E017 on the 2,133 spent finds with all finds back in the teachers.
+
+- **Teachers.** Those of E017, 408 and 436 new museum photographs, 258 of them stoats from Vancouver on the cloth of the 110 mink. American ermine teaches as stoat, one species until
+  2021, which gives stoat 31 finds instead of 2.
+- **Ground.** 11,657 finds and 5,500 museum skulls are cut out and laid on other finders' grounds and on plain ones of any colour. They make up about half of what
+  the encoder sees of a species. The naming layer uses them only for species with fewer than 60 finds.
+- **Correction.** A photograph competes only with species that its own kind has, as in the fourth run.
+- **Steps.** 6,000 instead of 4,500, since the task is harder.
+- **It passes** if the mean over species and sides is not below the 0.809 of E017, at least 14 of the 44 scarce finds are right instead of 7, and at least 222 of the
+  319 are right on another finder's ground instead of 180. All three must hold.
+- Then the same settings teach one model with the spent tests as well, and it takes the locked test once, against E017. The ground test and the owner's skulls are reported beside it.
+- If it fails, what failed decides the next run, every run is reported, and the locked test stays closed.
 
 ## Locked before training
 

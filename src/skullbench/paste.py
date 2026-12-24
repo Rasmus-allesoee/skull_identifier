@@ -271,3 +271,67 @@ def paste(skull, alpha, find, mask, rng, side=False, moved=0.10):
         held, "JPEG", quality=int(rng.integers(70, 93))
     )
     return Image.open(io.BytesIO(held.getvalue())).convert("RGB")
+
+
+def cloth(size, rng):
+    """An even ground as museums, tables and cut-out pictures have it. Black, white, grey or any quiet colour, with uneven light."""
+    w, h = size
+    way = rng.random()
+    if way < 0.25:
+        base = np.full(3, rng.uniform(0, 25))
+    elif way < 0.5:
+        base = np.full(3, rng.uniform(225, 255))
+    elif way < 0.65:
+        base = np.full(3, rng.uniform(60, 200))
+    else:
+        base = rng.uniform(20, 230) + rng.uniform(-45, 45, 3)
+    ys, xs = np.mgrid[:h, :w].astype(np.float32)
+    slope, turn = rng.uniform(0, 0.25), rng.uniform(0, 2 * np.pi)
+    light = 1 + slope * ((xs / w - 0.5) * np.cos(turn) + (ys / h - 0.5) * np.sin(turn))
+    grain = rng.normal(0, rng.uniform(0, 5), (h, w, 1))
+    a = base[None, None] * light[..., None] + grain
+    if rng.random() < 0.15:  # squares, as on cutting mats and grid paper
+        step, line = int(rng.integers(24, 90)), rng.uniform(-50, 50)
+        a[::step] += line
+        a[:, ::step] += line
+    return np.clip(a, 0, 255).astype(np.float32)
+
+
+def plainly(skull, alpha, rng, side=False, moved=0.06):
+    """The skull alone on an even ground, turned and lit a little differently. None when the mask holds nothing."""
+    layer = skull.convert("RGB").copy()
+    layer.putalpha(alpha)
+    layer = layer.transform(
+        layer.size,
+        Image.Transform.PERSPECTIVE,
+        warp(layer.size, rng, moved),
+        Image.Resampling.BICUBIC,
+    )
+    if rng.random() < 0.5:
+        layer = layer.transpose(Image.Transpose.FLIP_LEFT_RIGHT)
+    layer = layer.rotate(
+        rng.normal(0, 8) + (0 if side else 90 * int(rng.integers(4))),
+        Image.Resampling.BICUBIC,
+        expand=True,
+    )
+    box = layer.getchannel("A").point(lambda v: 255 * (v > 128)).getbbox()
+    if box is None:
+        return None
+    layer = layer.crop(box)
+    ratio = LONG / max(layer.size) * rng.uniform(0.75, 0.95)
+    layer = layer.resize([max(int(v * ratio), 8) for v in layer.size], Image.Resampling.LANCZOS)
+    size = tuple(int(v + LONG * rng.uniform(0.04, 0.2)) for v in layer.size)
+    field = Image.new("RGBA", size)
+    field.paste(
+        layer,
+        tuple(int(rng.integers(0, a - b + 1)) for a, b in zip(size, layer.size, strict=True)),
+    )
+    b = np.asarray(field, np.float32)
+    over, b = (
+        b[..., 3:] / 255,
+        b[..., :3] * rng.uniform(0.85, 1.15) * rng.uniform(0.94, 1.06, 3),
+    )
+    shade = slowly(over[..., 0], rng.uniform(0.008, 0.03) * max(size)) * (rng.random() < 0.6)
+    ground = cloth(size, rng) * (1 - rng.uniform(0.1, 0.5) * shade[..., None])
+    out = np.clip(ground * (1 - over) + b * over, 0, 255).astype(np.uint8)
+    return Image.fromarray(out)

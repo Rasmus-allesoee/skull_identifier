@@ -1,8 +1,31 @@
 # State · 24 December 2026
 
-**E017 complete · BioCLIP 2.5 tuned on finds is the default model, confirmed once. Scarce species are next.**
+**E018 under way, see below. E017 is still the default model, confirmed once.**
 The goal is reliable identification of unfamiliar skulls in user photographs, ranked species
 suggestions and a calibrated higher-taxon fallback.
+
+## Live: E018, second part
+
+Rules, results and counts are in the [protocol](experiments/E018-scarce/protocol.md). The next prompt at the end of this file is the brief of E018 and is being worked on.
+
+- **Pasting museum skulls failed its rule in all three trained runs that used it.** The fourth run brought back 155 of 339 finds but cost the others 1.5 points, half a point too much.
+- **The model leans on the ground.** With another finder's ground 264 right answers of 319 fall to 180. The next training must break that.
+- **What helps.** A photograph competes only with species that its own kind has, `prior` in skullbench.tune and skullbench.wide.
+- **Locked and unscored:** scarce-finds-v1, scarce-collections-v1 and scarce-strangers-v1. Teachers: scarce-teachers-v1 and -v2.
+- **On Kaggle since 24 December, 23:55:** swap-finds-0 to -2 and swap-museum-0 and -1 lay 17,000 teaching skulls on other grounds. ground-fair repeats the ground
+  test on the second and fourth run. A TPU probe named tpu has been in the queue since 17:52.
+
+Next steps:
+
+1. Look at a sample of at least 96 swapped pictures of each kind. Read ground-fair.
+2. Give experiments/E018-scarce/kaggle/tune.py a mix of real finds, moved finds and pasted museum skulls per species. Let `same` turn Mustela richardsonii into Mustela
+   erminea. The table is full.csv, the pictures of new teachers are in the datasets fresh and fresh2. Use 6,000 steps and `prior`.
+3. Run it when the GPU quota resets on 26 December at 01:00, about 3 of 30 hours. Judge it by the three conditions in the protocol.
+4. If it passes, train once more with the spent tests, export, freeze sharpness, agreement and margin, commit the freeze and confirm once against E017.
+5. Report every species and view, two photographs, strangers, the ground test and the owner's skulls. Then README, index, D019, lessons and a new brief.
+
+`.local/cloud18 run|status|log|get|quota` controls these jobs, `.local/push18 JOB...` starts them in turn and `.local/watch18 JOB N` waits. Artportalen was searched
+with the owner's key and holds almost no skull photographs. Its site turns programs away, so no picture was fetched.
 
 ## Current evidence
 
@@ -19,7 +42,7 @@ suggestions and a calibrated higher-taxon fallback.
 
 ## Setup and data
 
-- No live jobs, no spend. Kaggle has 7 GPU hours until 26 December 01:00 and then 30 a week. About 25 GiB free on the Mac.
+- No spend. Kaggle has about 0.3 GPU hours until 26 December 01:00 and then 30 a week. About 25 GiB free on the Mac.
 - `python -m skullid PHOTO [PHOTO...] [--length MM] [--rough] [--box L,T,R,B]` names one skull, 23 seconds for two photographs. The default is
   runs/models/north-33-tuned.npz with runs/weights/bioclip25-skulls.onnx, 1.3 GB. `--model runs/models/north-33.npz` runs E016.
 - src/skullid/ has the recipe, the command and the pinned encoders. src/skullbench/ has locked sets, scoring (wide.py), museum crops without
