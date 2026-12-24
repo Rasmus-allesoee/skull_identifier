@@ -1,6 +1,6 @@
 # Photographs for tuning the encoder v1
 
-**Role.** `tuning-confirmation-v1` and `tuning-strangers-v1` are locked and unscored until the one confirmation of E017. The teaching
+**Role.** `tuning-confirmation-v1` and `tuning-strangers-v1` were scored once, on 24 December 2026 for E017, and are spent. They may join the teachers. The teaching
 table of E017 adds 20,602 finds and 5,013 museum crops that no person judged one by one. They may only teach, and no
 score may ever come from them.
 **Source.** iNaturalist records marked as bone, 102,000 of them, and Naturalis skulls as Wikimedia Commons holds them. Reviewed photographs of

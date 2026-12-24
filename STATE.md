@@ -1,62 +1,58 @@
-# State · 23 December 2026
+# State · 24 December 2026
 
-**E016 complete · One model names skulls from below, above and the side, confirmed once. Tuning the encoder is next.**
+**E017 complete · BioCLIP 2.5 tuned on finds is the default model, confirmed once. Scarce species are next.**
 The goal is reliable identification of unfamiliar skulls in user photographs, ranked species
 suggestions and a calibrated higher-taxon fallback.
 
 ## Current evidence
 
-- [E016](experiments/E016-views/README.md) · On 533 unseen photographs of the thirty shared names it gets 81% of species from
-  below, 74% from above and 61% from the side, families 86%. The E015 model gets 80, 67 and 55%. D016.
-- **A second photograph of the same skull adds about ten points**, 71 to 81% on unseen skulls. Nobody has to state the view.
-- 33 names. Moose, cattle and horse joined with 68 of 101 unseen right. Goat takes sheep and fallow deer is too rare, so both stay off.
-- Weak spots are the side view of otter 0/7, stone marten 2/7 and pine marten 1/5, and sheep, red deer, hare and rabbit.
-- Foxes are 32 of 42 on unseen photographs, the same as E015. Without the repairs they would be 24.
-- "Another mammal" refuses 172 of 284 strangers and turns away 92 of 634 listed finds. **Four in ten strangers still get a name.**
-- The owner's 13 listed cut-outs give 7 right from below, 12 from below and side together, and 13 with the length.
-- Exact length names 44 of 48 weasels, stoats and polecats from below instead of 36. Stated shares match the truth.
-- Still nearly untested on finds are stoat, weasel, polecat, mole, hedgehog, red squirrel and bats.
+- [E017](experiments/E017-tuning/README.md) · On 546 fresh photographs of finds it gets 88% of species from below, 92% from above and 82% from the
+  side, families 93%. The E016 model gets 77, 83 and 70% there. On the test of E016 again it gets 85% on average against 71%. D018.
+- About half of the gain is the newer encoder and half is tuning it on 30,205 photographs. The best untrained arm gets 82%.
+- **Two photographs of one skull are right for 95% of fresh pairs**, one for 88%.
+- "Another mammal" refuses 275 of 349 fresh strangers and turns away 71 of 546 listed finds. Goats are the main gap, 24 of 55 become sheep.
+- **Finds of stoat, weasel and polecat are 0 of 7**, nearly all called mink, although 114 to 227 museum skulls of each teach. Pine marten is
+  2 of 8. Red squirrel and bats have no unseen photograph. In development red squirrel was 1 of 9, called grey squirrel.
+- Hare 14 of 22 mixes with rabbit, red deer from the side is 9 of 20 and stone marten 6 of 12.
+- The owner's 13 listed cut-outs give 9, 10 and 10 right from one side, 13 from below and side together, and 13 with the length from most views.
+- A share above 90% was right 367 of 368 times for listed animals. Ten of 620 strangers got one too.
 
 ## Setup and data
 
-- No live jobs or cloud spend. About 15 GiB free. runs/weights holds 2.6 GB of encoders, runs/features the vectors of
-  every set, runs/models/north-33.npz the fitted model and north-30.npz the one of E015.
-- `python -m skullid PHOTO [PHOTO...] [--length MM] [--rough] [--box L,T,R,B]` names one skull. Several photographs of it are joined.
-- src/skullid/ has the recipe (worlds.py), the trained layer (layer.py), crop and close-ups (crop.py), length
-  (evidence.py), names and families (species.py) and the command. src/skullbench/ has locked sets, embeddings,
-  held-out scoring for several views (sides.py) and for palates as in E015 (north.py), style and rulers. src/skullaudit/ has the
-  iNaturalist search (finds.py) and the models that sort thumbnails (views.py).
-- Use .venv for make check and .local/e006 with PYTHONPATH=src for models. The Mac has 16 GB and slows down
-  from heat, so run one large encoder at a time, one image in one to two seconds.
+- No live jobs, no spend. Kaggle has 7 GPU hours until 26 December 01:00 and then 30 a week. About 25 GiB free on the Mac.
+- `python -m skullid PHOTO [PHOTO...] [--length MM] [--rough] [--box L,T,R,B]` names one skull, 23 seconds for two photographs. The default is
+  runs/models/north-33-tuned.npz with runs/weights/bioclip25-skulls.onnx, 1.3 GB. `--model runs/models/north-33.npz` runs E016.
+- src/skullid/ has the recipe, the command and the pinned encoders. src/skullbench/ has locked sets, scoring (wide.py), museum crops without
+  cards (cards.py), sheets for judging crops (look.py), the owner's test (own.py), words for a table (tell.py) and Kaggle (cloud.py).
+- Use .venv for make check and .local/e006 with PYTHONPATH=src for models. `.local/cloud run|status|log|get|quota` controls the jobs in
+  experiments/E017-tuning/kaggle. Run heavy work there, since other projects share this Mac.
+- The private Kaggle datasets hold every crop, the teaching table and the original museum photographs. The runs tune-c to tune-final keep
+  their weights. Keep them, storage is free.
 - Cards with confounds: [references](datasets/naturalis-palatal.md) ·
   [panel](datasets/independent-palatal.md) · [confirmation](datasets/confirm-fox-squirrel.md) ·
   [fresh](datasets/fresh-palatal.md) · [thirty species](datasets/north-mammals.md) ·
-  [deep finds](datasets/deep-finds.md) · [three views](datasets/skull-views.md).
-- The owner approved all collected photographs for local use on 22 December 2026 and for training on 23 December.
-  Never publish the photographs.
+  [deep finds](datasets/deep-finds.md) · [three views](datasets/skull-views.md) · [tuning](datasets/tuning-photographs.md).
+- The owner approved all collected photographs for local use and for private training copies. Never publish the photographs.
 - The owner's own skull photographs are a private test in agent_context/, runs/E014/own and runs/E016/own. Never use
-  them as references.
-- **Reserve.** Both E016 confirmation sets are spent and may join the references. E015 looked at the first 600 records of each common
-  species. 6,400 more marked records of fox, dog, cat, boar and roe deer are cached as metadata only. Naturalis has hundreds of side views of
-  weasel, polecat, stone marten, mole and fox that were never used.
-- Observation.org, Paris, Berkeley and Chicago refuse automated access. Leave them alone.
-- **No Google Cloud.** The owner said no on 23 December 2026. Fine-tuning is estimated at 20 hours on one L4, not measured.
-  Free Kaggle GPU hours are proposed and a faster Mac arrives in early January 2027. D017. No account, token or upload exists yet.
+  them as references and never upload them.
+- **Reserve.** The four locked sets of E016 and E017 are spent and may teach. Every iNaturalist record of the 33 names marked as bone until December 2026 has
+  been sorted, so new finds of them come only from new uploads or other sites.
+- Observation.org, Paris, Berkeley, Chicago and Naturalis's own server refuse automated access. Naturalis photographs come from Wikimedia
+  Commons, with the project link as contact address, two at a time.
+- **No Google Cloud.** Ask before using any future credit. The new Mac arrives on 5 January 2027 and is not planned for before. D017.
 
 ## Next prompt
 
-Start E017. Tune BioCLIP 2 itself and see whether it beats the frozen encoder, without spending anything.
+Start E018. Make the scarce species work on photographs by finders. These are stoat, weasel, polecat, pine marten, red squirrel, mole, hedgehog and
+bats. The identifier learned from hundreds of museum skulls of some of them and still fails on finds.
 
-First the data, on this Mac. Lock a new unseen set from fresh finders after 1 May 2024, with at least ten skulls per species
-and view where they exist, and prefer finders who show two or more sides. Use the marked records beyond the first 600 per species.
-Deepen the references for the weak side views, otter, martens, mink, sheep, red deer, hare and rabbit, with Naturalis side views
-for the mustelids, and test each source left in and left out. Try whether turning every skull the same way up helps.
+First search wider for real photographs of them, since iNaturalist is used up. Try Wikimedia Commons, Flickr, GBIF media from other museums,
+Arter.dk and Artportalen. Read each robots.txt first, count before fetching, and judge a random sample of every source by eye.
 
-Then the training, with one script that runs on Kaggle's two T4 cards and on the new Mac. Measure the speed of both on the same small
-subset before anything long. On Kaggle use a private dataset with every reference photograph, but not my own skulls, which stay
-a private test. Keep each run under 12 hours with checkpoints, and delete the dataset afterwards. Train the last blocks of
-BioCLIP 2 on three folds of finders, and stop after the first fold if it gains less than two points over the frozen E016 setting on the
-same photographs.
+Then find out why museum skulls do not carry over, on species where we can measure it. Take the finds of fox, badger and stone marten away from the
+teachers, keep their museum skulls, and see how far finds of them fall. Then paste the cut-out museum skulls onto backgrounds from finds, with changed
+light, sharpness and angle, and see how much comes back. Do this untrained first, then with at most four tuned runs on the free Kaggle hours.
 
-Freeze one setting and confirm it once. Report every species and view, two photographs together, strangers, foxes and my own skulls
-against E016.
+If it brings back at least a third of what was lost without costing the other species a point, train on everything, with the
+spent tests of E016 and E017 as teachers. Lock new finds before that, and every scarce skull that can be found from sources that never taught. Add goat as a
+name if it no longer costs sheep. Confirm once and report every species and view, two photographs, strangers and my own skulls against E017.

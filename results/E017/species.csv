@@ -1,0 +1,145 @@
+part,species,view,photographs,E017,untrained,E016 shipped,family,false_alarms
+fresh,Alces alces,below,10,9,9,9,10,1
+fresh,Alces alces,above,14,13,11,11,13,0
+fresh,Alces alces,side,16,13,11,12,13,0
+fresh,Bos taurus,below,14,13,11,10,13,1
+fresh,Bos taurus,above,14,14,11,9,14,3
+fresh,Bos taurus,side,15,14,11,11,15,5
+fresh,Canis familiaris,below,15,13,12,8,14,1
+fresh,Canis familiaris,above,18,17,16,15,17,4
+fresh,Canis familiaris,side,16,15,12,9,15,1
+fresh,Capreolus capreolus,below,14,13,13,11,13,0
+fresh,Capreolus capreolus,above,13,12,12,10,13,0
+fresh,Capreolus capreolus,side,17,15,15,16,15,2
+fresh,Castor fiber,below,1,1,1,1,1,0
+fresh,Castor fiber,above,1,1,1,1,1,0
+fresh,Castor fiber,side,4,4,4,4,4,0
+fresh,Cervus elaphus,below,0,0,0,0,0,1
+fresh,Cervus elaphus,above,4,3,3,1,3,1
+fresh,Cervus elaphus,side,8,4,4,0,6,2
+fresh,Equus caballus,below,1,0,0,0,0,0
+fresh,Equus caballus,above,4,4,3,3,4,0
+fresh,Equus caballus,side,19,17,16,17,17,0
+fresh,Felis catus,below,15,15,13,13,15,1
+fresh,Felis catus,above,14,13,13,14,13,1
+fresh,Felis catus,side,16,15,15,13,15,0
+fresh,Halichoerus grypus,side,2,1,0,2,2,3
+fresh,Lepus europaeus,below,1,0,0,1,1,2
+fresh,Lepus europaeus,above,2,2,1,2,2,1
+fresh,Lepus europaeus,side,2,2,2,2,2,3
+fresh,Martes foina,above,1,1,0,0,1,2
+fresh,Meles meles,below,7,6,5,6,6,0
+fresh,Meles meles,above,18,14,15,15,17,0
+fresh,Meles meles,side,16,13,12,16,16,0
+fresh,Mustela erminea,side,1,0,0,0,1,0
+fresh,Mustela nivalis,below,1,0,0,0,0,0
+fresh,Neogale vison,side,1,0,0,0,0,1
+fresh,Nyctereutes procyonoides,below,1,1,0,0,1,3
+fresh,Nyctereutes procyonoides,above,0,0,0,0,0,1
+fresh,Nyctereutes procyonoides,side,1,1,0,1,1,3
+fresh,Ondatra zibethicus,below,5,3,4,3,3,0
+fresh,Ondatra zibethicus,above,13,13,12,12,13,0
+fresh,Ondatra zibethicus,side,17,15,15,13,15,1
+fresh,Oryctolagus cuniculus,below,3,2,2,3,3,1
+fresh,Oryctolagus cuniculus,above,7,6,7,4,7,0
+fresh,Oryctolagus cuniculus,side,15,13,11,11,15,1
+fresh,Ovis aries,below,2,2,1,1,2,1
+fresh,Ovis aries,above,14,13,11,13,14,0
+fresh,Ovis aries,side,16,14,15,13,14,6
+fresh,Phoca vitulina,below,1,1,1,1,1,0
+fresh,Phoca vitulina,above,4,4,3,3,4,0
+fresh,Phoca vitulina,side,8,5,4,5,8,1
+fresh,Rattus norvegicus,below,1,1,1,1,1,0
+fresh,Rattus norvegicus,above,3,3,3,3,3,0
+fresh,Rattus norvegicus,side,5,2,2,2,2,0
+fresh,Sciurus carolinensis,below,1,1,1,1,1,0
+fresh,Sciurus carolinensis,above,2,1,2,2,2,0
+fresh,Sciurus carolinensis,side,15,14,11,9,15,2
+fresh,Sus scrofa,below,13,13,12,11,13,2
+fresh,Sus scrofa,above,16,16,16,15,16,0
+fresh,Sus scrofa,side,15,15,14,15,15,0
+fresh,Talpa europaea,below,1,1,1,0,1,0
+fresh,Talpa europaea,above,1,1,0,1,1,0
+fresh,Talpa europaea,side,2,2,2,2,2,0
+fresh,Vulpes vulpes,below,17,15,14,14,17,0
+fresh,Vulpes vulpes,above,17,14,12,15,17,0
+fresh,Vulpes vulpes,side,15,12,11,9,15,0
+E016 again,Alces alces,below,13,9,11,7,11,2
+E016 again,Alces alces,above,9,6,6,4,6,0
+E016 again,Alces alces,side,11,9,8,8,9,1
+E016 again,Bos taurus,below,12,9,9,6,10,3
+E016 again,Bos taurus,above,13,10,8,9,12,5
+E016 again,Bos taurus,side,13,11,11,10,12,5
+E016 again,Canis familiaris,below,12,9,9,6,11,1
+E016 again,Canis familiaris,above,12,10,9,9,12,2
+E016 again,Canis familiaris,side,15,13,13,11,13,2
+E016 again,Capreolus capreolus,below,7,6,5,5,6,0
+E016 again,Capreolus capreolus,above,12,12,10,9,12,0
+E016 again,Capreolus capreolus,side,12,11,10,8,11,7
+E016 again,Castor fiber,below,2,2,2,1,2,1
+E016 again,Castor fiber,above,8,8,8,8,8,0
+E016 again,Castor fiber,side,12,12,11,11,12,0
+E016 again,Cervus elaphus,below,0,0,0,0,0,2
+E016 again,Cervus elaphus,above,11,11,8,7,11,0
+E016 again,Cervus elaphus,side,12,5,7,6,10,2
+E016 again,Equus caballus,below,3,3,2,3,3,0
+E016 again,Equus caballus,above,9,8,8,7,8,1
+E016 again,Equus caballus,side,14,13,13,13,13,0
+E016 again,Erinaceus europaeus,below,1,1,1,0,1,0
+E016 again,Erinaceus europaeus,above,0,0,0,0,0,1
+E016 again,Erinaceus europaeus,side,1,1,1,1,1,1
+E016 again,Felis catus,below,11,11,11,11,11,0
+E016 again,Felis catus,above,17,17,17,16,17,2
+E016 again,Felis catus,side,12,12,12,10,12,0
+E016 again,Halichoerus grypus,below,0,0,0,0,0,1
+E016 again,Halichoerus grypus,above,3,1,1,1,3,0
+E016 again,Halichoerus grypus,side,7,5,5,5,7,2
+E016 again,Lepus europaeus,below,2,1,1,2,2,1
+E016 again,Lepus europaeus,above,4,1,2,1,4,0
+E016 again,Lepus europaeus,side,11,8,7,8,11,2
+E016 again,Lutra lutra,above,3,3,2,2,3,1
+E016 again,Lutra lutra,side,6,5,4,0,6,0
+E016 again,Martes foina,below,0,0,0,0,0,1
+E016 again,Martes foina,above,4,1,2,0,4,1
+E016 again,Martes foina,side,7,4,4,3,6,1
+E016 again,Martes martes,above,3,1,1,2,3,1
+E016 again,Martes martes,side,5,1,1,1,5,0
+E016 again,Meles meles,below,2,1,2,1,2,0
+E016 again,Meles meles,above,12,10,11,9,10,0
+E016 again,Meles meles,side,14,11,13,10,11,2
+E016 again,Mustela erminea,side,1,0,0,0,1,0
+E016 again,Mustela nivalis,above,1,0,0,0,1,0
+E016 again,Mustela nivalis,side,1,0,0,1,1,0
+E016 again,Mustela putorius,above,1,0,0,0,1,0
+E016 again,Mustela putorius,side,1,0,1,0,1,0
+E016 again,Neogale vison,below,1,1,1,1,1,0
+E016 again,Neogale vison,above,3,3,2,3,3,4
+E016 again,Neogale vison,side,7,6,4,3,6,7
+E016 again,Nyctereutes procyonoides,below,1,1,0,0,1,0
+E016 again,Nyctereutes procyonoides,above,10,8,9,7,9,1
+E016 again,Nyctereutes procyonoides,side,13,12,10,8,13,3
+E016 again,Ondatra zibethicus,below,11,10,10,11,10,0
+E016 again,Ondatra zibethicus,above,11,11,10,8,11,0
+E016 again,Ondatra zibethicus,side,15,15,13,12,15,0
+E016 again,Oryctolagus cuniculus,below,7,5,4,5,6,1
+E016 again,Oryctolagus cuniculus,above,13,12,10,6,12,3
+E016 again,Oryctolagus cuniculus,side,12,10,9,8,12,3
+E016 again,Ovis aries,below,2,1,1,1,2,3
+E016 again,Ovis aries,above,12,11,11,7,12,2
+E016 again,Ovis aries,side,12,10,8,4,10,3
+E016 again,Phoca vitulina,above,8,8,8,8,8,2
+E016 again,Phoca vitulina,side,7,5,4,4,7,3
+E016 again,Rattus norvegicus,below,0,0,0,0,0,2
+E016 again,Rattus norvegicus,above,8,8,8,7,8,0
+E016 again,Rattus norvegicus,side,10,10,9,9,10,0
+E016 again,Sciurus carolinensis,below,4,2,2,2,4,0
+E016 again,Sciurus carolinensis,above,10,10,9,7,10,0
+E016 again,Sciurus carolinensis,side,14,14,13,11,14,0
+E016 again,Sus scrofa,below,11,9,10,10,9,0
+E016 again,Sus scrofa,above,13,12,12,8,12,1
+E016 again,Sus scrofa,side,13,12,12,12,12,0
+E016 again,Talpa europaea,above,1,1,1,1,1,0
+E016 again,Talpa europaea,side,2,2,2,1,2,0
+E016 again,Vulpes vulpes,below,12,11,11,9,12,2
+E016 again,Vulpes vulpes,above,14,12,13,14,14,3
+E016 again,Vulpes vulpes,side,16,15,14,10,16,0

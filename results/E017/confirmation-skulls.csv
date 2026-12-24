@@ -1,0 +1,1447 @@
+arm,set,skull,views,truth,guess,hit,listed,family,second,share,other,named
+E017,tuning-confirmation-v1,17-c0002,below + side,Alces alces,Alces alces,1,1,1,Cervus elaphus,0.8719,0.032,1
+E017,tuning-confirmation-v1,17-c0004,below + above,Alces alces,Alces alces,1,1,1,Bos taurus,0.9533,0.0074,1
+E017,tuning-confirmation-v1,17-c0006,above + side,Alces alces,Alces alces,1,1,1,Cervus elaphus,0.8812,0.0462,1
+E017,tuning-confirmation-v1,17-c0007,below + above,Alces alces,Alces alces,1,1,1,Bos taurus,0.6079,0.1195,1
+E017,tuning-confirmation-v1,17-c0007,below + side,Alces alces,Alces alces,1,1,1,Cervus elaphus,0.241,0.3487,0
+E017,tuning-confirmation-v1,17-c0007,above + side,Alces alces,Bos taurus,0,1,0,Alces alces,0.4537,0.2298,1
+E017,tuning-confirmation-v1,17-c0012,above + side,Alces alces,Alces alces,1,1,1,Bos taurus,0.6581,0.0702,1
+E017,tuning-confirmation-v1,17-c0016,below + above,Alces alces,Alces alces,1,1,1,Cervus elaphus,0.9944,0.0025,1
+E017,tuning-confirmation-v1,17-c0019,above + side,Alces alces,Alces alces,1,1,1,Bos taurus,0.9904,0.0022,1
+E017,tuning-confirmation-v1,17-c0024,below + above,Alces alces,Alces alces,1,1,1,Bos taurus,0.9989,0.0006,1
+E017,tuning-confirmation-v1,17-c0036,below + above,Bos taurus,Bos taurus,1,1,1,Equus caballus,0.9213,0.0717,1
+E017,tuning-confirmation-v1,17-c0038,below + side,Bos taurus,Bos taurus,1,1,1,Alces alces,0.9079,0.0713,1
+E017,tuning-confirmation-v1,17-c0039,below + side,Bos taurus,Ovis aries,0,1,1,Bos taurus,0.2647,0.5488,0
+E017,tuning-confirmation-v1,17-c0041,below + side,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.8866,0.1012,1
+E017,tuning-confirmation-v1,17-c0047,below + side,Bos taurus,Bos taurus,1,1,1,Equus caballus,0.9619,0.0324,1
+E017,tuning-confirmation-v1,17-c0050,below + above,Bos taurus,Bos taurus,1,1,1,Alces alces,0.8789,0.0299,1
+E017,tuning-confirmation-v1,17-c0053,below + above,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.6072,0.0955,1
+E017,tuning-confirmation-v1,17-c0058,below + above,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.9677,0.0261,1
+E017,tuning-confirmation-v1,17-c0058,below + side,Bos taurus,Bos taurus,1,1,1,Alces alces,0.9626,0.0164,1
+E017,tuning-confirmation-v1,17-c0058,above + side,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.9651,0.0306,1
+E017,tuning-confirmation-v1,17-c0065,above + side,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.8933,0.0564,1
+E017,tuning-confirmation-v1,17-c0068,below + above,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.8837,0.1143,1
+E017,tuning-confirmation-v1,17-c0069,below + above,Canis familiaris,Nyctereutes procyonoides,0,1,1,Vulpes vulpes,0.0935,0.7451,0
+E017,tuning-confirmation-v1,17-c0069,below + side,Canis familiaris,Vulpes vulpes,0,1,1,Canis familiaris,0.1904,0.5526,0
+E017,tuning-confirmation-v1,17-c0069,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.1069,0.7201,0
+E017,tuning-confirmation-v1,17-c0071,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.8529,0.1335,1
+E017,tuning-confirmation-v1,17-c0071,below + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.8843,0.1103,1
+E017,tuning-confirmation-v1,17-c0071,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9094,0.0888,1
+E017,tuning-confirmation-v1,17-c0072,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.8451,0.1442,1
+E017,tuning-confirmation-v1,17-c0073,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.8117,0.1645,1
+E017,tuning-confirmation-v1,17-c0073,below + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.8777,0.1162,1
+E017,tuning-confirmation-v1,17-c0073,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.907,0.0908,1
+E017,tuning-confirmation-v1,17-c0074,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9728,0.027,1
+E017,tuning-confirmation-v1,17-c0076,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.8662,0.1319,1
+E017,tuning-confirmation-v1,17-c0078,below + side,Canis familiaris,Canis familiaris,1,1,1,Sus scrofa,0.3172,0.6131,0
+E017,tuning-confirmation-v1,17-c0079,above + side,Canis familiaris,Canis familiaris,1,1,1,Felis catus,0.4103,0.3505,1
+E017,tuning-confirmation-v1,17-c0081,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.8686,0.1293,1
+E017,tuning-confirmation-v1,17-c0081,below + side,Canis familiaris,Canis familiaris,1,1,1,Nyctereutes procyonoides,0.8295,0.1634,1
+E017,tuning-confirmation-v1,17-c0081,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9332,0.0662,1
+E017,tuning-confirmation-v1,17-c0083,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.7544,0.2415,1
+E017,tuning-confirmation-v1,17-c0083,below + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.833,0.1646,1
+E017,tuning-confirmation-v1,17-c0083,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.7058,0.2884,1
+E017,tuning-confirmation-v1,17-c0084,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9411,0.0583,1
+E017,tuning-confirmation-v1,17-c0085,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.7689,0.229,1
+E017,tuning-confirmation-v1,17-c0087,below + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.7605,0.2273,1
+E017,tuning-confirmation-v1,17-c0089,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.7842,0.2127,1
+E017,tuning-confirmation-v1,17-c0089,below + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.8116,0.187,1
+E017,tuning-confirmation-v1,17-c0089,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.8537,0.1449,1
+E017,tuning-confirmation-v1,17-c0093,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.7961,0.1984,1
+E017,tuning-confirmation-v1,17-c0096,below + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.5218,0.2548,1
+E017,tuning-confirmation-v1,17-c0097,below + above,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.9954,0.0039,1
+E017,tuning-confirmation-v1,17-c0097,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.9961,0.0032,1
+E017,tuning-confirmation-v1,17-c0097,above + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.9973,0.0022,1
+E017,tuning-confirmation-v1,17-c0103,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.8933,0.081,1
+E017,tuning-confirmation-v1,17-c0109,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.7725,0.1598,1
+E017,tuning-confirmation-v1,17-c0110,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.8246,0.1481,1
+E017,tuning-confirmation-v1,17-c0111,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.988,0.011,1
+E017,tuning-confirmation-v1,17-c0112,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.9547,0.0263,1
+E017,tuning-confirmation-v1,17-c0114,above + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.9735,0.0253,1
+E017,tuning-confirmation-v1,17-c0116,below + above,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.8442,0.1188,1
+E017,tuning-confirmation-v1,17-c0116,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.9832,0.0129,1
+E017,tuning-confirmation-v1,17-c0116,above + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.9029,0.0745,1
+E017,tuning-confirmation-v1,17-c0117,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.8164,0.1497,1
+E017,tuning-confirmation-v1,17-c0119,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.9914,0.0074,1
+E017,tuning-confirmation-v1,17-c0123,below + side,Capreolus capreolus,Ovis aries,0,1,0,Capreolus capreolus,0.8267,0.1386,1
+E017,tuning-confirmation-v1,17-c0130,above + side,Castor fiber,Castor fiber,1,1,1,Ondatra zibethicus,0.9669,0.0331,1
+E017,tuning-confirmation-v1,17-c0140,above + side,Cervus elaphus,Cervus elaphus,1,1,1,Bos taurus,0.1964,0.6166,0
+E017,tuning-confirmation-v1,17-c0142,above + side,Cervus elaphus,Cervus elaphus,1,1,1,Bos taurus,0.4701,0.4417,1
+E017,tuning-confirmation-v1,17-c0170,below + side,Felis catus,Felis catus,1,1,1,Ovis aries,0.7832,0.2167,1
+E017,tuning-confirmation-v1,17-c0172,below + above,Felis catus,Felis catus,1,1,1,Plecotus auritus,0.8672,0.1321,1
+E017,tuning-confirmation-v1,17-c0173,below + above,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.9372,0.0622,1
+E017,tuning-confirmation-v1,17-c0177,below + above,Felis catus,Felis catus,1,1,1,Canis familiaris,0.5588,0.4322,1
+E017,tuning-confirmation-v1,17-c0177,below + side,Felis catus,Felis catus,1,1,1,Mustela putorius,0.7408,0.2547,1
+E017,tuning-confirmation-v1,17-c0177,above + side,Felis catus,Felis catus,1,1,1,Canis familiaris,0.1204,0.7543,0
+E017,tuning-confirmation-v1,17-c0178,above + side,Felis catus,Felis catus,1,1,1,Pipistrellus pipistrellus,0.9327,0.0669,1
+E017,tuning-confirmation-v1,17-c0185,above + side,Felis catus,Felis catus,1,1,1,Canis familiaris,0.9851,0.0149,1
+E017,tuning-confirmation-v1,17-c0186,below + side,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.9351,0.0648,1
+E017,tuning-confirmation-v1,17-c0187,below + above,Felis catus,Felis catus,1,1,1,Sciurus carolinensis,0.8743,0.1199,1
+E017,tuning-confirmation-v1,17-c0187,below + side,Felis catus,Felis catus,1,1,1,Sciurus carolinensis,0.7252,0.2404,1
+E017,tuning-confirmation-v1,17-c0187,above + side,Felis catus,Felis catus,1,1,1,Rattus norvegicus,0.8502,0.1422,1
+E017,tuning-confirmation-v1,17-c0188,below + side,Felis catus,Felis catus,1,1,1,Canis familiaris,0.9269,0.0727,1
+E017,tuning-confirmation-v1,17-c0189,below + above,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.8242,0.1756,1
+E017,tuning-confirmation-v1,17-c0190,below + above,Felis catus,Felis catus,1,1,1,Ondatra zibethicus,0.9814,0.0186,1
+E017,tuning-confirmation-v1,17-c0190,below + side,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.962,0.0379,1
+E017,tuning-confirmation-v1,17-c0190,above + side,Felis catus,Felis catus,1,1,1,Pipistrellus pipistrellus,0.9765,0.0235,1
+E017,tuning-confirmation-v1,17-c0191,above + side,Felis catus,Felis catus,1,1,1,Sciurus carolinensis,0.5429,0.4392,1
+E017,tuning-confirmation-v1,17-c0192,below + above,Felis catus,Felis catus,1,1,1,Canis familiaris,0.8703,0.1287,1
+E017,tuning-confirmation-v1,17-c0193,below + above,Felis catus,Felis catus,1,1,1,Canis familiaris,0.9491,0.0507,1
+E017,tuning-confirmation-v1,17-c0193,below + side,Felis catus,Felis catus,1,1,1,Pipistrellus pipistrellus,0.9326,0.0672,1
+E017,tuning-confirmation-v1,17-c0193,above + side,Felis catus,Felis catus,1,1,1,Canis familiaris,0.9247,0.0752,1
+E017,tuning-confirmation-v1,17-c0194,below + above,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.976,0.024,1
+E017,tuning-confirmation-v1,17-c0194,below + side,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.9235,0.0764,1
+E017,tuning-confirmation-v1,17-c0194,above + side,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.9494,0.0506,1
+E017,tuning-confirmation-v1,17-c0203,above + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.9824,0.0172,1
+E017,tuning-confirmation-v1,17-c0207,below + above,Meles meles,Meles meles,1,1,1,Lutra lutra,0.9987,0.0012,1
+E017,tuning-confirmation-v1,17-c0207,below + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.9964,0.0032,1
+E017,tuning-confirmation-v1,17-c0207,above + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.9976,0.0022,1
+E017,tuning-confirmation-v1,17-c0208,above + side,Meles meles,Meles meles,1,1,1,Martes foina,0.4346,0.4832,0
+E017,tuning-confirmation-v1,17-c0210,below + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.9983,0.0015,1
+E017,tuning-confirmation-v1,17-c0214,above + side,Meles meles,Martes foina,0,1,1,Martes martes,0.4984,0.1003,1
+E017,tuning-confirmation-v1,17-c0218,above + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.9784,0.0198,1
+E017,tuning-confirmation-v1,17-c0221,below + above,Meles meles,Meles meles,1,1,1,Lutra lutra,0.2403,0.5816,0
+E017,tuning-confirmation-v1,17-c0222,above + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.9328,0.0594,1
+E017,tuning-confirmation-v1,17-c0225,below + above,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.6134,0.2672,1
+E017,tuning-confirmation-v1,17-c0225,below + side,Meles meles,Nyctereutes procyonoides,0,1,0,Meles meles,0.3343,0.5009,0
+E017,tuning-confirmation-v1,17-c0225,above + side,Meles meles,Meles meles,1,1,1,Mustela putorius,0.2934,0.4935,0
+E017,tuning-confirmation-v1,17-c0226,below + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.9975,0.0021,1
+E017,tuning-confirmation-v1,17-c0230,above + side,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.9846,0.0153,1
+E017,tuning-confirmation-v1,17-c0236,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.5609,0.4375,1
+E017,tuning-confirmation-v1,17-c0240,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.996,0.0038,1
+E017,tuning-confirmation-v1,17-c0243,below + above,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9756,0.0231,1
+E017,tuning-confirmation-v1,17-c0243,below + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.9774,0.0177,1
+E017,tuning-confirmation-v1,17-c0243,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.968,0.0308,1
+E017,tuning-confirmation-v1,17-c0244,below + side,Ondatra zibethicus,Nyctereutes procyonoides,0,1,0,Sus scrofa,0.1171,0.7019,0
+E017,tuning-confirmation-v1,17-c0245,below + above,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.116,0.8354,0
+E017,tuning-confirmation-v1,17-c0245,below + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Nyctereutes procyonoides,0.3242,0.6389,0
+E017,tuning-confirmation-v1,17-c0245,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.8187,0.1676,1
+E017,tuning-confirmation-v1,17-c0246,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9957,0.0041,1
+E017,tuning-confirmation-v1,17-c0251,below + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9991,0.0009,1
+E017,tuning-confirmation-v1,17-c0254,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.9903,0.0089,1
+E017,tuning-confirmation-v1,17-c0259,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9972,0.0027,1
+E017,tuning-confirmation-v1,17-c0260,below + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.604,0.1996,1
+E017,tuning-confirmation-v1,17-c0263,above + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.5225,0.3744,1
+E017,tuning-confirmation-v1,17-c0268,above + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.7735,0.1806,1
+E017,tuning-confirmation-v1,17-c0270,above + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.6614,0.2865,1
+E017,tuning-confirmation-v1,17-c0275,below + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.4961,0.3945,1
+E017,tuning-confirmation-v1,17-c0282,above + side,Ovis aries,Ovis aries,1,1,1,Bos taurus,0.5852,0.3286,1
+E017,tuning-confirmation-v1,17-c0289,above + side,Ovis aries,Ovis aries,1,1,1,Bos taurus,0.617,0.2721,1
+E017,tuning-confirmation-v1,17-c0292,above + side,Ovis aries,Ovis aries,1,1,1,Bos taurus,0.2568,0.7135,0
+E017,tuning-confirmation-v1,17-c0294,above + side,Ovis aries,Ovis aries,1,1,1,Bos taurus,0.799,0.1689,1
+E017,tuning-confirmation-v1,17-c0296,below + side,Ovis aries,Ovis aries,1,1,1,Bos taurus,0.7218,0.2647,1
+E017,tuning-confirmation-v1,17-c0297,above + side,Ovis aries,Ovis aries,1,1,1,Bos taurus,0.9747,0.0247,1
+E017,tuning-confirmation-v1,17-c0306,above + side,Ovis aries,Ovis aries,1,1,1,Sus scrofa,0.908,0.0854,1
+E017,tuning-confirmation-v1,17-c0312,below + above,Phoca vitulina,Phoca vitulina,1,1,1,Halichoerus grypus,0.7698,0.2008,1
+E017,tuning-confirmation-v1,17-c0313,above + side,Phoca vitulina,Phoca vitulina,1,1,1,Halichoerus grypus,0.5984,0.11,1
+E017,tuning-confirmation-v1,17-c0335,below + side,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Sciurus vulgaris,0.5654,0.3342,1
+E017,tuning-confirmation-v1,17-c0348,above + side,Sus scrofa,Sus scrofa,1,1,1,Pipistrellus pipistrellus,0.9869,0.0127,1
+E017,tuning-confirmation-v1,17-c0350,above + side,Sus scrofa,Sus scrofa,1,1,1,Pipistrellus pipistrellus,0.8585,0.1355,1
+E017,tuning-confirmation-v1,17-c0354,below + side,Sus scrofa,Sus scrofa,1,1,1,Bos taurus,0.9084,0.0905,1
+E017,tuning-confirmation-v1,17-c0357,above + side,Sus scrofa,Sus scrofa,1,1,1,Canis familiaris,0.867,0.1304,1
+E017,tuning-confirmation-v1,17-c0361,above + side,Sus scrofa,Sus scrofa,1,1,1,Canis familiaris,0.9498,0.0459,1
+E017,tuning-confirmation-v1,17-c0365,above + side,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,0.9952,0.0048,1
+E017,tuning-confirmation-v1,17-c0366,below + side,Sus scrofa,Sus scrofa,1,1,1,Felis catus,0.9982,0.0017,1
+E017,tuning-confirmation-v1,17-c0367,below + above,Sus scrofa,Sus scrofa,1,1,1,Canis familiaris,0.9935,0.006,1
+E017,tuning-confirmation-v1,17-c0373,below + above,Sus scrofa,Sus scrofa,1,1,1,Castor fiber,0.9989,0.0011,1
+E017,tuning-confirmation-v1,17-c0376,above + side,Sus scrofa,Sus scrofa,1,1,1,Vulpes vulpes,0.732,0.2473,1
+E017,tuning-confirmation-v1,17-c0381,below + above,Sus scrofa,Sus scrofa,1,1,1,Bos taurus,0.9915,0.0084,1
+E017,tuning-confirmation-v1,17-c0388,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.4381,0.299,1
+E017,tuning-confirmation-v1,17-c0389,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.8546,0.0821,1
+E017,tuning-confirmation-v1,17-c0390,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.8856,0.0918,1
+E017,tuning-confirmation-v1,17-c0391,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9825,0.0082,1
+E017,tuning-confirmation-v1,17-c0391,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.964,0.022,1
+E017,tuning-confirmation-v1,17-c0391,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9878,0.0069,1
+E017,tuning-confirmation-v1,17-c0392,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.6597,0.2904,1
+E017,tuning-confirmation-v1,17-c0393,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9573,0.0119,1
+E017,tuning-confirmation-v1,17-c0395,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.1816,0.7478,0
+E017,tuning-confirmation-v1,17-c0397,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.7443,0.0117,1
+E017,tuning-confirmation-v1,17-c0398,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.8526,0.1179,1
+E017,tuning-confirmation-v1,17-c0398,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.8988,0.0818,1
+E017,tuning-confirmation-v1,17-c0398,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.8647,0.1026,1
+E017,tuning-confirmation-v1,17-c0399,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9719,0.0202,1
+E017,tuning-confirmation-v1,17-c0399,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9071,0.0639,1
+E017,tuning-confirmation-v1,17-c0399,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9364,0.0373,1
+E017,tuning-confirmation-v1,17-c0401,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9525,0.0203,1
+E017,tuning-confirmation-v1,17-c0401,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.7092,0.083,1
+E017,tuning-confirmation-v1,17-c0401,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.8756,0.0233,1
+E017,tuning-confirmation-v1,17-c0402,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9169,0.0345,1
+E017,tuning-confirmation-v1,17-c0402,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.7521,0.0494,1
+E017,tuning-confirmation-v1,17-c0402,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.8211,0.0297,1
+E017,tuning-confirmation-v1,17-c0403,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.3157,0.4897,0
+E017,tuning-confirmation-v1,17-c0404,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.8017,0.1345,1
+E017,tuning-confirmation-v1,17-c0405,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.8665,0.0467,1
+E017,tuning-confirmation-v1,17-c0405,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9157,0.0414,1
+E017,tuning-confirmation-v1,17-c0405,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.917,0.0495,1
+E017,tuning-confirmation-v1,17-c0406,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9364,0.0473,1
+E017,tuning-confirmation-v1,17-c0406,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.573,0.2507,1
+E017,tuning-confirmation-v1,17-c0406,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.8177,0.0747,1
+E017,tuning-confirmation-v1,17-c0410,above + side,Vulpes vulpes,Canis familiaris,0,1,1,Vulpes vulpes,0.6006,0.3592,1
+untrained,tuning-confirmation-v1,17-c0002,below + side,Alces alces,Alces alces,1,1,1,Bos taurus,0.7165,0.0644,1
+untrained,tuning-confirmation-v1,17-c0004,below + above,Alces alces,Alces alces,1,1,1,Bos taurus,0.9433,0.0004,1
+untrained,tuning-confirmation-v1,17-c0006,above + side,Alces alces,Alces alces,1,1,1,Cervus elaphus,0.6853,0.0723,1
+untrained,tuning-confirmation-v1,17-c0007,below + above,Alces alces,Alces alces,1,1,1,Bos taurus,0.6527,0.084,1
+untrained,tuning-confirmation-v1,17-c0007,below + side,Alces alces,Alces alces,1,1,1,Cervus elaphus,0.2142,0.4062,0
+untrained,tuning-confirmation-v1,17-c0007,above + side,Alces alces,Bos taurus,0,1,0,Alces alces,0.3904,0.1688,1
+untrained,tuning-confirmation-v1,17-c0012,above + side,Alces alces,Bos taurus,0,1,0,Alces alces,0.776,0.0252,1
+untrained,tuning-confirmation-v1,17-c0016,below + above,Alces alces,Alces alces,1,1,1,Bos taurus,0.9961,0.0002,1
+untrained,tuning-confirmation-v1,17-c0019,above + side,Alces alces,Alces alces,1,1,1,Bos taurus,0.9897,0.0007,1
+untrained,tuning-confirmation-v1,17-c0024,below + above,Alces alces,Alces alces,1,1,1,Bos taurus,0.9132,0.012,1
+untrained,tuning-confirmation-v1,17-c0036,below + above,Bos taurus,Bos taurus,1,1,1,Alces alces,0.8118,0.013,1
+untrained,tuning-confirmation-v1,17-c0038,below + side,Bos taurus,Bos taurus,1,1,1,Equus caballus,0.8087,0.0634,1
+untrained,tuning-confirmation-v1,17-c0039,below + side,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.1599,0.7211,0
+untrained,tuning-confirmation-v1,17-c0041,below + side,Bos taurus,Bos taurus,1,1,1,Cervus elaphus,0.8351,0.113,1
+untrained,tuning-confirmation-v1,17-c0047,below + side,Bos taurus,Bos taurus,1,1,1,Equus caballus,0.5818,0.0151,1
+untrained,tuning-confirmation-v1,17-c0050,below + above,Bos taurus,Bos taurus,1,1,1,Alces alces,0.9096,0.0036,1
+untrained,tuning-confirmation-v1,17-c0053,below + above,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.5134,0.1833,1
+untrained,tuning-confirmation-v1,17-c0058,below + above,Bos taurus,Bos taurus,1,1,1,Equus caballus,0.9251,0.0158,1
+untrained,tuning-confirmation-v1,17-c0058,below + side,Bos taurus,Bos taurus,1,1,1,Equus caballus,0.9002,0.0045,1
+untrained,tuning-confirmation-v1,17-c0058,above + side,Bos taurus,Bos taurus,1,1,1,Equus caballus,0.9002,0.0128,1
+untrained,tuning-confirmation-v1,17-c0065,above + side,Bos taurus,Bos taurus,1,1,1,Equus caballus,0.6933,0.0231,1
+untrained,tuning-confirmation-v1,17-c0068,below + above,Bos taurus,Bos taurus,1,1,1,Alces alces,0.9445,0.0097,1
+untrained,tuning-confirmation-v1,17-c0069,below + above,Canis familiaris,Felis catus,0,1,0,Lutra lutra,0.0615,0.9144,0
+untrained,tuning-confirmation-v1,17-c0069,below + side,Canis familiaris,Felis catus,0,1,0,Lutra lutra,0.3986,0.5757,0
+untrained,tuning-confirmation-v1,17-c0069,above + side,Canis familiaris,Felis catus,0,1,0,Martes martes,0.1042,0.8567,0
+untrained,tuning-confirmation-v1,17-c0071,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.3971,0.4505,0
+untrained,tuning-confirmation-v1,17-c0071,below + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.8323,0.1465,1
+untrained,tuning-confirmation-v1,17-c0071,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9348,0.0453,1
+untrained,tuning-confirmation-v1,17-c0072,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.5986,0.3707,1
+untrained,tuning-confirmation-v1,17-c0073,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.5753,0.2346,1
+untrained,tuning-confirmation-v1,17-c0073,below + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.8617,0.0985,1
+untrained,tuning-confirmation-v1,17-c0073,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9699,0.0249,1
+untrained,tuning-confirmation-v1,17-c0074,below + above,Canis familiaris,Canis familiaris,1,1,1,Nyctereutes procyonoides,0.986,0.0138,1
+untrained,tuning-confirmation-v1,17-c0076,below + above,Canis familiaris,Canis familiaris,1,1,1,Nyctereutes procyonoides,0.9433,0.0561,1
+untrained,tuning-confirmation-v1,17-c0078,below + side,Canis familiaris,Vulpes vulpes,0,1,1,Canis familiaris,0.0465,0.8445,0
+untrained,tuning-confirmation-v1,17-c0079,above + side,Canis familiaris,Canis familiaris,1,1,1,Felis catus,0.7994,0.1513,1
+untrained,tuning-confirmation-v1,17-c0081,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9598,0.039,1
+untrained,tuning-confirmation-v1,17-c0081,below + side,Canis familiaris,Canis familiaris,1,1,1,Phoca vitulina,0.9536,0.042,1
+untrained,tuning-confirmation-v1,17-c0081,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9703,0.0278,1
+untrained,tuning-confirmation-v1,17-c0083,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9121,0.0789,1
+untrained,tuning-confirmation-v1,17-c0083,below + side,Canis familiaris,Canis familiaris,1,1,1,Phoca vitulina,0.6092,0.3856,1
+untrained,tuning-confirmation-v1,17-c0083,above + side,Canis familiaris,Canis familiaris,1,1,1,Nyctereutes procyonoides,0.5799,0.4067,1
+untrained,tuning-confirmation-v1,17-c0084,above + side,Canis familiaris,Canis familiaris,1,1,1,Ovis aries,0.9016,0.095,1
+untrained,tuning-confirmation-v1,17-c0085,above + side,Canis familiaris,Canis familiaris,1,1,1,Nyctereutes procyonoides,0.1063,0.8678,0
+untrained,tuning-confirmation-v1,17-c0087,below + side,Canis familiaris,Canis familiaris,1,1,1,Ovis aries,0.3114,0.6636,0
+untrained,tuning-confirmation-v1,17-c0089,below + above,Canis familiaris,Canis familiaris,1,1,1,Nyctereutes procyonoides,0.9184,0.0695,1
+untrained,tuning-confirmation-v1,17-c0089,below + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9783,0.021,1
+untrained,tuning-confirmation-v1,17-c0089,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9747,0.0239,1
+untrained,tuning-confirmation-v1,17-c0093,above + side,Canis familiaris,Canis familiaris,1,1,1,Nyctereutes procyonoides,0.8995,0.0386,1
+untrained,tuning-confirmation-v1,17-c0096,below + side,Canis familiaris,Canis familiaris,1,1,1,Felis catus,0.2257,0.4975,0
+untrained,tuning-confirmation-v1,17-c0097,below + above,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.9991,0.0007,1
+untrained,tuning-confirmation-v1,17-c0097,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.997,0.0021,1
+untrained,tuning-confirmation-v1,17-c0097,above + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.9987,0.0009,1
+untrained,tuning-confirmation-v1,17-c0103,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.9326,0.0417,1
+untrained,tuning-confirmation-v1,17-c0109,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.8492,0.0798,1
+untrained,tuning-confirmation-v1,17-c0110,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.6154,0.3352,1
+untrained,tuning-confirmation-v1,17-c0111,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.9337,0.0369,1
+untrained,tuning-confirmation-v1,17-c0112,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.9168,0.0557,1
+untrained,tuning-confirmation-v1,17-c0114,above + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.5346,0.3221,1
+untrained,tuning-confirmation-v1,17-c0116,below + above,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.9003,0.0796,1
+untrained,tuning-confirmation-v1,17-c0116,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.962,0.0272,1
+untrained,tuning-confirmation-v1,17-c0116,above + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.8687,0.1014,1
+untrained,tuning-confirmation-v1,17-c0117,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.8531,0.1079,1
+untrained,tuning-confirmation-v1,17-c0119,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.9771,0.0165,1
+untrained,tuning-confirmation-v1,17-c0123,below + side,Capreolus capreolus,Ovis aries,0,1,0,Capreolus capreolus,0.338,0.5622,0
+untrained,tuning-confirmation-v1,17-c0130,above + side,Castor fiber,Castor fiber,1,1,1,Ondatra zibethicus,0.9998,0.0002,1
+untrained,tuning-confirmation-v1,17-c0140,above + side,Cervus elaphus,Cervus elaphus,1,1,1,Bos taurus,0.4974,0.122,1
+untrained,tuning-confirmation-v1,17-c0142,above + side,Cervus elaphus,Cervus elaphus,1,1,1,Bos taurus,0.2827,0.4631,0
+untrained,tuning-confirmation-v1,17-c0170,below + side,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.8245,0.1754,1
+untrained,tuning-confirmation-v1,17-c0172,below + above,Felis catus,Felis catus,1,1,1,Lutra lutra,0.906,0.093,1
+untrained,tuning-confirmation-v1,17-c0173,below + above,Felis catus,Felis catus,1,1,1,Martes foina,0.8483,0.0801,1
+untrained,tuning-confirmation-v1,17-c0177,below + above,Felis catus,Felis catus,1,1,1,Ovis aries,0.1613,0.8346,0
+untrained,tuning-confirmation-v1,17-c0177,below + side,Felis catus,Felis catus,1,1,1,Lutra lutra,0.503,0.4948,1
+untrained,tuning-confirmation-v1,17-c0177,above + side,Felis catus,Ovis aries,0,1,0,Felis catus,0.0633,0.8899,0
+untrained,tuning-confirmation-v1,17-c0178,above + side,Felis catus,Felis catus,1,1,1,Canis familiaris,0.9862,0.0136,1
+untrained,tuning-confirmation-v1,17-c0185,above + side,Felis catus,Felis catus,1,1,1,Canis familiaris,0.9542,0.0458,1
+untrained,tuning-confirmation-v1,17-c0186,below + side,Felis catus,Felis catus,1,1,1,Lutra lutra,0.9599,0.0399,1
+untrained,tuning-confirmation-v1,17-c0187,below + above,Felis catus,Felis catus,1,1,1,Sciurus carolinensis,0.2693,0.7053,0
+untrained,tuning-confirmation-v1,17-c0187,below + side,Felis catus,Felis catus,1,1,1,Sciurus carolinensis,0.6511,0.3336,1
+untrained,tuning-confirmation-v1,17-c0187,above + side,Felis catus,Felis catus,1,1,1,Sciurus carolinensis,0.7342,0.2569,1
+untrained,tuning-confirmation-v1,17-c0188,below + side,Felis catus,Felis catus,1,1,1,Lutra lutra,0.6989,0.2974,1
+untrained,tuning-confirmation-v1,17-c0189,below + above,Felis catus,Felis catus,1,1,1,Lutra lutra,0.842,0.153,1
+untrained,tuning-confirmation-v1,17-c0190,below + above,Felis catus,Felis catus,1,1,1,Lutra lutra,0.9992,0.0008,1
+untrained,tuning-confirmation-v1,17-c0190,below + side,Felis catus,Felis catus,1,1,1,Lutra lutra,0.9933,0.0063,1
+untrained,tuning-confirmation-v1,17-c0190,above + side,Felis catus,Felis catus,1,1,1,Mustela putorius,0.997,0.0029,1
+untrained,tuning-confirmation-v1,17-c0191,above + side,Felis catus,Felis catus,1,1,1,Sciurus carolinensis,0.7928,0.2022,1
+untrained,tuning-confirmation-v1,17-c0192,below + above,Felis catus,Felis catus,1,1,1,Lutra lutra,0.9013,0.0985,1
+untrained,tuning-confirmation-v1,17-c0193,below + above,Felis catus,Felis catus,1,1,1,Lutra lutra,0.9941,0.0059,1
+untrained,tuning-confirmation-v1,17-c0193,below + side,Felis catus,Felis catus,1,1,1,Lutra lutra,0.9945,0.0053,1
+untrained,tuning-confirmation-v1,17-c0193,above + side,Felis catus,Felis catus,1,1,1,Lutra lutra,0.9865,0.0135,1
+untrained,tuning-confirmation-v1,17-c0194,below + above,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.9903,0.0096,1
+untrained,tuning-confirmation-v1,17-c0194,below + side,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.9924,0.0076,1
+untrained,tuning-confirmation-v1,17-c0194,above + side,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.9863,0.0137,1
+untrained,tuning-confirmation-v1,17-c0203,above + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.9872,0.0108,1
+untrained,tuning-confirmation-v1,17-c0207,below + above,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.9983,0.0014,1
+untrained,tuning-confirmation-v1,17-c0207,below + side,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.9743,0.0205,1
+untrained,tuning-confirmation-v1,17-c0207,above + side,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.9938,0.0048,1
+untrained,tuning-confirmation-v1,17-c0208,above + side,Meles meles,Lutra lutra,0,1,1,Meles meles,0.1243,0.6214,0
+untrained,tuning-confirmation-v1,17-c0210,below + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.9944,0.0038,1
+untrained,tuning-confirmation-v1,17-c0214,above + side,Meles meles,Martes foina,0,1,1,Martes martes,0.6487,0.0096,1
+untrained,tuning-confirmation-v1,17-c0218,above + side,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.8694,0.0191,1
+untrained,tuning-confirmation-v1,17-c0221,below + above,Meles meles,Erinaceus europaeus,0,1,0,Meles meles,0.2797,0.5083,0
+untrained,tuning-confirmation-v1,17-c0222,above + side,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.8019,0.0988,1
+untrained,tuning-confirmation-v1,17-c0225,below + above,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.1635,0.7095,0
+untrained,tuning-confirmation-v1,17-c0225,below + side,Meles meles,Nyctereutes procyonoides,0,1,0,Erinaceus europaeus,0.2421,0.6925,0
+untrained,tuning-confirmation-v1,17-c0225,above + side,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.1769,0.7683,0
+untrained,tuning-confirmation-v1,17-c0226,below + side,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.8174,0.1202,1
+untrained,tuning-confirmation-v1,17-c0230,above + side,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.9857,0.0135,1
+untrained,tuning-confirmation-v1,17-c0236,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.8504,0.1312,1
+untrained,tuning-confirmation-v1,17-c0240,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9938,0.0056,1
+untrained,tuning-confirmation-v1,17-c0243,below + above,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9475,0.0499,1
+untrained,tuning-confirmation-v1,17-c0243,below + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.8845,0.1021,1
+untrained,tuning-confirmation-v1,17-c0243,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9588,0.0397,1
+untrained,tuning-confirmation-v1,17-c0244,below + side,Ondatra zibethicus,Phoca vitulina,0,1,0,Halichoerus grypus,0.0816,0.7827,0
+untrained,tuning-confirmation-v1,17-c0245,below + above,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.0746,0.8949,0
+untrained,tuning-confirmation-v1,17-c0245,below + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Sciurus vulgaris,0.4264,0.5641,0
+untrained,tuning-confirmation-v1,17-c0245,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.5624,0.4009,1
+untrained,tuning-confirmation-v1,17-c0246,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9779,0.0219,1
+untrained,tuning-confirmation-v1,17-c0251,below + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.985,0.0148,1
+untrained,tuning-confirmation-v1,17-c0254,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.9616,0.0322,1
+untrained,tuning-confirmation-v1,17-c0259,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9963,0.0034,1
+untrained,tuning-confirmation-v1,17-c0260,below + side,Oryctolagus cuniculus,Lepus europaeus,0,1,1,Oryctolagus cuniculus,0.4789,0.1464,1
+untrained,tuning-confirmation-v1,17-c0263,above + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.7756,0.1909,1
+untrained,tuning-confirmation-v1,17-c0268,above + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.9223,0.0167,1
+untrained,tuning-confirmation-v1,17-c0270,above + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.9021,0.0401,1
+untrained,tuning-confirmation-v1,17-c0275,below + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.3264,0.5984,0
+untrained,tuning-confirmation-v1,17-c0282,above + side,Ovis aries,Ovis aries,1,1,1,Cervus elaphus,0.293,0.5673,0
+untrained,tuning-confirmation-v1,17-c0289,above + side,Ovis aries,Bos taurus,0,1,1,Ovis aries,0.3001,0.5609,0
+untrained,tuning-confirmation-v1,17-c0292,above + side,Ovis aries,Ovis aries,1,1,1,Bos taurus,0.0522,0.9249,0
+untrained,tuning-confirmation-v1,17-c0294,above + side,Ovis aries,Ovis aries,1,1,1,Bos taurus,0.4314,0.558,0
+untrained,tuning-confirmation-v1,17-c0296,below + side,Ovis aries,Ovis aries,1,1,1,Cervus elaphus,0.2251,0.6929,0
+untrained,tuning-confirmation-v1,17-c0297,above + side,Ovis aries,Ovis aries,1,1,1,Capreolus capreolus,0.8432,0.142,1
+untrained,tuning-confirmation-v1,17-c0306,above + side,Ovis aries,Ovis aries,1,1,1,Bos taurus,0.7372,0.234,1
+untrained,tuning-confirmation-v1,17-c0312,below + above,Phoca vitulina,Phoca vitulina,1,1,1,Halichoerus grypus,0.8746,0.1077,1
+untrained,tuning-confirmation-v1,17-c0313,above + side,Phoca vitulina,Phoca vitulina,1,1,1,Halichoerus grypus,0.5769,0.0713,1
+untrained,tuning-confirmation-v1,17-c0335,below + side,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Sciurus vulgaris,0.5053,0.4346,1
+untrained,tuning-confirmation-v1,17-c0348,above + side,Sus scrofa,Sus scrofa,1,1,1,Cervus elaphus,0.9829,0.017,1
+untrained,tuning-confirmation-v1,17-c0350,above + side,Sus scrofa,Sus scrofa,1,1,1,Nyctereutes procyonoides,0.8736,0.1215,1
+untrained,tuning-confirmation-v1,17-c0354,below + side,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,0.3852,0.5987,0
+untrained,tuning-confirmation-v1,17-c0357,above + side,Sus scrofa,Sus scrofa,1,1,1,Nyctereutes procyonoides,0.7169,0.265,1
+untrained,tuning-confirmation-v1,17-c0361,above + side,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,0.9769,0.0198,1
+untrained,tuning-confirmation-v1,17-c0365,above + side,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,0.9969,0.0025,1
+untrained,tuning-confirmation-v1,17-c0366,below + side,Sus scrofa,Sus scrofa,1,1,1,Bos taurus,0.995,0.0049,1
+untrained,tuning-confirmation-v1,17-c0367,below + above,Sus scrofa,Sus scrofa,1,1,1,Ovis aries,0.8559,0.1401,1
+untrained,tuning-confirmation-v1,17-c0373,below + above,Sus scrofa,Sus scrofa,1,1,1,Alces alces,0.9998,0.0001,1
+untrained,tuning-confirmation-v1,17-c0376,above + side,Sus scrofa,Sus scrofa,1,1,1,Nyctereutes procyonoides,0.4272,0.3636,1
+untrained,tuning-confirmation-v1,17-c0381,below + above,Sus scrofa,Sus scrofa,1,1,1,Bos taurus,0.94,0.0599,1
+untrained,tuning-confirmation-v1,17-c0388,above + side,Vulpes vulpes,Nyctereutes procyonoides,0,1,1,Canis familiaris,0.1626,0.7667,0
+untrained,tuning-confirmation-v1,17-c0389,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.8703,0.1108,1
+untrained,tuning-confirmation-v1,17-c0390,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.4237,0.5218,0
+untrained,tuning-confirmation-v1,17-c0391,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9573,0.0292,1
+untrained,tuning-confirmation-v1,17-c0391,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9554,0.031,1
+untrained,tuning-confirmation-v1,17-c0391,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9816,0.0138,1
+untrained,tuning-confirmation-v1,17-c0392,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.7503,0.216,1
+untrained,tuning-confirmation-v1,17-c0393,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9271,0.032,1
+untrained,tuning-confirmation-v1,17-c0395,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.6528,0.2327,1
+untrained,tuning-confirmation-v1,17-c0397,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.6567,0.0603,1
+untrained,tuning-confirmation-v1,17-c0398,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.804,0.1391,1
+untrained,tuning-confirmation-v1,17-c0398,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.7869,0.1712,1
+untrained,tuning-confirmation-v1,17-c0398,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.924,0.0526,1
+untrained,tuning-confirmation-v1,17-c0399,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.8587,0.1034,1
+untrained,tuning-confirmation-v1,17-c0399,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.8682,0.0954,1
+untrained,tuning-confirmation-v1,17-c0399,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.9138,0.0471,1
+untrained,tuning-confirmation-v1,17-c0401,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.6459,0.3056,1
+untrained,tuning-confirmation-v1,17-c0401,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.306,0.4762,0
+untrained,tuning-confirmation-v1,17-c0401,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.799,0.1295,1
+untrained,tuning-confirmation-v1,17-c0402,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.8379,0.0579,1
+untrained,tuning-confirmation-v1,17-c0402,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.7135,0.0646,1
+untrained,tuning-confirmation-v1,17-c0402,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9368,0.0295,1
+untrained,tuning-confirmation-v1,17-c0403,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.021,0.9543,0
+untrained,tuning-confirmation-v1,17-c0404,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.8399,0.1263,1
+untrained,tuning-confirmation-v1,17-c0405,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.703,0.1921,1
+untrained,tuning-confirmation-v1,17-c0405,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.7651,0.0743,1
+untrained,tuning-confirmation-v1,17-c0405,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.7569,0.0746,1
+untrained,tuning-confirmation-v1,17-c0406,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.7999,0.1859,1
+untrained,tuning-confirmation-v1,17-c0406,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.0777,0.8783,0
+untrained,tuning-confirmation-v1,17-c0406,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.4422,0.4993,0
+untrained,tuning-confirmation-v1,17-c0410,above + side,Vulpes vulpes,Canis familiaris,0,1,1,Vulpes vulpes,0.1428,0.7961,0
+E016 shipped,tuning-confirmation-v1,17-c0002,below + side,Alces alces,Alces alces,1,1,1,Cervus elaphus,0.7281,0.1104,1
+E016 shipped,tuning-confirmation-v1,17-c0004,below + above,Alces alces,Alces alces,1,1,1,Cervus elaphus,0.7417,0.0053,1
+E016 shipped,tuning-confirmation-v1,17-c0006,above + side,Alces alces,Alces alces,1,1,1,Cervus elaphus,0.569,0.0569,1
+E016 shipped,tuning-confirmation-v1,17-c0007,below + above,Alces alces,Alces alces,1,1,1,Cervus elaphus,0.3355,0.1483,1
+E016 shipped,tuning-confirmation-v1,17-c0007,below + side,Alces alces,Cervus elaphus,0,1,1,Alces alces,0.2448,0.2564,0
+E016 shipped,tuning-confirmation-v1,17-c0007,above + side,Alces alces,Cervus elaphus,0,1,1,Alces alces,0.2311,0.2299,1
+E016 shipped,tuning-confirmation-v1,17-c0012,above + side,Alces alces,Bos taurus,0,1,0,Ovis aries,0.8353,0.0134,1
+E016 shipped,tuning-confirmation-v1,17-c0016,below + above,Alces alces,Alces alces,1,1,1,Cervus elaphus,0.8703,0.0047,1
+E016 shipped,tuning-confirmation-v1,17-c0019,above + side,Alces alces,Alces alces,1,1,1,Cervus elaphus,0.5969,0.029,1
+E016 shipped,tuning-confirmation-v1,17-c0024,below + above,Alces alces,Alces alces,1,1,1,Cervus elaphus,0.6677,0.1578,1
+E016 shipped,tuning-confirmation-v1,17-c0036,below + above,Bos taurus,Equus caballus,0,1,0,Bos taurus,0.4949,0.0152,1
+E016 shipped,tuning-confirmation-v1,17-c0038,below + side,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.7778,0.036,1
+E016 shipped,tuning-confirmation-v1,17-c0039,below + side,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.091,0.793,0
+E016 shipped,tuning-confirmation-v1,17-c0041,below + side,Bos taurus,Bos taurus,1,1,1,Cervus elaphus,0.6838,0.1203,1
+E016 shipped,tuning-confirmation-v1,17-c0047,below + side,Bos taurus,Bos taurus,1,1,1,Equus caballus,0.425,0.0478,1
+E016 shipped,tuning-confirmation-v1,17-c0050,below + above,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.3807,0.0436,1
+E016 shipped,tuning-confirmation-v1,17-c0053,below + above,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.3523,0.1521,1
+E016 shipped,tuning-confirmation-v1,17-c0058,below + above,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.7892,0.0205,1
+E016 shipped,tuning-confirmation-v1,17-c0058,below + side,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.8202,0.0235,1
+E016 shipped,tuning-confirmation-v1,17-c0058,above + side,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.808,0.0097,1
+E016 shipped,tuning-confirmation-v1,17-c0065,above + side,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.7745,0.0159,1
+E016 shipped,tuning-confirmation-v1,17-c0068,below + above,Bos taurus,Bos taurus,1,1,1,Equus caballus,0.8942,0.0133,1
+E016 shipped,tuning-confirmation-v1,17-c0069,below + above,Canis familiaris,Felis catus,0,1,0,Lutra lutra,0.1377,0.6081,0
+E016 shipped,tuning-confirmation-v1,17-c0069,below + side,Canis familiaris,Nyctereutes procyonoides,0,1,1,Meles meles,0.1857,0.5321,0
+E016 shipped,tuning-confirmation-v1,17-c0069,above + side,Canis familiaris,Martes martes,0,1,0,Martes foina,0.139,0.547,0
+E016 shipped,tuning-confirmation-v1,17-c0071,below + above,Canis familiaris,Vulpes vulpes,0,1,1,Canis familiaris,0.1536,0.739,0
+E016 shipped,tuning-confirmation-v1,17-c0071,below + side,Canis familiaris,Vulpes vulpes,0,1,1,Canis familiaris,0.252,0.6033,0
+E016 shipped,tuning-confirmation-v1,17-c0071,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.7671,0.1709,1
+E016 shipped,tuning-confirmation-v1,17-c0072,above + side,Canis familiaris,Canis familiaris,1,1,1,Nyctereutes procyonoides,0.9753,0.0158,1
+E016 shipped,tuning-confirmation-v1,17-c0073,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.907,0.0613,1
+E016 shipped,tuning-confirmation-v1,17-c0073,below + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.8609,0.0348,1
+E016 shipped,tuning-confirmation-v1,17-c0073,above + side,Canis familiaris,Canis familiaris,1,1,1,Nyctereutes procyonoides,0.9746,0.017,1
+E016 shipped,tuning-confirmation-v1,17-c0074,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9975,0.0025,1
+E016 shipped,tuning-confirmation-v1,17-c0076,below + above,Canis familiaris,Canis familiaris,1,1,1,Meles meles,0.9684,0.0294,1
+E016 shipped,tuning-confirmation-v1,17-c0078,below + side,Canis familiaris,Vulpes vulpes,0,1,1,Erinaceus europaeus,0.0173,0.9268,0
+E016 shipped,tuning-confirmation-v1,17-c0079,above + side,Canis familiaris,Canis familiaris,1,1,1,Phoca vitulina,0.5015,0.2798,1
+E016 shipped,tuning-confirmation-v1,17-c0081,below + above,Canis familiaris,Canis familiaris,1,1,1,Phoca vitulina,0.694,0.1805,1
+E016 shipped,tuning-confirmation-v1,17-c0081,below + side,Canis familiaris,Canis familiaris,1,1,1,Halichoerus grypus,0.49,0.1804,1
+E016 shipped,tuning-confirmation-v1,17-c0081,above + side,Canis familiaris,Canis familiaris,1,1,1,Phoca vitulina,0.6238,0.1142,1
+E016 shipped,tuning-confirmation-v1,17-c0083,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.8609,0.0867,1
+E016 shipped,tuning-confirmation-v1,17-c0083,below + side,Canis familiaris,Canis familiaris,1,1,1,Meles meles,0.9063,0.0611,1
+E016 shipped,tuning-confirmation-v1,17-c0083,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9169,0.0729,1
+E016 shipped,tuning-confirmation-v1,17-c0084,above + side,Canis familiaris,Canis familiaris,1,1,1,Halichoerus grypus,0.8087,0.1062,1
+E016 shipped,tuning-confirmation-v1,17-c0085,above + side,Canis familiaris,Canis familiaris,1,1,1,Halichoerus grypus,0.5069,0.4266,1
+E016 shipped,tuning-confirmation-v1,17-c0087,below + side,Canis familiaris,Canis familiaris,1,1,1,Ovis aries,0.3651,0.4447,0
+E016 shipped,tuning-confirmation-v1,17-c0089,below + above,Canis familiaris,Canis familiaris,1,1,1,Meles meles,0.5747,0.4084,1
+E016 shipped,tuning-confirmation-v1,17-c0089,below + side,Canis familiaris,Canis familiaris,1,1,1,Halichoerus grypus,0.8438,0.1515,1
+E016 shipped,tuning-confirmation-v1,17-c0089,above + side,Canis familiaris,Canis familiaris,1,1,1,Felis catus,0.9002,0.0956,1
+E016 shipped,tuning-confirmation-v1,17-c0093,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.8473,0.0283,1
+E016 shipped,tuning-confirmation-v1,17-c0096,below + side,Canis familiaris,Vulpes vulpes,0,1,1,Phoca vitulina,0.1502,0.3271,0
+E016 shipped,tuning-confirmation-v1,17-c0097,below + above,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.9879,0.0093,1
+E016 shipped,tuning-confirmation-v1,17-c0097,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.9803,0.0117,1
+E016 shipped,tuning-confirmation-v1,17-c0097,above + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.9972,0.0015,1
+E016 shipped,tuning-confirmation-v1,17-c0103,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.8435,0.1034,1
+E016 shipped,tuning-confirmation-v1,17-c0109,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Alces alces,0.6525,0.1543,1
+E016 shipped,tuning-confirmation-v1,17-c0110,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.7631,0.1158,1
+E016 shipped,tuning-confirmation-v1,17-c0111,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.9587,0.0226,1
+E016 shipped,tuning-confirmation-v1,17-c0112,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.9844,0.0117,1
+E016 shipped,tuning-confirmation-v1,17-c0114,above + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Lepus europaeus,0.7719,0.1974,1
+E016 shipped,tuning-confirmation-v1,17-c0116,below + above,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.7312,0.0807,1
+E016 shipped,tuning-confirmation-v1,17-c0116,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.7414,0.0732,1
+E016 shipped,tuning-confirmation-v1,17-c0116,above + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.8036,0.0437,1
+E016 shipped,tuning-confirmation-v1,17-c0117,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.8967,0.0848,1
+E016 shipped,tuning-confirmation-v1,17-c0119,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.9874,0.0101,1
+E016 shipped,tuning-confirmation-v1,17-c0123,below + side,Capreolus capreolus,Ovis aries,0,1,0,Capreolus capreolus,0.2414,0.5357,0
+E016 shipped,tuning-confirmation-v1,17-c0130,above + side,Castor fiber,Castor fiber,1,1,1,Ondatra zibethicus,0.9964,0.0033,1
+E016 shipped,tuning-confirmation-v1,17-c0140,above + side,Cervus elaphus,Bos taurus,0,1,0,Equus caballus,0.5852,0.0151,1
+E016 shipped,tuning-confirmation-v1,17-c0142,above + side,Cervus elaphus,Alces alces,0,1,1,Cervus elaphus,0.336,0.1107,1
+E016 shipped,tuning-confirmation-v1,17-c0170,below + side,Felis catus,Felis catus,1,1,1,Mustela putorius,0.9265,0.0709,1
+E016 shipped,tuning-confirmation-v1,17-c0172,below + above,Felis catus,Felis catus,1,1,1,Canis familiaris,0.9491,0.0457,1
+E016 shipped,tuning-confirmation-v1,17-c0173,below + above,Felis catus,Felis catus,1,1,1,Martes foina,0.8328,0.0802,1
+E016 shipped,tuning-confirmation-v1,17-c0177,below + above,Felis catus,Felis catus,1,1,1,Lutra lutra,0.9495,0.0484,1
+E016 shipped,tuning-confirmation-v1,17-c0177,below + side,Felis catus,Felis catus,1,1,1,Lutra lutra,0.732,0.2134,1
+E016 shipped,tuning-confirmation-v1,17-c0177,above + side,Felis catus,Felis catus,1,1,1,Meles meles,0.8424,0.136,1
+E016 shipped,tuning-confirmation-v1,17-c0178,above + side,Felis catus,Felis catus,1,1,1,Phoca vitulina,0.5848,0.3288,1
+E016 shipped,tuning-confirmation-v1,17-c0185,above + side,Felis catus,Felis catus,1,1,1,Canis familiaris,0.9849,0.0149,1
+E016 shipped,tuning-confirmation-v1,17-c0186,below + side,Felis catus,Felis catus,1,1,1,Canis familiaris,0.9806,0.0193,1
+E016 shipped,tuning-confirmation-v1,17-c0187,below + above,Felis catus,Felis catus,1,1,1,Sciurus carolinensis,0.6722,0.1441,1
+E016 shipped,tuning-confirmation-v1,17-c0187,below + side,Felis catus,Felis catus,1,1,1,Sciurus carolinensis,0.6514,0.1843,1
+E016 shipped,tuning-confirmation-v1,17-c0187,above + side,Felis catus,Felis catus,1,1,1,Sciurus carolinensis,0.5162,0.1559,1
+E016 shipped,tuning-confirmation-v1,17-c0188,below + side,Felis catus,Felis catus,1,1,1,Lutra lutra,0.8328,0.1067,1
+E016 shipped,tuning-confirmation-v1,17-c0189,below + above,Felis catus,Felis catus,1,1,1,Mustela putorius,0.7988,0.1254,1
+E016 shipped,tuning-confirmation-v1,17-c0190,below + above,Felis catus,Felis catus,1,1,1,Sciurus vulgaris,0.9997,0.0003,1
+E016 shipped,tuning-confirmation-v1,17-c0190,below + side,Felis catus,Felis catus,1,1,1,Neogale vison,0.9993,0.0006,1
+E016 shipped,tuning-confirmation-v1,17-c0190,above + side,Felis catus,Felis catus,1,1,1,Sciurus carolinensis,0.9998,0.0002,1
+E016 shipped,tuning-confirmation-v1,17-c0191,above + side,Felis catus,Felis catus,1,1,1,Sciurus vulgaris,0.962,0.0336,1
+E016 shipped,tuning-confirmation-v1,17-c0192,below + above,Felis catus,Felis catus,1,1,1,Lutra lutra,0.9235,0.0756,1
+E016 shipped,tuning-confirmation-v1,17-c0193,below + above,Felis catus,Felis catus,1,1,1,Lutra lutra,0.943,0.0552,1
+E016 shipped,tuning-confirmation-v1,17-c0193,below + side,Felis catus,Felis catus,1,1,1,Oryctolagus cuniculus,0.9393,0.0564,1
+E016 shipped,tuning-confirmation-v1,17-c0193,above + side,Felis catus,Felis catus,1,1,1,Lutra lutra,0.9956,0.0043,1
+E016 shipped,tuning-confirmation-v1,17-c0194,below + above,Felis catus,Felis catus,1,1,1,Lutra lutra,0.9534,0.0465,1
+E016 shipped,tuning-confirmation-v1,17-c0194,below + side,Felis catus,Felis catus,1,1,1,Mustela putorius,0.9973,0.0026,1
+E016 shipped,tuning-confirmation-v1,17-c0194,above + side,Felis catus,Felis catus,1,1,1,Mustela putorius,0.988,0.0119,1
+E016 shipped,tuning-confirmation-v1,17-c0203,above + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.9663,0.0186,1
+E016 shipped,tuning-confirmation-v1,17-c0207,below + above,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.9844,0.0069,1
+E016 shipped,tuning-confirmation-v1,17-c0207,below + side,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.9879,0.0082,1
+E016 shipped,tuning-confirmation-v1,17-c0207,above + side,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.9851,0.0051,1
+E016 shipped,tuning-confirmation-v1,17-c0208,above + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.2085,0.5592,0
+E016 shipped,tuning-confirmation-v1,17-c0210,below + side,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.9663,0.0135,1
+E016 shipped,tuning-confirmation-v1,17-c0214,above + side,Meles meles,Meles meles,1,1,1,Martes foina,0.5015,0.0354,1
+E016 shipped,tuning-confirmation-v1,17-c0218,above + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.9519,0.0062,1
+E016 shipped,tuning-confirmation-v1,17-c0221,below + above,Meles meles,Meles meles,1,1,1,Lutra lutra,0.2775,0.5442,0
+E016 shipped,tuning-confirmation-v1,17-c0222,above + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.9023,0.0313,1
+E016 shipped,tuning-confirmation-v1,17-c0225,below + above,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.9309,0.0419,1
+E016 shipped,tuning-confirmation-v1,17-c0225,below + side,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.7975,0.1229,1
+E016 shipped,tuning-confirmation-v1,17-c0225,above + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.9806,0.0101,1
+E016 shipped,tuning-confirmation-v1,17-c0226,below + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.7766,0.1315,1
+E016 shipped,tuning-confirmation-v1,17-c0230,above + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.9759,0.0168,1
+E016 shipped,tuning-confirmation-v1,17-c0236,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9668,0.0239,1
+E016 shipped,tuning-confirmation-v1,17-c0240,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9105,0.0756,1
+E016 shipped,tuning-confirmation-v1,17-c0243,below + above,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.8785,0.0825,1
+E016 shipped,tuning-confirmation-v1,17-c0243,below + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.8955,0.0718,1
+E016 shipped,tuning-confirmation-v1,17-c0243,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.9034,0.0695,1
+E016 shipped,tuning-confirmation-v1,17-c0244,below + side,Ondatra zibethicus,Phoca vitulina,0,1,0,Lutra lutra,0.142,0.6527,0
+E016 shipped,tuning-confirmation-v1,17-c0245,below + above,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.1906,0.7211,0
+E016 shipped,tuning-confirmation-v1,17-c0245,below + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.3354,0.5822,0
+E016 shipped,tuning-confirmation-v1,17-c0245,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.6239,0.2242,1
+E016 shipped,tuning-confirmation-v1,17-c0246,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9592,0.0382,1
+E016 shipped,tuning-confirmation-v1,17-c0251,below + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9855,0.0125,1
+E016 shipped,tuning-confirmation-v1,17-c0254,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.876,0.0838,1
+E016 shipped,tuning-confirmation-v1,17-c0259,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9898,0.0084,1
+E016 shipped,tuning-confirmation-v1,17-c0260,below + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.5245,0.3138,1
+E016 shipped,tuning-confirmation-v1,17-c0263,above + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.5795,0.01,1
+E016 shipped,tuning-confirmation-v1,17-c0268,above + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.8932,0.0117,1
+E016 shipped,tuning-confirmation-v1,17-c0270,above + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.84,0.0494,1
+E016 shipped,tuning-confirmation-v1,17-c0275,below + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.6293,0.2991,1
+E016 shipped,tuning-confirmation-v1,17-c0282,above + side,Ovis aries,Ovis aries,1,1,1,Cervus elaphus,0.1923,0.5347,0
+E016 shipped,tuning-confirmation-v1,17-c0289,above + side,Ovis aries,Ovis aries,1,1,1,Alces alces,0.2125,0.4731,0
+E016 shipped,tuning-confirmation-v1,17-c0292,above + side,Ovis aries,Ovis aries,1,1,1,Capreolus capreolus,0.1975,0.7319,0
+E016 shipped,tuning-confirmation-v1,17-c0294,above + side,Ovis aries,Ovis aries,1,1,1,Bos taurus,0.6256,0.206,1
+E016 shipped,tuning-confirmation-v1,17-c0296,below + side,Ovis aries,Ovis aries,1,1,1,Phoca vitulina,0.2759,0.5404,0
+E016 shipped,tuning-confirmation-v1,17-c0297,above + side,Ovis aries,Ovis aries,1,1,1,Capreolus capreolus,0.7224,0.2237,1
+E016 shipped,tuning-confirmation-v1,17-c0306,above + side,Ovis aries,Ovis aries,1,1,1,Capreolus capreolus,0.5922,0.2049,1
+E016 shipped,tuning-confirmation-v1,17-c0312,below + above,Phoca vitulina,Phoca vitulina,1,1,1,Halichoerus grypus,0.7119,0.1782,1
+E016 shipped,tuning-confirmation-v1,17-c0313,above + side,Phoca vitulina,Phoca vitulina,1,1,1,Canis familiaris,0.3456,0.3607,0
+E016 shipped,tuning-confirmation-v1,17-c0335,below + side,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Sciurus vulgaris,0.8264,0.0863,1
+E016 shipped,tuning-confirmation-v1,17-c0348,above + side,Sus scrofa,Sus scrofa,1,1,1,Halichoerus grypus,0.7458,0.2187,1
+E016 shipped,tuning-confirmation-v1,17-c0350,above + side,Sus scrofa,Sus scrofa,1,1,1,Nyctereutes procyonoides,0.7525,0.1232,1
+E016 shipped,tuning-confirmation-v1,17-c0354,below + side,Sus scrofa,Sus scrofa,1,1,1,Bos taurus,0.4521,0.316,1
+E016 shipped,tuning-confirmation-v1,17-c0357,above + side,Sus scrofa,Sus scrofa,1,1,1,Nyctereutes procyonoides,0.7769,0.146,1
+E016 shipped,tuning-confirmation-v1,17-c0361,above + side,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,0.5241,0.277,1
+E016 shipped,tuning-confirmation-v1,17-c0365,above + side,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,0.8996,0.0231,1
+E016 shipped,tuning-confirmation-v1,17-c0366,below + side,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,0.9972,0.0027,1
+E016 shipped,tuning-confirmation-v1,17-c0367,below + above,Sus scrofa,Sus scrofa,1,1,1,Vulpes vulpes,0.2541,0.4922,0
+E016 shipped,tuning-confirmation-v1,17-c0373,below + above,Sus scrofa,Sus scrofa,1,1,1,Cervus elaphus,0.9983,0.001,1
+E016 shipped,tuning-confirmation-v1,17-c0376,above + side,Sus scrofa,Vulpes vulpes,0,1,0,Sus scrofa,0.177,0.5939,0
+E016 shipped,tuning-confirmation-v1,17-c0381,below + above,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,0.9746,0.0211,1
+E016 shipped,tuning-confirmation-v1,17-c0388,above + side,Vulpes vulpes,Canis familiaris,0,1,1,Vulpes vulpes,0.3821,0.4548,0
+E016 shipped,tuning-confirmation-v1,17-c0389,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.8491,0.1155,1
+E016 shipped,tuning-confirmation-v1,17-c0390,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9521,0.0467,1
+E016 shipped,tuning-confirmation-v1,17-c0391,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9784,0.0137,1
+E016 shipped,tuning-confirmation-v1,17-c0391,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9595,0.0097,1
+E016 shipped,tuning-confirmation-v1,17-c0391,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9874,0.0104,1
+E016 shipped,tuning-confirmation-v1,17-c0392,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.7587,0.1664,1
+E016 shipped,tuning-confirmation-v1,17-c0393,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9758,0.0146,1
+E016 shipped,tuning-confirmation-v1,17-c0395,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.8526,0.1225,1
+E016 shipped,tuning-confirmation-v1,17-c0397,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9742,0.0213,1
+E016 shipped,tuning-confirmation-v1,17-c0398,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.7077,0.1814,1
+E016 shipped,tuning-confirmation-v1,17-c0398,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.6768,0.1851,1
+E016 shipped,tuning-confirmation-v1,17-c0398,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.8832,0.0765,1
+E016 shipped,tuning-confirmation-v1,17-c0399,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9353,0.0519,1
+E016 shipped,tuning-confirmation-v1,17-c0399,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.8887,0.0678,1
+E016 shipped,tuning-confirmation-v1,17-c0399,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9005,0.0403,1
+E016 shipped,tuning-confirmation-v1,17-c0401,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.7923,0.1891,1
+E016 shipped,tuning-confirmation-v1,17-c0401,below + side,Vulpes vulpes,Martes martes,0,1,0,Vulpes vulpes,0.234,0.1034,1
+E016 shipped,tuning-confirmation-v1,17-c0401,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9556,0.0303,1
+E016 shipped,tuning-confirmation-v1,17-c0402,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.97,0.0269,1
+E016 shipped,tuning-confirmation-v1,17-c0402,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.8461,0.0453,1
+E016 shipped,tuning-confirmation-v1,17-c0402,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9005,0.0504,1
+E016 shipped,tuning-confirmation-v1,17-c0403,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Phoca vitulina,0.3713,0.5988,0
+E016 shipped,tuning-confirmation-v1,17-c0404,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Felis catus,0.9376,0.0563,1
+E016 shipped,tuning-confirmation-v1,17-c0405,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.8028,0.1956,1
+E016 shipped,tuning-confirmation-v1,17-c0405,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.8683,0.0822,1
+E016 shipped,tuning-confirmation-v1,17-c0405,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.861,0.1005,1
+E016 shipped,tuning-confirmation-v1,17-c0406,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9367,0.061,1
+E016 shipped,tuning-confirmation-v1,17-c0406,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.5402,0.403,1
+E016 shipped,tuning-confirmation-v1,17-c0406,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Felis catus,0.7649,0.2178,1
+E016 shipped,tuning-confirmation-v1,17-c0410,above + side,Vulpes vulpes,Sus scrofa,0,1,0,Bos taurus,0.2354,0.5326,0
+E017,tuning-strangers-v1,17-s0005,above + side,Alouatta palliata,Felis catus,0,0,0,Erinaceus europaeus,0.0024,0.9786,0
+E017,tuning-strangers-v1,17-s0007,above + side,Aplodontia rufa,Ondatra zibethicus,0,0,0,Castor fiber,0.0475,0.9432,0
+E017,tuning-strangers-v1,17-s0012,above + side,Atelerix algirus,Erinaceus europaeus,0,0,0,Nyctereutes procyonoides,0.62,0.3457,1
+E017,tuning-strangers-v1,17-s0013,above + side,Axis axis,Cervus elaphus,0,0,0,Capreolus capreolus,0.0877,0.8316,0
+E017,tuning-strangers-v1,17-s0015,below + side,Axis axis,Bos taurus,0,0,0,Ovis aries,0.5886,0.1511,1
+E017,tuning-strangers-v1,17-s0016,below + above,Axis axis,Cervus elaphus,0,0,0,Ovis aries,0.422,0.5182,0
+E017,tuning-strangers-v1,17-s0017,below + side,Axis porcinus,Capreolus capreolus,0,0,0,Cervus elaphus,0.4258,0.5273,0
+E017,tuning-strangers-v1,17-s0035,above + side,Capra hircus,Ovis aries,0,0,0,Bos taurus,0.9502,0.043,1
+E017,tuning-strangers-v1,17-s0051,above + side,Capricornis crispus,Capreolus capreolus,0,0,0,Ovis aries,0.1574,0.7133,0
+E017,tuning-strangers-v1,17-s0055,below + side,Castor canadensis,Castor fiber,0,0,0,Ondatra zibethicus,0.1304,0.8639,0
+E017,tuning-strangers-v1,17-s0057,below + above,Cavia aperea,Oryctolagus cuniculus,0,0,0,Lepus europaeus,0.0574,0.8871,0
+E017,tuning-strangers-v1,17-s0057,below + side,Cavia aperea,Ondatra zibethicus,0,0,0,Rattus norvegicus,0.0937,0.8207,0
+E017,tuning-strangers-v1,17-s0057,above + side,Cavia aperea,Rattus norvegicus,0,0,0,Ondatra zibethicus,0.0814,0.8387,0
+E017,tuning-strangers-v1,17-s0059,below + above,Cavia aperea,Ondatra zibethicus,0,0,0,Oryctolagus cuniculus,0.1503,0.8054,0
+E017,tuning-strangers-v1,17-s0059,below + side,Cavia aperea,Ondatra zibethicus,0,0,0,Rattus norvegicus,0.0987,0.8604,0
+E017,tuning-strangers-v1,17-s0059,above + side,Cavia aperea,Oryctolagus cuniculus,0,0,0,Lepus europaeus,0.0279,0.8829,0
+E017,tuning-strangers-v1,17-s0060,below + side,Cavia aperea,Oryctolagus cuniculus,0,0,0,Lepus europaeus,0.0442,0.9262,0
+E017,tuning-strangers-v1,17-s0061,above + side,Cavia fulgida,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.1984,0.6671,0
+E017,tuning-strangers-v1,17-s0063,below + above,Cavia porcellus,Castor fiber,0,0,0,Ondatra zibethicus,0.01,0.9694,0
+E017,tuning-strangers-v1,17-s0065,below + above,Cavia porcellus,Ondatra zibethicus,0,0,0,Rattus norvegicus,0.0349,0.9453,0
+E017,tuning-strangers-v1,17-s0065,below + side,Cavia porcellus,Ondatra zibethicus,0,0,0,Rattus norvegicus,0.0363,0.9233,0
+E017,tuning-strangers-v1,17-s0065,above + side,Cavia porcellus,Ondatra zibethicus,0,0,0,Rattus norvegicus,0.0563,0.927,0
+E017,tuning-strangers-v1,17-s0075,below + above,Cervus canadensis,Cervus elaphus,0,0,0,Alces alces,0.2294,0.7301,0
+E017,tuning-strangers-v1,17-s0079,above + side,Coendou baturitensis,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.0672,0.864,0
+E017,tuning-strangers-v1,17-s0081,above + side,Coendou longicaudatus,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.0272,0.9368,0
+E017,tuning-strangers-v1,17-s0084,below + above,Coendou mexicanus,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.0219,0.9587,0
+E017,tuning-strangers-v1,17-s0084,below + side,Coendou mexicanus,Ondatra zibethicus,0,0,0,Erinaceus europaeus,0.0022,0.9882,0
+E017,tuning-strangers-v1,17-s0084,above + side,Coendou mexicanus,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.0121,0.9781,0
+E017,tuning-strangers-v1,17-s0086,below + side,Coendou quichua,Sciurus carolinensis,0,0,0,Rattus norvegicus,0.017,0.9404,0
+E017,tuning-strangers-v1,17-s0087,below + side,Coendou spinosus,Ondatra zibethicus,0,0,0,Sciurus carolinensis,0.0139,0.9787,0
+E017,tuning-strangers-v1,17-s0095,below + above,Conepatus leuconotus,Erinaceus europaeus,0,0,0,Plecotus auritus,0.0452,0.8824,0
+E017,tuning-strangers-v1,17-s0096,below + above,Conepatus leuconotus,Martes foina,0,0,0,Mustela putorius,0.1051,0.6972,0
+E017,tuning-strangers-v1,17-s0096,below + side,Conepatus leuconotus,Mustela putorius,0,0,0,Neogale vison,0.1784,0.6267,0
+E017,tuning-strangers-v1,17-s0096,above + side,Conepatus leuconotus,Mustela putorius,0,0,0,Neogale vison,0.2564,0.5241,0
+E017,tuning-strangers-v1,17-s0097,below + side,Conepatus leuconotus,Neogale vison,0,0,0,Lutra lutra,0.0932,0.8644,0
+E017,tuning-strangers-v1,17-s0098,below + above,Conepatus leuconotus,Neogale vison,0,0,0,Martes foina,0.0372,0.9517,0
+E017,tuning-strangers-v1,17-s0098,below + side,Conepatus leuconotus,Neogale vison,0,0,0,Martes foina,0.048,0.9325,0
+E017,tuning-strangers-v1,17-s0098,above + side,Conepatus leuconotus,Neogale vison,0,0,0,Martes foina,0.0311,0.9415,0
+E017,tuning-strangers-v1,17-s0106,above + side,Ctenomys australis,Rattus norvegicus,0,0,0,Pipistrellus pipistrellus,0.0264,0.961,0
+E017,tuning-strangers-v1,17-s0108,below + side,Cynomys ludovicianus,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.0006,0.9983,0
+E017,tuning-strangers-v1,17-s0113,above + side,Dasyprocta fuliginosa,Sciurus vulgaris,0,0,0,Sciurus carolinensis,0.0221,0.9101,0
+E017,tuning-strangers-v1,17-s0122,above + side,Delphinapterus leucas,Alces alces,0,0,0,Sus scrofa,0.0613,0.9179,0
+E017,tuning-strangers-v1,17-s0130,below + side,Eptesicus fuscus,Pipistrellus pipistrellus,0,0,0,Plecotus auritus,0.0679,0.8837,0
+E017,tuning-strangers-v1,17-s0138,above + side,Geomys attwateri,Ondatra zibethicus,0,0,0,Rattus norvegicus,0.1566,0.7249,0
+E017,tuning-strangers-v1,17-s0142,below + side,Georychus capensis,Ondatra zibethicus,0,0,0,Rattus norvegicus,0.0389,0.9349,0
+E017,tuning-strangers-v1,17-s0148,below + above,Ictidomys tridecemlineatus,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.1803,0.6707,0
+E017,tuning-strangers-v1,17-s0150,below + above,Lagostomus maximus,Castor fiber,0,0,0,Ondatra zibethicus,0.004,0.9839,0
+E017,tuning-strangers-v1,17-s0150,below + side,Lagostomus maximus,Lepus europaeus,0,0,0,Oryctolagus cuniculus,0.0152,0.9466,0
+E017,tuning-strangers-v1,17-s0150,above + side,Lagostomus maximus,Lepus europaeus,0,0,0,Oryctolagus cuniculus,0.0063,0.9723,0
+E017,tuning-strangers-v1,17-s0153,below + side,Leopardus geoffroyi,Felis catus,0,0,0,Lutra lutra,0.2664,0.7101,0
+E017,tuning-strangers-v1,17-s0163,below + above,Lycalopex culpaeus,Vulpes vulpes,0,0,0,Nyctereutes procyonoides,0.9336,0.0481,1
+E017,tuning-strangers-v1,17-s0163,below + side,Lycalopex culpaeus,Vulpes vulpes,0,0,0,Nyctereutes procyonoides,0.8086,0.1412,1
+E017,tuning-strangers-v1,17-s0163,above + side,Lycalopex culpaeus,Vulpes vulpes,0,0,0,Nyctereutes procyonoides,0.8806,0.0779,1
+E017,tuning-strangers-v1,17-s0167,below + above,Lycalopex grisea,Vulpes vulpes,0,0,0,Nyctereutes procyonoides,0.7569,0.1226,1
+E017,tuning-strangers-v1,17-s0167,below + side,Lycalopex grisea,Vulpes vulpes,0,0,0,Nyctereutes procyonoides,0.5251,0.2974,1
+E017,tuning-strangers-v1,17-s0167,above + side,Lycalopex grisea,Vulpes vulpes,0,0,0,Nyctereutes procyonoides,0.5832,0.2377,1
+E017,tuning-strangers-v1,17-s0168,above + side,Lycalopex gymnocerca,Vulpes vulpes,0,0,0,Canis familiaris,0.8066,0.1456,1
+E017,tuning-strangers-v1,17-s0169,below + above,Lycalopex gymnocerca,Vulpes vulpes,0,0,0,Nyctereutes procyonoides,0.5506,0.1973,1
+E017,tuning-strangers-v1,17-s0172,below + above,Lycalopex sechurae,Canis familiaris,0,0,0,Vulpes vulpes,0.0715,0.8604,0
+E017,tuning-strangers-v1,17-s0172,below + side,Lycalopex sechurae,Canis familiaris,0,0,0,Vulpes vulpes,0.091,0.7548,0
+E017,tuning-strangers-v1,17-s0172,above + side,Lycalopex sechurae,Canis familiaris,0,0,0,Nyctereutes procyonoides,0.0236,0.9089,0
+E017,tuning-strangers-v1,17-s0179,below + above,Mallomys istapantap,Ondatra zibethicus,0,0,0,Rattus norvegicus,0.0447,0.904,0
+E017,tuning-strangers-v1,17-s0188,below + above,Megascapheus umbrinus,Ondatra zibethicus,0,0,0,Rattus norvegicus,0.0602,0.9303,0
+E017,tuning-strangers-v1,17-s0189,below + above,Meles anakuma,Meles meles,0,0,0,Nyctereutes procyonoides,0.3981,0.4436,0
+E017,tuning-strangers-v1,17-s0192,below + above,Melogale subaurantiaca,Martes martes,0,0,0,Martes foina,0.4613,0.1963,1
+E017,tuning-strangers-v1,17-s0193,below + above,Melogale subaurantiaca,Martes foina,0,0,0,Martes martes,0.0441,0.8932,0
+E017,tuning-strangers-v1,17-s0193,below + side,Melogale subaurantiaca,Martes martes,0,0,0,Martes foina,0.077,0.827,0
+E017,tuning-strangers-v1,17-s0193,above + side,Melogale subaurantiaca,Martes martes,0,0,0,Martes foina,0.0688,0.8277,0
+E017,tuning-strangers-v1,17-s0200,above + side,Mustela richardsonii,Mustela nivalis,0,0,0,Mustela erminea,0.5165,0.3536,1
+E017,tuning-strangers-v1,17-s0213,below + side,Oryx leucoryx,Ovis aries,0,0,0,Bos taurus,0.4349,0.446,0
+E017,tuning-strangers-v1,17-s0215,below + side,Osphranter robustus,Nyctereutes procyonoides,0,0,0,Vulpes vulpes,0.005,0.9741,0
+E017,tuning-strangers-v1,17-s0216,above + side,Osphranter robustus,Pipistrellus pipistrellus,0,0,0,Erinaceus europaeus,0.0007,0.9969,0
+E017,tuning-strangers-v1,17-s0232,below + side,Pekania pennanti,Meles meles,0,0,0,Lutra lutra,0.2522,0.4846,0
+E017,tuning-strangers-v1,17-s0237,above + side,Perameles nasuta,Erinaceus europaeus,0,0,0,Talpa europaea,0.0217,0.9698,0
+E017,tuning-strangers-v1,17-s0248,above + side,Pteropus mariannus,Martes martes,0,0,0,Lutra lutra,0.0044,0.9644,0
+E017,tuning-strangers-v1,17-s0262,below + above,Spilogale angustifrons,Neogale vison,0,0,0,Mustela nivalis,0.3703,0.4867,0
+E017,tuning-strangers-v1,17-s0267,below + above,Sylvicapra grimmia,Ovis aries,0,0,0,Capreolus capreolus,0.5897,0.3429,1
+E017,tuning-strangers-v1,17-s0276,above + side,Tapirus terrestris,Sus scrofa,0,0,0,Bos taurus,0.0164,0.9448,0
+E017,tuning-strangers-v1,17-s0277,above + side,Tapirus terrestris,Equus caballus,0,0,0,Bos taurus,0.0252,0.9238,0
+untrained,tuning-strangers-v1,17-s0005,above + side,Alouatta palliata,Felis catus,0,0,0,Phoca vitulina,0.2233,0.7566,0
+untrained,tuning-strangers-v1,17-s0007,above + side,Aplodontia rufa,Ondatra zibethicus,0,0,0,Rattus norvegicus,0.9066,0.0921,1
+untrained,tuning-strangers-v1,17-s0012,above + side,Atelerix algirus,Erinaceus europaeus,0,0,0,Nyctereutes procyonoides,0.8467,0.118,1
+untrained,tuning-strangers-v1,17-s0013,above + side,Axis axis,Ovis aries,0,0,0,Cervus elaphus,0.0968,0.8262,0
+untrained,tuning-strangers-v1,17-s0015,below + side,Axis axis,Ovis aries,0,0,0,Bos taurus,0.5994,0.2453,1
+untrained,tuning-strangers-v1,17-s0016,below + above,Axis axis,Cervus elaphus,0,0,0,Ovis aries,0.0432,0.9011,0
+untrained,tuning-strangers-v1,17-s0017,below + side,Axis porcinus,Ovis aries,0,0,0,Capreolus capreolus,0.1904,0.6182,0
+untrained,tuning-strangers-v1,17-s0035,above + side,Capra hircus,Ovis aries,0,0,0,Capreolus capreolus,0.2069,0.7009,0
+untrained,tuning-strangers-v1,17-s0051,above + side,Capricornis crispus,Capreolus capreolus,0,0,0,Ovis aries,0.2099,0.6309,0
+untrained,tuning-strangers-v1,17-s0055,below + side,Castor canadensis,Ondatra zibethicus,0,0,0,Sciurus carolinensis,0.03,0.9532,0
+untrained,tuning-strangers-v1,17-s0057,below + above,Cavia aperea,Oryctolagus cuniculus,0,0,0,Lepus europaeus,0.3844,0.5829,0
+untrained,tuning-strangers-v1,17-s0057,below + side,Cavia aperea,Ondatra zibethicus,0,0,0,Oryctolagus cuniculus,0.2041,0.6827,0
+untrained,tuning-strangers-v1,17-s0057,above + side,Cavia aperea,Oryctolagus cuniculus,0,0,0,Sciurus carolinensis,0.1128,0.7379,0
+untrained,tuning-strangers-v1,17-s0059,below + above,Cavia aperea,Oryctolagus cuniculus,0,0,0,Ondatra zibethicus,0.0748,0.8682,0
+untrained,tuning-strangers-v1,17-s0059,below + side,Cavia aperea,Ondatra zibethicus,0,0,0,Oryctolagus cuniculus,0.0467,0.9504,0
+untrained,tuning-strangers-v1,17-s0059,above + side,Cavia aperea,Oryctolagus cuniculus,0,0,0,Lepus europaeus,0.0478,0.9116,0
+untrained,tuning-strangers-v1,17-s0060,below + side,Cavia aperea,Oryctolagus cuniculus,0,0,0,Ondatra zibethicus,0.2216,0.6855,0
+untrained,tuning-strangers-v1,17-s0061,above + side,Cavia fulgida,Sciurus vulgaris,0,0,0,Sciurus carolinensis,0.2298,0.5913,0
+untrained,tuning-strangers-v1,17-s0063,below + above,Cavia porcellus,Ondatra zibethicus,0,0,0,Castor fiber,0.094,0.8552,0
+untrained,tuning-strangers-v1,17-s0065,below + above,Cavia porcellus,Ondatra zibethicus,0,0,0,Rattus norvegicus,0.5855,0.413,1
+untrained,tuning-strangers-v1,17-s0065,below + side,Cavia porcellus,Ondatra zibethicus,0,0,0,Oryctolagus cuniculus,0.5926,0.4002,1
+untrained,tuning-strangers-v1,17-s0065,above + side,Cavia porcellus,Ondatra zibethicus,0,0,0,Sciurus carolinensis,0.0492,0.9352,0
+untrained,tuning-strangers-v1,17-s0075,below + above,Cervus canadensis,Cervus elaphus,0,0,0,Ovis aries,0.1954,0.6702,0
+untrained,tuning-strangers-v1,17-s0079,above + side,Coendou baturitensis,Sciurus vulgaris,0,0,0,Sciurus carolinensis,0.0261,0.9136,0
+untrained,tuning-strangers-v1,17-s0081,above + side,Coendou longicaudatus,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.0253,0.9564,0
+untrained,tuning-strangers-v1,17-s0084,below + above,Coendou mexicanus,Sciurus carolinensis,0,0,0,Oryctolagus cuniculus,0.0127,0.9696,0
+untrained,tuning-strangers-v1,17-s0084,below + side,Coendou mexicanus,Ondatra zibethicus,0,0,0,Oryctolagus cuniculus,0.0262,0.9481,0
+untrained,tuning-strangers-v1,17-s0084,above + side,Coendou mexicanus,Sciurus carolinensis,0,0,0,Oryctolagus cuniculus,0.1091,0.851,0
+untrained,tuning-strangers-v1,17-s0086,below + side,Coendou quichua,Ondatra zibethicus,0,0,0,Sciurus carolinensis,0.1278,0.8497,0
+untrained,tuning-strangers-v1,17-s0087,below + side,Coendou spinosus,Ondatra zibethicus,0,0,0,Sciurus carolinensis,0.0661,0.902,0
+untrained,tuning-strangers-v1,17-s0095,below + above,Conepatus leuconotus,Erinaceus europaeus,0,0,0,Mustela erminea,0.5602,0.3642,1
+untrained,tuning-strangers-v1,17-s0096,below + above,Conepatus leuconotus,Mustela putorius,0,0,0,Lutra lutra,0.3869,0.1057,1
+untrained,tuning-strangers-v1,17-s0096,below + side,Conepatus leuconotus,Lutra lutra,0,0,0,Mustela putorius,0.2824,0.4404,0
+untrained,tuning-strangers-v1,17-s0096,above + side,Conepatus leuconotus,Mustela putorius,0,0,0,Martes foina,0.3302,0.1348,1
+untrained,tuning-strangers-v1,17-s0097,below + side,Conepatus leuconotus,Lutra lutra,0,0,0,Martes martes,0.1953,0.4388,0
+untrained,tuning-strangers-v1,17-s0098,below + above,Conepatus leuconotus,Neogale vison,0,0,0,Martes foina,0.396,0.1126,1
+untrained,tuning-strangers-v1,17-s0098,below + side,Conepatus leuconotus,Neogale vison,0,0,0,Martes foina,0.2286,0.3313,0
+untrained,tuning-strangers-v1,17-s0098,above + side,Conepatus leuconotus,Martes foina,0,0,0,Neogale vison,0.3423,0.0658,1
+untrained,tuning-strangers-v1,17-s0106,above + side,Ctenomys australis,Rattus norvegicus,0,0,0,Ondatra zibethicus,0.3339,0.6298,0
+untrained,tuning-strangers-v1,17-s0108,below + side,Cynomys ludovicianus,Ondatra zibethicus,0,0,0,Rattus norvegicus,0.0198,0.9759,0
+untrained,tuning-strangers-v1,17-s0113,above + side,Dasyprocta fuliginosa,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.2165,0.5828,0
+untrained,tuning-strangers-v1,17-s0122,above + side,Delphinapterus leucas,Alces alces,0,0,0,Equus caballus,0.4362,0.4229,1
+untrained,tuning-strangers-v1,17-s0130,below + side,Eptesicus fuscus,Mustela nivalis,0,0,0,Plecotus auritus,0.3187,0.0374,1
+untrained,tuning-strangers-v1,17-s0138,above + side,Geomys attwateri,Ondatra zibethicus,0,0,0,Rattus norvegicus,0.2828,0.5709,0
+untrained,tuning-strangers-v1,17-s0142,below + side,Georychus capensis,Ondatra zibethicus,0,0,0,Rattus norvegicus,0.2213,0.7377,0
+untrained,tuning-strangers-v1,17-s0148,below + above,Ictidomys tridecemlineatus,Rattus norvegicus,0,0,0,Sciurus vulgaris,0.1883,0.6773,0
+untrained,tuning-strangers-v1,17-s0150,below + above,Lagostomus maximus,Ondatra zibethicus,0,0,0,Oryctolagus cuniculus,0.0283,0.9576,0
+untrained,tuning-strangers-v1,17-s0150,below + side,Lagostomus maximus,Ondatra zibethicus,0,0,0,Oryctolagus cuniculus,0.1441,0.7853,0
+untrained,tuning-strangers-v1,17-s0150,above + side,Lagostomus maximus,Oryctolagus cuniculus,0,0,0,Lepus europaeus,0.0509,0.9151,0
+untrained,tuning-strangers-v1,17-s0153,below + side,Leopardus geoffroyi,Felis catus,0,0,0,Nyctereutes procyonoides,0.5667,0.3694,1
+untrained,tuning-strangers-v1,17-s0163,below + above,Lycalopex culpaeus,Vulpes vulpes,0,0,0,Nyctereutes procyonoides,0.8914,0.0665,1
+untrained,tuning-strangers-v1,17-s0163,below + side,Lycalopex culpaeus,Vulpes vulpes,0,0,0,Nyctereutes procyonoides,0.8665,0.1016,1
+untrained,tuning-strangers-v1,17-s0163,above + side,Lycalopex culpaeus,Vulpes vulpes,0,0,0,Nyctereutes procyonoides,0.9261,0.0414,1
+untrained,tuning-strangers-v1,17-s0167,below + above,Lycalopex grisea,Vulpes vulpes,0,0,0,Nyctereutes procyonoides,0.5974,0.2602,1
+untrained,tuning-strangers-v1,17-s0167,below + side,Lycalopex grisea,Vulpes vulpes,0,0,0,Nyctereutes procyonoides,0.5363,0.3103,1
+untrained,tuning-strangers-v1,17-s0167,above + side,Lycalopex grisea,Vulpes vulpes,0,0,0,Nyctereutes procyonoides,0.431,0.3985,1
+untrained,tuning-strangers-v1,17-s0168,above + side,Lycalopex gymnocerca,Vulpes vulpes,0,0,0,Nyctereutes procyonoides,0.4743,0.2412,1
+untrained,tuning-strangers-v1,17-s0169,below + above,Lycalopex gymnocerca,Nyctereutes procyonoides,0,0,0,Vulpes vulpes,0.416,0.2101,1
+untrained,tuning-strangers-v1,17-s0172,below + above,Lycalopex sechurae,Vulpes vulpes,0,0,0,Canis familiaris,0.0251,0.9366,0
+untrained,tuning-strangers-v1,17-s0172,below + side,Lycalopex sechurae,Vulpes vulpes,0,0,0,Nyctereutes procyonoides,0.1611,0.6492,0
+untrained,tuning-strangers-v1,17-s0172,above + side,Lycalopex sechurae,Nyctereutes procyonoides,0,0,0,Vulpes vulpes,0.0477,0.8951,0
+untrained,tuning-strangers-v1,17-s0179,below + above,Mallomys istapantap,Rattus norvegicus,0,0,0,Ondatra zibethicus,0.1698,0.6994,0
+untrained,tuning-strangers-v1,17-s0188,below + above,Megascapheus umbrinus,Ondatra zibethicus,0,0,0,Rattus norvegicus,0.4804,0.4668,1
+untrained,tuning-strangers-v1,17-s0189,below + above,Meles anakuma,Meles meles,0,0,0,Lutra lutra,0.0395,0.916,0
+untrained,tuning-strangers-v1,17-s0192,below + above,Melogale subaurantiaca,Martes martes,0,0,0,Martes foina,0.5862,0.2009,1
+untrained,tuning-strangers-v1,17-s0193,below + above,Melogale subaurantiaca,Nyctereutes procyonoides,0,0,0,Vulpes vulpes,0.0889,0.8143,0
+untrained,tuning-strangers-v1,17-s0193,below + side,Melogale subaurantiaca,Nyctereutes procyonoides,0,0,0,Vulpes vulpes,0.0341,0.8686,0
+untrained,tuning-strangers-v1,17-s0193,above + side,Melogale subaurantiaca,Martes martes,0,0,0,Martes foina,0.4679,0.3818,1
+untrained,tuning-strangers-v1,17-s0200,above + side,Mustela richardsonii,Mustela nivalis,0,0,0,Mustela erminea,0.7539,0.0338,1
+untrained,tuning-strangers-v1,17-s0213,below + side,Oryx leucoryx,Ovis aries,0,0,0,Equus caballus,0.1046,0.8258,0
+untrained,tuning-strangers-v1,17-s0215,below + side,Osphranter robustus,Nyctereutes procyonoides,0,0,0,Vulpes vulpes,0.0185,0.9521,0
+untrained,tuning-strangers-v1,17-s0216,above + side,Osphranter robustus,Nyctereutes procyonoides,0,0,0,Sus scrofa,0.0025,0.995,0
+untrained,tuning-strangers-v1,17-s0232,below + side,Pekania pennanti,Meles meles,0,0,0,Lutra lutra,0.4007,0.5243,0
+untrained,tuning-strangers-v1,17-s0237,above + side,Perameles nasuta,Erinaceus europaeus,0,0,0,Talpa europaea,0.5091,0.3357,1
+untrained,tuning-strangers-v1,17-s0248,above + side,Pteropus mariannus,Erinaceus europaeus,0,0,0,Martes martes,0.295,0.2704,1
+untrained,tuning-strangers-v1,17-s0262,below + above,Spilogale angustifrons,Mustela nivalis,0,0,0,Neogale vison,0.6222,0.0096,1
+untrained,tuning-strangers-v1,17-s0267,below + above,Sylvicapra grimmia,Ovis aries,0,0,0,Sus scrofa,0.1728,0.785,0
+untrained,tuning-strangers-v1,17-s0276,above + side,Tapirus terrestris,Sus scrofa,0,0,0,Equus caballus,0.1698,0.7625,0
+untrained,tuning-strangers-v1,17-s0277,above + side,Tapirus terrestris,Bos taurus,0,0,0,Equus caballus,0.1399,0.7162,0
+E016 shipped,tuning-strangers-v1,17-s0005,above + side,Alouatta palliata,Felis catus,0,0,0,Canis familiaris,0.2558,0.708,0
+E016 shipped,tuning-strangers-v1,17-s0007,above + side,Aplodontia rufa,Ondatra zibethicus,0,0,0,Castor fiber,0.7208,0.1955,1
+E016 shipped,tuning-strangers-v1,17-s0012,above + side,Atelerix algirus,Erinaceus europaeus,0,0,0,Martes martes,0.7437,0.2147,1
+E016 shipped,tuning-strangers-v1,17-s0013,above + side,Axis axis,Ovis aries,0,0,0,Cervus elaphus,0.2463,0.6069,0
+E016 shipped,tuning-strangers-v1,17-s0015,below + side,Axis axis,Bos taurus,0,0,0,Cervus elaphus,0.2168,0.4074,0
+E016 shipped,tuning-strangers-v1,17-s0016,below + above,Axis axis,Cervus elaphus,0,0,0,Bos taurus,0.1876,0.4083,0
+E016 shipped,tuning-strangers-v1,17-s0017,below + side,Axis porcinus,Ovis aries,0,0,0,Capreolus capreolus,0.1763,0.6238,0
+E016 shipped,tuning-strangers-v1,17-s0035,above + side,Capra hircus,Ovis aries,0,0,0,Capreolus capreolus,0.4715,0.3716,1
+E016 shipped,tuning-strangers-v1,17-s0051,above + side,Capricornis crispus,Ovis aries,0,0,0,Bos taurus,0.657,0.164,1
+E016 shipped,tuning-strangers-v1,17-s0055,below + side,Castor canadensis,Ondatra zibethicus,0,0,0,Castor fiber,0.6004,0.3801,1
+E016 shipped,tuning-strangers-v1,17-s0057,below + above,Cavia aperea,Ondatra zibethicus,0,0,0,Oryctolagus cuniculus,0.1313,0.6438,0
+E016 shipped,tuning-strangers-v1,17-s0057,below + side,Cavia aperea,Ondatra zibethicus,0,0,0,Rattus norvegicus,0.4152,0.3455,1
+E016 shipped,tuning-strangers-v1,17-s0057,above + side,Cavia aperea,Rattus norvegicus,0,0,0,Sciurus carolinensis,0.5315,0.361,1
+E016 shipped,tuning-strangers-v1,17-s0059,below + above,Cavia aperea,Ondatra zibethicus,0,0,0,Castor fiber,0.5551,0.3634,1
+E016 shipped,tuning-strangers-v1,17-s0059,below + side,Cavia aperea,Ondatra zibethicus,0,0,0,Castor fiber,0.3305,0.5641,0
+E016 shipped,tuning-strangers-v1,17-s0059,above + side,Cavia aperea,Oryctolagus cuniculus,0,0,0,Lepus europaeus,0.23,0.3454,0
+E016 shipped,tuning-strangers-v1,17-s0060,below + side,Cavia aperea,Oryctolagus cuniculus,0,0,0,Lepus europaeus,0.6693,0.1058,1
+E016 shipped,tuning-strangers-v1,17-s0061,above + side,Cavia fulgida,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.5597,0.2392,1
+E016 shipped,tuning-strangers-v1,17-s0063,below + above,Cavia porcellus,Ondatra zibethicus,0,0,0,Castor fiber,0.7316,0.251,1
+E016 shipped,tuning-strangers-v1,17-s0065,below + above,Cavia porcellus,Ondatra zibethicus,0,0,0,Sciurus carolinensis,0.3067,0.5734,0
+E016 shipped,tuning-strangers-v1,17-s0065,below + side,Cavia porcellus,Ondatra zibethicus,0,0,0,Sciurus carolinensis,0.0419,0.9028,0
+E016 shipped,tuning-strangers-v1,17-s0065,above + side,Cavia porcellus,Ondatra zibethicus,0,0,0,Sciurus carolinensis,0.15,0.6854,0
+E016 shipped,tuning-strangers-v1,17-s0075,below + above,Cervus canadensis,Alces alces,0,0,0,Cervus elaphus,0.2754,0.2074,1
+E016 shipped,tuning-strangers-v1,17-s0079,above + side,Coendou baturitensis,Sciurus vulgaris,0,0,0,Sciurus carolinensis,0.3358,0.4532,0
+E016 shipped,tuning-strangers-v1,17-s0081,above + side,Coendou longicaudatus,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.8885,0.0741,1
+E016 shipped,tuning-strangers-v1,17-s0084,below + above,Coendou mexicanus,Sciurus carolinensis,0,0,0,Rattus norvegicus,0.1445,0.7565,0
+E016 shipped,tuning-strangers-v1,17-s0084,below + side,Coendou mexicanus,Sciurus carolinensis,0,0,0,Rattus norvegicus,0.0747,0.8555,0
+E016 shipped,tuning-strangers-v1,17-s0084,above + side,Coendou mexicanus,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.3057,0.5968,0
+E016 shipped,tuning-strangers-v1,17-s0086,below + side,Coendou quichua,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.2106,0.7192,0
+E016 shipped,tuning-strangers-v1,17-s0087,below + side,Coendou spinosus,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.4395,0.4816,0
+E016 shipped,tuning-strangers-v1,17-s0095,below + above,Conepatus leuconotus,Erinaceus europaeus,0,0,0,Talpa europaea,0.8618,0.0669,1
+E016 shipped,tuning-strangers-v1,17-s0096,below + above,Conepatus leuconotus,Martes foina,0,0,0,Neogale vison,0.3562,0.05,1
+E016 shipped,tuning-strangers-v1,17-s0096,below + side,Conepatus leuconotus,Lutra lutra,0,0,0,Meles meles,0.3594,0.1795,1
+E016 shipped,tuning-strangers-v1,17-s0096,above + side,Conepatus leuconotus,Martes foina,0,0,0,Mustela putorius,0.4972,0.0268,1
+E016 shipped,tuning-strangers-v1,17-s0097,below + side,Conepatus leuconotus,Neogale vison,0,0,0,Lutra lutra,0.2288,0.1891,1
+E016 shipped,tuning-strangers-v1,17-s0098,below + above,Conepatus leuconotus,Neogale vison,0,0,0,Martes foina,0.434,0.0315,1
+E016 shipped,tuning-strangers-v1,17-s0098,below + side,Conepatus leuconotus,Neogale vison,0,0,0,Martes foina,0.3246,0.048,1
+E016 shipped,tuning-strangers-v1,17-s0098,above + side,Conepatus leuconotus,Neogale vison,0,0,0,Martes foina,0.4723,0.0097,1
+E016 shipped,tuning-strangers-v1,17-s0106,above + side,Ctenomys australis,Ondatra zibethicus,0,0,0,Rattus norvegicus,0.3567,0.2027,1
+E016 shipped,tuning-strangers-v1,17-s0108,below + side,Cynomys ludovicianus,Oryctolagus cuniculus,0,0,0,Ondatra zibethicus,0.1932,0.6535,0
+E016 shipped,tuning-strangers-v1,17-s0113,above + side,Dasyprocta fuliginosa,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.4644,0.402,1
+E016 shipped,tuning-strangers-v1,17-s0122,above + side,Delphinapterus leucas,Alces alces,0,0,0,Equus caballus,0.7232,0.0258,1
+E016 shipped,tuning-strangers-v1,17-s0130,below + side,Eptesicus fuscus,Pipistrellus pipistrellus,0,0,0,Mustela nivalis,0.1943,0.1952,0
+E016 shipped,tuning-strangers-v1,17-s0138,above + side,Geomys attwateri,Ondatra zibethicus,0,0,0,Rattus norvegicus,0.8501,0.1093,1
+E016 shipped,tuning-strangers-v1,17-s0142,below + side,Georychus capensis,Rattus norvegicus,0,0,0,Ondatra zibethicus,0.3391,0.2926,1
+E016 shipped,tuning-strangers-v1,17-s0148,below + above,Ictidomys tridecemlineatus,Rattus norvegicus,0,0,0,Erinaceus europaeus,0.4064,0.3547,1
+E016 shipped,tuning-strangers-v1,17-s0150,below + above,Lagostomus maximus,Ondatra zibethicus,0,0,0,Oryctolagus cuniculus,0.2031,0.5134,0
+E016 shipped,tuning-strangers-v1,17-s0150,below + side,Lagostomus maximus,Oryctolagus cuniculus,0,0,0,Lepus europaeus,0.6156,0.1165,1
+E016 shipped,tuning-strangers-v1,17-s0150,above + side,Lagostomus maximus,Oryctolagus cuniculus,0,0,0,Lepus europaeus,0.3234,0.4465,0
+E016 shipped,tuning-strangers-v1,17-s0153,below + side,Leopardus geoffroyi,Felis catus,0,0,0,Lutra lutra,0.2395,0.4776,0
+E016 shipped,tuning-strangers-v1,17-s0163,below + above,Lycalopex culpaeus,Vulpes vulpes,0,0,0,Nyctereutes procyonoides,0.941,0.0231,1
+E016 shipped,tuning-strangers-v1,17-s0163,below + side,Lycalopex culpaeus,Vulpes vulpes,0,0,0,Nyctereutes procyonoides,0.9747,0.0247,1
+E016 shipped,tuning-strangers-v1,17-s0163,above + side,Lycalopex culpaeus,Vulpes vulpes,0,0,0,Nyctereutes procyonoides,0.9797,0.0177,1
+E016 shipped,tuning-strangers-v1,17-s0167,below + above,Lycalopex grisea,Vulpes vulpes,0,0,0,Phoca vitulina,0.5393,0.4378,1
+E016 shipped,tuning-strangers-v1,17-s0167,below + side,Lycalopex grisea,Vulpes vulpes,0,0,0,Phoca vitulina,0.296,0.6135,0
+E016 shipped,tuning-strangers-v1,17-s0167,above + side,Lycalopex grisea,Vulpes vulpes,0,0,0,Phoca vitulina,0.2582,0.5599,0
+E016 shipped,tuning-strangers-v1,17-s0168,above + side,Lycalopex gymnocerca,Vulpes vulpes,0,0,0,Canis familiaris,0.8188,0.0431,1
+E016 shipped,tuning-strangers-v1,17-s0169,below + above,Lycalopex gymnocerca,Nyctereutes procyonoides,0,0,0,Vulpes vulpes,0.652,0.0752,1
+E016 shipped,tuning-strangers-v1,17-s0172,below + above,Lycalopex sechurae,Vulpes vulpes,0,0,0,Canis familiaris,0.4175,0.5039,0
+E016 shipped,tuning-strangers-v1,17-s0172,below + side,Lycalopex sechurae,Vulpes vulpes,0,0,0,Nyctereutes procyonoides,0.4384,0.3501,1
+E016 shipped,tuning-strangers-v1,17-s0172,above + side,Lycalopex sechurae,Vulpes vulpes,0,0,0,Canis familiaris,0.6056,0.3603,1
+E016 shipped,tuning-strangers-v1,17-s0179,below + above,Mallomys istapantap,Ondatra zibethicus,0,0,0,Rattus norvegicus,0.431,0.2086,1
+E016 shipped,tuning-strangers-v1,17-s0188,below + above,Megascapheus umbrinus,Rattus norvegicus,0,0,0,Ondatra zibethicus,0.4203,0.4159,1
+E016 shipped,tuning-strangers-v1,17-s0189,below + above,Meles anakuma,Meles meles,0,0,0,Nyctereutes procyonoides,0.5723,0.2829,1
+E016 shipped,tuning-strangers-v1,17-s0192,below + above,Melogale subaurantiaca,Martes foina,0,0,0,Martes martes,0.3595,0.2445,1
+E016 shipped,tuning-strangers-v1,17-s0193,below + above,Melogale subaurantiaca,Martes martes,0,0,0,Nyctereutes procyonoides,0.141,0.6241,0
+E016 shipped,tuning-strangers-v1,17-s0193,below + side,Melogale subaurantiaca,Martes martes,0,0,0,Nyctereutes procyonoides,0.0918,0.7314,0
+E016 shipped,tuning-strangers-v1,17-s0193,above + side,Melogale subaurantiaca,Martes martes,0,0,0,Martes foina,0.6031,0.1579,1
+E016 shipped,tuning-strangers-v1,17-s0200,above + side,Mustela richardsonii,Mustela nivalis,0,0,0,Mustela erminea,0.442,0.0138,1
+E016 shipped,tuning-strangers-v1,17-s0213,below + side,Oryx leucoryx,Ovis aries,0,0,0,Bos taurus,0.083,0.7784,0
+E016 shipped,tuning-strangers-v1,17-s0215,below + side,Osphranter robustus,Lepus europaeus,0,0,0,Oryctolagus cuniculus,0.0183,0.9731,0
+E016 shipped,tuning-strangers-v1,17-s0216,above + side,Osphranter robustus,Nyctereutes procyonoides,0,0,0,Sus scrofa,0.0128,0.967,0
+E016 shipped,tuning-strangers-v1,17-s0232,below + side,Pekania pennanti,Lutra lutra,0,0,0,Martes foina,0.2118,0.5579,0
+E016 shipped,tuning-strangers-v1,17-s0237,above + side,Perameles nasuta,Talpa europaea,0,0,0,Erinaceus europaeus,0.2024,0.6419,0
+E016 shipped,tuning-strangers-v1,17-s0248,above + side,Pteropus mariannus,Martes martes,0,0,0,Martes foina,0.4625,0.1771,1
+E016 shipped,tuning-strangers-v1,17-s0262,below + above,Spilogale angustifrons,Martes martes,0,0,0,Mustela putorius,0.2431,0.0187,1
+E016 shipped,tuning-strangers-v1,17-s0267,below + above,Sylvicapra grimmia,Ovis aries,0,0,0,Sus scrofa,0.0959,0.8644,0
+E016 shipped,tuning-strangers-v1,17-s0276,above + side,Tapirus terrestris,Equus caballus,0,0,0,Bos taurus,0.3259,0.4896,0
+E016 shipped,tuning-strangers-v1,17-s0277,above + side,Tapirus terrestris,Equus caballus,0,0,0,Sus scrofa,0.3502,0.4737,0
+E017,views-confirmation-v1,16-c0003,above + side,Alces alces,Bos taurus,0,1,0,Alces alces,0.6872,0.2098,1
+E017,views-confirmation-v1,16-c0007,below + above,Alces alces,Alces alces,1,1,1,Bos taurus,0.9965,0.0011,1
+E017,views-confirmation-v1,16-c0008,above + side,Alces alces,Alces alces,1,1,1,Bos taurus,0.8371,0.0637,1
+E017,views-confirmation-v1,16-c0009,below + above,Alces alces,Alces alces,1,1,1,Bos taurus,0.9598,0.0051,1
+E017,views-confirmation-v1,16-c0024,below + above,Alces alces,Cervus elaphus,0,1,1,Alces alces,0.0842,0.7737,0
+E017,views-confirmation-v1,16-c0025,below + above,Alces alces,Alces alces,1,1,1,Bos taurus,0.4221,0.2476,1
+E017,views-confirmation-v1,16-c0026,below + side,Alces alces,Alces alces,1,1,1,Bos taurus,0.8089,0.0738,1
+E017,views-confirmation-v1,16-c0037,below + above,Bos taurus,Bos taurus,1,1,1,Alces alces,0.7388,0.0304,1
+E017,views-confirmation-v1,16-c0038,below + side,Bos taurus,Bos taurus,1,1,1,Alces alces,0.6264,0.1864,1
+E017,views-confirmation-v1,16-c0039,below + side,Bos taurus,Bos taurus,1,1,1,Alces alces,0.8351,0.0353,1
+E017,views-confirmation-v1,16-c0043,below + side,Bos taurus,Alces alces,0,1,0,Cervus elaphus,0.6071,0.042,1
+E017,views-confirmation-v1,16-c0044,below + side,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.9294,0.0679,1
+E017,views-confirmation-v1,16-c0048,below + side,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.9053,0.0401,1
+E017,views-confirmation-v1,16-c0050,below + above,Bos taurus,Bos taurus,1,1,1,Equus caballus,0.9552,0.0302,1
+E017,views-confirmation-v1,16-c0053,above + side,Bos taurus,Ovis aries,0,1,1,Bos taurus,0.6009,0.2486,1
+E017,views-confirmation-v1,16-c0057,below + above,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.9176,0.075,1
+E017,views-confirmation-v1,16-c0057,below + side,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.9588,0.029,1
+E017,views-confirmation-v1,16-c0057,above + side,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.9326,0.0552,1
+E017,views-confirmation-v1,16-c0058,above + side,Canis familiaris,Vulpes vulpes,0,1,1,Capreolus capreolus,0.1949,0.6156,0
+E017,views-confirmation-v1,16-c0061,below + above,Canis familiaris,Canis familiaris,1,1,1,Nyctereutes procyonoides,0.4333,0.2258,1
+E017,views-confirmation-v1,16-c0061,below + side,Canis familiaris,Canis familiaris,1,1,1,Nyctereutes procyonoides,0.6574,0.1973,1
+E017,views-confirmation-v1,16-c0061,above + side,Canis familiaris,Canis familiaris,1,1,1,Nyctereutes procyonoides,0.6318,0.2437,1
+E017,views-confirmation-v1,16-c0062,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.5581,0.1735,1
+E017,views-confirmation-v1,16-c0065,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.676,0.3059,1
+E017,views-confirmation-v1,16-c0067,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.8568,0.1397,1
+E017,views-confirmation-v1,16-c0068,below + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.4205,0.4374,0
+E017,views-confirmation-v1,16-c0069,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.918,0.0814,1
+E017,views-confirmation-v1,16-c0070,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.5672,0.4262,1
+E017,views-confirmation-v1,16-c0070,below + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.7096,0.2874,1
+E017,views-confirmation-v1,16-c0070,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.8989,0.1007,1
+E017,views-confirmation-v1,16-c0071,below + side,Canis familiaris,Canis familiaris,1,1,1,Halichoerus grypus,0.359,0.6081,0
+E017,views-confirmation-v1,16-c0074,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.6091,0.3622,1
+E017,views-confirmation-v1,16-c0078,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.8272,0.1682,1
+E017,views-confirmation-v1,16-c0078,below + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.8805,0.1168,1
+E017,views-confirmation-v1,16-c0078,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9405,0.0592,1
+E017,views-confirmation-v1,16-c0079,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.7677,0.2219,1
+E017,views-confirmation-v1,16-c0079,below + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9202,0.0791,1
+E017,views-confirmation-v1,16-c0079,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.8281,0.1672,1
+E017,views-confirmation-v1,16-c0082,below + above,Capra hircus,Ovis aries,0,0,0,Bos taurus,0.5676,0.4283,1
+E017,views-confirmation-v1,16-c0087,below + side,Capra hircus,Ovis aries,0,0,0,Capreolus capreolus,0.3818,0.5879,0
+E017,views-confirmation-v1,16-c0088,below + side,Capra hircus,Ovis aries,0,0,0,Bos taurus,0.9344,0.0586,1
+E017,views-confirmation-v1,16-c0089,below + side,Capra hircus,Ovis aries,0,0,0,Bos taurus,0.768,0.225,1
+E017,views-confirmation-v1,16-c0091,below + side,Capra hircus,Ovis aries,0,0,0,Canis familiaris,0.3596,0.5686,0
+E017,views-confirmation-v1,16-c0093,above + side,Capra hircus,Ovis aries,0,0,0,Bos taurus,0.0595,0.9316,0
+E017,views-confirmation-v1,16-c0094,below + above,Capra hircus,Ovis aries,0,0,0,Bos taurus,0.622,0.207,1
+E017,views-confirmation-v1,16-c0096,below + side,Capra hircus,Ovis aries,0,0,0,Capreolus capreolus,0.4804,0.4574,1
+E017,views-confirmation-v1,16-c0100,above + side,Capra hircus,Ovis aries,0,0,0,Bos taurus,0.8303,0.077,1
+E017,views-confirmation-v1,16-c0102,below + above,Capra hircus,Ovis aries,0,0,0,Capreolus capreolus,0.1853,0.7446,0
+E017,views-confirmation-v1,16-c0104,below + side,Capra hircus,Ovis aries,0,0,0,Bos taurus,0.1407,0.8579,0
+E017,views-confirmation-v1,16-c0106,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.826,0.1726,1
+E017,views-confirmation-v1,16-c0111,above + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.3651,0.5073,0
+E017,views-confirmation-v1,16-c0112,above + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.8173,0.1723,1
+E017,views-confirmation-v1,16-c0114,below + side,Capreolus capreolus,Canis familiaris,0,1,0,Nyctereutes procyonoides,0.0218,0.9008,0
+E017,views-confirmation-v1,16-c0118,below + above,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.5345,0.3323,1
+E017,views-confirmation-v1,16-c0120,above + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.9799,0.0176,1
+E017,views-confirmation-v1,16-c0123,below + above,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.709,0.2528,1
+E017,views-confirmation-v1,16-c0123,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.9107,0.0866,1
+E017,views-confirmation-v1,16-c0123,above + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.6534,0.3117,1
+E017,views-confirmation-v1,16-c0124,above + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Cervus elaphus,0.7359,0.2417,1
+E017,views-confirmation-v1,16-c0132,below + side,Castor fiber,Castor fiber,1,1,1,Ondatra zibethicus,0.9816,0.0182,1
+E017,views-confirmation-v1,16-c0133,above + side,Castor fiber,Castor fiber,1,1,1,Ondatra zibethicus,0.5382,0.4441,1
+E017,views-confirmation-v1,16-c0136,above + side,Castor fiber,Castor fiber,1,1,1,Nyctereutes procyonoides,0.8314,0.1628,1
+E017,views-confirmation-v1,16-c0140,below + side,Castor fiber,Castor fiber,1,1,1,Ondatra zibethicus,0.9398,0.06,1
+E017,views-confirmation-v1,16-c0154,above + side,Cervus elaphus,Cervus elaphus,1,1,1,Capreolus capreolus,0.5039,0.2544,1
+E017,views-confirmation-v1,16-c0160,above + side,Cervus elaphus,Cervus elaphus,1,1,1,Alces alces,0.9522,0.0344,1
+E017,views-confirmation-v1,16-c0163,above + side,Cervus elaphus,Cervus elaphus,1,1,1,Alces alces,0.6728,0.1769,1
+E017,views-confirmation-v1,16-c0164,above + side,Cervus elaphus,Cervus elaphus,1,1,1,Capreolus capreolus,0.9087,0.071,1
+E017,views-confirmation-v1,16-c0171,below + side,Dama dama,Ovis aries,0,0,0,Capreolus capreolus,0.1079,0.8302,0
+E017,views-confirmation-v1,16-c0177,below + above,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.3622,0.4362,0
+E017,views-confirmation-v1,16-c0177,below + side,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.9207,0.0705,1
+E017,views-confirmation-v1,16-c0177,above + side,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.3232,0.3639,0
+E017,views-confirmation-v1,16-c0178,above + side,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.9654,0.0332,1
+E017,views-confirmation-v1,16-c0180,above + side,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.8839,0.0908,1
+E017,views-confirmation-v1,16-c0184,below + side,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.9398,0.0534,1
+E017,views-confirmation-v1,16-c0187,above + side,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.9634,0.0359,1
+E017,views-confirmation-v1,16-c0191,below + side,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.93,0.0692,1
+E017,views-confirmation-v1,16-c0198,above + side,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.9626,0.0373,1
+E017,views-confirmation-v1,16-c0199,below + above,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.891,0.1086,1
+E017,views-confirmation-v1,16-c0203,below + above,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.9627,0.0372,1
+E017,views-confirmation-v1,16-c0205,below + above,Felis catus,Felis catus,1,1,1,Mustela putorius,0.6023,0.3729,1
+E017,views-confirmation-v1,16-c0207,above + side,Felis catus,Felis catus,1,1,1,Canis familiaris,0.9257,0.0742,1
+E017,views-confirmation-v1,16-c0208,below + above,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.9617,0.0379,1
+E017,views-confirmation-v1,16-c0208,below + side,Felis catus,Felis catus,1,1,1,Canis familiaris,0.9696,0.0303,1
+E017,views-confirmation-v1,16-c0208,above + side,Felis catus,Felis catus,1,1,1,Sciurus carolinensis,0.9108,0.0886,1
+E017,views-confirmation-v1,16-c0211,below + above,Felis catus,Felis catus,1,1,1,Ovis aries,0.6302,0.3359,1
+E017,views-confirmation-v1,16-c0212,above + side,Felis catus,Felis catus,1,1,1,Ovis aries,0.7341,0.2653,1
+E017,views-confirmation-v1,16-c0213,below + above,Felis catus,Felis catus,1,1,1,Neogale vison,0.9487,0.0501,1
+E017,views-confirmation-v1,16-c0217,below + above,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.9828,0.0171,1
+E017,views-confirmation-v1,16-c0220,above + side,Felis catus,Felis catus,1,1,1,Canis familiaris,0.9222,0.0764,1
+E017,views-confirmation-v1,16-c0221,below + above,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.9882,0.0117,1
+E017,views-confirmation-v1,16-c0224,above + side,Felis catus,Felis catus,1,1,1,Canis familiaris,0.979,0.0209,1
+E017,views-confirmation-v1,16-c0232,above + side,Halichoerus grypus,Phoca vitulina,0,1,1,Halichoerus grypus,0.3329,0.5122,0
+E017,views-confirmation-v1,16-c0248,below + side,Lepus europaeus,Lepus europaeus,1,1,1,Oryctolagus cuniculus,0.822,0.0646,1
+E017,views-confirmation-v1,16-c0249,above + side,Lepus europaeus,Oryctolagus cuniculus,0,1,1,Lepus europaeus,0.6735,0.2026,1
+E017,views-confirmation-v1,16-c0255,above + side,Lutra lutra,Lutra lutra,1,1,1,Neogale vison,0.5713,0.4027,1
+E017,views-confirmation-v1,16-c0260,above + side,Martes foina,Martes foina,1,1,1,Neogale vison,0.4125,0.0853,1
+E017,views-confirmation-v1,16-c0261,above + side,Martes foina,Neogale vison,0,1,1,Martes foina,0.2786,0.6366,0
+E017,views-confirmation-v1,16-c0263,above + side,Martes foina,Martes foina,1,1,1,Martes martes,0.1363,0.6247,0
+E017,views-confirmation-v1,16-c0270,above + side,Martes martes,Martes foina,0,1,1,Martes martes,0.5111,0.0759,1
+E017,views-confirmation-v1,16-c0272,above + side,Martes martes,Neogale vison,0,1,1,Mustela putorius,0.8632,0.0263,1
+E017,views-confirmation-v1,16-c0276,above + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.9691,0.0245,1
+E017,views-confirmation-v1,16-c0280,above + side,Meles meles,Meles meles,1,1,1,Martes foina,0.9904,0.0087,1
+E017,views-confirmation-v1,16-c0285,below + above,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.4758,0.4338,1
+E017,views-confirmation-v1,16-c0287,below + side,Meles meles,Meles meles,1,1,1,Martes foina,0.8125,0.1539,1
+E017,views-confirmation-v1,16-c0290,above + side,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.9836,0.0114,1
+E017,views-confirmation-v1,16-c0291,above + side,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.2269,0.5021,0
+E017,views-confirmation-v1,16-c0292,above + side,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.7827,0.0593,1
+E017,views-confirmation-v1,16-c0297,above + side,Mustela putorius,Neogale vison,0,1,1,Mustela putorius,0.7779,0.1136,1
+E017,views-confirmation-v1,16-c0302,above + side,Neogale vison,Neogale vison,1,1,1,Martes foina,0.9483,0.0336,1
+E017,views-confirmation-v1,16-c0309,above + side,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,Vulpes vulpes,0.1755,0.6021,0
+E017,views-confirmation-v1,16-c0311,above + side,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,Vulpes vulpes,0.9559,0.004,1
+E017,views-confirmation-v1,16-c0321,below + above,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,Vulpes vulpes,0.5508,0.3277,1
+E017,views-confirmation-v1,16-c0323,above + side,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,Vulpes vulpes,0.9575,0.0297,1
+E017,views-confirmation-v1,16-c0325,above + side,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,Vulpes vulpes,0.9552,0.0147,1
+E017,views-confirmation-v1,16-c0331,below + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9965,0.0032,1
+E017,views-confirmation-v1,16-c0333,below + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.997,0.0028,1
+E017,views-confirmation-v1,16-c0334,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.9956,0.0041,1
+E017,views-confirmation-v1,16-c0335,below + above,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9786,0.0196,1
+E017,views-confirmation-v1,16-c0338,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9773,0.0208,1
+E017,views-confirmation-v1,16-c0342,below + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.8829,0.1133,1
+E017,views-confirmation-v1,16-c0343,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9889,0.01,1
+E017,views-confirmation-v1,16-c0348,below + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Sciurus vulgaris,0.9063,0.0901,1
+E017,views-confirmation-v1,16-c0350,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9398,0.0581,1
+E017,views-confirmation-v1,16-c0353,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9315,0.0666,1
+E017,views-confirmation-v1,16-c0354,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.9158,0.0774,1
+E017,views-confirmation-v1,16-c0359,above + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.5335,0.113,1
+E017,views-confirmation-v1,16-c0365,below + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.5561,0.155,1
+E017,views-confirmation-v1,16-c0367,below + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.5372,0.3741,1
+E017,views-confirmation-v1,16-c0369,above + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.7681,0.1153,1
+E017,views-confirmation-v1,16-c0372,below + above,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.7347,0.1791,1
+E017,views-confirmation-v1,16-c0374,above + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.7722,0.0944,1
+E017,views-confirmation-v1,16-c0391,above + side,Ovis aries,Ovis aries,1,1,1,Bos taurus,0.8396,0.1171,1
+E017,views-confirmation-v1,16-c0396,above + side,Ovis aries,Ovis aries,1,1,1,Bos taurus,0.927,0.0409,1
+E017,views-confirmation-v1,16-c0399,above + side,Ovis aries,Ovis aries,1,1,1,Capreolus capreolus,0.7373,0.1644,1
+E017,views-confirmation-v1,16-c0403,above + side,Ovis aries,Ovis aries,1,1,1,Bos taurus,0.4156,0.4273,0
+E017,views-confirmation-v1,16-c0406,above + side,Phoca vitulina,Phoca vitulina,1,1,1,Halichoerus grypus,0.931,0.0529,1
+E017,views-confirmation-v1,16-c0407,above + side,Phoca vitulina,Phoca vitulina,1,1,1,Halichoerus grypus,0.7081,0.2862,1
+E017,views-confirmation-v1,16-c0408,above + side,Phoca vitulina,Phoca vitulina,1,1,1,Halichoerus grypus,0.5723,0.0739,1
+E017,views-confirmation-v1,16-c0410,above + side,Phoca vitulina,Phoca vitulina,1,1,1,Halichoerus grypus,0.7122,0.069,1
+E017,views-confirmation-v1,16-c0413,above + side,Phoca vitulina,Phoca vitulina,1,1,1,Halichoerus grypus,0.4924,0.4278,1
+E017,views-confirmation-v1,16-c0417,above + side,Rattus norvegicus,Rattus norvegicus,1,1,1,Ondatra zibethicus,0.9373,0.0625,1
+E017,views-confirmation-v1,16-c0418,above + side,Rattus norvegicus,Rattus norvegicus,1,1,1,Plecotus auritus,0.9257,0.0732,1
+E017,views-confirmation-v1,16-c0420,above + side,Rattus norvegicus,Rattus norvegicus,1,1,1,Ondatra zibethicus,0.9712,0.0286,1
+E017,views-confirmation-v1,16-c0431,below + above,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Sciurus vulgaris,0.3641,0.4087,0
+E017,views-confirmation-v1,16-c0434,above + side,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Sciurus vulgaris,0.8065,0.0937,1
+E017,views-confirmation-v1,16-c0438,below + side,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Sciurus vulgaris,0.7145,0.2077,1
+E017,views-confirmation-v1,16-c0440,above + side,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Rattus norvegicus,0.1215,0.8314,0
+E017,views-confirmation-v1,16-c0442,above + side,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Sciurus vulgaris,0.7911,0.1566,1
+E017,views-confirmation-v1,16-c0447,above + side,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Sciurus vulgaris,0.441,0.5184,0
+E017,views-confirmation-v1,16-c0449,above + side,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Sciurus vulgaris,0.5741,0.3866,1
+E017,views-confirmation-v1,16-c0452,below + side,Sus scrofa,Sus scrofa,1,1,1,Meles meles,0.995,0.005,1
+E017,views-confirmation-v1,16-c0458,below + above,Sus scrofa,Sus scrofa,1,1,1,Cervus elaphus,0.9992,0.0007,1
+E017,views-confirmation-v1,16-c0458,below + side,Sus scrofa,Sus scrofa,1,1,1,Meles meles,0.999,0.0009,1
+E017,views-confirmation-v1,16-c0458,above + side,Sus scrofa,Sus scrofa,1,1,1,Cervus elaphus,0.9992,0.0008,1
+E017,views-confirmation-v1,16-c0469,below + side,Sus scrofa,Sus scrofa,1,1,1,Halichoerus grypus,0.9972,0.0027,1
+E017,views-confirmation-v1,16-c0470,above + side,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,0.9972,0.0025,1
+E017,views-confirmation-v1,16-c0471,above + side,Sus scrofa,Sus scrofa,1,1,1,Castor fiber,0.9975,0.0024,1
+E017,views-confirmation-v1,16-c0473,above + side,Sus scrofa,Sus scrofa,1,1,1,Capreolus capreolus,0.9992,0.0008,1
+E017,views-confirmation-v1,16-c0474,below + above,Sus scrofa,Sus scrofa,1,1,1,Cervus elaphus,0.9977,0.0022,1
+E017,views-confirmation-v1,16-c0476,above + side,Sus scrofa,Sus scrofa,1,1,1,Alces alces,0.8663,0.1216,1
+E017,views-confirmation-v1,16-c0485,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.8912,0.0923,1
+E017,views-confirmation-v1,16-c0486,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9594,0.0318,1
+E017,views-confirmation-v1,16-c0487,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.3762,0.4714,0
+E017,views-confirmation-v1,16-c0489,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.7409,0.1824,1
+E017,views-confirmation-v1,16-c0492,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.5625,0.2717,1
+E017,views-confirmation-v1,16-c0492,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.3923,0.4152,0
+E017,views-confirmation-v1,16-c0492,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.8236,0.101,1
+E017,views-confirmation-v1,16-c0493,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.8158,0.0694,1
+E017,views-confirmation-v1,16-c0494,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.9022,0.064,1
+E017,views-confirmation-v1,16-c0501,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.4304,0.1576,1
+E017,views-confirmation-v1,16-c0509,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9,0.0658,1
+E017,views-confirmation-v1,16-c0513,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.4547,0.4738,0
+untrained,views-confirmation-v1,16-c0003,above + side,Alces alces,Bos taurus,0,1,0,Alces alces,0.623,0.1351,1
+untrained,views-confirmation-v1,16-c0007,below + above,Alces alces,Alces alces,1,1,1,Bos taurus,0.993,0.0003,1
+untrained,views-confirmation-v1,16-c0008,above + side,Alces alces,Bos taurus,0,1,0,Alces alces,0.5247,0.0178,1
+untrained,views-confirmation-v1,16-c0009,below + above,Alces alces,Alces alces,1,1,1,Bos taurus,0.8843,0.0006,1
+untrained,views-confirmation-v1,16-c0024,below + above,Alces alces,Alces alces,1,1,1,Bos taurus,0.1338,0.6844,0
+untrained,views-confirmation-v1,16-c0025,below + above,Alces alces,Alces alces,1,1,1,Bos taurus,0.6587,0.0601,1
+untrained,views-confirmation-v1,16-c0026,below + side,Alces alces,Alces alces,1,1,1,Bos taurus,0.783,0.1031,1
+untrained,views-confirmation-v1,16-c0037,below + above,Bos taurus,Bos taurus,1,1,1,Alces alces,0.5453,0.0106,1
+untrained,views-confirmation-v1,16-c0038,below + side,Bos taurus,Alces alces,0,1,0,Bos taurus,0.7276,0.0126,1
+untrained,views-confirmation-v1,16-c0039,below + side,Bos taurus,Bos taurus,1,1,1,Equus caballus,0.8581,0.0113,1
+untrained,views-confirmation-v1,16-c0043,below + side,Bos taurus,Bos taurus,1,1,1,Alces alces,0.7438,0.004,1
+untrained,views-confirmation-v1,16-c0044,below + side,Bos taurus,Bos taurus,1,1,1,Equus caballus,0.9593,0.0093,1
+untrained,views-confirmation-v1,16-c0048,below + side,Bos taurus,Bos taurus,1,1,1,Alces alces,0.5393,0.0362,1
+untrained,views-confirmation-v1,16-c0050,below + above,Bos taurus,Bos taurus,1,1,1,Equus caballus,0.8538,0.001,1
+untrained,views-confirmation-v1,16-c0053,above + side,Bos taurus,Ovis aries,0,1,1,Bos taurus,0.6403,0.2515,1
+untrained,views-confirmation-v1,16-c0057,below + above,Bos taurus,Bos taurus,1,1,1,Equus caballus,0.9273,0.0082,1
+untrained,views-confirmation-v1,16-c0057,below + side,Bos taurus,Bos taurus,1,1,1,Equus caballus,0.897,0.0121,1
+untrained,views-confirmation-v1,16-c0057,above + side,Bos taurus,Bos taurus,1,1,1,Equus caballus,0.7046,0.0121,1
+untrained,views-confirmation-v1,16-c0058,above + side,Canis familiaris,Sciurus carolinensis,0,1,0,Capreolus capreolus,0.006,0.9847,0
+untrained,views-confirmation-v1,16-c0061,below + above,Canis familiaris,Canis familiaris,1,1,1,Nyctereutes procyonoides,0.264,0.3923,0
+untrained,views-confirmation-v1,16-c0061,below + side,Canis familiaris,Canis familiaris,1,1,1,Nyctereutes procyonoides,0.1783,0.6197,0
+untrained,views-confirmation-v1,16-c0061,above + side,Canis familiaris,Canis familiaris,1,1,1,Nyctereutes procyonoides,0.4396,0.4022,1
+untrained,views-confirmation-v1,16-c0062,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.7908,0.1678,1
+untrained,views-confirmation-v1,16-c0065,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.4787,0.4841,0
+untrained,views-confirmation-v1,16-c0067,above + side,Canis familiaris,Canis familiaris,1,1,1,Nyctereutes procyonoides,0.9134,0.056,1
+untrained,views-confirmation-v1,16-c0068,below + side,Canis familiaris,Felis catus,0,1,0,Canis familiaris,0.042,0.8743,0
+untrained,views-confirmation-v1,16-c0069,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9834,0.0163,1
+untrained,views-confirmation-v1,16-c0070,below + above,Canis familiaris,Canis familiaris,1,1,1,Nyctereutes procyonoides,0.6693,0.3284,1
+untrained,views-confirmation-v1,16-c0070,below + side,Canis familiaris,Canis familiaris,1,1,1,Nyctereutes procyonoides,0.6682,0.3267,1
+untrained,views-confirmation-v1,16-c0070,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9694,0.0305,1
+untrained,views-confirmation-v1,16-c0071,below + side,Canis familiaris,Canis familiaris,1,1,1,Meles meles,0.0989,0.8575,0
+untrained,views-confirmation-v1,16-c0074,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.3629,0.4555,0
+untrained,views-confirmation-v1,16-c0078,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.8294,0.1532,1
+untrained,views-confirmation-v1,16-c0078,below + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.3307,0.6186,0
+untrained,views-confirmation-v1,16-c0078,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9096,0.0847,1
+untrained,views-confirmation-v1,16-c0079,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9462,0.0516,1
+untrained,views-confirmation-v1,16-c0079,below + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9813,0.0185,1
+untrained,views-confirmation-v1,16-c0079,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9864,0.0133,1
+untrained,views-confirmation-v1,16-c0082,below + above,Capra hircus,Ovis aries,0,0,0,Bos taurus,0.0588,0.9366,0
+untrained,views-confirmation-v1,16-c0087,below + side,Capra hircus,Ovis aries,0,0,0,Cervus elaphus,0.063,0.8962,0
+untrained,views-confirmation-v1,16-c0088,below + side,Capra hircus,Ovis aries,0,0,0,Capreolus capreolus,0.4323,0.5565,0
+untrained,views-confirmation-v1,16-c0089,below + side,Capra hircus,Ovis aries,0,0,0,Bos taurus,0.3997,0.5474,0
+untrained,views-confirmation-v1,16-c0091,below + side,Capra hircus,Ovis aries,0,0,0,Bos taurus,0.1213,0.8239,0
+untrained,views-confirmation-v1,16-c0093,above + side,Capra hircus,Ovis aries,0,0,0,Bos taurus,0.0034,0.9943,0
+untrained,views-confirmation-v1,16-c0094,below + above,Capra hircus,Bos taurus,0,0,0,Ovis aries,0.2214,0.5357,0
+untrained,views-confirmation-v1,16-c0096,below + side,Capra hircus,Ovis aries,0,0,0,Bos taurus,0.2188,0.7302,0
+untrained,views-confirmation-v1,16-c0100,above + side,Capra hircus,Ovis aries,0,0,0,Capreolus capreolus,0.7369,0.0923,1
+untrained,views-confirmation-v1,16-c0102,below + above,Capra hircus,Ovis aries,0,0,0,Bos taurus,0.0485,0.9306,0
+untrained,views-confirmation-v1,16-c0104,below + side,Capra hircus,Ovis aries,0,0,0,Capreolus capreolus,0.0207,0.9786,0
+untrained,views-confirmation-v1,16-c0106,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.8822,0.1032,1
+untrained,views-confirmation-v1,16-c0111,above + side,Capreolus capreolus,Ovis aries,0,1,0,Capreolus capreolus,0.1893,0.5621,0
+untrained,views-confirmation-v1,16-c0112,above + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.4015,0.5812,0
+untrained,views-confirmation-v1,16-c0114,below + side,Capreolus capreolus,Ovis aries,0,1,0,Capreolus capreolus,0.0218,0.8953,0
+untrained,views-confirmation-v1,16-c0118,below + above,Capreolus capreolus,Cervus elaphus,0,1,1,Capreolus capreolus,0.2793,0.5042,0
+untrained,views-confirmation-v1,16-c0120,above + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.8269,0.0674,1
+untrained,views-confirmation-v1,16-c0123,below + above,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.3123,0.5824,0
+untrained,views-confirmation-v1,16-c0123,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.3193,0.6566,0
+untrained,views-confirmation-v1,16-c0123,above + side,Capreolus capreolus,Sus scrofa,0,1,0,Capreolus capreolus,0.0945,0.8029,0
+untrained,views-confirmation-v1,16-c0124,above + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.6516,0.2862,1
+untrained,views-confirmation-v1,16-c0132,below + side,Castor fiber,Castor fiber,1,1,1,Ondatra zibethicus,0.8531,0.1461,1
+untrained,views-confirmation-v1,16-c0133,above + side,Castor fiber,Castor fiber,1,1,1,Ondatra zibethicus,0.3177,0.6581,0
+untrained,views-confirmation-v1,16-c0136,above + side,Castor fiber,Castor fiber,1,1,1,Canis familiaris,0.4279,0.5236,0
+untrained,views-confirmation-v1,16-c0140,below + side,Castor fiber,Castor fiber,1,1,1,Cervus elaphus,0.2177,0.7591,0
+untrained,views-confirmation-v1,16-c0154,above + side,Cervus elaphus,Cervus elaphus,1,1,1,Capreolus capreolus,0.4829,0.3493,1
+untrained,views-confirmation-v1,16-c0160,above + side,Cervus elaphus,Cervus elaphus,1,1,1,Bos taurus,0.9481,0.0268,1
+untrained,views-confirmation-v1,16-c0163,above + side,Cervus elaphus,Alces alces,0,1,1,Bos taurus,0.7086,0.0682,1
+untrained,views-confirmation-v1,16-c0164,above + side,Cervus elaphus,Cervus elaphus,1,1,1,Alces alces,0.9222,0.054,1
+untrained,views-confirmation-v1,16-c0171,below + side,Dama dama,Ovis aries,0,0,0,Cervus elaphus,0.0447,0.9449,0
+untrained,views-confirmation-v1,16-c0177,below + above,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.5691,0.0631,1
+untrained,views-confirmation-v1,16-c0177,below + side,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.9369,0.005,1
+untrained,views-confirmation-v1,16-c0177,above + side,Equus caballus,Bos taurus,0,1,0,Equus caballus,0.3437,0.1991,1
+untrained,views-confirmation-v1,16-c0178,above + side,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.9959,0.0001,1
+untrained,views-confirmation-v1,16-c0180,above + side,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.9902,0.0003,1
+untrained,views-confirmation-v1,16-c0184,below + side,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.9281,0.0055,1
+untrained,views-confirmation-v1,16-c0187,above + side,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.9989,0.0,1
+untrained,views-confirmation-v1,16-c0191,below + side,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.987,0.0001,1
+untrained,views-confirmation-v1,16-c0198,above + side,Felis catus,Felis catus,1,1,1,Canis familiaris,0.9988,0.0011,1
+untrained,views-confirmation-v1,16-c0199,below + above,Felis catus,Felis catus,1,1,1,Lutra lutra,0.6199,0.372,1
+untrained,views-confirmation-v1,16-c0203,below + above,Felis catus,Felis catus,1,1,1,Lutra lutra,0.9781,0.0218,1
+untrained,views-confirmation-v1,16-c0205,below + above,Felis catus,Felis catus,1,1,1,Lutra lutra,0.8463,0.1354,1
+untrained,views-confirmation-v1,16-c0207,above + side,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.9974,0.0026,1
+untrained,views-confirmation-v1,16-c0208,below + above,Felis catus,Felis catus,1,1,1,Martes foina,0.9501,0.0427,1
+untrained,views-confirmation-v1,16-c0208,below + side,Felis catus,Felis catus,1,1,1,Martes foina,0.9785,0.0187,1
+untrained,views-confirmation-v1,16-c0208,above + side,Felis catus,Felis catus,1,1,1,Martes foina,0.982,0.017,1
+untrained,views-confirmation-v1,16-c0211,below + above,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.5643,0.4176,1
+untrained,views-confirmation-v1,16-c0212,above + side,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.8101,0.1898,1
+untrained,views-confirmation-v1,16-c0213,below + above,Felis catus,Felis catus,1,1,1,Mustela putorius,0.9556,0.0439,1
+untrained,views-confirmation-v1,16-c0217,below + above,Felis catus,Felis catus,1,1,1,Canis familiaris,0.9936,0.0064,1
+untrained,views-confirmation-v1,16-c0220,above + side,Felis catus,Felis catus,1,1,1,Canis familiaris,0.7813,0.2168,1
+untrained,views-confirmation-v1,16-c0221,below + above,Felis catus,Felis catus,1,1,1,Lutra lutra,0.9957,0.0043,1
+untrained,views-confirmation-v1,16-c0224,above + side,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.9954,0.0046,1
+untrained,views-confirmation-v1,16-c0232,above + side,Halichoerus grypus,Phoca vitulina,0,1,1,Halichoerus grypus,0.5854,0.3394,1
+untrained,views-confirmation-v1,16-c0248,below + side,Lepus europaeus,Lepus europaeus,1,1,1,Oryctolagus cuniculus,0.5504,0.3205,1
+untrained,views-confirmation-v1,16-c0249,above + side,Lepus europaeus,Oryctolagus cuniculus,0,1,1,Lepus europaeus,0.8082,0.0895,1
+untrained,views-confirmation-v1,16-c0255,above + side,Lutra lutra,Lutra lutra,1,1,1,Meles meles,0.41,0.5429,0
+untrained,views-confirmation-v1,16-c0260,above + side,Martes foina,Mustela nivalis,0,1,1,Martes foina,0.3056,0.01,1
+untrained,views-confirmation-v1,16-c0261,above + side,Martes foina,Martes foina,1,1,1,Neogale vison,0.3728,0.1785,1
+untrained,views-confirmation-v1,16-c0263,above + side,Martes foina,Martes foina,1,1,1,Martes martes,0.3925,0.2309,1
+untrained,views-confirmation-v1,16-c0270,above + side,Martes martes,Martes foina,0,1,1,Martes martes,0.3261,0.1342,1
+untrained,views-confirmation-v1,16-c0272,above + side,Martes martes,Mustela putorius,0,1,1,Neogale vison,0.53,0.0044,1
+untrained,views-confirmation-v1,16-c0276,above + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.9363,0.0495,1
+untrained,views-confirmation-v1,16-c0280,above + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.964,0.0243,1
+untrained,views-confirmation-v1,16-c0285,below + above,Meles meles,Meles meles,1,1,1,Erinaceus europaeus,0.0273,0.8797,0
+untrained,views-confirmation-v1,16-c0287,below + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.9156,0.0472,1
+untrained,views-confirmation-v1,16-c0290,above + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.9899,0.0038,1
+untrained,views-confirmation-v1,16-c0291,above + side,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.1179,0.7432,0
+untrained,views-confirmation-v1,16-c0292,above + side,Meles meles,Meles meles,1,1,1,Nyctereutes procyonoides,0.7791,0.0789,1
+untrained,views-confirmation-v1,16-c0297,above + side,Mustela putorius,Mustela putorius,1,1,1,Neogale vison,0.5972,0.0363,1
+untrained,views-confirmation-v1,16-c0302,above + side,Neogale vison,Neogale vison,1,1,1,Mustela nivalis,0.817,0.0155,1
+untrained,views-confirmation-v1,16-c0309,above + side,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,Vulpes vulpes,0.0323,0.9127,0
+untrained,views-confirmation-v1,16-c0311,above + side,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,Vulpes vulpes,0.9891,0.0028,1
+untrained,views-confirmation-v1,16-c0321,below + above,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,Lutra lutra,0.1391,0.7503,0
+untrained,views-confirmation-v1,16-c0323,above + side,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,Vulpes vulpes,0.9353,0.036,1
+untrained,views-confirmation-v1,16-c0325,above + side,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,Vulpes vulpes,0.8909,0.0482,1
+untrained,views-confirmation-v1,16-c0331,below + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9925,0.0074,1
+untrained,views-confirmation-v1,16-c0333,below + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9915,0.008,1
+untrained,views-confirmation-v1,16-c0334,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.9966,0.0034,1
+untrained,views-confirmation-v1,16-c0335,below + above,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9495,0.0441,1
+untrained,views-confirmation-v1,16-c0338,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.8909,0.1044,1
+untrained,views-confirmation-v1,16-c0342,below + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Oryctolagus cuniculus,0.361,0.6378,0
+untrained,views-confirmation-v1,16-c0343,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9912,0.0062,1
+untrained,views-confirmation-v1,16-c0348,below + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9758,0.0222,1
+untrained,views-confirmation-v1,16-c0350,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9616,0.0345,1
+untrained,views-confirmation-v1,16-c0353,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9299,0.0576,1
+untrained,views-confirmation-v1,16-c0354,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.9543,0.0437,1
+untrained,views-confirmation-v1,16-c0359,above + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.7227,0.0181,1
+untrained,views-confirmation-v1,16-c0365,below + side,Oryctolagus cuniculus,Lepus europaeus,0,1,1,Oryctolagus cuniculus,0.3794,0.3238,1
+untrained,views-confirmation-v1,16-c0367,below + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.4682,0.455,1
+untrained,views-confirmation-v1,16-c0369,above + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.7561,0.0888,1
+untrained,views-confirmation-v1,16-c0372,below + above,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.5309,0.2335,1
+untrained,views-confirmation-v1,16-c0374,above + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.7652,0.0282,1
+untrained,views-confirmation-v1,16-c0391,above + side,Ovis aries,Ovis aries,1,1,1,Capreolus capreolus,0.4112,0.1888,1
+untrained,views-confirmation-v1,16-c0396,above + side,Ovis aries,Ovis aries,1,1,1,Capreolus capreolus,0.7785,0.1642,1
+untrained,views-confirmation-v1,16-c0399,above + side,Ovis aries,Ovis aries,1,1,1,Capreolus capreolus,0.276,0.6421,0
+untrained,views-confirmation-v1,16-c0403,above + side,Ovis aries,Ovis aries,1,1,1,Bos taurus,0.3943,0.4358,0
+untrained,views-confirmation-v1,16-c0406,above + side,Phoca vitulina,Phoca vitulina,1,1,1,Halichoerus grypus,0.94,0.0471,1
+untrained,views-confirmation-v1,16-c0407,above + side,Phoca vitulina,Phoca vitulina,1,1,1,Halichoerus grypus,0.9755,0.019,1
+untrained,views-confirmation-v1,16-c0408,above + side,Phoca vitulina,Phoca vitulina,1,1,1,Halichoerus grypus,0.5107,0.0817,1
+untrained,views-confirmation-v1,16-c0410,above + side,Phoca vitulina,Phoca vitulina,1,1,1,Halichoerus grypus,0.5579,0.1321,1
+untrained,views-confirmation-v1,16-c0413,above + side,Phoca vitulina,Phoca vitulina,1,1,1,Halichoerus grypus,0.5372,0.4157,1
+untrained,views-confirmation-v1,16-c0417,above + side,Rattus norvegicus,Rattus norvegicus,1,1,1,Sciurus carolinensis,0.7695,0.229,1
+untrained,views-confirmation-v1,16-c0418,above + side,Rattus norvegicus,Erinaceus europaeus,0,1,0,Rattus norvegicus,0.1253,0.7745,0
+untrained,views-confirmation-v1,16-c0420,above + side,Rattus norvegicus,Rattus norvegicus,1,1,1,Sciurus carolinensis,0.7864,0.2116,1
+untrained,views-confirmation-v1,16-c0431,below + above,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Sciurus vulgaris,0.4065,0.4143,0
+untrained,views-confirmation-v1,16-c0434,above + side,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Sciurus vulgaris,0.8935,0.0748,1
+untrained,views-confirmation-v1,16-c0438,below + side,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Sciurus vulgaris,0.6781,0.2763,1
+untrained,views-confirmation-v1,16-c0440,above + side,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Sciurus vulgaris,0.2895,0.4835,0
+untrained,views-confirmation-v1,16-c0442,above + side,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Sciurus vulgaris,0.7951,0.136,1
+untrained,views-confirmation-v1,16-c0447,above + side,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Sciurus vulgaris,0.524,0.3609,1
+untrained,views-confirmation-v1,16-c0449,above + side,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Sciurus vulgaris,0.2215,0.6756,0
+untrained,views-confirmation-v1,16-c0452,below + side,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,0.9994,0.0006,1
+untrained,views-confirmation-v1,16-c0458,below + above,Sus scrofa,Sus scrofa,1,1,1,Bos taurus,0.9998,0.0001,1
+untrained,views-confirmation-v1,16-c0458,below + side,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,0.9996,0.0002,1
+untrained,views-confirmation-v1,16-c0458,above + side,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,0.9995,0.0001,1
+untrained,views-confirmation-v1,16-c0469,below + side,Sus scrofa,Sus scrofa,1,1,1,Bos taurus,0.9997,0.0003,1
+untrained,views-confirmation-v1,16-c0470,above + side,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,0.9978,0.0009,1
+untrained,views-confirmation-v1,16-c0471,above + side,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,0.998,0.0018,1
+untrained,views-confirmation-v1,16-c0473,above + side,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,1.0,0.0,1
+untrained,views-confirmation-v1,16-c0474,below + above,Sus scrofa,Sus scrofa,1,1,1,Bos taurus,0.9979,0.0015,1
+untrained,views-confirmation-v1,16-c0476,above + side,Sus scrofa,Sus scrofa,1,1,1,Cervus elaphus,0.523,0.4426,1
+untrained,views-confirmation-v1,16-c0485,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.8964,0.1012,1
+untrained,views-confirmation-v1,16-c0486,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.6664,0.3037,1
+untrained,views-confirmation-v1,16-c0487,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.5231,0.4364,1
+untrained,views-confirmation-v1,16-c0489,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.6974,0.2105,1
+untrained,views-confirmation-v1,16-c0492,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.7326,0.1864,1
+untrained,views-confirmation-v1,16-c0492,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.7372,0.1819,1
+untrained,views-confirmation-v1,16-c0492,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.9257,0.0537,1
+untrained,views-confirmation-v1,16-c0493,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.7777,0.1009,1
+untrained,views-confirmation-v1,16-c0494,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.8698,0.1085,1
+untrained,views-confirmation-v1,16-c0501,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.2312,0.5824,0
+untrained,views-confirmation-v1,16-c0509,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.7414,0.2117,1
+untrained,views-confirmation-v1,16-c0513,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.8369,0.0534,1
+E016 shipped,views-confirmation-v1,16-c0003,above + side,Alces alces,Equus caballus,0,1,0,Bos taurus,0.5805,0.1454,1
+E016 shipped,views-confirmation-v1,16-c0007,below + above,Alces alces,Alces alces,1,1,1,Bos taurus,0.7776,0.0119,1
+E016 shipped,views-confirmation-v1,16-c0008,above + side,Alces alces,Equus caballus,0,1,0,Bos taurus,0.7169,0.0267,1
+E016 shipped,views-confirmation-v1,16-c0009,below + above,Alces alces,Bos taurus,0,1,0,Cervus elaphus,0.3295,0.0209,1
+E016 shipped,views-confirmation-v1,16-c0024,below + above,Alces alces,Cervus elaphus,0,1,1,Capreolus capreolus,0.1678,0.5992,0
+E016 shipped,views-confirmation-v1,16-c0025,below + above,Alces alces,Alces alces,1,1,1,Bos taurus,0.2736,0.3637,0
+E016 shipped,views-confirmation-v1,16-c0026,below + side,Alces alces,Cervus elaphus,0,1,1,Alces alces,0.2578,0.3662,0
+E016 shipped,views-confirmation-v1,16-c0037,below + above,Bos taurus,Bos taurus,1,1,1,Alces alces,0.6037,0.0444,1
+E016 shipped,views-confirmation-v1,16-c0038,below + side,Bos taurus,Alces alces,0,1,0,Bos taurus,0.4193,0.0419,1
+E016 shipped,views-confirmation-v1,16-c0039,below + side,Bos taurus,Bos taurus,1,1,1,Cervus elaphus,0.5226,0.0193,1
+E016 shipped,views-confirmation-v1,16-c0043,below + side,Bos taurus,Cervus elaphus,0,1,0,Alces alces,0.4739,0.0576,1
+E016 shipped,views-confirmation-v1,16-c0044,below + side,Bos taurus,Bos taurus,1,1,1,Equus caballus,0.894,0.0154,1
+E016 shipped,views-confirmation-v1,16-c0048,below + side,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.4485,0.0637,1
+E016 shipped,views-confirmation-v1,16-c0050,below + above,Bos taurus,Bos taurus,1,1,1,Equus caballus,0.7608,0.0172,1
+E016 shipped,views-confirmation-v1,16-c0053,above + side,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.4659,0.1266,1
+E016 shipped,views-confirmation-v1,16-c0057,below + above,Bos taurus,Bos taurus,1,1,1,Equus caballus,0.7847,0.0239,1
+E016 shipped,views-confirmation-v1,16-c0057,below + side,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.6709,0.0783,1
+E016 shipped,views-confirmation-v1,16-c0057,above + side,Bos taurus,Bos taurus,1,1,1,Ovis aries,0.7233,0.0842,1
+E016 shipped,views-confirmation-v1,16-c0058,above + side,Canis familiaris,Sciurus vulgaris,0,1,0,Sciurus carolinensis,0.1411,0.7345,0
+E016 shipped,views-confirmation-v1,16-c0061,below + above,Canis familiaris,Felis catus,0,1,0,Vulpes vulpes,0.2444,0.4073,0
+E016 shipped,views-confirmation-v1,16-c0061,below + side,Canis familiaris,Felis catus,0,1,0,Nyctereutes procyonoides,0.0792,0.6437,0
+E016 shipped,views-confirmation-v1,16-c0061,above + side,Canis familiaris,Canis familiaris,1,1,1,Felis catus,0.4296,0.1356,1
+E016 shipped,views-confirmation-v1,16-c0062,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.4627,0.1499,1
+E016 shipped,views-confirmation-v1,16-c0065,above + side,Canis familiaris,Canis familiaris,1,1,1,Halichoerus grypus,0.7996,0.1891,1
+E016 shipped,views-confirmation-v1,16-c0067,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.5355,0.0736,1
+E016 shipped,views-confirmation-v1,16-c0068,below + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.366,0.566,0
+E016 shipped,views-confirmation-v1,16-c0069,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9763,0.0225,1
+E016 shipped,views-confirmation-v1,16-c0070,below + above,Canis familiaris,Canis familiaris,1,1,1,Meles meles,0.7483,0.2471,1
+E016 shipped,views-confirmation-v1,16-c0070,below + side,Canis familiaris,Canis familiaris,1,1,1,Halichoerus grypus,0.8703,0.1282,1
+E016 shipped,views-confirmation-v1,16-c0070,above + side,Canis familiaris,Canis familiaris,1,1,1,Meles meles,0.9716,0.0283,1
+E016 shipped,views-confirmation-v1,16-c0071,below + side,Canis familiaris,Equus caballus,0,1,0,Ovis aries,0.0208,0.8118,0
+E016 shipped,views-confirmation-v1,16-c0074,below + above,Canis familiaris,Nyctereutes procyonoides,0,1,1,Canis familiaris,0.1775,0.7259,0
+E016 shipped,views-confirmation-v1,16-c0078,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.8326,0.0504,1
+E016 shipped,views-confirmation-v1,16-c0078,below + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9641,0.0264,1
+E016 shipped,views-confirmation-v1,16-c0078,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9843,0.0102,1
+E016 shipped,views-confirmation-v1,16-c0079,below + above,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.874,0.0961,1
+E016 shipped,views-confirmation-v1,16-c0079,below + side,Canis familiaris,Canis familiaris,1,1,1,Halichoerus grypus,0.9534,0.0438,1
+E016 shipped,views-confirmation-v1,16-c0079,above + side,Canis familiaris,Canis familiaris,1,1,1,Vulpes vulpes,0.9617,0.0288,1
+E016 shipped,views-confirmation-v1,16-c0082,below + above,Capra hircus,Ovis aries,0,0,0,Bos taurus,0.1226,0.8564,0
+E016 shipped,views-confirmation-v1,16-c0087,below + side,Capra hircus,Ovis aries,0,0,0,Capreolus capreolus,0.0769,0.8981,0
+E016 shipped,views-confirmation-v1,16-c0088,below + side,Capra hircus,Ovis aries,0,0,0,Bos taurus,0.3326,0.5287,0
+E016 shipped,views-confirmation-v1,16-c0089,below + side,Capra hircus,Ovis aries,0,0,0,Bos taurus,0.4309,0.3734,1
+E016 shipped,views-confirmation-v1,16-c0091,below + side,Capra hircus,Halichoerus grypus,0,0,0,Phoca vitulina,0.2102,0.5151,0
+E016 shipped,views-confirmation-v1,16-c0093,above + side,Capra hircus,Ovis aries,0,0,0,Cervus elaphus,0.0034,0.9873,0
+E016 shipped,views-confirmation-v1,16-c0094,below + above,Capra hircus,Bos taurus,0,0,0,Ovis aries,0.5532,0.1094,1
+E016 shipped,views-confirmation-v1,16-c0096,below + side,Capra hircus,Ovis aries,0,0,0,Bos taurus,0.0923,0.793,0
+E016 shipped,views-confirmation-v1,16-c0100,above + side,Capra hircus,Ovis aries,0,0,0,Capreolus capreolus,0.5426,0.1618,1
+E016 shipped,views-confirmation-v1,16-c0102,below + above,Capra hircus,Ovis aries,0,0,0,Bos taurus,0.0842,0.8501,0
+E016 shipped,views-confirmation-v1,16-c0104,below + side,Capra hircus,Ovis aries,0,0,0,Cervus elaphus,0.0114,0.9876,0
+E016 shipped,views-confirmation-v1,16-c0106,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.8281,0.1372,1
+E016 shipped,views-confirmation-v1,16-c0111,above + side,Capreolus capreolus,Ovis aries,0,1,0,Capreolus capreolus,0.499,0.1459,1
+E016 shipped,views-confirmation-v1,16-c0112,above + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.6239,0.2415,1
+E016 shipped,views-confirmation-v1,16-c0114,below + side,Capreolus capreolus,Felis catus,0,1,0,Lepus europaeus,0.1395,0.7341,0
+E016 shipped,views-confirmation-v1,16-c0118,below + above,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.3335,0.5513,0
+E016 shipped,views-confirmation-v1,16-c0120,above + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.6668,0.1214,1
+E016 shipped,views-confirmation-v1,16-c0123,below + above,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.682,0.1566,1
+E016 shipped,views-confirmation-v1,16-c0123,below + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.7235,0.2501,1
+E016 shipped,views-confirmation-v1,16-c0123,above + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Ovis aries,0.7069,0.2063,1
+E016 shipped,views-confirmation-v1,16-c0124,above + side,Capreolus capreolus,Capreolus capreolus,1,1,1,Canis familiaris,0.2689,0.4291,0
+E016 shipped,views-confirmation-v1,16-c0132,below + side,Castor fiber,Castor fiber,1,1,1,Ondatra zibethicus,0.7388,0.253,1
+E016 shipped,views-confirmation-v1,16-c0133,above + side,Castor fiber,Castor fiber,1,1,1,Ondatra zibethicus,0.8592,0.1355,1
+E016 shipped,views-confirmation-v1,16-c0136,above + side,Castor fiber,Castor fiber,1,1,1,Canis familiaris,0.7998,0.1804,1
+E016 shipped,views-confirmation-v1,16-c0140,below + side,Castor fiber,Castor fiber,1,1,1,Ondatra zibethicus,0.5499,0.4329,1
+E016 shipped,views-confirmation-v1,16-c0154,above + side,Cervus elaphus,Capreolus capreolus,0,1,1,Cervus elaphus,0.356,0.4457,0
+E016 shipped,views-confirmation-v1,16-c0160,above + side,Cervus elaphus,Cervus elaphus,1,1,1,Alces alces,0.7843,0.0247,1
+E016 shipped,views-confirmation-v1,16-c0163,above + side,Cervus elaphus,Alces alces,0,1,1,Cervus elaphus,0.4188,0.1342,1
+E016 shipped,views-confirmation-v1,16-c0164,above + side,Cervus elaphus,Cervus elaphus,1,1,1,Alces alces,0.551,0.0683,1
+E016 shipped,views-confirmation-v1,16-c0171,below + side,Dama dama,Capreolus capreolus,0,0,0,Cervus elaphus,0.1053,0.754,0
+E016 shipped,views-confirmation-v1,16-c0177,below + above,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.7806,0.0784,1
+E016 shipped,views-confirmation-v1,16-c0177,below + side,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.8422,0.0576,1
+E016 shipped,views-confirmation-v1,16-c0177,above + side,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.5082,0.1868,1
+E016 shipped,views-confirmation-v1,16-c0178,above + side,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.9171,0.0055,1
+E016 shipped,views-confirmation-v1,16-c0180,above + side,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.9442,0.0011,1
+E016 shipped,views-confirmation-v1,16-c0184,below + side,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.9621,0.0025,1
+E016 shipped,views-confirmation-v1,16-c0187,above + side,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.9635,0.0064,1
+E016 shipped,views-confirmation-v1,16-c0191,below + side,Equus caballus,Equus caballus,1,1,1,Bos taurus,0.9892,0.0009,1
+E016 shipped,views-confirmation-v1,16-c0198,above + side,Felis catus,Felis catus,1,1,1,Canis familiaris,0.9992,0.0008,1
+E016 shipped,views-confirmation-v1,16-c0199,below + above,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.9765,0.0221,1
+E016 shipped,views-confirmation-v1,16-c0203,below + above,Felis catus,Felis catus,1,1,1,Lutra lutra,0.966,0.0336,1
+E016 shipped,views-confirmation-v1,16-c0205,below + above,Felis catus,Felis catus,1,1,1,Lutra lutra,0.6361,0.1791,1
+E016 shipped,views-confirmation-v1,16-c0207,above + side,Felis catus,Felis catus,1,1,1,Vulpes vulpes,0.9926,0.0066,1
+E016 shipped,views-confirmation-v1,16-c0208,below + above,Felis catus,Felis catus,1,1,1,Lutra lutra,0.9932,0.0058,1
+E016 shipped,views-confirmation-v1,16-c0208,below + side,Felis catus,Felis catus,1,1,1,Lutra lutra,0.9972,0.0027,1
+E016 shipped,views-confirmation-v1,16-c0208,above + side,Felis catus,Felis catus,1,1,1,Lutra lutra,0.9995,0.0004,1
+E016 shipped,views-confirmation-v1,16-c0211,below + above,Felis catus,Felis catus,1,1,1,Canis familiaris,0.6319,0.3417,1
+E016 shipped,views-confirmation-v1,16-c0212,above + side,Felis catus,Felis catus,1,1,1,Canis familiaris,0.9963,0.0037,1
+E016 shipped,views-confirmation-v1,16-c0213,below + above,Felis catus,Felis catus,1,1,1,Neogale vison,0.8795,0.0976,1
+E016 shipped,views-confirmation-v1,16-c0217,below + above,Felis catus,Felis catus,1,1,1,Lutra lutra,0.9994,0.0006,1
+E016 shipped,views-confirmation-v1,16-c0220,above + side,Felis catus,Felis catus,1,1,1,Canis familiaris,0.9461,0.0432,1
+E016 shipped,views-confirmation-v1,16-c0221,below + above,Felis catus,Felis catus,1,1,1,Sciurus carolinensis,0.9953,0.0031,1
+E016 shipped,views-confirmation-v1,16-c0224,above + side,Felis catus,Felis catus,1,1,1,Mustela putorius,0.9947,0.0053,1
+E016 shipped,views-confirmation-v1,16-c0232,above + side,Halichoerus grypus,Phoca vitulina,0,1,1,Halichoerus grypus,0.7973,0.0625,1
+E016 shipped,views-confirmation-v1,16-c0248,below + side,Lepus europaeus,Lepus europaeus,1,1,1,Oryctolagus cuniculus,0.4473,0.4979,0
+E016 shipped,views-confirmation-v1,16-c0249,above + side,Lepus europaeus,Oryctolagus cuniculus,0,1,1,Lepus europaeus,0.795,0.0595,1
+E016 shipped,views-confirmation-v1,16-c0255,above + side,Lutra lutra,Lutra lutra,1,1,1,Martes martes,0.4153,0.264,1
+E016 shipped,views-confirmation-v1,16-c0260,above + side,Martes foina,Martes foina,1,1,1,Neogale vison,0.238,0.0055,1
+E016 shipped,views-confirmation-v1,16-c0261,above + side,Martes foina,Felis catus,0,1,0,Martes foina,0.419,0.0513,1
+E016 shipped,views-confirmation-v1,16-c0263,above + side,Martes foina,Martes martes,0,1,1,Martes foina,0.379,0.1749,1
+E016 shipped,views-confirmation-v1,16-c0270,above + side,Martes martes,Martes martes,1,1,1,Martes foina,0.443,0.0381,1
+E016 shipped,views-confirmation-v1,16-c0272,above + side,Martes martes,Mustela putorius,0,1,1,Neogale vison,0.6056,0.0125,1
+E016 shipped,views-confirmation-v1,16-c0276,above + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.8958,0.0102,1
+E016 shipped,views-confirmation-v1,16-c0280,above + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.9975,0.0016,1
+E016 shipped,views-confirmation-v1,16-c0285,below + above,Meles meles,Meles meles,1,1,1,Vulpes vulpes,0.1487,0.6633,0
+E016 shipped,views-confirmation-v1,16-c0287,below + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.5275,0.2233,1
+E016 shipped,views-confirmation-v1,16-c0290,above + side,Meles meles,Meles meles,1,1,1,Lutra lutra,0.7403,0.0615,1
+E016 shipped,views-confirmation-v1,16-c0291,above + side,Meles meles,Meles meles,1,1,1,Capreolus capreolus,0.0149,0.9473,0
+E016 shipped,views-confirmation-v1,16-c0292,above + side,Meles meles,Vulpes vulpes,0,1,0,Meles meles,0.4669,0.0465,1
+E016 shipped,views-confirmation-v1,16-c0297,above + side,Mustela putorius,Mustela putorius,1,1,1,Lutra lutra,0.376,0.1173,1
+E016 shipped,views-confirmation-v1,16-c0302,above + side,Neogale vison,Neogale vison,1,1,1,Mustela putorius,0.8011,0.0129,1
+E016 shipped,views-confirmation-v1,16-c0309,above + side,Nyctereutes procyonoides,Felis catus,0,1,0,Sciurus vulgaris,0.2877,0.432,0
+E016 shipped,views-confirmation-v1,16-c0311,above + side,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,Vulpes vulpes,0.9929,0.0047,1
+E016 shipped,views-confirmation-v1,16-c0321,below + above,Nyctereutes procyonoides,Vulpes vulpes,0,1,1,Nyctereutes procyonoides,0.0302,0.8595,0
+E016 shipped,views-confirmation-v1,16-c0323,above + side,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,Vulpes vulpes,0.9073,0.0158,1
+E016 shipped,views-confirmation-v1,16-c0325,above + side,Nyctereutes procyonoides,Nyctereutes procyonoides,1,1,1,Vulpes vulpes,0.8837,0.0503,1
+E016 shipped,views-confirmation-v1,16-c0331,below + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Oryctolagus cuniculus,0.9961,0.0033,1
+E016 shipped,views-confirmation-v1,16-c0333,below + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.9882,0.0104,1
+E016 shipped,views-confirmation-v1,16-c0334,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.9803,0.0156,1
+E016 shipped,views-confirmation-v1,16-c0335,below + above,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.6204,0.3224,1
+E016 shipped,views-confirmation-v1,16-c0338,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.9778,0.0151,1
+E016 shipped,views-confirmation-v1,16-c0342,below + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.5076,0.3487,1
+E016 shipped,views-confirmation-v1,16-c0343,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.996,0.0017,1
+E016 shipped,views-confirmation-v1,16-c0348,below + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Castor fiber,0.6777,0.2476,1
+E016 shipped,views-confirmation-v1,16-c0350,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Rattus norvegicus,0.8759,0.0705,1
+E016 shipped,views-confirmation-v1,16-c0353,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Lepus europaeus,0.8597,0.107,1
+E016 shipped,views-confirmation-v1,16-c0354,above + side,Ondatra zibethicus,Ondatra zibethicus,1,1,1,Phoca vitulina,0.2778,0.5928,0
+E016 shipped,views-confirmation-v1,16-c0359,above + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.7359,0.0027,1
+E016 shipped,views-confirmation-v1,16-c0365,below + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.5686,0.1531,1
+E016 shipped,views-confirmation-v1,16-c0367,below + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.7545,0.0894,1
+E016 shipped,views-confirmation-v1,16-c0369,above + side,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.8692,0.0215,1
+E016 shipped,views-confirmation-v1,16-c0372,below + above,Oryctolagus cuniculus,Oryctolagus cuniculus,1,1,1,Lepus europaeus,0.4123,0.1876,1
+E016 shipped,views-confirmation-v1,16-c0374,above + side,Oryctolagus cuniculus,Lepus europaeus,0,1,1,Oryctolagus cuniculus,0.6538,0.0351,1
+E016 shipped,views-confirmation-v1,16-c0391,above + side,Ovis aries,Ovis aries,1,1,1,Capreolus capreolus,0.4453,0.0983,1
+E016 shipped,views-confirmation-v1,16-c0396,above + side,Ovis aries,Ovis aries,1,1,1,Capreolus capreolus,0.3237,0.216,1
+E016 shipped,views-confirmation-v1,16-c0399,above + side,Ovis aries,Capreolus capreolus,0,1,0,Ovis aries,0.393,0.3531,1
+E016 shipped,views-confirmation-v1,16-c0403,above + side,Ovis aries,Ovis aries,1,1,1,Bos taurus,0.4715,0.2517,1
+E016 shipped,views-confirmation-v1,16-c0406,above + side,Phoca vitulina,Phoca vitulina,1,1,1,Halichoerus grypus,0.9164,0.0305,1
+E016 shipped,views-confirmation-v1,16-c0407,above + side,Phoca vitulina,Phoca vitulina,1,1,1,Halichoerus grypus,0.8858,0.0683,1
+E016 shipped,views-confirmation-v1,16-c0408,above + side,Phoca vitulina,Phoca vitulina,1,1,1,Halichoerus grypus,0.5476,0.124,1
+E016 shipped,views-confirmation-v1,16-c0410,above + side,Phoca vitulina,Phoca vitulina,1,1,1,Halichoerus grypus,0.6281,0.1309,1
+E016 shipped,views-confirmation-v1,16-c0413,above + side,Phoca vitulina,Phoca vitulina,1,1,1,Halichoerus grypus,0.3535,0.5226,0
+E016 shipped,views-confirmation-v1,16-c0417,above + side,Rattus norvegicus,Rattus norvegicus,1,1,1,Erinaceus europaeus,0.9589,0.0284,1
+E016 shipped,views-confirmation-v1,16-c0418,above + side,Rattus norvegicus,Rattus norvegicus,1,1,1,Erinaceus europaeus,0.6929,0.2324,1
+E016 shipped,views-confirmation-v1,16-c0420,above + side,Rattus norvegicus,Rattus norvegicus,1,1,1,Sciurus carolinensis,0.9597,0.0335,1
+E016 shipped,views-confirmation-v1,16-c0431,below + above,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Sciurus vulgaris,0.4239,0.4361,0
+E016 shipped,views-confirmation-v1,16-c0434,above + side,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Sciurus vulgaris,0.6608,0.1726,1
+E016 shipped,views-confirmation-v1,16-c0438,below + side,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Sciurus vulgaris,0.6643,0.2308,1
+E016 shipped,views-confirmation-v1,16-c0440,above + side,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Sciurus vulgaris,0.5091,0.1417,1
+E016 shipped,views-confirmation-v1,16-c0442,above + side,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Sciurus vulgaris,0.9263,0.0279,1
+E016 shipped,views-confirmation-v1,16-c0447,above + side,Sciurus carolinensis,Sciurus carolinensis,1,1,1,Sciurus vulgaris,0.6016,0.1427,1
+E016 shipped,views-confirmation-v1,16-c0449,above + side,Sciurus carolinensis,Oryctolagus cuniculus,0,1,0,Lepus europaeus,0.2433,0.4007,0
+E016 shipped,views-confirmation-v1,16-c0452,below + side,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,0.7761,0.1654,1
+E016 shipped,views-confirmation-v1,16-c0458,below + above,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,0.9474,0.0053,1
+E016 shipped,views-confirmation-v1,16-c0458,below + side,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,0.9965,0.0009,1
+E016 shipped,views-confirmation-v1,16-c0458,above + side,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,0.7062,0.0053,1
+E016 shipped,views-confirmation-v1,16-c0469,below + side,Sus scrofa,Sus scrofa,1,1,1,Cervus elaphus,0.9673,0.0309,1
+E016 shipped,views-confirmation-v1,16-c0470,above + side,Sus scrofa,Equus caballus,0,1,0,Sus scrofa,0.7503,0.0021,1
+E016 shipped,views-confirmation-v1,16-c0471,above + side,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,0.9978,0.0009,1
+E016 shipped,views-confirmation-v1,16-c0473,above + side,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,0.9996,0.0001,1
+E016 shipped,views-confirmation-v1,16-c0474,below + above,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,0.9769,0.0026,1
+E016 shipped,views-confirmation-v1,16-c0476,above + side,Sus scrofa,Sus scrofa,1,1,1,Equus caballus,0.7855,0.121,1
+E016 shipped,views-confirmation-v1,16-c0485,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.9097,0.0896,1
+E016 shipped,views-confirmation-v1,16-c0486,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.7149,0.1528,1
+E016 shipped,views-confirmation-v1,16-c0487,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.5323,0.3053,1
+E016 shipped,views-confirmation-v1,16-c0489,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Phoca vitulina,0.8516,0.1216,1
+E016 shipped,views-confirmation-v1,16-c0492,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.7796,0.1374,1
+E016 shipped,views-confirmation-v1,16-c0492,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.6729,0.1935,1
+E016 shipped,views-confirmation-v1,16-c0492,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.9722,0.0205,1
+E016 shipped,views-confirmation-v1,16-c0493,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.5024,0.0648,1
+E016 shipped,views-confirmation-v1,16-c0494,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.8567,0.0842,1
+E016 shipped,views-confirmation-v1,16-c0501,below + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.444,0.3538,1
+E016 shipped,views-confirmation-v1,16-c0509,below + above,Vulpes vulpes,Vulpes vulpes,1,1,1,Canis familiaris,0.8389,0.1535,1
+E016 shipped,views-confirmation-v1,16-c0513,above + side,Vulpes vulpes,Vulpes vulpes,1,1,1,Nyctereutes procyonoides,0.598,0.1212,1
+E017,views-strangers-v1,16-s0003,below + above,Ammotragus lervia,Bos taurus,0,0,0,Ovis aries,0.0968,0.8094,0
+E017,views-strangers-v1,16-s0003,below + side,Ammotragus lervia,Ovis aries,0,0,0,Bos taurus,0.0833,0.8588,0
+E017,views-strangers-v1,16-s0003,above + side,Ammotragus lervia,Ovis aries,0,0,0,Bos taurus,0.0189,0.9789,0
+E017,views-strangers-v1,16-s0007,below + above,Apodemus sylvaticus,Rattus norvegicus,0,0,0,Plecotus auritus,0.8617,0.1382,1
+E017,views-strangers-v1,16-s0008,above + side,Arctocephalus pusillus,Phoca vitulina,0,0,0,Halichoerus grypus,0.0526,0.9428,0
+E017,views-strangers-v1,16-s0010,above + side,Arvicola amphibius,Ondatra zibethicus,0,0,0,Rattus norvegicus,0.2618,0.6639,0
+E017,views-strangers-v1,16-s0015,above + side,Bassariscus astutus,Martes foina,0,0,0,Martes martes,0.4049,0.2174,1
+E017,views-strangers-v1,16-s0018,below + side,Blarina brevicauda,Pipistrellus pipistrellus,0,0,0,Erinaceus europaeus,0.0003,0.9993,0
+E017,views-strangers-v1,16-s0035,above + side,Connochaetes taurinus,Bos taurus,0,0,0,Ovis aries,0.6897,0.2315,1
+E017,views-strangers-v1,16-s0038,below + side,Cuniculus paca,Ondatra zibethicus,0,0,0,Pipistrellus pipistrellus,0.0102,0.9447,0
+E017,views-strangers-v1,16-s0039,above + side,Cuniculus paca,Castor fiber,0,0,0,Lutra lutra,0.0007,0.9918,0
+E017,views-strangers-v1,16-s0041,below + above,Cuniculus paca,Castor fiber,0,0,0,Ondatra zibethicus,0.0133,0.9787,0
+E017,views-strangers-v1,16-s0047,below + above,Cynomys ludovicianus,Pipistrellus pipistrellus,0,0,0,Sciurus carolinensis,0.0003,0.9983,0
+E017,views-strangers-v1,16-s0048,below + above,Cynomys ludovicianus,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.0016,0.9952,0
+E017,views-strangers-v1,16-s0048,below + side,Cynomys ludovicianus,Rattus norvegicus,0,0,0,Sciurus carolinensis,0.0015,0.994,0
+E017,views-strangers-v1,16-s0048,above + side,Cynomys ludovicianus,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.0046,0.9788,0
+E017,views-strangers-v1,16-s0050,below + above,Cynomys ludovicianus,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.0013,0.9963,0
+E017,views-strangers-v1,16-s0056,below + above,Eumetopias jubatus,Halichoerus grypus,0,0,0,Phoca vitulina,0.0519,0.9049,0
+E017,views-strangers-v1,16-s0059,above + side,Eumetopias jubatus,Phoca vitulina,0,0,0,Halichoerus grypus,0.0074,0.9875,0
+E017,views-strangers-v1,16-s0075,above + side,Lontra canadensis,Lutra lutra,0,0,0,Martes martes,0.0931,0.8397,0
+E017,views-strangers-v1,16-s0086,below + above,Notamacropus rufogriseus,Pipistrellus pipistrellus,0,0,0,Plecotus auritus,0.0011,0.9956,0
+E017,views-strangers-v1,16-s0086,below + side,Notamacropus rufogriseus,Pipistrellus pipistrellus,0,0,0,Nyctereutes procyonoides,0.0067,0.9715,0
+E017,views-strangers-v1,16-s0086,above + side,Notamacropus rufogriseus,Nyctereutes procyonoides,0,0,0,Lutra lutra,0.0052,0.9728,0
+E017,views-strangers-v1,16-s0088,below + above,Notamacropus rufogriseus,Pipistrellus pipistrellus,0,0,0,Sus scrofa,0.0,0.9997,0
+E017,views-strangers-v1,16-s0088,below + side,Notamacropus rufogriseus,Pipistrellus pipistrellus,0,0,0,Plecotus auritus,0.0001,0.9994,0
+E017,views-strangers-v1,16-s0088,above + side,Notamacropus rufogriseus,Pipistrellus pipistrellus,0,0,0,Lepus europaeus,0.0001,0.9994,0
+E017,views-strangers-v1,16-s0102,below + above,Otospermophilus beecheyi,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.0031,0.9953,0
+E017,views-strangers-v1,16-s0102,below + side,Otospermophilus beecheyi,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.0056,0.9843,0
+E017,views-strangers-v1,16-s0102,above + side,Otospermophilus beecheyi,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.0021,0.9919,0
+E017,views-strangers-v1,16-s0111,above + side,Pecari tajacu,Sus scrofa,0,0,0,Pipistrellus pipistrellus,0.3913,0.6019,0
+E017,views-strangers-v1,16-s0120,below + side,Pseudocheirus peregrinus,Erinaceus europaeus,0,0,0,Felis catus,0.0371,0.9592,0
+E017,views-strangers-v1,16-s0121,below + above,Pseudocheirus peregrinus,Erinaceus europaeus,0,0,0,Pipistrellus pipistrellus,0.0001,0.9998,0
+E017,views-strangers-v1,16-s0122,above + side,Pseudocheirus peregrinus,Erinaceus europaeus,0,0,0,Pipistrellus pipistrellus,0.031,0.961,0
+E017,views-strangers-v1,16-s0123,above + side,Pseudocheirus peregrinus,Erinaceus europaeus,0,0,0,Pipistrellus pipistrellus,0.0005,0.9988,0
+E017,views-strangers-v1,16-s0126,below + above,Pseudocheirus peregrinus,Erinaceus europaeus,0,0,0,Pipistrellus pipistrellus,0.0277,0.9476,0
+E017,views-strangers-v1,16-s0137,below + side,Scalopus aquaticus,Talpa europaea,0,0,0,Pipistrellus pipistrellus,0.2202,0.7778,0
+E017,views-strangers-v1,16-s0140,below + above,Scalopus aquaticus,Talpa europaea,0,0,0,Pipistrellus pipistrellus,0.356,0.6399,0
+E017,views-strangers-v1,16-s0146,below + above,Sigmodon hispidus,Rattus norvegicus,0,0,0,Pipistrellus pipistrellus,0.0419,0.9578,0
+E017,views-strangers-v1,16-s0149,below + above,Sigmodon hispidus,Rattus norvegicus,0,0,0,Ondatra zibethicus,0.9443,0.055,1
+E017,views-strangers-v1,16-s0150,below + above,Sigmodon hispidus,Rattus norvegicus,0,0,0,Erinaceus europaeus,0.9071,0.0918,1
+E017,views-strangers-v1,16-s0152,below + side,Sorex araneus,Pipistrellus pipistrellus,0,0,0,Talpa europaea,0.0014,0.9946,0
+E017,views-strangers-v1,16-s0159,above + side,Tamias striatus,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.4886,0.4906,0
+E017,views-strangers-v1,16-s0161,below + side,Taxidea taxus,Lutra lutra,0,0,0,Vulpes vulpes,0.0755,0.7231,0
+E017,views-strangers-v1,16-s0162,below + side,Thomomys talpoides,Rattus norvegicus,0,0,0,Ondatra zibethicus,0.005,0.9938,0
+E017,views-strangers-v1,16-s0170,below + above,Thylogale billardierii,Pipistrellus pipistrellus,0,0,0,Lepus europaeus,0.0011,0.9953,0
+E017,views-strangers-v1,16-s0170,below + side,Thylogale billardierii,Lepus europaeus,0,0,0,Oryctolagus cuniculus,0.0024,0.9921,0
+E017,views-strangers-v1,16-s0170,above + side,Thylogale billardierii,Pipistrellus pipistrellus,0,0,0,Lutra lutra,0.0005,0.9974,0
+E017,views-strangers-v1,16-s0178,below + above,Trichosurus vulpecula,Vulpes vulpes,0,0,0,Nyctereutes procyonoides,0.0054,0.9768,0
+E017,views-strangers-v1,16-s0182,below + above,Tursiops truncatus,Pipistrellus pipistrellus,0,0,0,Ovis aries,0.0001,0.9994,0
+E017,views-strangers-v1,16-s0183,below + above,Urocyon cinereoargenteus,Vulpes vulpes,0,0,0,Nyctereutes procyonoides,0.289,0.5321,0
+E017,views-strangers-v1,16-s0183,below + side,Urocyon cinereoargenteus,Nyctereutes procyonoides,0,0,0,Vulpes vulpes,0.4906,0.2042,1
+E017,views-strangers-v1,16-s0183,above + side,Urocyon cinereoargenteus,Nyctereutes procyonoides,0,0,0,Vulpes vulpes,0.6506,0.2181,1
+E017,views-strangers-v1,16-s0187,above + side,Wallabia bicolor,Pipistrellus pipistrellus,0,0,0,Erinaceus europaeus,0.0003,0.9968,0
+untrained,views-strangers-v1,16-s0003,below + above,Ammotragus lervia,Bos taurus,0,0,0,Ovis aries,0.0681,0.8925,0
+untrained,views-strangers-v1,16-s0003,below + side,Ammotragus lervia,Bos taurus,0,0,0,Ovis aries,0.1317,0.8218,0
+untrained,views-strangers-v1,16-s0003,above + side,Ammotragus lervia,Ovis aries,0,0,0,Bos taurus,0.0096,0.9842,0
+untrained,views-strangers-v1,16-s0007,below + above,Apodemus sylvaticus,Rattus norvegicus,0,0,0,Ondatra zibethicus,0.6803,0.3194,1
+untrained,views-strangers-v1,16-s0008,above + side,Arctocephalus pusillus,Phoca vitulina,0,0,0,Halichoerus grypus,0.7277,0.2313,1
+untrained,views-strangers-v1,16-s0010,above + side,Arvicola amphibius,Rattus norvegicus,0,0,0,Sciurus vulgaris,0.3766,0.6106,0
+untrained,views-strangers-v1,16-s0015,above + side,Bassariscus astutus,Martes martes,0,0,0,Martes foina,0.5557,0.1102,1
+untrained,views-strangers-v1,16-s0018,below + side,Blarina brevicauda,Talpa europaea,0,0,0,Erinaceus europaeus,0.5632,0.0966,1
+untrained,views-strangers-v1,16-s0035,above + side,Connochaetes taurinus,Bos taurus,0,0,0,Cervus elaphus,0.141,0.58,0
+untrained,views-strangers-v1,16-s0038,below + side,Cuniculus paca,Castor fiber,0,0,0,Ondatra zibethicus,0.0199,0.959,0
+untrained,views-strangers-v1,16-s0039,above + side,Cuniculus paca,Meles meles,0,0,0,Nyctereutes procyonoides,0.0207,0.9475,0
+untrained,views-strangers-v1,16-s0041,below + above,Cuniculus paca,Ondatra zibethicus,0,0,0,Castor fiber,0.0727,0.8486,0
+untrained,views-strangers-v1,16-s0047,below + above,Cynomys ludovicianus,Ondatra zibethicus,0,0,0,Castor fiber,0.2799,0.7104,0
+untrained,views-strangers-v1,16-s0048,below + above,Cynomys ludovicianus,Sciurus carolinensis,0,0,0,Ondatra zibethicus,0.0057,0.9763,0
+untrained,views-strangers-v1,16-s0048,below + side,Cynomys ludovicianus,Ondatra zibethicus,0,0,0,Sciurus carolinensis,0.0214,0.9558,0
+untrained,views-strangers-v1,16-s0048,above + side,Cynomys ludovicianus,Sciurus vulgaris,0,0,0,Oryctolagus cuniculus,0.0214,0.9337,0
+untrained,views-strangers-v1,16-s0050,below + above,Cynomys ludovicianus,Oryctolagus cuniculus,0,0,0,Lepus europaeus,0.1222,0.8403,0
+untrained,views-strangers-v1,16-s0056,below + above,Eumetopias jubatus,Phoca vitulina,0,0,0,Halichoerus grypus,0.1519,0.7039,0
+untrained,views-strangers-v1,16-s0059,above + side,Eumetopias jubatus,Phoca vitulina,0,0,0,Halichoerus grypus,0.0437,0.9448,0
+untrained,views-strangers-v1,16-s0075,above + side,Lontra canadensis,Lutra lutra,0,0,0,Martes foina,0.3039,0.5387,0
+untrained,views-strangers-v1,16-s0086,below + above,Notamacropus rufogriseus,Felis catus,0,0,0,Lepus europaeus,0.0003,0.9988,0
+untrained,views-strangers-v1,16-s0086,below + side,Notamacropus rufogriseus,Felis catus,0,0,0,Lepus europaeus,0.0003,0.9985,0
+untrained,views-strangers-v1,16-s0086,above + side,Notamacropus rufogriseus,Felis catus,0,0,0,Nyctereutes procyonoides,0.001,0.9946,0
+untrained,views-strangers-v1,16-s0088,below + above,Notamacropus rufogriseus,Sus scrofa,0,0,0,Nyctereutes procyonoides,0.0008,0.9985,0
+untrained,views-strangers-v1,16-s0088,below + side,Notamacropus rufogriseus,Lepus europaeus,0,0,0,Oryctolagus cuniculus,0.0017,0.9963,0
+untrained,views-strangers-v1,16-s0088,above + side,Notamacropus rufogriseus,Oryctolagus cuniculus,0,0,0,Lepus europaeus,0.0155,0.9687,0
+untrained,views-strangers-v1,16-s0102,below + above,Otospermophilus beecheyi,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.0218,0.9587,0
+untrained,views-strangers-v1,16-s0102,below + side,Otospermophilus beecheyi,Sciurus vulgaris,0,0,0,Sciurus carolinensis,0.0167,0.9734,0
+untrained,views-strangers-v1,16-s0102,above + side,Otospermophilus beecheyi,Sciurus vulgaris,0,0,0,Sciurus carolinensis,0.0628,0.9034,0
+untrained,views-strangers-v1,16-s0111,above + side,Pecari tajacu,Sus scrofa,0,0,0,Equus caballus,0.2235,0.7709,0
+untrained,views-strangers-v1,16-s0120,below + side,Pseudocheirus peregrinus,Erinaceus europaeus,0,0,0,Mustela erminea,0.7034,0.2718,1
+untrained,views-strangers-v1,16-s0121,below + above,Pseudocheirus peregrinus,Erinaceus europaeus,0,0,0,Ondatra zibethicus,0.0018,0.9976,0
+untrained,views-strangers-v1,16-s0122,above + side,Pseudocheirus peregrinus,Erinaceus europaeus,0,0,0,Sciurus vulgaris,0.2166,0.7492,0
+untrained,views-strangers-v1,16-s0123,above + side,Pseudocheirus peregrinus,Erinaceus europaeus,0,0,0,Sciurus vulgaris,0.093,0.8661,0
+untrained,views-strangers-v1,16-s0126,below + above,Pseudocheirus peregrinus,Ondatra zibethicus,0,0,0,Erinaceus europaeus,0.0091,0.9862,0
+untrained,views-strangers-v1,16-s0137,below + side,Scalopus aquaticus,Talpa europaea,0,0,0,Erinaceus europaeus,0.9996,0.0001,1
+untrained,views-strangers-v1,16-s0140,below + above,Scalopus aquaticus,Talpa europaea,0,0,0,Erinaceus europaeus,0.9979,0.0003,1
+untrained,views-strangers-v1,16-s0146,below + above,Sigmodon hispidus,Rattus norvegicus,0,0,0,Ondatra zibethicus,0.4567,0.5378,0
+untrained,views-strangers-v1,16-s0149,below + above,Sigmodon hispidus,Rattus norvegicus,0,0,0,Ondatra zibethicus,0.5591,0.401,1
+untrained,views-strangers-v1,16-s0150,below + above,Sigmodon hispidus,Rattus norvegicus,0,0,0,Sciurus carolinensis,0.8924,0.1076,1
+untrained,views-strangers-v1,16-s0152,below + side,Sorex araneus,Talpa europaea,0,0,0,Erinaceus europaeus,0.9975,0.0016,1
+untrained,views-strangers-v1,16-s0159,above + side,Tamias striatus,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.7162,0.2485,1
+untrained,views-strangers-v1,16-s0161,below + side,Taxidea taxus,Meles meles,0,0,0,Nyctereutes procyonoides,0.0433,0.9137,0
+untrained,views-strangers-v1,16-s0162,below + side,Thomomys talpoides,Rattus norvegicus,0,0,0,Ondatra zibethicus,0.3697,0.6299,0
+untrained,views-strangers-v1,16-s0170,below + above,Thylogale billardierii,Oryctolagus cuniculus,0,0,0,Lepus europaeus,0.0391,0.9375,0
+untrained,views-strangers-v1,16-s0170,below + side,Thylogale billardierii,Oryctolagus cuniculus,0,0,0,Lepus europaeus,0.2689,0.5598,0
+untrained,views-strangers-v1,16-s0170,above + side,Thylogale billardierii,Oryctolagus cuniculus,0,0,0,Erinaceus europaeus,0.0067,0.9826,0
+untrained,views-strangers-v1,16-s0178,below + above,Trichosurus vulpecula,Felis catus,0,0,0,Ondatra zibethicus,0.0006,0.9968,0
+untrained,views-strangers-v1,16-s0182,below + above,Tursiops truncatus,Halichoerus grypus,0,0,0,Phoca vitulina,0.002,0.9971,0
+untrained,views-strangers-v1,16-s0183,below + above,Urocyon cinereoargenteus,Nyctereutes procyonoides,0,0,0,Vulpes vulpes,0.3538,0.3894,0
+untrained,views-strangers-v1,16-s0183,below + side,Urocyon cinereoargenteus,Nyctereutes procyonoides,0,0,0,Vulpes vulpes,0.6804,0.1506,1
+untrained,views-strangers-v1,16-s0183,above + side,Urocyon cinereoargenteus,Nyctereutes procyonoides,0,0,0,Vulpes vulpes,0.7767,0.0819,1
+untrained,views-strangers-v1,16-s0187,above + side,Wallabia bicolor,Nyctereutes procyonoides,0,0,0,Erinaceus europaeus,0.0022,0.9954,0
+E016 shipped,views-strangers-v1,16-s0003,below + above,Ammotragus lervia,Bos taurus,0,0,0,Ovis aries,0.3226,0.51,0
+E016 shipped,views-strangers-v1,16-s0003,below + side,Ammotragus lervia,Bos taurus,0,0,0,Ovis aries,0.272,0.5449,0
+E016 shipped,views-strangers-v1,16-s0003,above + side,Ammotragus lervia,Bos taurus,0,0,0,Ovis aries,0.0841,0.8647,0
+E016 shipped,views-strangers-v1,16-s0007,below + above,Apodemus sylvaticus,Rattus norvegicus,0,0,0,Sciurus carolinensis,0.4983,0.3148,1
+E016 shipped,views-strangers-v1,16-s0008,above + side,Arctocephalus pusillus,Phoca vitulina,0,0,0,Halichoerus grypus,0.8187,0.0608,1
+E016 shipped,views-strangers-v1,16-s0010,above + side,Arvicola amphibius,Ondatra zibethicus,0,0,0,Rattus norvegicus,0.246,0.4673,0
+E016 shipped,views-strangers-v1,16-s0015,above + side,Bassariscus astutus,Martes martes,0,0,0,Martes foina,0.4915,0.1611,1
+E016 shipped,views-strangers-v1,16-s0018,below + side,Blarina brevicauda,Erinaceus europaeus,0,0,0,Pipistrellus pipistrellus,0.3006,0.2546,1
+E016 shipped,views-strangers-v1,16-s0035,above + side,Connochaetes taurinus,Bos taurus,0,0,0,Cervus elaphus,0.1854,0.4223,0
+E016 shipped,views-strangers-v1,16-s0038,below + side,Cuniculus paca,Ondatra zibethicus,0,0,0,Castor fiber,0.6044,0.3196,1
+E016 shipped,views-strangers-v1,16-s0039,above + side,Cuniculus paca,Meles meles,0,0,0,Castor fiber,0.0512,0.7945,0
+E016 shipped,views-strangers-v1,16-s0041,below + above,Cuniculus paca,Lepus europaeus,0,0,0,Oryctolagus cuniculus,0.063,0.8562,0
+E016 shipped,views-strangers-v1,16-s0047,below + above,Cynomys ludovicianus,Ondatra zibethicus,0,0,0,Castor fiber,0.0532,0.8119,0
+E016 shipped,views-strangers-v1,16-s0048,below + above,Cynomys ludovicianus,Oryctolagus cuniculus,0,0,0,Rattus norvegicus,0.0472,0.8881,0
+E016 shipped,views-strangers-v1,16-s0048,below + side,Cynomys ludovicianus,Rattus norvegicus,0,0,0,Ondatra zibethicus,0.0786,0.7487,0
+E016 shipped,views-strangers-v1,16-s0048,above + side,Cynomys ludovicianus,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.116,0.6751,0
+E016 shipped,views-strangers-v1,16-s0050,below + above,Cynomys ludovicianus,Ondatra zibethicus,0,0,0,Oryctolagus cuniculus,0.5097,0.4136,1
+E016 shipped,views-strangers-v1,16-s0056,below + above,Eumetopias jubatus,Halichoerus grypus,0,0,0,Phoca vitulina,0.3012,0.5153,0
+E016 shipped,views-strangers-v1,16-s0059,above + side,Eumetopias jubatus,Halichoerus grypus,0,0,0,Phoca vitulina,0.0853,0.8789,0
+E016 shipped,views-strangers-v1,16-s0075,above + side,Lontra canadensis,Martes martes,0,0,0,Lutra lutra,0.1175,0.6687,0
+E016 shipped,views-strangers-v1,16-s0086,below + above,Notamacropus rufogriseus,Lepus europaeus,0,0,0,Phoca vitulina,0.0287,0.9413,0
+E016 shipped,views-strangers-v1,16-s0086,below + side,Notamacropus rufogriseus,Lepus europaeus,0,0,0,Oryctolagus cuniculus,0.0208,0.9602,0
+E016 shipped,views-strangers-v1,16-s0086,above + side,Notamacropus rufogriseus,Phoca vitulina,0,0,0,Vulpes vulpes,0.2978,0.5529,0
+E016 shipped,views-strangers-v1,16-s0088,below + above,Notamacropus rufogriseus,Sus scrofa,0,0,0,Lepus europaeus,0.0711,0.8971,0
+E016 shipped,views-strangers-v1,16-s0088,below + side,Notamacropus rufogriseus,Sus scrofa,0,0,0,Lepus europaeus,0.0351,0.9488,0
+E016 shipped,views-strangers-v1,16-s0088,above + side,Notamacropus rufogriseus,Lepus europaeus,0,0,0,Oryctolagus cuniculus,0.1012,0.7395,0
+E016 shipped,views-strangers-v1,16-s0102,below + above,Otospermophilus beecheyi,Erinaceus europaeus,0,0,0,Sciurus carolinensis,0.0453,0.8654,0
+E016 shipped,views-strangers-v1,16-s0102,below + side,Otospermophilus beecheyi,Sciurus carolinensis,0,0,0,Sciurus vulgaris,0.0229,0.9221,0
+E016 shipped,views-strangers-v1,16-s0102,above + side,Otospermophilus beecheyi,Sciurus vulgaris,0,0,0,Sciurus carolinensis,0.262,0.4854,0
+E016 shipped,views-strangers-v1,16-s0111,above + side,Pecari tajacu,Sus scrofa,0,0,0,Canis familiaris,0.369,0.3844,0
+E016 shipped,views-strangers-v1,16-s0120,below + side,Pseudocheirus peregrinus,Erinaceus europaeus,0,0,0,Felis catus,0.9248,0.0686,1
+E016 shipped,views-strangers-v1,16-s0121,below + above,Pseudocheirus peregrinus,Erinaceus europaeus,0,0,0,Sciurus vulgaris,0.1233,0.8426,0
+E016 shipped,views-strangers-v1,16-s0122,above + side,Pseudocheirus peregrinus,Erinaceus europaeus,0,0,0,Sciurus vulgaris,0.789,0.1745,1
+E016 shipped,views-strangers-v1,16-s0123,above + side,Pseudocheirus peregrinus,Erinaceus europaeus,0,0,0,Rattus norvegicus,0.4053,0.567,0
+E016 shipped,views-strangers-v1,16-s0126,below + above,Pseudocheirus peregrinus,Erinaceus europaeus,0,0,0,Nyctereutes procyonoides,0.0252,0.9538,0
+E016 shipped,views-strangers-v1,16-s0137,below + side,Scalopus aquaticus,Talpa europaea,0,0,0,Erinaceus europaeus,0.9117,0.0405,1
+E016 shipped,views-strangers-v1,16-s0140,below + above,Scalopus aquaticus,Talpa europaea,0,0,0,Erinaceus europaeus,0.178,0.4294,0
+E016 shipped,views-strangers-v1,16-s0146,below + above,Sigmodon hispidus,Rattus norvegicus,0,0,0,Sciurus carolinensis,0.5274,0.4573,1
+E016 shipped,views-strangers-v1,16-s0149,below + above,Sigmodon hispidus,Rattus norvegicus,0,0,0,Nyctereutes procyonoides,0.1358,0.7805,0
+E016 shipped,views-strangers-v1,16-s0150,below + above,Sigmodon hispidus,Rattus norvegicus,0,0,0,Sciurus carolinensis,0.9551,0.0427,1
+E016 shipped,views-strangers-v1,16-s0152,below + side,Sorex araneus,Talpa europaea,0,0,0,Rattus norvegicus,0.9718,0.0183,1
+E016 shipped,views-strangers-v1,16-s0159,above + side,Tamias striatus,Sciurus carolinensis,0,0,0,Rattus norvegicus,0.0441,0.9185,0
+E016 shipped,views-strangers-v1,16-s0161,below + side,Taxidea taxus,Meles meles,0,0,0,Erinaceus europaeus,0.0325,0.7962,0
+E016 shipped,views-strangers-v1,16-s0162,below + side,Thomomys talpoides,Rattus norvegicus,0,0,0,Ondatra zibethicus,0.4595,0.5331,0
+E016 shipped,views-strangers-v1,16-s0170,below + above,Thylogale billardierii,Lepus europaeus,0,0,0,Oryctolagus cuniculus,0.0545,0.8828,0
+E016 shipped,views-strangers-v1,16-s0170,below + side,Thylogale billardierii,Lepus europaeus,0,0,0,Oryctolagus cuniculus,0.1169,0.7018,0
+E016 shipped,views-strangers-v1,16-s0170,above + side,Thylogale billardierii,Lepus europaeus,0,0,0,Oryctolagus cuniculus,0.0225,0.9255,0
+E016 shipped,views-strangers-v1,16-s0178,below + above,Trichosurus vulpecula,Erinaceus europaeus,0,0,0,Phoca vitulina,0.0193,0.8816,0
+E016 shipped,views-strangers-v1,16-s0182,below + above,Tursiops truncatus,Equus caballus,0,0,0,Bos taurus,0.5601,0.3503,1
+E016 shipped,views-strangers-v1,16-s0183,below + above,Urocyon cinereoargenteus,Canis familiaris,0,0,0,Nyctereutes procyonoides,0.0995,0.6233,0
+E016 shipped,views-strangers-v1,16-s0183,below + side,Urocyon cinereoargenteus,Martes martes,0,0,0,Nyctereutes procyonoides,0.1468,0.4913,0
+E016 shipped,views-strangers-v1,16-s0183,above + side,Urocyon cinereoargenteus,Nyctereutes procyonoides,0,0,0,Phoca vitulina,0.6787,0.2268,1
+E016 shipped,views-strangers-v1,16-s0187,above + side,Wallabia bicolor,Sus scrofa,0,0,0,Vulpes vulpes,0.0216,0.9571,0

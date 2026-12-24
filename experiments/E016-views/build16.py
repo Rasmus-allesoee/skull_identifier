@@ -15,11 +15,12 @@ from mix16 import photos
 from skullbench import sides
 from skullbench.common import digest, rows
 from skullid.evidence import OTHER, fit_lengths
-from skullid.identify import MODEL, save
+from skullid.identify import save
 from skullid.species import SPECIES, TYPICAL
 
 HERE = Path(__file__).resolve().parent
 CHOSEN = HERE / "frozen.json"
+MODEL = Path("runs/models/north-33.npz")
 REGIONAL = 0.09  # shift of species means between museums, estimated in E013
 
 

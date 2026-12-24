@@ -1,0 +1,25 @@
+part,arm,views,pairs,together,one_photograph,family
+fresh,E017,all,178,169,0.88483146,174
+fresh,E017,above + side,73,70,0.87671233,72
+fresh,E017,below + above,47,46,0.91489362,47
+fresh,E017,below + side,58,53,0.87068966,55
+fresh,untrained,all,178,161,0.84269663,168
+fresh,untrained,above + side,73,64,0.82876712,69
+fresh,untrained,below + above,47,45,0.88297872,45
+fresh,untrained,below + side,58,52,0.82758621,54
+fresh,E016 shipped,all,178,159,0.81460674,168
+fresh,E016 shipped,above + side,73,65,0.80821918,68
+fresh,E016 shipped,below + above,47,44,0.86170213,45
+fresh,E016 shipped,below + side,58,50,0.78448276,55
+E016 again,E017,all,160,148,0.8625,157
+E016 again,E017,above + side,86,77,0.84302326,85
+E016 again,E017,below + above,34,33,0.89705882,34
+E016 again,E017,below + side,40,38,0.875,38
+E016 again,untrained,all,160,141,0.84375,150
+E016 again,untrained,above + side,86,72,0.8255814,79
+E016 again,untrained,below + above,34,33,0.82352941,34
+E016 again,untrained,below + side,40,36,0.9,37
+E016 again,E016 shipped,all,160,132,0.715625,143
+E016 again,E016 shipped,above + side,86,69,0.68604651,76
+E016 again,E016 shipped,below + above,34,29,0.69117647,32
+E016 again,E016 shipped,below + side,40,34,0.8,35

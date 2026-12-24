@@ -115,3 +115,15 @@ Keep only findings that change how we work. Revise when stronger evidence arrive
   pictures. [E016](../experiments/E016-views/README.md)
 - **Rebuild an old score with new shared code before trusting it.** The comparison with E015 exposed ten museum skulls that one version
   used and the other did not. [E016](../experiments/E016-views/README.md)
+- **Look at random crops of every source before anything learns.** Two long training runs saw museum cards with the species name on
+  them. Nothing in the scores gave it away, looking at the crops did. [E017](../experiments/E017-tuning/README.md)
+- **Different finders can post the same skull.** Ten people had photographed one dog skull on a campus. Keeping finders apart was
+  not enough, so finds of one genus within two kilometres are now compared by place. [E017](../experiments/E017-tuning/README.md)
+- **Do not judge a run by its interim check.** Training without museum photographs looked two to four points behind twice and
+  ended 0.8 points ahead on the real scoring. [E017](../experiments/E017-tuning/README.md)
+- **Photographs nobody checked only pay once the encoder learns too.** They cost every frozen encoder but one up to three points,
+  while the tuned one reached 84.5% with them against 81.5% in a short run without. [E017](../experiments/E017-tuning/README.md)
+- **Showing a scarce species more often does not replace more skulls.** The encoder had memorised the few it was given, and
+  drawing them more often lost a point. [E017](../experiments/E017-tuning/README.md)
+- **Read robots.txt before the first request.** Five photographs had been fetched from a museum server that asks AI agents to stay away.
+  The same files lay on Wikimedia Commons, which allows it with a contact address and waiting times. [E017](../experiments/E017-tuning/README.md)

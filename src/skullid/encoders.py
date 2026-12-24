@@ -1,4 +1,4 @@
-"""Frozen image encoders exported to ONNX. No automatic weight downloads.
+"""Image encoders exported to ONNX. No automatic weight downloads.
 
 Every encoder gets the whole crop, letterboxed on black to 224 px, so teeth and
 rostrum are never cut off. Only the channel statistics and output token differ.
@@ -35,6 +35,10 @@ SPECS = {
     ),
     "bioclip2": Spec(
         "b64acb14f867d54770a9adbbaa763c0fc7499d627768f08225d645f5a3c596c1", 768, CLIP, False
+    ),
+    # BioCLIP 2.5 Huge with its last 12 blocks trained on skulls in E017.
+    "bioclip25-skulls": Spec(
+        "f84c10d3aed1c98f68a428ca9a391400195b7b4745e8204250382451c16c3143", 1024, CLIP, False
     ),
 }
 

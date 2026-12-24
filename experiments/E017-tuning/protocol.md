@@ -63,8 +63,8 @@ development photograph with a teaching find of the same genus by another finder 
 model, so for the locked photographs their finds count as well. That leaves 546 of 568 fresh photographs, 349 of 359 fresh strangers, 662 of 681 and
 224 of 237 from E016, and 972 of 994 listed development finds. The names are in shared.csv.
 
-**What teaches.** 23,402 photographs by finders and 5,348 of museum skulls, 811 species. E016 had 3,500 and 335 for the same
-split. A random sample of 96 photographs that only the sorting model had accepted held about 90 crania from the stated side.
+**What teaches.** 23,402 photographs by finders and 5,348 of museum skulls, 675 species. E016 had 2,800 and 335 for the same
+split. (Corrected on 24 December, an earlier version said 811 species and 3,500.) A random sample of 96 photographs that only the sorting model had accepted held about 90 crania from the stated side.
 
 **The starting line.** The E016 recipe names 74.4% of species on the 994 development photographs, 746 of them right.
 

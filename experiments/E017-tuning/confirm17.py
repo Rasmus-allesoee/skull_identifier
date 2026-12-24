@@ -1,7 +1,7 @@
 """The single confirmation of E017. Every arm names each locked photograph once, then each skull as a whole.
 
 confirm17.py [--rehearse]. Refuses to run without a committed frozen.json, or a second time. The arms are the E016 model as
-shipped, the best untrained encoder with the same teaching photographs, and the frozen setting. A rehearsal names development
+shipped, the best untrained arm by the rules of the protocol, and the frozen setting. A rehearsal names development
 finders instead, by models that never saw them, and writes into runs.
 """
 

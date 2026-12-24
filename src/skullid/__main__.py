@@ -56,7 +56,7 @@ def main(argv=None):
     found, boxes = identifier(args.photos, args.box, args.length, how)
     print(found.text(args.top))
     known = len(found.species)
-    print(f"Only {known} northern mammals are known. Others usually get the closest name.")
+    print(f"Only {known} northern mammals are known. Some others still get the closest name.")
     if args.length is not None and not found.used_length:
         print("Length was not used. This model works from the photograph alone.")
     if len(args.photos) == 1 and found.sides:

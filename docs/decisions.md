@@ -126,4 +126,12 @@ credits belong to another project. Offers were read on that day and change often
 - **More cloud may come.** The owner expects a subscription with ten dollars of Google credit a month. Ask before using any of it.
 
 Measured on 23 December 2026 with half of the blocks tuned at 224 pixels, one T4 trains on 49 photographs a second for BioCLIP 2 and 20 for BioCLIP 2.5.
-Revisit when E017 is done.
+E017 fitted into one week of free hours. Revisit when the new Mac is here.
+
+**D018 · Name skulls with BioCLIP 2.5 tuned on finds** — [E017](../experiments/E017-tuning/README.md). Extends D016 and is the reference to beat,
+confirmed on fresh finds at 88% of species from below, 92% from above and 82% from the side, families 93%. The last 12 blocks learn species, genus and family from 30,205
+photographs. The naming step, one average per species and side with a small layer, stays as it was. Photographs nobody judged one by one may teach
+once a random sample of their source passes, and never score. A setting that costs time or data needs a gain of one point, so 336 pixels stay
+out. "Another mammal" may now be described as refusing about four in five strangers, not as a safe guard. Do not claim that finds of
+stoat, weasel, polecat, pine marten, red squirrel or bats are recognised. Hundreds of museum skulls of the first three did not change that. Revisit when a way is found
+to make them carry over, or when a phone needs a smaller model.

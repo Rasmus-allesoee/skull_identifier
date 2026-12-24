@@ -1,0 +1,7 @@
+part,arm,known,known_refused,never_met,never_met_refused,pairs,pairs_refused
+fresh,E017,115,90,234,185,79,65
+fresh,untrained,43,34,306,189,79,51
+fresh,E016 shipped,45,24,304,123,79,35
+E016 again,E017,267,219,4,1,65,52
+E016 again,untrained,108,86,163,103,65,51
+E016 again,E016 shipped,108,71,163,93,65,48

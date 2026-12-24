@@ -20,7 +20,7 @@ from skullid.encoders import SPECS, Encoder
 from skullid.evidence import OTHER, length_terms, posterior, together
 from skullid.species import common, family
 
-MODEL = Path("runs/models/north-33.npz")
+MODEL = Path("runs/models/north-33-tuned.npz")
 WEIGHTS = Path("runs/weights")  # one file per encoder, named after it
 ENCODER = "bioclip2"
 ARRAYS = ("centre", "matrix", "names", "directions")

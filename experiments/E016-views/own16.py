@@ -13,7 +13,7 @@ from mix16 import RESULTS, kin
 from PIL import Image
 
 from skullbench.common import write
-from skullid.identify import MODEL, Identifier, answer, load
+from skullid.identify import Identifier, answer, load
 from skullid.species import SPECIES
 
 E014 = Path(__file__).resolve().parent.parent / "E014-thirty"
@@ -23,6 +23,7 @@ from own14 import FILES, OWN, SIDE  # noqa: E402
 HERE = Path("runs/E016/own")
 SIDES = dict(below="ventral", above="dorsal", side="lateral")
 OLD = Path("runs/models/north-30.npz")
+MODEL = Path("runs/models/north-33.npz")
 SETS = (("below",), ("above",), ("side",), ("below", "above"), ("below", "side"), ("above", "side"), tuple(SIDES))
 
 
