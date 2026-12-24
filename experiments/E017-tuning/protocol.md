@@ -57,7 +57,12 @@ Photographs that no person has checked may only teach. Every score comes from ph
 Ten or more fresh photographs exist from below for 7 species, from above for 10 and from the side for 13. 196 of the fresh strangers
 belong to 35 genera that never teach.
 
-**What teaches.** 23,402 photographs by finders and 6,907 of museum skulls, 820 species. E016 had 3,500 and 335 for the same
+**Two corrections before anything locked was scored.** The first museum crops held the card with the species name, so the crops were made anew and
+every source now needs a sample judged by eye. And some skulls were posted by several people, one dog skull on a campus by ten. A locked or
+development photograph with a teaching find of the same genus by another finder within two kilometres takes no part in any score. That leaves 551 of 568
+fresh photographs, 349 of 359 fresh strangers, 667 of 681 and 224 of 237 from E016, and 972 of 994 listed development finds. The names are in shared.csv.
+
+**What teaches.** 23,402 photographs by finders and 5,348 of museum skulls, 811 species. E016 had 3,500 and 335 for the same
 split. A random sample of 96 photographs that only the sorting model had accepted held about 90 crania from the stated side.
 
 **The starting line.** The E016 recipe names 74.4% of species on the 994 development photographs, 746 of them right.

@@ -848,5 +848,98 @@
         }
       ]
     }
+  },
+  "blend-c": {
+    "machine": "gpu",
+    "hours": 3,
+    "script": "blend.py",
+    "modules": [
+      "skullbench",
+      "skullid"
+    ],
+    "datasets": [
+      "bank",
+      "teach",
+      "unseen"
+    ],
+    "after": [
+      "crops-a",
+      "crops-b0",
+      "crops-b1",
+      "crops-b2",
+      "crops-b3",
+      "museum-0",
+      "museum-1",
+      "museum-2",
+      "museum-3",
+      "tune-c"
+    ],
+    "settings": {
+      "encoder": "bioclip25",
+      "size": 224,
+      "embed": 32,
+      "amounts": [
+        0.7,
+        0.4
+      ]
+    }
+  },
+  "tune-e": {
+    "machine": "gpu",
+    "hours": 6,
+    "script": "tune.py",
+    "modules": [
+      "skullbench",
+      "skullid"
+    ],
+    "datasets": [
+      "bank",
+      "teach",
+      "unseen"
+    ],
+    "after": [
+      "crops-a",
+      "crops-b0",
+      "crops-b1",
+      "crops-b2",
+      "crops-b3",
+      "museum-0",
+      "museum-1",
+      "museum-2",
+      "museum-3"
+    ],
+    "settings": {
+      "encoder": "bioclip25",
+      "size": 224,
+      "blocks": 16,
+      "rate": 2e-05,
+      "decay": 0.8,
+      "heads": 0.001,
+      "scale": 20.0,
+      "weights": [
+        1.0,
+        0.5,
+        0.25
+      ],
+      "power": 0.2,
+      "finds": 0.6,
+      "listed": 3.0,
+      "batch": 32,
+      "steps": 5500,
+      "say": 200,
+      "check": 1500,
+      "seconds": 14000,
+      "amounts": [
+        1.0,
+        0.6
+      ],
+      "most": 200,
+      "later": [
+        "tuning-confirmation-v1",
+        "tuning-strangers-v1",
+        "views-confirmation-v1",
+        "views-strangers-v1"
+      ]
+    }
   }
 }

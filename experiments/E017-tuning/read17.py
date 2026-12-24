@@ -9,6 +9,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 import numpy as np
+from places17 import shared
 from teach17 import TABLE
 
 from skullbench import wide
@@ -25,8 +26,10 @@ def load(folder, file):
     known = {r["name"]: r for r in rows(TABLE)}
     held = np.load(Path(folder) / file)
     names, listed = json.loads((Path(folder) / "names.json").read_text()), np.array(sorted(SPECIES))
-    out = []
+    out, twice = [], shared()  # skulls that somebody else also photographed say nothing about new ones
     for i, inside, outside in zip(held["rows"], held["inside"], held["outside"], strict=True):
+        if names[i] in twice:
+            continue
         out.append(known[names[i]] | dict(guess=listed[inside.argmax()], score=inside.max(), other=outside))
     return out
 
