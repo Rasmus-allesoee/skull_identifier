@@ -65,3 +65,16 @@ def test_a_source_that_nobody_looked_at_cannot_teach():
     look.refuse(looked, ["finds"])
     with pytest.raises(ValueError, match="museum"):
         look.refuse(looked, ["finds", "museum"])
+
+
+def test_vancouver_skull_is_found_between_card_and_ruler():
+    im = Image.new("RGB", (800, 560), (20, 90, 80))
+    draw = ImageDraw.Draw(im)
+    draw.rectangle((10, 120, 300, 540), fill=(30, 30, 32))
+    draw.rectangle((330, 10, 700, 100), fill=(230, 215, 170))
+    draw.ellipse((360, 160, 480, 400), fill=(220, 200, 150))
+    draw.line((560, 200, 600, 380), fill=(220, 200, 150), width=14)
+    draw.rectangle((320, 480, 780, 550), fill=(20, 20, 20))
+    x0, y0, x1, y1 = cards.on_green(im)
+    assert 340 < x0 < 362 and 478 < x1 < 500 and 140 < y0 < 162 and 398 < y1 < 420
+    assert cards.on_green(Image.new("RGB", (800, 560), (20, 90, 80))) is None

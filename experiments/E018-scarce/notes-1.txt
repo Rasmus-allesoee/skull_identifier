@@ -1,0 +1,36 @@
+# Sheets of review1, judged by eye on 24 December. Page, then every picture that is kept with the side it shows
+# (b below, a above, s side). h after it means hard: oblique, broken, dirty or partly hidden. Everything else is dropped: living animals, skins, drawings,
+# replicas, toys, scans, several skulls, jaws, skulls painted over, and every skull or card on which the species name can be read.
+0: 26b 27a 28s 32a 33s 34b 37b 38a 41s 50bh 57s
+3: 14ah 15bh 16s 17s 18b 19bh 22a 23s 24a 25s 26b 27s 28s 32s 36s 41s 42sh 44bh 46b 48s 49b 50s 51a 52b 53a 54s
+4: 1s 46b 52sh 53s 54a 55b 59ah 60bh
+5: 1a 2b 3s 4s 5s 6b 7a 10b 11s 12b 13a 14s 16a 17b 19s 23s 34sh 43sh
+7: 3a 4a 5b 6s 7s 8a 12s 46b 47s 48a 49a 50s 51a 52b 53s 55b 56b 57a 60s
+8: 3s 20s
+13: 11s 13a 17s 18s 26s 32s 44s 45ah 48s 54ah
+15: 3a 4s 6b 15a 16s 18b 19b 20a 21s 28sh 29s 30a 31b 32b 35a 36s 39s 40b 46s
+16: 2a 4a 8a 15a 22a 28a 49a 53a 55a 59a
+17: 34bh 36sh 39a 40s 41b 43a 44s 45b 47s 48a 49b 50a 51s 52b 53a 54s 55b 59s 60s
+19: 29s 30a 31b 32a
+21: 17s 18b 19a 20sh 22b 23s 26b 27s 28a 29s 30a 31s 32a 33b 36s 53a 55b 56s 59b 60s
+22: 1a 2b 3a 30b 31a 32s
+23: 5a 6s 7b 41sh 42ah 43s 44a 45b 46a 47b 48s
+24: 18s 19a 20bh 24s 26s 27b 28a 29a 30b 31s 32b 33s 34a 55ah 56sh 57bh 58a 59b 60a
+25: 1b 2s 3b 4a 5s 7s 31ah 33s 35bh 37ah 43sh 47a 48s 49b 50b 51s 52s 53a 54s
+26: 6s 7s 9a 10b 11s 12a 14sh 15a 17b 18b 19s 21b 22a 23s 25bh 26s 44a 45b 46a 47b 48s 49a 50s
+27: 19a 20s 21a 22s 23b 24b 26a 28sh 55a 56b 57s
+29: 8a 9s 10b 11a 12b 45b 46a 47s 48s 49a 50b
+30: 19sh 20s 21a 23a 25s 27bh 28a 29bh 30b 31a 32s 33sh 35s 36s 37s 38b 39s 40a 41s 43s 44bh 45a 47s 48b 49a 50b 51s 52a 53a 54s 55bh 56b 57s
+31: 1s 2a 3s 4s 5b 6a 7sh 10s 11s 13s 14b 15s 16a 17b
+# Judged last. Vancouver photographs every skull twice, from above and from below, beside a colour card, so the sorting model's view is often wrong there.
+1: 8s 14b 15a 16b 17b 18b 19b 20a 21b 22a 23b 24b 25b 26a 27b 28b 29b 30a 31b 32b 33b 34a 35b 36a 37b 38b 39a 40a 41b 42b 43a 44b 45a 46b 47a 48b 49a 50a 51b 52a 53a 54a 55a 56b 57b 58s 59b 60b
+2: 1a 2a 3s 4a 5b 7s 8s 9a 10b 11s 12a 13b 14a 15b 16a 17a 18b 19b 20a 21b 22a 23b 24a 25a 26b 27a 28a 29b 30b 31a 32a 33b 34b 35b 36a 37b 38a 39b 40b 41a 42a 43b 44a 45b 46b 47b 48a 49a 50a 51b 52b 53b 54a 55b 56a 57b 58a 59a 60a
+6: 1a 2a 3a 4a 5b 6b 7a 8a 9b 10a 11b 12a 13b 17b 19a 21a 22b 24b 25a 27a 28b 30b 31a 33b 34a 37b 38a 39b 41a 42a 43b 45a 47a 48b 49a 50b 52b 53a 54s 55s 56s 57b 58s 59b 60s
+9: 2b 9s 10b 11a 22s 23a 24b 25s 27a 29b 33s 34a 35s 36b 44a 50s 51b 52a 57a 58s 60b
+10: 4b 5a 6s 21a 22b 23a 24b 25a 26b 27b 28a 29a 30b 31b 32a 33a 34b 35a 36b 37a 38b 39b 40a 41a 42b 43b 44a 45b 46a 47b 48a 49a 50b 51b 52a 53a 54b 55a 56b 57b 58a 59b 60a
+11: 1b 2a 3b 4a 5a 6b 7a 8b 9a 10b 11b 12a 13b 14a 15a 16b 17a 18b 19b 20a 21b 22a 23a 24b 25b 26a 27a 28b 29a 30b 31b 32a 33b 34a 35a 36b 37a 38b 39a 40b 41a 42b 43a 44b 45a 46b 50a 51b 52a 53a 54b 55b 56a 57a 58b 59a 60b
+12: 1b 2a 3b 4a 5b 6a 7b 8a 9sh 10a 11s 13b 19s 20a 21b 35s 36s 47s 48a 49s 57s
+14: 3s 14s 15s 16s 17s
+18: 1s 10s 14a 18s 24s 27s 29a 32b
+20: 5a 6s 9b 12s 13bh 14s 16s 17b 18s 19sh 20b 21s 22a 24b 27a 41s 42a 45s 46b
+28:

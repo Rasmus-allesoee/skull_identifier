@@ -107,3 +107,44 @@ def cranium(im, encoder, picker):
         if best is None or chance > best[2]:
             best = crop, box, chance
     return best if best and best[2] >= SURE else None
+
+
+def on_green(im):
+    """Box of the cranium on the green cloth of the Cowan collection in Vancouver, or None.
+
+    Colour card, ruler, box and jaw always lie in the same places there, so the biggest bone-coloured thing between
+    them that is longer than wide is the skull.
+    """
+    from scipy import ndimage as nd
+
+    small = im.copy()
+    small.thumbnail((800, 800))
+    r, g, b = np.moveaxis(np.asarray(small, np.float32), 2, 0)
+    bone = nd.binary_opening((r > g - 6) & (r > b + 4) & (r > 55), np.ones((3, 3)))
+    h, w = bone.shape
+    marks, _ = nd.label(bone)
+    best = None
+    for i, (ys, xs) in enumerate(nd.find_objects(marks), 1):
+        wide, tall = xs.stop - xs.start, ys.stop - ys.start
+        middle = (xs.start + xs.stop) / 2 / w, (ys.start + ys.stop) / 2 / h
+        if (
+            not (0.4 < middle[0] < 0.95 and 0.2 < middle[1] < 0.85)
+            or tall < 0.15 * h
+            or wide > 0.95 * tall
+        ):
+            continue
+        mine = marks[ys, xs] == i
+        if not 0.45 < nd.binary_fill_holes(mine).mean() < 0.9:
+            continue  # cards are fuller and jaws emptier than a skull
+        if best is None or mine.sum() > best[0]:
+            best = mine.sum(), (xs.start, ys.start, xs.stop, ys.stop)
+    if best is None:
+        return None
+    x0, y0, x1, y1 = (v * im.width / small.width for v in best[1])
+    pad = 0.04 * max(x1 - x0, y1 - y0)
+    return [
+        int(max(x0 - pad, 0)),
+        int(max(y0 - pad, 0)),
+        int(min(x1 + pad, im.width)),
+        int(min(y1 + pad, im.height)),
+    ]

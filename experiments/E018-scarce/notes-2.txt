@@ -1,0 +1,29 @@
+# Sheets of review2, judged by eye on 24 December. Same marks as notes-1.txt. Portals first, then museums. Estonia posts every photograph twice, so one of
+# each pair is kept. Skulls on which the name is written, unnamed dogs and wolves filed together, bones, bodies and black-and-white plates are dropped.
+0: 6sh 7s 17s 18b 43bh 44ah 45b 47b 48sh
+1: 5b 6s 7b 14a 17s 18b 19s 22s 23b 25b 33sh 34s
+2: 38s 55b 59b 60s
+3: 2s 3a 13b 15a 27ah 42sh 48bh 49s
+5: 18sh 22sh 27sh 28s 30bh 31s 34s 35bh 36b 37s 38b 39s 40bh 41s 43s 44sh 45s 47bh 48a 49b
+6: 53b 54s 55a 56ah 57a 58s 59b 60s
+7: 1s 2sh 3sh 4b 5sh 6b 7s 8sh 9s 11b 12b 13s 14s 15s 16s 17s 18s 19a 20s 21ah 22s 23ah 24s 25ah 26a 27s 28sh 29b 30s 31a 32sh 33s 34a 37s 38a 39s 40a 41ah 42a 43s 44b 46s 48b 49a 50s 51s 52a 60b
+8: 5s 8a 9sh 12s 17b 21sh 25sh 35s 37a 38s 39s 44sh 46sh 53s 54a 56s 58b 59a 60s
+9: 1b 2s 3bh 4a 5ah 6bh 7sh 9bh 10s 11b 13a 19sh 21a 22s 23b 24a 25s 26b 27a 28a 30sh 34ah 35sh 36ah 37s 38s 39b 40a 41s 42s 43b 44s 45s 46s 47b 48sh 49sh 50s 52s 53s 54s 55s 56s 57sh 58a 59sh 60s
+10: 1sh 2s 3s 4s 5s 6s 7s 8a 11s 13b 14a 19b 20s 21a 23a 24b 25s 26ah 28bh 29a 32s 33sh 47sh 48sh 49a 50ah 52b 53s 55ah
+11: 2s 3s 4s 6a 7s 8s 9a 10bh 11b 12s 13b 14a 15s 17a 18b 19a 21b 22s 23s 24b 25a 26s 27ah 28sh 29s 31a 33a 34s 37s 39bh 41s 43s 45a 47a 49s 52s 53s 59a 60b
+12: 1s 3a 4s 7a 8b 10s 15a 16s 20a 21s 24a 25s 28b 29a 31s 34a 35s 38s 39a 42a 43s 46a 48a 49s 50s 51s
+13: 5s 6s 9s 11a 14s 16a 18s 20a 22s 26a 29s 32a 33a 35a 38a 42a 45s 48a 51a 52b 53s 54s 56a 57b 58a 59b 60a
+14: 1b 7a 8s 11a 13s 16s 17a 21s 22a 26a 27a 29a 30a 31s 32s 33s 34a 35b 37a 38b 39a 40b 41a 42b 43a 44a 46a 49a 50s 55s 56a 59a 60s
+15: 5a 7s 16a 17s 22a 25s 29s 31a 33s 35a 37s 39a 42a 43s 46a 47s 48b 49a 53ah 55s 58s 59s 60s
+16: 6sh 7a 8a 9s 10b 35s 36s 37s 42s 43s 44b 45a 52s
+18: 26s 27a 28a 29s 30b 31b 32s 38s 39a 43a 50s 51s 52s 53a 54s 55a 56s 57a 58s 59a 60s
+19: 2a 4s 6s 8a 12a 14s 20a 21s 22b 23a 25s 30b 31s 32a 48s 49a 57a 58b 59s 60s
+20: 1s 5a 7b 8a 9s 11b 12a 13s 15b 16a 18b 19s 21a 22s 27s 28a 35a 37s 38s 41s 43s 45s 47s 49s 51s 53s 55s 57s 59s
+21: 1s 3s 5s 6s 12s 17s 18a 26s 27s 28a 29s 30s 31sh 43a 45s 47b 48s 55a 56s 57a 58s 59a 60s
+22: 2s 3b 4a 6s 7b 10a 12b 13s 14ah 15a 16b 18b 19a 20s 25a 27s 31a 33s 34s 36a 37b 38s 40a 41a 42s 43s 44s 45a 46a 47s 50a 52s 54a 55s 60a
+23: 1s 4a 6s 8a 9b 10s 13a 14b 15s 17a 18b 19a 20s 21s 22s 23s 24a 25b 26s 27a 28b 29s 30a 46a 48a 50a 52a 54a 56a 58a 60s
+24: 2a 3s 4b 5s 6s 7a 9b 10a 12b 11s 13s 15s 18s 20s 22s 23s 27s 29s 32s 41a 42s 43b 45s 47s 48a 50s 54a 55s 56b
+25: 3b 4s 5a 7a 8s 10s 11s 12s 13a 14s 15a 16s 18s 19s 25s 26a 27a 29a 30a 31a 33a 35a 37a 39a 42b 43a 46a 48a 50s 51b 52a 53s 54b 57s 58s
+26: 1b 2s 3a 5b 6s 10a 11s 14s 17a 18s 21b 22a 23s 24b 27s 29a 30a 31s 34s 36s 38a 39s 40b 41a 42s 43b 44s 45s 48a 49b 50s 51s 52s 53s 54a 55s 56a 57s
+27: 1s 2a 3s 9a 10s 11b 12a 13a 17b 18b 20a 21s 23s 24s 26s 27s 28b 30b 33b 35a 36s 37a 38b 39a 41b 42a 43a 45b 47s 53a 54s 55a 56s 57s 58s 60s
+28: 1s 2a

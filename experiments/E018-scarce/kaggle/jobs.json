@@ -1,0 +1,1655 @@
+{
+ "captions-0": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "captions.py",
+  "modules": [
+   "skullaudit/__init__.py",
+   "skullaudit/words.py"
+  ],
+  "settings": {
+   "lists": [
+    "coyo",
+    "recap"
+   ],
+   "part": 0,
+   "parts": 5,
+   "most": 100000,
+   "workers": 8
+  }
+ },
+ "captions-1": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "captions.py",
+  "modules": [
+   "skullaudit/__init__.py",
+   "skullaudit/words.py"
+  ],
+  "settings": {
+   "lists": [
+    "coyo",
+    "recap"
+   ],
+   "part": 1,
+   "parts": 5,
+   "most": 100000,
+   "workers": 8
+  }
+ },
+ "captions-2": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "captions.py",
+  "modules": [
+   "skullaudit/__init__.py",
+   "skullaudit/words.py"
+  ],
+  "settings": {
+   "lists": [
+    "coyo",
+    "recap"
+   ],
+   "part": 2,
+   "parts": 5,
+   "most": 100000,
+   "workers": 8
+  }
+ },
+ "captions-3": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "captions.py",
+  "modules": [
+   "skullaudit/__init__.py",
+   "skullaudit/words.py"
+  ],
+  "settings": {
+   "lists": [
+    "coyo",
+    "recap"
+   ],
+   "part": 3,
+   "parts": 5,
+   "most": 100000,
+   "workers": 8
+  }
+ },
+ "captions-4": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "captions.py",
+  "modules": [
+   "skullaudit/__init__.py",
+   "skullaudit/words.py"
+  ],
+  "settings": {
+   "lists": [
+    "coyo",
+    "recap"
+   ],
+   "part": 4,
+   "parts": 5,
+   "most": 100000,
+   "workers": 8
+  }
+ },
+ "gap": {
+  "machine": "gpu",
+  "hours": 0.6,
+  "script": "gap.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "table"
+  ],
+  "after": [
+   "frozen-all"
+  ],
+  "settings": {
+   "runs": [
+    [
+     "skull-frozen-all",
+     "bioclip25-224"
+    ]
+   ],
+   "most": 200,
+   "arms": [
+    {
+     "name": "base"
+    },
+    {
+     "name": "merged",
+     "same": {
+      "Mustela richardsonii": "Mustela erminea"
+     }
+    },
+    {
+     "name": "museum-only",
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ]
+    },
+    {
+     "name": "finds-only",
+     "only_finds": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ]
+    },
+    {
+     "name": "museum+project1",
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "project": 1
+    },
+    {
+     "name": "museum+project4",
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "project": 4
+    },
+    {
+     "name": "museum+project16",
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "project": 16
+    },
+    {
+     "name": "museum+transplant30",
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "transplant": 30
+    },
+    {
+     "name": "museum+transplant100",
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "transplant": 100
+    },
+    {
+     "name": "museum+plain",
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "fit": {
+      "pull": 1.0
+     }
+    },
+    {
+     "name": "merged+transplant100",
+     "same": {
+      "Mustela richardsonii": "Mustela erminea"
+     },
+     "transplant": 100
+    },
+    {
+     "name": "merged+project4",
+     "same": {
+      "Mustela richardsonii": "Mustela erminea"
+     },
+     "project": 4
+    }
+   ],
+   "three": [
+    "Vulpes vulpes",
+    "Meles meles",
+    "Martes foina"
+   ],
+   "watch": [
+    "Vulpes vulpes",
+    "Meles meles",
+    "Martes foina",
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Neogale vison",
+    "Sciurus vulgaris",
+    "Talpa europaea",
+    "Erinaceus europaeus"
+   ]
+  }
+ },
+ "paste-0": {
+  "machine": "cpu",
+  "hours": 4,
+  "script": "paste.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/paste.py",
+   "skullbench/photos.py",
+   "skullid"
+  ],
+  "datasets": [
+   "table",
+   "bank",
+   "tools"
+  ],
+  "after": [
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3"
+  ],
+  "settings": {
+   "species": [
+    "Vulpes vulpes",
+    "Meles meles",
+    "Martes foina",
+    "Martes martes",
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Neogale vison",
+    "Sciurus vulgaris",
+    "Talpa europaea",
+    "Erinaceus europaeus",
+    "Myotis mystacinus",
+    "Pipistrellus pipistrellus",
+    "Plecotus auritus",
+    "Lutra lutra"
+   ],
+   "versions": 4,
+   "most": 200,
+   "part": 0,
+   "parts": 4,
+   "seed": 18
+  }
+ },
+ "paste-1": {
+  "machine": "cpu",
+  "hours": 4,
+  "script": "paste.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/paste.py",
+   "skullbench/photos.py",
+   "skullid"
+  ],
+  "datasets": [
+   "table",
+   "bank",
+   "tools"
+  ],
+  "after": [
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3"
+  ],
+  "settings": {
+   "species": [
+    "Vulpes vulpes",
+    "Meles meles",
+    "Martes foina",
+    "Martes martes",
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Neogale vison",
+    "Sciurus vulgaris",
+    "Talpa europaea",
+    "Erinaceus europaeus",
+    "Myotis mystacinus",
+    "Pipistrellus pipistrellus",
+    "Plecotus auritus",
+    "Lutra lutra"
+   ],
+   "versions": 4,
+   "most": 200,
+   "part": 1,
+   "parts": 4,
+   "seed": 18
+  }
+ },
+ "paste-2": {
+  "machine": "cpu",
+  "hours": 4,
+  "script": "paste.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/paste.py",
+   "skullbench/photos.py",
+   "skullid"
+  ],
+  "datasets": [
+   "table",
+   "bank",
+   "tools"
+  ],
+  "after": [
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3"
+  ],
+  "settings": {
+   "species": [
+    "Vulpes vulpes",
+    "Meles meles",
+    "Martes foina",
+    "Martes martes",
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Neogale vison",
+    "Sciurus vulgaris",
+    "Talpa europaea",
+    "Erinaceus europaeus",
+    "Myotis mystacinus",
+    "Pipistrellus pipistrellus",
+    "Plecotus auritus",
+    "Lutra lutra"
+   ],
+   "versions": 4,
+   "most": 200,
+   "part": 2,
+   "parts": 4,
+   "seed": 18
+  }
+ },
+ "paste-3": {
+  "machine": "cpu",
+  "hours": 4,
+  "script": "paste.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/paste.py",
+   "skullbench/photos.py",
+   "skullid"
+  ],
+  "datasets": [
+   "table",
+   "bank",
+   "tools"
+  ],
+  "after": [
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3"
+  ],
+  "settings": {
+   "species": [
+    "Vulpes vulpes",
+    "Meles meles",
+    "Martes foina",
+    "Martes martes",
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Neogale vison",
+    "Sciurus vulgaris",
+    "Talpa europaea",
+    "Erinaceus europaeus",
+    "Myotis mystacinus",
+    "Pipistrellus pipistrellus",
+    "Plecotus auritus",
+    "Lutra lutra"
+   ],
+   "versions": 4,
+   "most": 200,
+   "part": 3,
+   "parts": 4,
+   "seed": 18
+  }
+ },
+ "fetch-small": {
+  "machine": "cpu",
+  "hours": 9,
+  "script": "web.py",
+  "modules": [
+   "skullaudit/__init__.py",
+   "skullaudit/robots.py",
+   "skullbench/__init__.py",
+   "skullbench/photos.py"
+  ],
+  "datasets": [
+   "pictures"
+  ],
+  "settings": {
+   "table": "pictures.csv",
+   "part": 0,
+   "parts": 1,
+   "threads": 48,
+   "lanes": {
+    "live.staticflickr.com": 10,
+    "arter.dk": 3,
+    "www.artsobservasjoner.no": 3,
+    "naturbasenimg.blob.core.windows.net": 4,
+    "rusmam.ru": 2,
+    "nmnhs.collections.dissco-bg.eu:4888": 2
+   },
+   "gap": 0.15,
+   "least": 100,
+   "long": 480,
+   "quality": 85,
+   "seconds": 25000
+  }
+ },
+ "fetch-web": {
+  "machine": "cpu",
+  "hours": 9,
+  "script": "web.py",
+  "modules": [
+   "skullaudit/__init__.py",
+   "skullaudit/robots.py",
+   "skullbench/__init__.py",
+   "skullbench/photos.py"
+  ],
+  "datasets": [
+   "captioned"
+  ],
+  "settings": {
+   "table": "web.csv",
+   "part": 0,
+   "parts": 1,
+   "threads": 64,
+   "lanes": {
+    "i.etsystatic.com": 3,
+    "cdn.shopify.com": 3
+   },
+   "gap": 0.3,
+   "least": 160,
+   "long": 1000,
+   "quality": 90,
+   "seconds": 25000
+  }
+ },
+ "gap-paste": {
+  "machine": "gpu",
+  "hours": 1.5,
+  "script": "gap.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "table"
+  ],
+  "after": [
+   "frozen-all",
+   "paste-0",
+   "paste-1",
+   "paste-2",
+   "paste-3"
+  ],
+  "settings": {
+   "runs": [
+    [
+     "skull-frozen-all",
+     "bioclip25-224"
+    ]
+   ],
+   "most": 200,
+   "arms": [
+    {
+     "name": "base"
+    },
+    {
+     "name": "museum-only",
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ]
+    },
+    {
+     "name": "paste1",
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "pasted": 1,
+     "only": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ]
+    },
+    {
+     "name": "paste4",
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "pasted": 4,
+     "only": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ]
+    },
+    {
+     "name": "paste4-alone",
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "pasted": 4,
+     "only": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "without_plain": true
+    },
+    {
+     "name": "paste4-firm",
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "pasted": 4,
+     "only": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "trust": 1.0,
+     "fit": {
+      "finds": 0.8
+     }
+    },
+    {
+     "name": "paste4-plain",
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "pasted": 4,
+     "only": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "fit": {
+      "pull": 1.0
+     }
+    },
+    {
+     "name": "all-paste4",
+     "pasted": 4,
+     "trust": 0.3
+    },
+    {
+     "name": "few-paste4",
+     "pasted": 4,
+     "trust": 0.3,
+     "fewer_than": 60
+    },
+    {
+     "name": "few-paste4-merged",
+     "same": {
+      "Mustela richardsonii": "Mustela erminea"
+     },
+     "pasted": 4,
+     "trust": 0.3,
+     "fewer_than": 60
+    },
+    {
+     "name": "few-paste4-alone",
+     "pasted": 4,
+     "trust": 0.3,
+     "fewer_than": 60,
+     "without_plain": true
+    }
+   ],
+   "three": [
+    "Vulpes vulpes",
+    "Meles meles",
+    "Martes foina"
+   ],
+   "watch": [
+    "Vulpes vulpes",
+    "Meles meles",
+    "Martes foina",
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Neogale vison",
+    "Sciurus vulgaris",
+    "Talpa europaea",
+    "Erinaceus europaeus"
+   ],
+   "pasted": "bioclip25"
+  }
+ },
+ "sort-small": {
+  "machine": "gpu",
+  "hours": 0.7,
+  "script": "webviews.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/gpu.py",
+   "skullid"
+  ],
+  "datasets": [
+   "leads",
+   "survivors"
+  ],
+  "after": [
+   "fetch-small",
+   "views-all"
+  ],
+  "settings": {
+   "encoders": [
+    "bioclip2",
+    "dinov2-b"
+   ],
+   "amount": 0.001,
+   "folders": [
+    "web"
+   ],
+   "only": "survivors.csv"
+  }
+ },
+ "fetch-sites": {
+  "machine": "cpu",
+  "hours": 9,
+  "script": "web.py",
+  "modules": [
+   "skullaudit/__init__.py",
+   "skullaudit/robots.py",
+   "skullbench/__init__.py",
+   "skullbench/photos.py"
+  ],
+  "datasets": [
+   "sites"
+  ],
+  "settings": {
+   "table": "sites.csv",
+   "part": 0,
+   "parts": 1,
+   "threads": 16,
+   "lanes": {},
+   "gap": 1.0,
+   "least": 200,
+   "long": 1600,
+   "quality": 90,
+   "seconds": 25000
+  }
+ },
+ "tune-museum": {
+  "machine": "gpu",
+  "hours": 3,
+  "script": "tune.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "table",
+   "unseen"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3"
+  ],
+  "settings": {
+   "encoder": "bioclip25",
+   "size": 224,
+   "blocks": 12,
+   "rate": 2e-05,
+   "decay": 0.8,
+   "heads": 0.001,
+   "scale": 20.0,
+   "weights": [
+    1.0,
+    0.5,
+    0.25
+   ],
+   "power": 0.5,
+   "finds": 0.6,
+   "listed": 2.0,
+   "batch": 32,
+   "steps": 2000,
+   "say": 200,
+   "check": 1000,
+   "seconds": 11000,
+   "amounts": [
+    1.0
+   ],
+   "most": 200,
+   "rows": "gap.csv",
+   "away": [
+    "Vulpes vulpes",
+    "Meles meles",
+    "Martes foina"
+   ]
+  }
+ },
+ "tune-pasted": {
+  "machine": "gpu",
+  "hours": 3,
+  "script": "tune.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "table",
+   "unseen"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "paste-0",
+   "paste-1",
+   "paste-2",
+   "paste-3"
+  ],
+  "settings": {
+   "encoder": "bioclip25",
+   "size": 224,
+   "blocks": 12,
+   "rate": 2e-05,
+   "decay": 0.8,
+   "heads": 0.001,
+   "scale": 20.0,
+   "weights": [
+    1.0,
+    0.5,
+    0.25
+   ],
+   "power": 0.5,
+   "finds": 0.6,
+   "listed": 2.0,
+   "batch": 32,
+   "steps": 2000,
+   "say": 200,
+   "check": 1000,
+   "seconds": 11000,
+   "amounts": [
+    1.0
+   ],
+   "most": 200,
+   "rows": "gap.csv",
+   "away": [
+    "Vulpes vulpes",
+    "Meles meles",
+    "Martes foina"
+   ],
+   "pasted": 4,
+   "enough": 60,
+   "trust": "0.5"
+  }
+ },
+ "fetch-more": {
+  "machine": "cpu",
+  "hours": 9,
+  "script": "web.py",
+  "modules": [
+   "skullaudit/__init__.py",
+   "skullaudit/robots.py",
+   "skullbench/__init__.py",
+   "skullbench/photos.py"
+  ],
+  "datasets": [
+   "more"
+  ],
+  "settings": {
+   "table": "more.csv",
+   "part": 0,
+   "parts": 1,
+   "threads": 48,
+   "lanes": {
+    "live.staticflickr.com": 10,
+    "arter.dk": 3,
+    "www.artsobservasjoner.no": 3,
+    "naturbasenimg.blob.core.windows.net": 4,
+    "rusmam.ru": 4,
+    "nmnhs.collections.dissco-bg.eu:4888": 2
+   },
+   "gap": 0.15,
+   "least": 100,
+   "long": 480,
+   "quality": 85,
+   "seconds": 25000
+  }
+ },
+ "crops-new": {
+  "machine": "cpu",
+  "hours": 5,
+  "script": "web.py",
+  "modules": [
+   "skullaudit/__init__.py",
+   "skullaudit/robots.py",
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/common.py",
+   "skullid"
+  ],
+  "datasets": [
+   "shortlist",
+   "tools"
+  ],
+  "settings": {
+   "table": "shortlist.csv",
+   "part": 0,
+   "parts": 1,
+   "threads": 24,
+   "lanes": {
+    "live.staticflickr.com": 4,
+    "arter.dk": 2,
+    "www.artsobservasjoner.no": 2,
+    "naturbasenimg.blob.core.windows.net": 3
+   },
+   "gap": 0.3,
+   "least": 200,
+   "long": 1200,
+   "quality": 92,
+   "seconds": 12000,
+   "crop": true
+  }
+ },
+ "names": {
+  "machine": "gpu",
+  "hours": 0.5,
+  "script": "gap.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "table"
+  ],
+  "after": [
+   "tune-c"
+  ],
+  "settings": {
+   "runs": [
+    [
+     "skull-tune-c",
+     "tuned-1.0"
+    ]
+   ],
+   "most": 200,
+   "arms": [
+    {
+     "name": "base"
+    },
+    {
+     "name": "ermine",
+     "same": {
+      "Mustela richardsonii": "Mustela erminea"
+     }
+    },
+    {
+     "name": "goat",
+     "plus": [
+      "Capra hircus"
+     ]
+    },
+    {
+     "name": "ermine+goat",
+     "same": {
+      "Mustela richardsonii": "Mustela erminea"
+     },
+     "plus": [
+      "Capra hircus"
+     ]
+    },
+    {
+     "name": "finds0.7",
+     "fit": {
+      "finds": 0.7
+     }
+    },
+    {
+     "name": "finds0.9",
+     "fit": {
+      "finds": 0.9
+     }
+    },
+    {
+     "name": "project4",
+     "project": 4
+    },
+    {
+     "name": "project16",
+     "project": 16
+    }
+   ],
+   "three": [
+    "Vulpes vulpes",
+    "Meles meles",
+    "Martes foina"
+   ],
+   "watch": [
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Martes foina",
+    "Neogale vison",
+    "Sciurus vulgaris",
+    "Sciurus carolinensis",
+    "Talpa europaea",
+    "Erinaceus europaeus",
+    "Ovis aries",
+    "Capra hircus",
+    "Capreolus capreolus",
+    "Vulpes vulpes"
+   ]
+  }
+ },
+ "sort-web": {
+  "machine": "gpu",
+  "hours": 2,
+  "script": "webviews.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/gpu.py",
+   "skullid"
+  ],
+  "datasets": [
+   "leads"
+  ],
+  "after": [
+   "fetch-web",
+   "fetch-sites",
+   "fetch-more",
+   "views-all"
+  ],
+  "settings": {
+   "encoders": [
+    "bioclip2",
+    "dinov2-b"
+   ],
+   "amount": 0.001,
+   "folders": [
+    "web"
+   ]
+  }
+ },
+ "sheets-1": {
+  "machine": "cpu",
+  "hours": 1,
+  "script": "sheets.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py"
+  ],
+  "datasets": [
+   "review1"
+  ],
+  "after": [
+   "fetch-web",
+   "fetch-sites",
+   "fetch-more"
+  ],
+  "settings": {
+   "table": "review1.csv",
+   "across": 10,
+   "down": 6,
+   "side": 190
+  }
+ },
+ "presort-0": {
+  "machine": "cpu",
+  "hours": 4,
+  "script": "presort.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py"
+  ],
+  "datasets": [
+   "leads",
+   "tools"
+  ],
+  "after": [
+   "fetch-small",
+   "thumbs",
+   "thumbs-more",
+   "views-all"
+  ],
+  "settings": {
+   "part": 0,
+   "parts": 5
+  }
+ },
+ "presort-1": {
+  "machine": "cpu",
+  "hours": 4,
+  "script": "presort.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py"
+  ],
+  "datasets": [
+   "leads",
+   "tools"
+  ],
+  "after": [
+   "fetch-small",
+   "thumbs",
+   "thumbs-more",
+   "views-all"
+  ],
+  "settings": {
+   "part": 1,
+   "parts": 5
+  }
+ },
+ "presort-2": {
+  "machine": "cpu",
+  "hours": 4,
+  "script": "presort.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py"
+  ],
+  "datasets": [
+   "leads",
+   "tools"
+  ],
+  "after": [
+   "fetch-small",
+   "thumbs",
+   "thumbs-more",
+   "views-all"
+  ],
+  "settings": {
+   "part": 2,
+   "parts": 5
+  }
+ },
+ "presort-3": {
+  "machine": "cpu",
+  "hours": 4,
+  "script": "presort.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py"
+  ],
+  "datasets": [
+   "leads",
+   "tools"
+  ],
+  "after": [
+   "fetch-small",
+   "thumbs",
+   "thumbs-more",
+   "views-all"
+  ],
+  "settings": {
+   "part": 3,
+   "parts": 5
+  }
+ },
+ "presort-4": {
+  "machine": "cpu",
+  "hours": 4,
+  "script": "presort.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py"
+  ],
+  "datasets": [
+   "leads",
+   "tools"
+  ],
+  "after": [
+   "fetch-small",
+   "thumbs",
+   "thumbs-more",
+   "views-all"
+  ],
+  "settings": {
+   "part": 4,
+   "parts": 5
+  }
+ },
+ "crops-strangers": {
+  "machine": "cpu",
+  "hours": 1,
+  "script": "crops.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/common.py",
+   "skullid"
+  ],
+  "datasets": [
+   "strangers",
+   "tools"
+  ],
+  "settings": {
+   "picks": "strangers.csv",
+   "part": 0,
+   "parts": 1,
+   "most": 100000,
+   "threads": 16,
+   "long": 1200
+  }
+ },
+ "tpu": {
+  "machine": "tpu",
+  "hours": 0.6,
+  "script": "tpu.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "settings": {
+   "encoder": "bioclip25",
+   "blocks": 12,
+   "batches": [
+    16,
+    32
+   ],
+   "seconds": 1500
+  }
+ },
+ "moved-0": {
+  "machine": "cpu",
+  "hours": 4,
+  "script": "paste.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/paste.py",
+   "skullbench/photos.py",
+   "skullid"
+  ],
+  "datasets": [
+   "table",
+   "bank",
+   "tools"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3"
+  ],
+  "settings": {
+   "species": [],
+   "finds": true,
+   "versions": 2,
+   "most": 60,
+   "strangers": 4,
+   "part": 0,
+   "parts": 4,
+   "seed": 19
+  }
+ },
+ "moved-1": {
+  "machine": "cpu",
+  "hours": 4,
+  "script": "paste.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/paste.py",
+   "skullbench/photos.py",
+   "skullid"
+  ],
+  "datasets": [
+   "table",
+   "bank",
+   "tools"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3"
+  ],
+  "settings": {
+   "species": [],
+   "finds": true,
+   "versions": 2,
+   "most": 60,
+   "strangers": 4,
+   "part": 1,
+   "parts": 4,
+   "seed": 19
+  }
+ },
+ "moved-2": {
+  "machine": "cpu",
+  "hours": 4,
+  "script": "paste.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/paste.py",
+   "skullbench/photos.py",
+   "skullid"
+  ],
+  "datasets": [
+   "table",
+   "bank",
+   "tools"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3"
+  ],
+  "settings": {
+   "species": [],
+   "finds": true,
+   "versions": 2,
+   "most": 60,
+   "strangers": 4,
+   "part": 2,
+   "parts": 4,
+   "seed": 19
+  }
+ },
+ "moved-3": {
+  "machine": "cpu",
+  "hours": 4,
+  "script": "paste.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/paste.py",
+   "skullbench/photos.py",
+   "skullid"
+  ],
+  "datasets": [
+   "table",
+   "bank",
+   "tools"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3"
+  ],
+  "settings": {
+   "species": [],
+   "finds": true,
+   "versions": 2,
+   "most": 60,
+   "strangers": 4,
+   "part": 3,
+   "parts": 4,
+   "seed": 19
+  }
+ },
+ "tune-moved": {
+  "machine": "gpu",
+  "hours": 3,
+  "script": "tune.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "table",
+   "unseen"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "paste-0",
+   "paste-1",
+   "paste-2",
+   "paste-3",
+   "moved-0",
+   "moved-1",
+   "moved-2",
+   "moved-3"
+  ],
+  "settings": {
+   "encoder": "bioclip25",
+   "size": 224,
+   "blocks": 12,
+   "rate": 2e-05,
+   "decay": 0.8,
+   "heads": 0.001,
+   "scale": 20.0,
+   "weights": [
+    1.0,
+    0.5,
+    0.25
+   ],
+   "power": 0.5,
+   "finds": 0.6,
+   "listed": 2.0,
+   "batch": 32,
+   "steps": 2000,
+   "say": 200,
+   "check": 1000,
+   "seconds": 11000,
+   "amounts": [
+    0.5,
+    1.0
+   ],
+   "most": 200,
+   "rows": "gap.csv",
+   "away": [
+    "Vulpes vulpes",
+    "Meles meles",
+    "Martes foina"
+   ],
+   "pasted": 4,
+   "enough": 60,
+   "trust": "0.5",
+   "moved": 0.4
+  }
+ },
+ "crops-kept": {
+  "machine": "cpu",
+  "hours": 2,
+  "script": "web.py",
+  "modules": [
+   "skullaudit/__init__.py",
+   "skullaudit/robots.py",
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/common.py",
+   "skullbench/cards.py",
+   "skullid"
+  ],
+  "datasets": [
+   "kept",
+   "tools"
+  ],
+  "settings": {
+   "table": "kept.csv",
+   "part": 0,
+   "parts": 1,
+   "threads": 24,
+   "lanes": {
+    "live.staticflickr.com": 4,
+    "arter.dk": 2,
+    "www.artsobservasjoner.no": 2,
+    "naturbasenimg.blob.core.windows.net": 3
+   },
+   "gap": 0.3,
+   "least": 200,
+   "long": 1200,
+   "quality": 92,
+   "seconds": 12000,
+   "crop": true
+  }
+ },
+ "sheets-2": {
+  "machine": "cpu",
+  "hours": 1,
+  "script": "sheets.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py"
+  ],
+  "datasets": [
+   "review2"
+  ],
+  "after": [
+   "fetch-small"
+  ],
+  "settings": {
+   "table": "review2.csv",
+   "across": 10,
+   "down": 6,
+   "side": 190
+  }
+ },
+ "crops-more": {
+  "machine": "cpu",
+  "hours": 2,
+  "script": "web.py",
+  "modules": [
+   "skullaudit/__init__.py",
+   "skullaudit/robots.py",
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/common.py",
+   "skullbench/cards.py",
+   "skullid"
+  ],
+  "datasets": [
+   "kept",
+   "tools"
+  ],
+  "settings": {
+   "table": "more-kept.csv",
+   "part": 0,
+   "parts": 1,
+   "threads": 24,
+   "lanes": {
+    "live.staticflickr.com": 4,
+    "naturbasenimg.blob.core.windows.net": 3
+   },
+   "gap": 0.3,
+   "least": 200,
+   "long": 1200,
+   "quality": 92,
+   "seconds": 12000,
+   "crop": true
+  }
+ },
+ "describe": {
+  "machine": "gpu",
+  "hours": 0.4,
+  "script": "describe.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "fresh"
+  ],
+  "after": [
+   "tune-final"
+  ],
+  "settings": {
+   "encoder": "bioclip25",
+   "size": 224,
+   "folders": [
+    "fresh"
+   ],
+   "runs": [
+    "tune-final"
+   ]
+  }
+ },
+ "hashes": {
+  "machine": "cpu",
+  "hours": 1,
+  "script": "hashes.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/common.py",
+   "skullbench/photos.py"
+  ],
+  "datasets": [
+   "fresh",
+   "table",
+   "bank",
+   "unseen"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3"
+  ],
+  "settings": {
+   "table": "gap.csv",
+   "most": 70
+  }
+ },
+ "gap-tuned": {
+  "machine": "gpu",
+  "hours": 0.5,
+  "script": "gap.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "table"
+  ],
+  "after": [
+   "tune-c",
+   "paste-0",
+   "paste-1",
+   "paste-2",
+   "paste-3"
+  ],
+  "settings": {
+   "runs": [
+    [
+     "skull-tune-c",
+     "tuned-1.0"
+    ]
+   ],
+   "most": 200,
+   "arms": [
+    {
+     "name": "base"
+    },
+    {
+     "name": "few-paste4",
+     "pasted": 4,
+     "trust": 0.3,
+     "fewer_than": 60
+    },
+    {
+     "name": "few-paste4-light",
+     "pasted": 4,
+     "trust": 0.1,
+     "fewer_than": 60
+    },
+    {
+     "name": "few-paste4-alone",
+     "pasted": 4,
+     "trust": 0.3,
+     "fewer_than": 60,
+     "without_plain": true
+    },
+    {
+     "name": "few-paste4-alone-light",
+     "pasted": 4,
+     "trust": 0.05,
+     "fewer_than": 60,
+     "without_plain": true
+    },
+    {
+     "name": "few-paste4-alone-firm",
+     "pasted": 4,
+     "trust": 0.3,
+     "fewer_than": 60,
+     "without_plain": true,
+     "fit": {
+      "finds": 0.7
+     }
+    },
+    {
+     "name": "merged-paste4",
+     "same": {
+      "Mustela richardsonii": "Mustela erminea"
+     },
+     "pasted": 4,
+     "trust": 0.3,
+     "fewer_than": 60
+    },
+    {
+     "name": "merged-alone",
+     "same": {
+      "Mustela richardsonii": "Mustela erminea"
+     },
+     "pasted": 4,
+     "trust": 0.3,
+     "fewer_than": 60,
+     "without_plain": true
+    },
+    {
+     "name": "merged",
+     "same": {
+      "Mustela richardsonii": "Mustela erminea"
+     }
+    }
+   ],
+   "three": [
+    "Vulpes vulpes",
+    "Meles meles",
+    "Martes foina"
+   ],
+   "watch": [
+    "Vulpes vulpes",
+    "Meles meles",
+    "Martes foina",
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Neogale vison",
+    "Sciurus vulgaris",
+    "Talpa europaea",
+    "Erinaceus europaeus"
+   ],
+   "pasted": "bioclip25",
+   "weights": "skull-tune-c"
+  }
+ }
+}
