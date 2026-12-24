@@ -886,7 +886,7 @@
   },
   "tune-e": {
     "machine": "gpu",
-    "hours": 6,
+    "hours": 5,
     "script": "tune.py",
     "modules": [
       "skullbench",
@@ -911,7 +911,7 @@
     "settings": {
       "encoder": "bioclip25",
       "size": 224,
-      "blocks": 16,
+      "blocks": 12,
       "rate": 2e-05,
       "decay": 0.8,
       "heads": 0.001,
@@ -925,13 +925,12 @@
       "finds": 0.6,
       "listed": 3.0,
       "batch": 32,
-      "steps": 5500,
+      "steps": 4500,
       "say": 200,
       "check": 1500,
-      "seconds": 14000,
+      "seconds": 11000,
       "amounts": [
-        1.0,
-        0.6
+        1.0
       ],
       "most": 200,
       "later": [
@@ -939,6 +938,250 @@
         "tuning-strangers-v1",
         "views-confirmation-v1",
         "views-strangers-v1"
+      ]
+    }
+  },
+  "fit-c": {
+    "machine": "cpu",
+    "hours": 3,
+    "script": "fit.py",
+    "modules": [
+      "skullbench",
+      "skullid"
+    ],
+    "datasets": [
+      "teach"
+    ],
+    "after": [
+      "tune-c"
+    ],
+    "settings": {
+      "most": 200,
+      "sharp": 16.0,
+      "runs": [
+        [
+          "tune-c",
+          "tuned-1.0"
+        ]
+      ]
+    }
+  },
+  "export-c": {
+    "machine": "cpu",
+    "hours": 3,
+    "script": "export.py",
+    "modules": [
+      "skullbench",
+      "skullid"
+    ],
+    "datasets": [
+      "bank",
+      "teach"
+    ],
+    "after": [
+      "tune-c"
+    ],
+    "settings": {
+      "run": "tune-c",
+      "encoder": "bioclip25",
+      "size": 224,
+      "name": "bioclip25-skulls",
+      "photos": 40
+    }
+  },
+  "tune-g": {
+    "machine": "gpu",
+    "hours": 5,
+    "script": "tune.py",
+    "modules": [
+      "skullbench",
+      "skullid"
+    ],
+    "datasets": [
+      "bank",
+      "teach",
+      "unseen"
+    ],
+    "after": [
+      "crops-a",
+      "crops-b0",
+      "crops-b1",
+      "crops-b2",
+      "crops-b3",
+      "museum-0",
+      "museum-1",
+      "museum-2",
+      "museum-3"
+    ],
+    "settings": {
+      "encoder": "bioclip25",
+      "size": 224,
+      "blocks": 12,
+      "rate": 2e-05,
+      "decay": 0.8,
+      "heads": 0.001,
+      "scale": 20.0,
+      "weights": [
+        1.0,
+        0.5,
+        0.25
+      ],
+      "power": 0.5,
+      "finds": 0.6,
+      "listed": 2.0,
+      "batch": 32,
+      "steps": 4500,
+      "say": 200,
+      "check": 1500,
+      "seconds": 11000,
+      "amounts": [
+        1.0
+      ],
+      "most": 200,
+      "later": [
+        "tuning-confirmation-v1",
+        "tuning-strangers-v1",
+        "views-confirmation-v1",
+        "views-strangers-v1"
+      ],
+      "without": [
+        "naturalis"
+      ]
+    }
+  },
+  "tune-final": {
+    "machine": "gpu",
+    "hours": 5,
+    "script": "tune.py",
+    "modules": [
+      "skullbench",
+      "skullid"
+    ],
+    "datasets": [
+      "bank",
+      "teach",
+      "unseen"
+    ],
+    "after": [
+      "crops-a",
+      "crops-b0",
+      "crops-b1",
+      "crops-b2",
+      "crops-b3",
+      "museum-0",
+      "museum-1",
+      "museum-2",
+      "museum-3"
+    ],
+    "settings": {
+      "encoder": "bioclip25",
+      "size": 224,
+      "blocks": 12,
+      "rate": 2e-05,
+      "decay": 0.8,
+      "heads": 0.001,
+      "scale": 20.0,
+      "weights": [
+        1.0,
+        0.5,
+        0.25
+      ],
+      "power": 0.5,
+      "finds": 0.6,
+      "listed": 2.0,
+      "batch": 32,
+      "steps": 4500,
+      "say": 200,
+      "check": 1500,
+      "seconds": 11000,
+      "amounts": [
+        1.0
+      ],
+      "most": 200,
+      "later": [
+        "tuning-confirmation-v1",
+        "tuning-strangers-v1",
+        "views-confirmation-v1",
+        "views-strangers-v1"
+      ],
+      "everyone": true
+    }
+  },
+  "export-final": {
+    "machine": "cpu",
+    "hours": 3,
+    "script": "export.py",
+    "modules": [
+      "skullbench",
+      "skullid"
+    ],
+    "datasets": [
+      "bank",
+      "teach"
+    ],
+    "after": [
+      "tune-final"
+    ],
+    "settings": {
+      "run": "tune-final",
+      "encoder": "bioclip25",
+      "size": 224,
+      "name": "bioclip25-skulls",
+      "photos": 40
+    }
+  },
+  "fit-untrained": {
+    "machine": "cpu",
+    "hours": 3,
+    "script": "fit.py",
+    "modules": [
+      "skullbench",
+      "skullid"
+    ],
+    "datasets": [
+      "teach"
+    ],
+    "after": [
+      "frozen-all"
+    ],
+    "settings": {
+      "most": 200,
+      "sharp": 16.0,
+      "without": [
+        "finds",
+        "naturalis",
+        "museums"
+      ],
+      "runs": [
+        [
+          "frozen-all",
+          "bioclip25-336"
+        ]
+      ]
+    }
+  },
+  "fit-final": {
+    "machine": "cpu",
+    "hours": 3,
+    "script": "fit.py",
+    "modules": [
+      "skullbench",
+      "skullid"
+    ],
+    "datasets": [
+      "teach"
+    ],
+    "after": [
+      "tune-final"
+    ],
+    "settings": {
+      "most": 200,
+      "sharp": 16.0,
+      "runs": [
+        [
+          "tune-final",
+          "tuned-1.0"
+        ]
       ]
     }
   }

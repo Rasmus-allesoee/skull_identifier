@@ -1,10 +1,12 @@
 import gzip
 import json
 
+import numpy as np
 import pytest
 
 from skullaudit import commons, finds
-from skullbench import photos, wide
+from skullbench import photos, tell, wide
+from skullid import identify
 
 
 def test_sweep_goes_on_after_a_short_page(tmp_path):
@@ -102,3 +104,25 @@ def test_a_source_can_be_left_out_without_its_reviewed_photographs():
     ]
     assert wide.share(rows, 3).tolist().count(True) == 3 + 3 + 1
     assert wide.share(rows, 99, ["naturalis"]).nonzero()[0].tolist() == [0, 1, 2, 3, 4, 10, 11]
+
+
+def test_a_model_names_the_encoder_it_was_fitted_on(tmp_path):
+    fitted = dict(
+        centre=np.zeros(2), matrix=np.eye(2), names=["Meles meles"], directions=np.eye(2)[:1]
+    )
+    identify.save(tmp_path / "m.npz", fitted, "dinov2-b", sharpness=16.0)
+    settings = identify.load(tmp_path / "m.npz")[1]
+    assert identify.weights_of(settings) == identify.WEIGHTS / "dinov2-b.onnx"
+
+
+def test_recall_counts_every_species_once_and_leaves_out_rare_ones():
+    table = (
+        [dict(truth="a", hit=1)] * 90
+        + [dict(truth="b", hit=0)] * 10
+        + [dict(truth="c", hit=0)] * 2
+    )
+    found = tell.groups(table)
+    assert tell.mean_of(found, 5) == 0.5
+    low, high = tell.interval([found], np.random.default_rng(0), 5, 50)
+    assert low == high == 0.5
+    assert tell.sign(0, 0) == 1 and tell.sign(10, 0) < 0.01 < tell.sign(6, 4)

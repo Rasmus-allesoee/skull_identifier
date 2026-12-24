@@ -1,8 +1,9 @@
 """From the vectors of one run to a model that the identifier reads, with its confidence set on development skulls.
 
-final17.py FOLDER VECTORS [--write ARM]. Fits without the development finders and names them with the shipped code. Three numbers
+final17.py FOLDER VECTORS [--write ARM [FINAL]]. Names the development finders with the shipped code and a model that never saw them. Three numbers
 are set there, how sharply similarities count, how much a second photograph adds and when another mammal is the answer.
---write stores them under the name of the arm in frozen.json. Needs torch.
+--write stores them under the name of the arm in frozen.json. FINAL is the run that takes the test, when the same settings have
+taught an encoder once more with the development finders included. The models come from the fit jobs on Kaggle.
 """
 
 import json
@@ -24,7 +25,7 @@ from skullid.identify import by_name
 from skullid.species import SPECIES, family
 
 FROZEN = Path(__file__).resolve().parent / "frozen.json"
-RECIPE = dict(shrinkage=0.6, finds=0.5, pull=wide.PULL, sharp=16.0, most=200)
+JOBS = FROZEN.parent / "kaggle/jobs.json"
 SHARP = (12, 16, 20, 24, 28, 32, 40, 48, 56, 64, 80)
 AGREE = (0.0, 0.25, 0.5, 0.75, 1.0)
 COST = 0.1  # share of listed development finds that may be called another mammal
@@ -38,17 +39,18 @@ def run(folder, stem):
     return [known[names[i]] for i in there], np.load(Path(folder) / f"{stem}.npy")[there].astype(np.float32)
 
 
-def fitted(table, x, use, recipe=RECIPE):
-    """The recipe on the chosen rows, as the arrays that skullid.identify stores."""
-    column = lambda k: np.array([r[k] for r, u in zip(table, use, strict=True) if u])  # noqa: E731
-    made = wide.fit(
-        x[use], column("label"), column("view"), column("world"), column("trust").astype(float),
-        recipe["shrinkage"], recipe["pull"], recipe["finds"], recipe["sharp"],
-    )  # fmt: skip
-    keys = made["keys"]
-    out = dict(centre=made["style"][0], matrix=made["style"][1], directions=made["directions"], offsets=made["offsets"])
-    out = {k: v.cpu().numpy() for k, v in out.items()}
-    return out | dict(names=np.array([k for k, _ in keys]), sides=np.array([s for _, s in keys]), blend=recipe["sharp"])
+def recipe(folder, stem):
+    """How the fit job on Kaggle made the model of this run."""
+    jobs = [j["settings"] for j in json.loads(JOBS.read_text()).values() if j.get("script") == "fit.py"]
+    mine = next(s for s in jobs if [Path(folder).name, stem] in s["runs"])
+    how = dict(shrinkage=0.6, finds=wide.FINDS, pull=wide.PULL, sharp=mine["sharp"], most=mine["most"])
+    return how | dict(unchecked_left_out=mine.get("without", []))
+
+
+def ready(folder, stem, which):
+    """The model that a fit job on Kaggle brought back. held never saw the development finders, full did."""
+    with np.load(Path("runs/E017/models") / f"{Path(folder).name}-{stem}-{which}.npz") as stored:
+        return {k: stored[k] for k in stored}
 
 
 def outside(model):
@@ -87,8 +89,7 @@ if __name__ == "__main__":
     folder, stem = sys.argv[1:3]
     start = time.time()
     table, x = run(folder, stem)
-    teach = wide.share(table, RECIPE["most"]) & np.array([r["role"] == "teach" for r in table])
-    model = fitted(table, x, teach)
+    model = ready(folder, stem, "held")
     twice = shared()
     check = [i for i, r in enumerate(table) if r["role"] == "check" and r["name"] not in twice]
     mine, found = [table[i] for i in check], similar(model, x[check])
@@ -121,8 +122,10 @@ if __name__ == "__main__":
         if some:
             print(f"stated {low:.2f} to {high:.2f}: {sum(some)}/{len(some)} right")
     if "--write" in sys.argv:
-        keep = RECIPE | dict(folder=folder, vectors=stem, sharpness=sharp, agreement=agree, margin=round(margin, 5))
+        name, *final = sys.argv[sys.argv.index("--write") + 1 :]
+        keep = recipe(folder, stem) | dict(folder=(final or [folder])[0], development=folder, vectors=stem)
+        keep |= dict(sharpness=sharp, agreement=agree, margin=round(margin, 5))
         held = json.loads(FROZEN.read_text()) if FROZEN.exists() else {}
-        held[sys.argv[sys.argv.index("--write") + 1]] = keep
+        held[name] = keep
         FROZEN.write_text(json.dumps(held, indent=1) + "\n")
         print("wrote", FROZEN)

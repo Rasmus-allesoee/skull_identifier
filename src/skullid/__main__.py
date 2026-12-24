@@ -4,7 +4,7 @@ import argparse
 import sys
 from pathlib import Path
 
-from skullid.identify import MODEL, WEIGHTS, Identifier
+from skullid.identify import MODEL, Identifier, load, weights_of
 
 
 def arguments(argv=None):
@@ -29,7 +29,7 @@ def arguments(argv=None):
     p.add_argument("--top", type=int, default=3, help="how many species to list")
     p.add_argument("--save-crop", type=Path, help="write the part of the photo that was used")
     p.add_argument("--model", type=Path, default=MODEL)
-    p.add_argument("--weights", type=Path, default=WEIGHTS)
+    p.add_argument("--weights", type=Path, help="the encoder, found by the name in the model")
     args = p.parse_args(argv)
     if args.box:
         try:
@@ -40,9 +40,12 @@ def arguments(argv=None):
             p.error("--box needs four whole numbers, such as 120,80,900,640")
     if len(args.photos) > 1 and (args.box or args.save_crop):
         p.error("--box and --save-crop work with one photograph")
-    for path in (*args.photos, args.model, args.weights):
+    for path in (*args.photos, args.model):
         if not path.exists():
             p.error(f"{path} is missing")
+    args.weights = args.weights or weights_of(load(args.model)[1])
+    if not args.weights.exists():
+        p.error(f"{args.weights} is missing")
     return args
 
 

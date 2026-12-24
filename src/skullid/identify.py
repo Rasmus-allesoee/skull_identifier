@@ -21,21 +21,21 @@ from skullid.evidence import OTHER, length_terms, posterior, together
 from skullid.species import common, family
 
 MODEL = Path("runs/models/north-33.npz")
-WEIGHTS = Path("runs/weights/bioclip2.onnx")
+WEIGHTS = Path("runs/weights")  # one file per encoder, named after it
 ENCODER = "bioclip2"
 ARRAYS = ("centre", "matrix", "names", "directions")
 # From a trained layer, which side a direction describes, and a second layer for close relatives.
 OPTIONAL = ("offsets", "sides", "within", "within_offsets", "group", "blend")
 
 
-def save(path, fitted, **settings):
-    """One file with the arrays and a readable settings record."""
+def save(path, fitted, encoder=ENCODER, **settings):
+    """One file with the arrays and a readable settings record, tied to one encoder."""
     path.parent.mkdir(parents=True, exist_ok=True)
     arrays = {k: np.asarray(fitted[k]) for k in ARRAYS + OPTIONAL if k in fitted}
     for k in ("names", "sides"):
         if k in arrays:
             arrays[k] = arrays[k].astype(str)
-    settings = settings | dict(encoder=ENCODER, encoder_sha=SPECS[ENCODER].sha)
+    settings = settings | dict(encoder=encoder, encoder_sha=SPECS[encoder].sha)
     np.savez_compressed(path, settings=json.dumps(settings, sort_keys=True), **arrays)
 
 
@@ -43,9 +43,15 @@ def load(path=MODEL):
     with np.load(path, allow_pickle=False) as stored:
         fitted = {k: stored[k] for k in ARRAYS + OPTIONAL if k in stored}
         settings = json.loads(str(stored["settings"]))
-    if settings["encoder_sha"] != SPECS[ENCODER].sha:
+    known = SPECS.get(settings["encoder"])
+    if known is None or settings["encoder_sha"] != known.sha:
         raise ValueError("Model was fitted on another encoder")
     return fitted, settings
+
+
+def weights_of(settings):
+    """Where the encoder of a model is kept."""
+    return WEIGHTS / f"{settings['encoder']}.onnx"
 
 
 @dataclass
@@ -130,9 +136,10 @@ def answer(fitted, settings, vectors, mm=None, how="exact"):
 class Identifier:
     """Load once, then name as many skulls as needed."""
 
-    def __init__(self, model=MODEL, weights=WEIGHTS, threads=3):
+    def __init__(self, model=MODEL, weights=None, threads=3):
         self.fitted, self.settings = load(model)
-        self.encode, self.masker = Encoder(ENCODER, weights, threads), None
+        weights = weights or weights_of(self.settings)
+        self.encode, self.masker = Encoder(self.settings["encoder"], weights, threads), None
 
     def crop(self, im, box=None):
         """The stated box, or the object that stands out most."""

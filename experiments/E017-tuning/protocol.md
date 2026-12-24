@@ -59,8 +59,9 @@ belong to 35 genera that never teach.
 
 **Two corrections before anything locked was scored.** The first museum crops held the card with the species name, so the crops were made anew and
 every source now needs a sample judged by eye. And some skulls were posted by several people, one dog skull on a campus by ten. A locked or
-development photograph with a teaching find of the same genus by another finder within two kilometres takes no part in any score. That leaves 551 of 568
-fresh photographs, 349 of 359 fresh strangers, 667 of 681 and 224 of 237 from E016, and 972 of 994 listed development finds. The names are in shared.csv.
+development photograph with a teaching find of the same genus by another finder within two kilometres takes no part in any score. Development finders teach the final
+model, so for the locked photographs their finds count as well. That leaves 546 of 568 fresh photographs, 349 of 359 fresh strangers, 662 of 681 and
+224 of 237 from E016, and 972 of 994 listed development finds. The names are in shared.csv.
 
 **What teaches.** 23,402 photographs by finders and 5,348 of museum skulls, 811 species. E016 had 3,500 and 335 for the same
 split. A random sample of 96 photographs that only the sorting model had accepted held about 90 crania from the stated side.
@@ -89,6 +90,14 @@ the mean of the three views. Family, every species, foxes against dogs and racco
 - A tuned encoder must gain at least two points over the best frozen arm. Tuning starts with one short run. If that gains less than one
   point, the reason is sought before more hours are spent.
 - Settings are chosen on development skulls only. At most a dozen tuned runs are compared, and the number is reported.
+
+**Added on 24 December, before anything locked was scored.**
+
+- 336 pixels double the cost of a photograph, so they too need a gain of at least one point.
+- The confirmed encoder is trained once more with the chosen settings and the development finders among its teachers, as the naming recipe
+  has always done after a freeze. Sharpness, agreement and margin come from the run that did not see them. Nothing can be tuned on that last run.
+- The untrained arm of the confirmation is the best one by these rules. That is BioCLIP 2.5 at 336 pixels with reviewed photographs only, 80.0% on the 972
+  development photographs. The unreviewed ones cost untrained encoders up to three points, so giving it the same teachers as the tuned one would make it weaker.
 
 ## Confirmation, once
 

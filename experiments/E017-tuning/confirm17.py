@@ -2,7 +2,7 @@
 
 confirm17.py [--rehearse]. Refuses to run without a committed frozen.json, or a second time. The arms are the E016 model as
 shipped, the best untrained encoder with the same teaching photographs, and the frozen setting. A rehearsal names development
-finders instead, by models that never saw them, and writes nothing into results.
+finders instead, by models that never saw them, and writes into runs.
 """
 
 import json
@@ -14,7 +14,7 @@ from itertools import combinations
 from pathlib import Path
 
 import numpy as np
-from final17 import FROZEN, RECIPE, fitted, outside, pairs, run
+from final17 import FROZEN, outside, pairs, ready, run
 from freeze17 import LISTED, STRANGERS
 from places17 import shared
 
@@ -25,7 +25,8 @@ from skullid.identify import answer, load
 from skullid.species import SPECIES, family
 
 RESULTS = Path("results/E017")
-ONE, JOINT = RESULTS / "confirmation.csv", RESULTS / "confirmation-skulls.csv"
+REHEARSAL = Path("runs/E017/rehearsal")
+ONE, JOINT = "confirmation.csv", "confirmation-skulls.csv"
 AGAIN = ("views-confirmation-v1", "views-strangers-v1")
 ARMS = ("E017", "untrained")
 OLD = Path("runs/E017/frozen-all")  # holds the locked photographs as the encoder of E016 sees them
@@ -47,11 +48,9 @@ def locked(folder, stem):
 
 def arm(setting, rehearse):
     """(model, settings, vectors by photograph). In a rehearsal the development finders stay out of the model."""
-    folder, stem = setting["folder"], setting["vectors"]
+    folder, stem = setting["development" if rehearse else "folder"], setting["vectors"]
     table, x = run(folder, stem)
-    teach = np.array([r["role"] == "teach" for r in table])
-    use = wide.share(table, RECIPE["most"]) & (teach if rehearse else True)
-    model = fitted(table, x, use)
+    model = ready(folder, stem, "held" if rehearse else "full")
     how = {k: setting[k] for k in ("sharpness", "agreement", "margin")} | dict(threshold=-9.0, refusal="similarity")
     vectors = {r["name"]: v for r, v in zip(table, x, strict=True)} if rehearse else locked(folder, stem)
     return model, how | dict(outside=outside(model)), vectors
@@ -61,7 +60,7 @@ def unseen(rehearse, folder):
     """{set: rows} with a name, a skull, a view and the truth. Skulls that somebody else also posted are left out."""
     twice = shared()
     if rehearse:
-        table, _ = run(folder["folder"], folder["vectors"])
+        table, _ = run(folder["development"], folder["vectors"])
         mine = [r for r in table if r["role"] == "check" and r["world"] == "finds" and r["name"] not in twice]
         skull = {i: i for i in range(len(mine))}
         for a, b in pairs(mine):
@@ -94,7 +93,7 @@ def wilson(hits, n, z=1.96):
 
 if __name__ == "__main__":
     rehearse = "--rehearse" in sys.argv
-    if not rehearse and (not committed(FROZEN) or ONE.exists()):
+    if not rehearse and (not committed(FROZEN) or (RESULTS / ONE).exists()):
         raise SystemExit("Freeze first, and confirm only once")
     frozen = json.loads(FROZEN.read_text())
     models = {k: arm(frozen[k], rehearse) for k in ARMS if k in frozen}
@@ -118,10 +117,10 @@ if __name__ == "__main__":
                     if a["view"] != b["view"]:
                         row = dict(arm=who, set=name, skull=a["skull"], views=f"{a['view']} + {b['view']}")
                         joint.append(row | verdict(answer(model, how, [x[a["at"]], x[b["at"]]]), a["label"]))
-    if not rehearse:
-        RESULTS.mkdir(parents=True, exist_ok=True)
-        write(ONE, one)
-        write(JOINT, joint)
+    folder = REHEARSAL if rehearse else RESULTS
+    folder.mkdir(parents=True, exist_ok=True)
+    write(folder / ONE, one)
+    write(folder / JOINT, joint)
     families = {k: family(k) for k in SPECIES}
     for name in dict.fromkeys(r["set"] for r in one):
         for who in models:

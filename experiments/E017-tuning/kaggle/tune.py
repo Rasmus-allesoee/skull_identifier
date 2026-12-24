@@ -23,10 +23,12 @@ rows = [r for r in csv.DictReader(open(glob.glob("/kaggle/input/**/teach.csv", r
 without = SETTINGS.get("without", [])
 rows = [r for r, k in zip(rows, wide.share(rows, 10**6, without), strict=True) if k]
 table = "/kaggle/working/teach.csv"
+# Once the settings are frozen, development finders teach as well. They stay in the check, which then only shows that the run is sound.
+also = [r | dict(role="teach") for r in rows if r["role"] == "check"] if SETTINGS.get("everyone") else []
 with open(table, "w") as f:
     out = csv.DictWriter(f, list(rows[0]))
     out.writeheader()
-    out.writerows(rows)
+    out.writerows(rows + also)
 print("copied", round(time.time() - start), "s", flush=True)
 settings = SETTINGS | dict(table=table, images=images, out="/kaggle/working")
 json.dump(settings, open("/kaggle/working/settings.json", "w"))
