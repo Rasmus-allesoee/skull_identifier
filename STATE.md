@@ -13,14 +13,16 @@ Rules, results and counts are in the [protocol](experiments/E018-scarce/protocol
 - **What helps.** A photograph competes only with species that its own kind has, `prior` in skullbench.tune and skullbench.wide.
 - **Locked and unscored:** scarce-finds-v1, scarce-collections-v1 and scarce-strangers-v1. Teachers: scarce-teachers-v1 and -v2.
 - **Pasting barely helped against the ground.** On another finder's ground the second and fourth run get 142 and 157 of 277 where their own ground gives 223 and 221.
-- **On Kaggle on 25 December:** swap-museum-0 and -1 paste museum skulls for the naming step. swap-finds-0 to -2 are not needed any more. outline-probe measures the
-  outline model, and a TPU probe named tpu has been in the queue since 24 December, 17:52.
+- **Outlines come from a vote of three models**, BiRefNet general, BiRefNet dynamic and SAM 2.1 guided by words. It cuts 2 of 96 finds wrong, dynamic alone 4 and
+  lite 10. Table in the protocol.
+- **On Kaggle on 25 December:** `.local/push18` starts outline-0 to -4 and ways as machines get free, log in runs/E018/live-outline.txt. They run up to 12 hours each and
+  save what they have. swap-museum-0 and -1 paste museum skulls for the naming step. swap-finds-0 to -2 are not needed any more. A TPU probe named tpu waits in the queue.
 
 Next steps:
 
-1. Read outline-probe, set size and engine in outline-0 to -4 and start them with ways. Judge at least 96 outlines and swapped pictures of finds and museum skulls by eye.
-2. Rehearse free-try, then start free-a and free-gap when the GPU quota resets on 26 December at 01:00, about 6 of 30 hours. free.py scores the photograph, the skull
-   alone and both together, and repeats the ground test.
+1. Fetch the outlines, score the drawn pictures among them again and judge at least 96 cut-outs and swapped pictures of finds and of museum skulls by eye.
+2. When the GPU quota resets on 26 December at 01:00, run outline-gpu for the photographs that are left, about 2 to 3 hours. Then free-try as a rehearsal, then free-a and
+   free-gap, about 6 of 30 hours. free.py scores the photograph, the skull alone and both together, and repeats the ground test.
 3. Judge free-a by the three conditions in the protocol and free-gap against the 155 of 339 of the fourth run.
 4. If it passes, train once more with the spent tests, export, freeze sharpness, agreement and margin, commit the freeze and confirm once against E017.
 5. Report every species and view, two photographs, strangers, the ground test and the owner's skulls. Then README, index, D019, lessons and a new brief.

@@ -1,8 +1,8 @@
-"""Outlines of skulls with BiRefNet-lite, and the empty grounds of finds, on a processor machine.
+"""Outlines of skulls by a vote of three models, and the empty grounds of finds. On graphics cards, or slowly on processors.
 
-Every photograph gets a soft mask, also those that later turn out unclear, with three numbers that say what it is worth. Grounds
-come from finds that teach and never from development or locked finders. The most needed photographs come first, and the job
-stops in time to save what it has.
+BiRefNet general and BiRefNet dynamic follow the edge, and SAM 2.1 outlines what Grounding DINO finds for the words "an animal skull". Every pixel
+gets the middle one of the three answers, so a glove that one model keeps or a snout that one loses does not count. agree is how well the second best
+model overlaps with the vote. The most needed photographs come first and the job stops in time to save what it has.
 """
 
 import csv
@@ -11,12 +11,17 @@ import io
 import json
 import os
 import subprocess
+import sys
 import time
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
-subprocess.run("pip install -q openvino onnxruntime timm kornia einops 'transformers<5' 2>&1 | tail -2", shell=True)
+SETTINGS = json.loads(os.environ["JOB"])
+if "CARD" not in os.environ:
+    subprocess.run("pip install -q timm kornia einops 2>&1 | tail -1", shell=True)
 import numpy as np  # noqa: E402
+import torch  # noqa: E402
+import torch.nn.functional as F  # noqa: E402
 from PIL import Image  # noqa: E402
 
 from skullbench import ground  # noqa: E402
@@ -24,99 +29,145 @@ from skullbench.paste import chance, emptied  # noqa: E402
 from skullbench.photos import Shards, index, read  # noqa: E402
 from skullid.species import SPECIES  # noqa: E402
 
-SETTINGS = json.loads(os.environ["JOB"])
-start, NAME = time.time(), f"outline-{SETTINGS['part']}"
-size = SETTINGS["size"]
-MEAN, DEV = np.array([0.485, 0.456, 0.406], np.float32), np.array([0.229, 0.224, 0.225], np.float32)
+start = time.time()
+cards = torch.cuda.device_count()
+if cards and "CARD" not in os.environ:  # one process for every card
+    runs = []
+    for i in range(cards):
+        mine = dict(CARD=str(i), CARDS=str(cards), CUDA_VISIBLE_DEVICES=str(i))
+        runs.append(subprocess.Popen([sys.executable, os.path.abspath(sys.argv[0])], env=os.environ | mine))
+        time.sleep(15)  # each one unpacks the code first
+    sys.exit(max(r.wait() for r in runs))
+card, many = int(os.environ.get("CARD", 0)), int(os.environ.get("CARDS", 1))
+part, parts = SETTINGS["part"] * many + card, SETTINGS["parts"] * many
+fast = cards > 0
+here, kind = torch.device("cuda" if fast else "cpu"), torch.float16 if fast else torch.float32
+say = lambda *a: print(f"[{part}]", round(time.time() - start), "s", *a, flush=True)  # noqa: E731
+MEAN, DEV = (torch.tensor(v, device=here).view(1, 3, 1, 1) for v in ([0.485, 0.456, 0.406], [0.229, 0.224, 0.225]))
 
 
-def engine():
-    """The network as a function of one prepared picture."""
-    import openvino as ov
-    import torch
+def ready(im, size):
+    way = Image.Resampling.LANCZOS if max(size) < max(im.size) else Image.Resampling.BICUBIC
+    x = torch.from_numpy(np.asarray(im.resize(size, way)).copy()).to(here)
+    return ((x.permute(2, 0, 1)[None].float() / 255 - MEAN) / DEV).to(kind)
+
+
+def birefnet(name, square):
     from transformers import AutoModelForImageSegmentation
 
-    model = AutoModelForImageSegmentation.from_pretrained("ZhengPeng7/BiRefNet_lite", trust_remote_code=True).float().eval()
-    if SETTINGS["engine"] == "torch":
+    model = AutoModelForImageSegmentation.from_pretrained(f"ZhengPeng7/{name}", trust_remote_code=True).to(here, kind).eval()
 
-        def run(x):
-            with torch.inference_mode():
-                return model(torch.from_numpy(x))[-1].numpy()
+    def run(im):
+        w, h = im.size
+        k = 1024 / max(w, h)
+        size = (1024, 1024) if square else tuple(max(round(v * k / 32), 1) * 32 for v in (w, h))
+        with torch.inference_mode():
+            z = model(ready(im, size))[-1].float().sigmoid()
+        return F.interpolate(z, (h, w), mode="bilinear", align_corners=False)[0, 0].cpu().numpy()
 
-        return run
+    return run
 
-    class Last(torch.nn.Module):
-        def __init__(self):
-            super().__init__()
-            self.model = model
 
-        def forward(self, x):
-            return self.model(x)[-1]
+def words(name="IDEA-Research/grounding-dino-base", outline="facebook/sam2.1-hiera-large"):
+    from transformers import (
+        AutoModelForZeroShotObjectDetection,
+        AutoProcessor,
+        Sam2Model,
+        Sam2Processor,
+    )
 
-    net = ov.convert_model(Last().eval(), example_input=torch.zeros(1, 3, size, size), input=[1, 3, size, size])
-    net = ov.Core().compile_model(net, "CPU", {"PERFORMANCE_HINT": "LATENCY"})
-    return lambda x: net(x)[0]
+    finder, reader = AutoModelForZeroShotObjectDetection.from_pretrained(name).to(here).eval(), AutoProcessor.from_pretrained(name)
+    cutter, cut = Sam2Model.from_pretrained(outline).to(here).eval(), Sam2Processor.from_pretrained(outline)
+    half = lambda: torch.autocast(here.type, torch.float16, fast)  # noqa: E731
+
+    def run(im):
+        x = reader(images=im, text="an animal skull.", return_tensors="pt").to(here)
+        with torch.inference_mode():
+            found = finder(**x)
+        found = reader.post_process_grounded_object_detection(found, x["input_ids"], threshold=0.2, text_threshold=0.2, target_sizes=[im.size[::-1]])[0]
+        box = found["boxes"][found["scores"].argmax()].tolist() if len(found["boxes"]) else [0, 0, *im.size]
+        x = cut(images=im, input_boxes=[[box]], return_tensors="pt").to(here)
+        with torch.inference_mode(), half():
+            out = cutter(**x, multimask_output=False)
+        z = cut.post_process_masks(out.pred_masks.float().cpu(), x["original_sizes"].cpu(), binarize=False)[0]
+        return z.reshape(-1, *z.shape[-2:])[0].sigmoid().numpy()
+
+    return run
 
 
 def opened(name):
     im = Image.open(io.BytesIO(read(where[name]))).convert("RGB")
-    im.thumbnail((1000, 1000))
-    x = np.asarray(im.resize((size, size), Image.Resampling.BILINEAR), np.float32) / 255
-    return im, ((x - MEAN) / DEV).transpose(2, 0, 1)[None].astype(np.float32)
+    im.thumbnail((1024, 1024))
+    return im
+
+
+def overlap(a, b):
+    a, b = a > 0.5, b > 0.5
+    return float((a & b).sum() / max((a | b).sum(), 1))
 
 
 where = index("/kaggle/input")
+done = {r["name"] for p in glob.glob("/kaggle/input/**/outline-[0-9]*.csv", recursive=True) for r in csv.DictReader(open(p))}
 rows = [r for r in csv.DictReader(open(glob.glob("/kaggle/input/**/full.csv", recursive=True)[0])) if r["name"] in where]
+finds = Counter(r["label"] for r in rows if r["role"] == "teach" and r["world"] == "finds")
 count, order = Counter(), []
 for i in np.random.default_rng(1).permutation(len(rows)):
     r = rows[i]
-    listed = r["label"] in SPECIES
-    key = r["label"], r["view"], r["world"] == "finds", r["role"]
-    turn = count[key]
-    count[key] += 1
-    most = SETTINGS["most"] if listed else SETTINGS["strangers"]
-    if r["role"] == "check" or turn < most:
-        # Development photographs first, then every species in turn, so a stop hits the common ones.
-        order.append((0 if r["role"] == "check" else 1 + turn // 20 + (0 if listed else 2), int(i)))
+    listed, key = r["label"] in SPECIES, (r["label"], r["view"], r["world"] == "finds", r["role"])
+    turn, count[key] = count[key], count[key] + 1
+    if r["role"] == "check" or turn < (SETTINGS["most"] if listed else SETTINGS["strangers"]):
+        # Finds of listed species that are tested, then the scarce species, then all others in turn, so that a stop hits the common ones.
+        first = 0 if r["role"] == "check" and listed else 1 if listed and finds[r["label"]] < 60 else 2 + turn // 20 + (0 if listed else 2)
+        order.append((first, int(i)))
 listed = {r["name"] for r in rows}
 blind = [n for n in sorted(where) if n.split("/")[0] in SETTINGS.get("blind", []) and n not in listed]
-todo = [rows[i] for _, i in sorted(order)] + [dict(name=n, role="blind", world="", label="") for n in blind]
-todo = todo[SETTINGS["part"] :: SETTINGS["parts"]]
-print(len(todo), "of", len(order) + len(blind), "photographs", round(time.time() - start), "s", flush=True)
-net, shards = engine(), Shards(f"/kaggle/working/{NAME}")
-with open(f"/kaggle/working/{NAME}.csv", "w") as f, open(f"/kaggle/working/ground-{SETTINGS['part']}.csv", "w") as g, ThreadPoolExecutor(1) as early:
+trial = [n for n in sorted(where) if n.startswith("pictures/drawn-")]  # the pictures with a known outline, to see that nothing changed
+todo = [dict(name=n, role="trial", world="") for n in trial] + [rows[i] for _, i in sorted(order)] + [dict(name=n, role="blind", world="") for n in blind]
+wanted = len(todo)
+todo = [r for r in todo if r["name"] not in done][part::parts]
+say(sys.argv[0], len(todo), "of", wanted, "photographs,", len(done), "done before")
+models = [birefnet("BiRefNet", True), birefnet("BiRefNet_dynamic", False), words()]
+say("models ready")
+spent, shards = np.zeros(len(models)), Shards(f"/kaggle/working/outline-{part}")
+with open(f"/kaggle/working/outline-{part}.csv", "w") as f, open(f"/kaggle/working/ground-{part}.csv", "w") as g, ThreadPoolExecutor(1) as early:
     outlines, grounds = csv.writer(f, lineterminator="\n"), csv.writer(g, lineterminator="\n")
-    outlines.writerow(["name", "file", "area", "unsure", "biggest"])
+    outlines.writerow(["name", "file", "area", "unsure", "biggest", "agree", "least"])
     grounds.writerow(["name", "file", "red", "green", "blue", "spread"])
-    coming = early.submit(opened, todo[0]["name"])
+    coming = early.submit(opened, todo[0]["name"]) if todo else None
     for n, r in enumerate(todo):
         now, coming = coming, early.submit(opened, todo[n + 1]["name"]) if n + 1 < len(todo) else None
         if time.time() - start > SETTINGS["seconds"]:
-            print("out of time at", n, flush=True)
+            say("out of time at", n)
             break
         try:
-            im, x = now.result()
-        except OSError as e:
-            print(r["name"], repr(e)[:120], flush=True)
+            im, found = now.result(), []
+            for k, m in enumerate(models):
+                t = time.time()
+                found.append(m(im))
+                spent[k] += time.time() - t
+        except Exception as e:  # one odd photograph must not stop the rest
+            say(r["name"], repr(e)[:200])
             continue
-        z = 1 / (1 + np.exp(-np.asarray(net(x)).squeeze().astype(np.float32)))
+        vote = np.median(found, 0)
+        near = sorted(overlap(m, vote) for m in found)
         small = im.copy()
-        small.thumbnail((512, 512))
-        alpha = Image.fromarray((z * 255).round().astype(np.uint8)).resize(small.size, Image.Resampling.BILINEAR)
-        found = ground.outline(alpha)
-        held, stem = io.BytesIO(), ground.stem(r["name"])
+        if r["role"] != "trial":
+            small.thumbnail((640, 640))
+        alpha = Image.fromarray((vote * 255).round().clip(0, 255).astype(np.uint8)).resize(small.size, Image.Resampling.BOX)
+        worth, held, stem = ground.outline(alpha), io.BytesIO(), ground.stem(r["name"])
         alpha.save(held, "PNG")
         shards.add(f"outline/{stem}.png", held.getvalue())
-        outlines.writerow([r["name"], f"outline/{stem}.png", *(round(v, 4) for v in found.values())])
-        if r["role"] == "teach" and r["world"] == "finds" and ground.believed(found):
+        row = dict(name=r["name"], file=f"outline/{stem}.png", **{k: round(v, 4) for k, v in worth.items()}, agree=round(near[1], 4), least=round(near[0], 4))
+        outlines.writerow(row.values())
+        if r["role"] == "teach" and r["world"] == "finds" and ground.believed(row):
             bare = emptied(np.asarray(small, np.float32), np.asarray(alpha) > 40, chance(r["name"], 7))
             if bare is not None:
                 held = io.BytesIO()
                 Image.fromarray(np.clip(bare, 0, 255).astype(np.uint8)).save(held, "JPEG", quality=88)
                 shards.add(f"empty/{stem}.jpg", held.getvalue())
                 grounds.writerow([r["name"], f"empty/{stem}.jpg", *ground.tint(small, alpha)])
-        if n % 100 == 0:
+        if n % 50 == 0:
             f.flush()
-            print(n, "of", len(todo), round(time.time() - start), "s", flush=True)
+            say(n, "of", len(todo), "seconds for each model", (spent / (n + 1)).round(2).tolist())
 shards.close()
-print("done", round(time.time() - start), "s")
+say("done")

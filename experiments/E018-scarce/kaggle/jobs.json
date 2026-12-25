@@ -2934,23 +2934,6 @@
    "seed": 32
   }
  },
- "outline-probe": {
-  "machine": "cpu",
-  "hours": 0.7,
-  "script": "outline_probe.py",
-  "modules": [
-   "skullbench",
-   "skullid"
-  ],
-  "datasets": [
-   "unseen",
-   "full",
-   "bank"
-  ],
-  "settings": {
-   "many": 20
-  }
- },
  "speed": {
   "machine": "gpu",
   "hours": 0.15,
@@ -2987,7 +2970,7 @@
  },
  "outline-0": {
   "machine": "cpu",
-  "hours": 11.5,
+  "hours": 11.8,
   "script": "outline.py",
   "modules": [
    "skullbench",
@@ -2998,7 +2981,8 @@
    "bank",
    "unseen",
    "fresh",
-   "fresh2"
+   "fresh2",
+   "segment"
   ],
   "after": [
    "crops-a",
@@ -3012,21 +2996,19 @@
    "museum-3"
   ],
   "settings": {
-   "part": 0,
-   "parts": 5,
-   "size": 512,
-   "engine": "openvino",
    "most": 300,
-   "strangers": 30,
+   "strangers": 12,
    "blind": [
     "fresh"
    ],
-   "seconds": 38000
+   "part": 0,
+   "parts": 5,
+   "seconds": 40500
   }
  },
  "outline-1": {
   "machine": "cpu",
-  "hours": 11.5,
+  "hours": 11.8,
   "script": "outline.py",
   "modules": [
    "skullbench",
@@ -3037,7 +3019,8 @@
    "bank",
    "unseen",
    "fresh",
-   "fresh2"
+   "fresh2",
+   "segment"
   ],
   "after": [
    "crops-a",
@@ -3051,21 +3034,19 @@
    "museum-3"
   ],
   "settings": {
-   "part": 1,
-   "parts": 5,
-   "size": 512,
-   "engine": "openvino",
    "most": 300,
-   "strangers": 30,
+   "strangers": 12,
    "blind": [
     "fresh"
    ],
-   "seconds": 38000
+   "part": 1,
+   "parts": 5,
+   "seconds": 40500
   }
  },
  "outline-2": {
   "machine": "cpu",
-  "hours": 11.5,
+  "hours": 11.8,
   "script": "outline.py",
   "modules": [
    "skullbench",
@@ -3076,7 +3057,8 @@
    "bank",
    "unseen",
    "fresh",
-   "fresh2"
+   "fresh2",
+   "segment"
   ],
   "after": [
    "crops-a",
@@ -3090,21 +3072,19 @@
    "museum-3"
   ],
   "settings": {
-   "part": 2,
-   "parts": 5,
-   "size": 512,
-   "engine": "openvino",
    "most": 300,
-   "strangers": 30,
+   "strangers": 12,
    "blind": [
     "fresh"
    ],
-   "seconds": 38000
+   "part": 2,
+   "parts": 5,
+   "seconds": 40500
   }
  },
  "outline-3": {
   "machine": "cpu",
-  "hours": 11.5,
+  "hours": 11.8,
   "script": "outline.py",
   "modules": [
    "skullbench",
@@ -3115,7 +3095,8 @@
    "bank",
    "unseen",
    "fresh",
-   "fresh2"
+   "fresh2",
+   "segment"
   ],
   "after": [
    "crops-a",
@@ -3129,21 +3110,19 @@
    "museum-3"
   ],
   "settings": {
-   "part": 3,
-   "parts": 5,
-   "size": 512,
-   "engine": "openvino",
    "most": 300,
-   "strangers": 30,
+   "strangers": 12,
    "blind": [
     "fresh"
    ],
-   "seconds": 38000
+   "part": 3,
+   "parts": 5,
+   "seconds": 40500
   }
  },
  "outline-4": {
   "machine": "cpu",
-  "hours": 11.5,
+  "hours": 11.8,
   "script": "outline.py",
   "modules": [
    "skullbench",
@@ -3154,7 +3133,8 @@
    "bank",
    "unseen",
    "fresh",
-   "fresh2"
+   "fresh2",
+   "segment"
   ],
   "after": [
    "crops-a",
@@ -3168,16 +3148,14 @@
    "museum-3"
   ],
   "settings": {
-   "part": 4,
-   "parts": 5,
-   "size": 512,
-   "engine": "openvino",
    "most": 300,
-   "strangers": 30,
+   "strangers": 12,
    "blind": [
     "fresh"
    ],
-   "seconds": 38000
+   "part": 4,
+   "parts": 5,
+   "seconds": 40500
   }
  },
  "free-a": {
@@ -3207,12 +3185,13 @@
    "museum-3",
    "swap-museum-0",
    "swap-museum-1",
+   "ways",
    "outline-0",
    "outline-1",
    "outline-2",
    "outline-3",
    "outline-4",
-   "ways"
+   "outline-gpu"
   ],
   "settings": {
    "encoder": "bioclip25",
@@ -3288,12 +3267,13 @@
    "museum-3",
    "swap-museum-0",
    "swap-museum-1",
+   "ways",
    "outline-0",
    "outline-1",
    "outline-2",
    "outline-3",
    "outline-4",
-   "ways"
+   "outline-gpu"
   ],
   "settings": {
    "encoder": "bioclip25",
@@ -3374,12 +3354,13 @@
    "museum-3",
    "swap-museum-0",
    "swap-museum-1",
+   "ways",
    "outline-0",
    "outline-1",
    "outline-2",
    "outline-3",
    "outline-4",
-   "ways"
+   "outline-gpu"
   ],
   "settings": {
    "encoder": "bioclip25",
@@ -3426,6 +3407,70 @@
    "pasted": 3,
    "enough": 60,
    "trust": 0.3
+  }
+ },
+ "compare": {
+  "machine": "gpu",
+  "hours": 0.33,
+  "script": "segment.py",
+  "datasets": [
+   "segment"
+  ],
+  "settings": {
+   "models": [
+    "dynamic-own",
+    "general-1024",
+    "lite-1024",
+    "dynamic-1024",
+    "words-sam",
+    "dynamic-1536",
+    "hr-1536",
+    "inspyrenet"
+   ],
+   "seconds": 840
+  }
+ },
+ "outline-gpu": {
+  "machine": "gpu",
+  "hours": 5,
+  "script": "outline.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "full",
+   "bank",
+   "unseen",
+   "fresh",
+   "fresh2",
+   "segment"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4"
+  ],
+  "settings": {
+   "most": 300,
+   "strangers": 12,
+   "blind": [
+    "fresh"
+   ],
+   "part": 0,
+   "parts": 1,
+   "seconds": 16000
   }
  }
 }

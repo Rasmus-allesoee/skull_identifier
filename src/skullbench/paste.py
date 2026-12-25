@@ -181,10 +181,11 @@ def slowly(values, sigma):
     return np.asarray(small.resize(im.size, Image.Resampling.BICUBIC))
 
 
-def paste(skull, alpha, find, mask, rng, side=False, moved=0.10):
+def paste(skull, alpha, find, mask, rng, side=False, moved=0.10, outline=False):
     """One new picture, or None when the find has no ground to spare.
 
-    skull and alpha come from a museum, find and mask from a finder. Side views keep the teeth down.
+    skull and alpha come from a museum, find and mask from a finder. Side views keep the teeth down. outline adds the exact
+    mask of the skull in the new picture, to measure how well a model finds it.
     """
     from scipy import ndimage as nd
 
@@ -270,7 +271,8 @@ def paste(skull, alpha, find, mask, rng, side=False, moved=0.10):
     out.filter(ImageFilter.GaussianBlur(0.3)).save(
         held, "JPEG", quality=int(rng.integers(70, 93))
     )
-    return Image.open(io.BytesIO(held.getvalue())).convert("RGB")
+    out = Image.open(io.BytesIO(held.getvalue())).convert("RGB")
+    return (out, Image.fromarray((over[..., 0] * 255).astype(np.uint8))) if outline else out
 
 
 def cloth(size, rng):

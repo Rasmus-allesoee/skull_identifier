@@ -48,7 +48,10 @@ def test_a_skull_alone_is_cut_close_and_square():
 
 def test_only_a_clear_single_outline_is_believed():
     _, alpha = skull()
-    assert ground.believed(ground.outline(alpha))
+    good = ground.outline(alpha)
+    assert ground.believed(good) and ground.usable(good)
+    assert not ground.believed(good | dict(agree=0.85))  # three models saw different things
+    assert ground.usable(good | dict(agree=0.85)) and not ground.usable(good | dict(agree=0.7))
     assert not ground.believed(ground.outline(alpha.point(lambda v: v // 2)))
     two = np.asarray(alpha).copy()
     two[:, 140:160] = 0

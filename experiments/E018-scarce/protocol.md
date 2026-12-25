@@ -112,13 +112,33 @@ else, whether a model that cannot use the ground names finds better, and they ar
 **Changed on 25 December, before anything of this part was trained.** The ground test on the second and fourth run shows that pasting barely helped against the ground. On another
 finder's ground they get 142 and 157 of 277 where their own ground gives 223 and 221. Three things differ from the first plan:
 
-- BiRefNet-lite replaces the small outline model. On 21 random finds it kept whole skulls and dropped fingers and rulers, where the small model lost parts or was unsure of half.
+- A vote of three models replaces the small outline model, see the next section.
 - The outline and the empty ground are stored, and the picture is put together while the encoder learns. Nothing is seen twice, instead of three or four times.
 - The skull alone on grey is a second way of looking at a photograph, for teachers and for tests. The photograph, the skull alone and both together are scored on development
   finds, and the best of the three is frozen with everything else.
 
 Beside the long run, a short one of 2,000 steps goes without finds of fox, badger and stone marten. It is compared with the 155 of 339 of the fourth run and decides nothing about
 the three conditions, but it shows with 339 finds what 44 scarce ones cannot.
+
+## Which model cuts out the skull, 25 December
+
+The owner asked for the most precise cut-outs before anything trains on them. Seven setups drew the same pictures. 88 have an exact outline, since they are museum skulls from green
+cloth laid on the grounds of finds, and there the colour alone tells bone from cloth. 96 are real finds, judged by eye with the models in a hidden order.
+
+| Model | Outline within two pixels | Thin bone kept | Finds cut wrong, of 96 | Seconds on a T4 |
+| --- | ---: | ---: | ---: | ---: |
+| **Vote of the three marked \*** | **93.9%** | 87.4% | **2** | 2.0 |
+| BiRefNet general \* | 93.5% | 87.4% | 5 | 0.4 |
+| BiRefNet dynamic, 1536 pixels | 93.1% | 89.2% | 4 | 0.6 |
+| BiRefNet dynamic, 1024 pixels \* | 92.9% | 88.6% | 4 | 0.3 |
+| BiRefNet lite, chosen at first | 92.5% | 88.2% | 10 | 0.2 |
+| SAM 2.1 on what Grounding DINO finds for "an animal skull" \* | 89.3% | 80.3% | 1 | 1.4 |
+
+- **On clear pictures all are close. On finds they fail on different photographs.** BiRefNet keeps a glove or loses a snout now and then. SAM nearly always picks the right thing and
+  draws it less sharply. The middle answer of the three for every pixel fails twice, on fur that hangs on the skull and on an antler.
+- An outline teaches only when at least two models overlap with the vote by 0.9. That leaves out the antler.
+- The vote was judged knowing which it was, on the 24 finds where any model had failed or come close. The other 72 were good in every model.
+- [Scores](../../results/E018/outlines.csv) · [Verdicts](outlines-judged.csv) · segment18.py makes and scores the pictures.
 
 ## Locked before training
 

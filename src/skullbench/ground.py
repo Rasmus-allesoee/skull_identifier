@@ -16,6 +16,7 @@ from skullid.crop import CLOSE, closeups
 WAYS = ("own", "plain", "other")
 SURE = 0.12  # share of half-transparent pixels in an outline above which it is not believed
 AREA = (0.1, 0.9)  # share of the crop that a skull covers
+AGREE = 0.9  # overlap of the second best of three models with their vote
 ONE = 0.8  # share of an outline in its biggest piece, or it may hold leaves and other bones
 
 
@@ -45,12 +46,14 @@ def believed(row):
         AREA[0] < float(row["area"]) < AREA[1]
         and float(row["unsure"]) < SURE
         and float(row["biggest"]) > ONE
+        and float(row.get("agree", 1)) > AGREE
     )
 
 
 def usable(row):
     """An outline good enough to look at the skull alone. Looser than for teaching, since the photograph is seen as well."""
-    return 0.05 < float(row["area"]) < 0.97 and float(row["unsure"]) < 2 * SURE
+    sure = float(row["unsure"]) < 2 * SURE and float(row.get("agree", 1)) > AGREE - 0.1
+    return sure and 0.05 < float(row["area"]) < 0.97
 
 
 def tint(im, alpha):
