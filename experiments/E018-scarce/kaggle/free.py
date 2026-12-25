@@ -3,7 +3,8 @@
 The outlines and empty grounds of outline.py let the training lay a skull on another ground each time it is drawn. mix says how often a find and a
 museum skull keep their own ground, lie on an even one or on that of another finder. A photograph competes only with
 species that its own kind has. Scores follow for three ways of looking, the photograph, the skull alone and both together, on the
-finds of every spent test. The ground test of 24 December is repeated on the same pictures.
+finds of every spent test. The ground test of 24 December is repeated on the same pictures. With average, nothing is trained and the mean
+of the weights of earlier runs is described instead. With everyone, the development finds teach too and the scores mean nothing.
 """
 
 import csv
@@ -53,16 +54,26 @@ for kind in ("outline", "ground"):
         out.writeheader()
         out.writerows(some)
     say(len(some), kind)
-settings = SETTINGS | dict(table=str(work / "teach.csv"), images=images, outlines=str(work), out=str(work))
-json.dump(settings, open(work / "settings.json", "w"))
-cards = int(subprocess.check_output("nvidia-smi -L | wc -l", shell=True))
-command = ["torchrun", f"--nproc_per_node={cards}", "-m", "skullbench.tune", str(work / "settings.json")]
-here = os.environ | dict(PYTHONPATH=str(work / "code"), OMP_NUM_THREADS="1")
-with subprocess.Popen(command, env=here, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True) as run:
-    for line in run.stdout:
-        print(line, end="", flush=True)
-if run.returncode:
-    sys.exit("Tuning failed")
+if SETTINGS.get("average"):  # runs that started from the same encoder can share one set of weights
+    import torch
+
+    paths = [next(p for p in glob.glob("/kaggle/input/**/tuned.pt", recursive=True) if f"/skull-{n}/" in p) for n in SETTINGS["average"]]
+    held = [torch.load(p, map_location="cpu", weights_only=True) for p in paths]
+    if any(set(h) != set(held[0]) for h in held):
+        sys.exit("These runs tuned different layers")
+    torch.save({k: sum(h[k].float() for h in held) / len(held) for k in held[0]}, work / "tuned.pt")
+    say("averaged", paths)
+else:
+    settings = SETTINGS | dict(table=str(work / "teach.csv"), images=images, outlines=str(work), out=str(work))
+    json.dump(settings, open(work / "settings.json", "w"))
+    cards = int(subprocess.check_output("nvidia-smi -L | wc -l", shell=True))
+    command = ["torchrun", f"--nproc_per_node={cards}", "-m", "skullbench.tune", str(work / "settings.json")]
+    here = os.environ | dict(PYTHONPATH=str(work / "code"), OMP_NUM_THREADS="1")
+    with subprocess.Popen(command, env=here, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True) as run:
+        for line in run.stdout:
+            print(line, end="", flush=True)
+    if run.returncode:
+        sys.exit("Tuning failed")
 
 from skullbench import gpu  # noqa: E402
 from skullbench.tune import tuned  # noqa: E402
@@ -123,8 +134,11 @@ if ways:
     np.save(work / "ways.npy", described(ways).astype(np.float16))
 out = []
 for way, x in seen.items():
-    some = (role == "teach") | ((role == "pasted") & (way != "alone"))
+    some = (role == "teach") | ((role == "pasted") & (way != "alone")) | (role == "check" if SETTINGS.get("everyone") else False)
     fitted = wide.fit(x[some], label[some], view[some], world[some], trust[some], **SETTINGS.get("fit", {}))
+    species, sides = zip(*fitted["keys"], strict=True)
+    arrays = dict(centre=fitted["style"][0], matrix=fitted["style"][1], directions=fitted["directions"], offsets=fitted["offsets"])
+    np.savez(work / f"model-{way}.npz", names=np.array(species), sides=np.array(sides), blend=16.0, **{k: v.cpu().numpy() for k, v in arrays.items()})
     found, other = wide.named(fitted, wide.scores(fitted, x[check]), names)
     guess = np.array(names)[found.argmax(1)]
     row = dict(way=way, **wide.tally(label[check], view[check], guess, families))

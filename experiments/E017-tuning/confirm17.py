@@ -6,11 +6,7 @@ finders instead, by models that never saw them, and writes into runs.
 """
 
 import json
-import math
-import subprocess
 import sys
-from collections import defaultdict
-from itertools import combinations
 from pathlib import Path
 
 import numpy as np
@@ -20,8 +16,9 @@ from places17 import shared
 
 from skullbench import sets, wide
 from skullbench.common import write
+from skullbench.confirm import answers, committed, wilson
 from skullbench.sides import SIDES
-from skullid.identify import answer, load
+from skullid.identify import load
 from skullid.species import SPECIES, family
 
 RESULTS = Path("results/E017")
@@ -31,13 +28,6 @@ AGAIN = ("views-confirmation-v1", "views-strangers-v1")
 ARMS = ("E017", "untrained")
 OLD = Path("runs/E017/frozen-all")  # holds the locked photographs as the encoder of E016 sees them
 SHIPPED = Path("runs/models/north-33.npz")
-
-
-def committed(path):
-    """The freeze must be in Git, unchanged, before anything is scored."""
-    clean = subprocess.run(["git", "diff", "--quiet", "HEAD", "--", str(path)]).returncode == 0
-    known = subprocess.run(["git", "ls-files", "--error-unmatch", str(path)], capture_output=True)
-    return clean and known.returncode == 0
 
 
 def locked(folder, stem):
@@ -76,21 +66,6 @@ def unseen(rehearse, folder):
     }
 
 
-def verdict(found, truth):
-    """What an answer says about one skull, in a form that a table can hold."""
-    guess, share = found.species[0]
-    listed = truth in SPECIES
-    row = dict(truth=truth, guess=guess, hit=int(guess == truth), listed=int(listed))
-    row |= dict(family=int(listed and family(guess) == family(truth)), second=found.species[1][0])
-    return row | dict(share=round(share, 4), other=round(found.other, 4), named=int(found.listed))
-
-
-def wilson(hits, n, z=1.96):
-    middle = (hits + z * z / 2) / (n + z * z)
-    half = z * math.sqrt(hits * (n - hits) / n + z * z / 4) / (n + z * z)
-    return middle - half, middle + half
-
-
 if __name__ == "__main__":
     rehearse = "--rehearse" in sys.argv
     if not rehearse and (not committed(FROZEN) or (RESULTS / ONE).exists()):
@@ -101,22 +76,7 @@ if __name__ == "__main__":
         if len(models) < len(ARMS):
             raise SystemExit("An arm is missing from the freeze")
         models["E016 shipped"] = (*load(SHIPPED), locked(OLD, "bioclip2-224"))
-    one, joint = [], []
-    for name, rows in unseen(rehearse, frozen[ARMS[0]]).items():
-        skulls = defaultdict(list)
-        for i, r in enumerate(rows):
-            skulls[r["skull"]].append(i)
-        for who, (model, how, x) in models.items():
-            for r in rows:
-                row = dict(arm=who, set=name, at=r["at"].split("/")[-1], skull=r["skull"], view=r["view"], quality=r["quality"])
-                row |= verdict(answer(model, how, x[r["at"]]), r["label"])
-                one.append(row | dict(taught=int(r["label"] in set(model["names"].tolist()))))
-            for at in skulls.values():
-                for some in combinations(at, 2):
-                    a, b = (rows[i] for i in some)
-                    if a["view"] != b["view"]:
-                        row = dict(arm=who, set=name, skull=a["skull"], views=f"{a['view']} + {b['view']}")
-                        joint.append(row | verdict(answer(model, how, [x[a["at"]], x[b["at"]]]), a["label"]))
+    one, joint = answers(models, unseen(rehearse, frozen[ARMS[0]]))
     folder = REHEARSAL if rehearse else RESULTS
     folder.mkdir(parents=True, exist_ok=True)
     write(folder / ONE, one)

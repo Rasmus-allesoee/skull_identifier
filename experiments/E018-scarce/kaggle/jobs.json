@@ -3158,6 +3158,221 @@
    "seconds": 40500
   }
  },
+ "outline-5": {
+  "machine": "cpu",
+  "hours": 10.7,
+  "script": "outline.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "full",
+   "bank",
+   "unseen",
+   "fresh",
+   "fresh2",
+   "segment"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4"
+  ],
+  "settings": {
+   "most": 300,
+   "strangers": 12,
+   "blind": [
+    "fresh"
+   ],
+   "part": 0,
+   "parts": 5,
+   "seconds": 36500
+  }
+ },
+ "outline-6": {
+  "machine": "cpu",
+  "hours": 10.7,
+  "script": "outline.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "full",
+   "bank",
+   "unseen",
+   "fresh",
+   "fresh2",
+   "segment"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4"
+  ],
+  "settings": {
+   "most": 300,
+   "strangers": 12,
+   "blind": [
+    "fresh"
+   ],
+   "part": 1,
+   "parts": 5,
+   "seconds": 36500
+  }
+ },
+ "outline-7": {
+  "machine": "cpu",
+  "hours": 10.7,
+  "script": "outline.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "full",
+   "bank",
+   "unseen",
+   "fresh",
+   "fresh2",
+   "segment"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4"
+  ],
+  "settings": {
+   "most": 300,
+   "strangers": 12,
+   "blind": [
+    "fresh"
+   ],
+   "part": 2,
+   "parts": 5,
+   "seconds": 36500
+  }
+ },
+ "outline-8": {
+  "machine": "cpu",
+  "hours": 10.7,
+  "script": "outline.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "full",
+   "bank",
+   "unseen",
+   "fresh",
+   "fresh2",
+   "segment"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4"
+  ],
+  "settings": {
+   "most": 300,
+   "strangers": 12,
+   "blind": [
+    "fresh"
+   ],
+   "part": 3,
+   "parts": 5,
+   "seconds": 36500
+  }
+ },
+ "outline-9": {
+  "machine": "cpu",
+  "hours": 10.7,
+  "script": "outline.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "full",
+   "bank",
+   "unseen",
+   "fresh",
+   "fresh2",
+   "segment"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4"
+  ],
+  "settings": {
+   "most": 300,
+   "strangers": 12,
+   "blind": [
+    "fresh"
+   ],
+   "part": 4,
+   "parts": 5,
+   "seconds": 36500
+  }
+ },
  "free-a": {
   "machine": "gpu",
   "hours": 5,
@@ -3189,6 +3404,11 @@
    "outline-2",
    "outline-3",
    "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
    "outline-gpu0",
    "outline-gpu1",
    "lay-0",
@@ -3274,6 +3494,11 @@
    "outline-2",
    "outline-3",
    "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
    "outline-gpu0",
    "outline-gpu1",
    "lay-0",
@@ -3364,6 +3589,11 @@
    "outline-2",
    "outline-3",
    "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
    "outline-gpu0",
    "outline-gpu1",
    "lay-0",
@@ -3469,7 +3699,12 @@
    "outline-1",
    "outline-2",
    "outline-3",
-   "outline-4"
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9"
   ],
   "settings": {
    "most": 300,
@@ -3512,7 +3747,12 @@
    "outline-1",
    "outline-2",
    "outline-3",
-   "outline-4"
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9"
   ],
   "settings": {
    "most": 300,
@@ -3555,6 +3795,11 @@
    "outline-2",
    "outline-3",
    "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
    "outline-gpu0",
    "outline-gpu1"
   ],
@@ -3617,6 +3862,11 @@
    "outline-2",
    "outline-3",
    "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
    "outline-gpu0",
    "outline-gpu1"
   ],
@@ -3679,6 +3929,11 @@
    "outline-2",
    "outline-3",
    "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
    "outline-gpu0",
    "outline-gpu1"
   ],
@@ -3741,6 +3996,11 @@
    "outline-2",
    "outline-3",
    "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
    "outline-gpu0",
    "outline-gpu1"
   ],
@@ -3771,6 +4031,196 @@
    "parts": 4,
    "seed": 33,
    "outlines": true
+  }
+ },
+ "free-mean": {
+  "machine": "gpu",
+  "hours": 1,
+  "script": "free.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "ways",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1",
+   "lay-0",
+   "lay-1",
+   "lay-2",
+   "lay-3",
+   "tune-c",
+   "free-a"
+  ],
+  "settings": {
+   "encoder": "bioclip25",
+   "size": 224,
+   "blocks": 12,
+   "rate": 2e-05,
+   "decay": 0.8,
+   "heads": 0.001,
+   "scale": 20.0,
+   "weights": [
+    1.0,
+    0.5,
+    0.25
+   ],
+   "power": 0.5,
+   "finds": 0.6,
+   "listed": 2.0,
+   "batch": 32,
+   "steps": 6000,
+   "say": 200,
+   "check": 2000,
+   "seconds": 14000,
+   "most": 200,
+   "rows": "full.csv",
+   "same": {
+    "Mustela richardsonii": "Mustela erminea"
+   },
+   "prior": 1,
+   "fit": {
+    "prior": 1.0
+   },
+   "mix": {
+    "finds": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "museum": [
+     0.2,
+     0.4,
+     0.4
+    ]
+   },
+   "pasted": 3,
+   "enough": 60,
+   "trust": 0.3,
+   "average": [
+    "tune-c",
+    "free-a"
+   ]
+  }
+ },
+ "free-final": {
+  "machine": "gpu",
+  "hours": 5,
+  "script": "free.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "ways",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1",
+   "lay-0",
+   "lay-1",
+   "lay-2",
+   "lay-3"
+  ],
+  "settings": {
+   "encoder": "bioclip25",
+   "size": 224,
+   "blocks": 12,
+   "rate": 2e-05,
+   "decay": 0.8,
+   "heads": 0.001,
+   "scale": 20.0,
+   "weights": [
+    1.0,
+    0.5,
+    0.25
+   ],
+   "power": 0.5,
+   "finds": 0.6,
+   "listed": 2.0,
+   "batch": 32,
+   "steps": 6000,
+   "say": 200,
+   "check": 2000,
+   "seconds": 14000,
+   "most": 200,
+   "rows": "full.csv",
+   "same": {
+    "Mustela richardsonii": "Mustela erminea"
+   },
+   "prior": 1,
+   "fit": {
+    "prior": 1.0
+   },
+   "mix": {
+    "finds": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "museum": [
+     0.2,
+     0.4,
+     0.4
+    ]
+   },
+   "pasted": 3,
+   "enough": 60,
+   "trust": 0.3,
+   "everyone": true,
+   "later": [
+    "fresh"
+   ]
   }
  }
 }
