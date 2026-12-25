@@ -3183,15 +3183,18 @@
    "museum-1",
    "museum-2",
    "museum-3",
-   "swap-museum-0",
-   "swap-museum-1",
    "ways",
    "outline-0",
    "outline-1",
    "outline-2",
    "outline-3",
    "outline-4",
-   "outline-gpu"
+   "outline-gpu0",
+   "outline-gpu1",
+   "lay-0",
+   "lay-1",
+   "lay-2",
+   "lay-3"
   ],
   "settings": {
    "encoder": "bioclip25",
@@ -3265,15 +3268,18 @@
    "museum-1",
    "museum-2",
    "museum-3",
-   "swap-museum-0",
-   "swap-museum-1",
    "ways",
    "outline-0",
    "outline-1",
    "outline-2",
    "outline-3",
    "outline-4",
-   "outline-gpu"
+   "outline-gpu0",
+   "outline-gpu1",
+   "lay-0",
+   "lay-1",
+   "lay-2",
+   "lay-3"
   ],
   "settings": {
    "encoder": "bioclip25",
@@ -3352,15 +3358,18 @@
    "museum-1",
    "museum-2",
    "museum-3",
-   "swap-museum-0",
-   "swap-museum-1",
    "ways",
    "outline-0",
    "outline-1",
    "outline-2",
    "outline-3",
    "outline-4",
-   "outline-gpu"
+   "outline-gpu0",
+   "outline-gpu1",
+   "lay-0",
+   "lay-1",
+   "lay-2",
+   "lay-3"
   ],
   "settings": {
    "encoder": "bioclip25",
@@ -3430,9 +3439,9 @@
    "seconds": 840
   }
  },
- "outline-gpu": {
+ "outline-gpu0": {
   "machine": "gpu",
-  "hours": 5,
+  "hours": 6,
   "script": "outline.py",
   "modules": [
    "skullbench",
@@ -3469,8 +3478,299 @@
     "fresh"
    ],
    "part": 0,
-   "parts": 1,
-   "seconds": 16000
+   "parts": 2,
+   "seconds": 20000
+  }
+ },
+ "outline-gpu1": {
+  "machine": "gpu",
+  "hours": 6,
+  "script": "outline.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "full",
+   "bank",
+   "unseen",
+   "fresh",
+   "fresh2",
+   "segment"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4"
+  ],
+  "settings": {
+   "most": 300,
+   "strangers": 12,
+   "blind": [
+    "fresh"
+   ],
+   "part": 1,
+   "parts": 2,
+   "seconds": 20000
+  }
+ },
+ "lay-0": {
+  "machine": "cpu",
+  "hours": 3,
+  "script": "paste.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "full",
+   "bank",
+   "tools",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-gpu0",
+   "outline-gpu1"
+  ],
+  "settings": {
+   "table": "full.csv",
+   "species": [
+    "Erinaceus europaeus",
+    "Halichoerus grypus",
+    "Lutra lutra",
+    "Martes martes",
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Myotis mystacinus",
+    "Pipistrellus pipistrellus",
+    "Plecotus auritus",
+    "Sciurus vulgaris",
+    "Talpa europaea",
+    "Mustela richardsonii"
+   ],
+   "finds": false,
+   "name": "pasted",
+   "versions": 3,
+   "plain": 0,
+   "most": 200,
+   "strangers": 30,
+   "part": 0,
+   "parts": 4,
+   "seed": 33,
+   "outlines": true
+  }
+ },
+ "lay-1": {
+  "machine": "cpu",
+  "hours": 3,
+  "script": "paste.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "full",
+   "bank",
+   "tools",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-gpu0",
+   "outline-gpu1"
+  ],
+  "settings": {
+   "table": "full.csv",
+   "species": [
+    "Erinaceus europaeus",
+    "Halichoerus grypus",
+    "Lutra lutra",
+    "Martes martes",
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Myotis mystacinus",
+    "Pipistrellus pipistrellus",
+    "Plecotus auritus",
+    "Sciurus vulgaris",
+    "Talpa europaea",
+    "Mustela richardsonii"
+   ],
+   "finds": false,
+   "name": "pasted",
+   "versions": 3,
+   "plain": 0,
+   "most": 200,
+   "strangers": 30,
+   "part": 1,
+   "parts": 4,
+   "seed": 33,
+   "outlines": true
+  }
+ },
+ "lay-2": {
+  "machine": "cpu",
+  "hours": 3,
+  "script": "paste.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "full",
+   "bank",
+   "tools",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-gpu0",
+   "outline-gpu1"
+  ],
+  "settings": {
+   "table": "full.csv",
+   "species": [
+    "Erinaceus europaeus",
+    "Halichoerus grypus",
+    "Lutra lutra",
+    "Martes martes",
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Myotis mystacinus",
+    "Pipistrellus pipistrellus",
+    "Plecotus auritus",
+    "Sciurus vulgaris",
+    "Talpa europaea",
+    "Mustela richardsonii"
+   ],
+   "finds": false,
+   "name": "pasted",
+   "versions": 3,
+   "plain": 0,
+   "most": 200,
+   "strangers": 30,
+   "part": 2,
+   "parts": 4,
+   "seed": 33,
+   "outlines": true
+  }
+ },
+ "lay-3": {
+  "machine": "cpu",
+  "hours": 3,
+  "script": "paste.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "full",
+   "bank",
+   "tools",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-gpu0",
+   "outline-gpu1"
+  ],
+  "settings": {
+   "table": "full.csv",
+   "species": [
+    "Erinaceus europaeus",
+    "Halichoerus grypus",
+    "Lutra lutra",
+    "Martes martes",
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Myotis mystacinus",
+    "Pipistrellus pipistrellus",
+    "Plecotus auritus",
+    "Sciurus vulgaris",
+    "Talpa europaea",
+    "Mustela richardsonii"
+   ],
+   "finds": false,
+   "name": "pasted",
+   "versions": 3,
+   "plain": 0,
+   "most": 200,
+   "strangers": 30,
+   "part": 3,
+   "parts": 4,
+   "seed": 33,
+   "outlines": true
   }
  }
 }

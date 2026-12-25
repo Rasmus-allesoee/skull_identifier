@@ -78,20 +78,39 @@ def words(name="IDEA-Research/grounding-dino-base", outline="facebook/sam2.1-hie
 
     finder, reader = AutoModelForZeroShotObjectDetection.from_pretrained(name).to(here).eval(), AutoProcessor.from_pretrained(name)
     cutter, cut = Sam2Model.from_pretrained(outline).to(here).eval(), Sam2Processor.from_pretrained(outline)
-    half = lambda: torch.autocast(here.type, torch.float16, fast)  # noqa: E731
+    half = {"finder": fast, "cutter": fast}  # half precision on a card, unless it changes what is found
 
-    def run(im):
+    def boxed(im, quick):
         x = reader(images=im, text="an animal skull.", return_tensors="pt").to(here)
-        with torch.inference_mode():
+        with torch.inference_mode(), torch.autocast(here.type, torch.float16, quick):
             found = finder(**x)
+        found.logits, found.pred_boxes = found.logits.float(), found.pred_boxes.float()
         found = reader.post_process_grounded_object_detection(found, x["input_ids"], threshold=0.2, text_threshold=0.2, target_sizes=[im.size[::-1]])[0]
-        box = found["boxes"][found["scores"].argmax()].tolist() if len(found["boxes"]) else [0, 0, *im.size]
+        return found["boxes"][found["scores"].argmax()].tolist() if len(found["boxes"]) else [0, 0, *im.size]
+
+    def drawn(im, box, quick):
         x = cut(images=im, input_boxes=[[box]], return_tensors="pt").to(here)
-        with torch.inference_mode(), half():
+        with torch.inference_mode(), torch.autocast(here.type, torch.float16, quick):
             out = cutter(**x, multimask_output=False)
         z = cut.post_process_masks(out.pred_masks.float().cpu(), x["original_sizes"].cpu(), binarize=False)[0]
         return z.reshape(-1, *z.shape[-2:])[0].sigmoid().numpy()
 
+    def rehearse(some):
+        """Keep half precision only if it finds the same boxes and draws the same masks on a few photographs."""
+        for name, slow, quick in (
+            ("finder", lambda im: np.array(boxed(im, False)), lambda im: np.array(boxed(im, True))),
+            ("cutter", lambda im: drawn(im, boxed(im, False), False), lambda im: drawn(im, boxed(im, False), True)),
+        ):
+            try:
+                gaps = [np.abs(slow(im) - quick(im)).mean() for im in some]
+                half[name] = bool(np.nanmax(gaps) < (4 if name == "finder" else 0.01)) and not np.isnan(gaps).any()
+                say(name, "half precision differs by", np.round(gaps, 3).tolist(), "used" if half[name] else "not used")
+            except Exception as e:
+                half[name] = False
+                say(name, "half precision fails", repr(e)[:200])
+
+    run = lambda im: drawn(im, boxed(im, half["finder"]), half["cutter"])  # noqa: E731
+    run.rehearse = rehearse
     return run
 
 
@@ -127,6 +146,8 @@ wanted = len(todo)
 todo = [r for r in todo if r["name"] not in done][part::parts]
 say(sys.argv[0], len(todo), "of", wanted, "photographs,", len(done), "done before")
 models = [birefnet("BiRefNet", True), birefnet("BiRefNet_dynamic", False), words()]
+if fast and todo:
+    models[2].rehearse([opened(r["name"]) for r in todo[:6]])
 say("models ready")
 spent, shards = np.zeros(len(models)), Shards(f"/kaggle/working/outline-{part}")
 with open(f"/kaggle/working/outline-{part}.csv", "w") as f, open(f"/kaggle/working/ground-{part}.csv", "w") as g, ThreadPoolExecutor(1) as early:
