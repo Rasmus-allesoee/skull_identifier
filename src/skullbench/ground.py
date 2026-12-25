@@ -8,7 +8,7 @@ whether a museum or a finder photographed it, which skullbench.paste needs a goo
 import io
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageOps
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageOps, ImageStat
 
 from skullbench.paste import warp
 from skullid.crop import CLOSE, closeups
@@ -17,6 +17,7 @@ WAYS = ("own", "plain", "other")
 SURE = 0.12  # share of half-transparent pixels in an outline above which it is not believed
 AREA = (0.1, 0.9)  # share of the crop that a skull covers
 AGREE = 0.9  # overlap of the second best of three models with their vote
+LEAST = 0.15  # share of a close-up that the skull must fill
 ONE = 0.8  # share of an outline in its biggest piece, or it may hold leaves and other bones
 
 
@@ -151,11 +152,9 @@ def swapped(im, alpha, rng, size, ground=None, wanted=None, pull=(0.0, 0.6)):
     """
     alpha = alpha if alpha.size == im.size else alpha.resize(im.size, Image.Resampling.BILINEAR)
     own = tint(im, alpha) if wanted else None
-    box = cutaway(im.size, rng)
     layer = im.copy()
     layer.putalpha(alpha)
-    layer = layer.crop(box)
-    layer.thumbnail((int(size * 1.2),) * 2, Image.Resampling.BICUBIC)
+    layer.thumbnail((int(size * 1.7),) * 2, Image.Resampling.BICUBIC)
     if rng.random() < 0.6:
         layer = layer.transform(
             layer.size, Image.Transform.PERSPECTIVE, warp(layer.size, rng, 0.07), Image.Resampling.BILINEAR
@@ -166,6 +165,9 @@ def swapped(im, alpha, rng, size, ground=None, wanted=None, pull=(0.0, 0.6)):
     turn += rng.uniform(-20, 20) if rng.random() < 0.5 else 0
     if turn:
         layer = layer.rotate(turn, Image.Resampling.BILINEAR, expand=True)
+    # Cut last, so that a cut through bone lies at the edge of the picture as in a real close-up.
+    part = layer.crop(cutaway(layer.size, rng))
+    layer = part if ImageStat.Stat(part.getchannel("A")).mean[0] > 255 * LEAST else layer
     if (
         rng.random() < 0.5
     ):  # the ground reaches the edges of the square, or black bars stay beside it
