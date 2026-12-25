@@ -138,6 +138,8 @@ cloth laid on the grounds of finds, and there the colour alone tells bone from c
   draws it less sharply. The middle answer of the three for every pixel fails twice, on fur that hangs on the skull and on an antler.
 - An outline teaches only when at least two models overlap with the vote by 0.9. That leaves out the antler.
 - The vote was judged knowing which it was, on the 24 finds where any model had failed or come close. The other 72 were good in every model.
+- **SAM is only asked where the two BiRefNets overlap by less than 0.95**, 15 of 120 photographs. That catches every failure above but the fur, changes the
+  known outlines by less than half a point and saves over half of the time. The first 1,600 photographs got the full vote on processors.
 - [Scores](../../results/E018/outlines.csv) · [Verdicts](outlines-judged.csv) · segment18.py makes and scores the pictures.
 
 ## Locked before training

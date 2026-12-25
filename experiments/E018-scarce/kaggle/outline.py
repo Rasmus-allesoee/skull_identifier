@@ -2,7 +2,8 @@
 
 BiRefNet general and BiRefNet dynamic follow the edge, and SAM 2.1 outlines what Grounding DINO finds for the words "an animal skull". Every pixel
 gets the middle one of the three answers, so a glove that one model keeps or a snout that one loses does not count. agree is how well the second best
-model overlaps with the vote. The most needed photographs come first and the job stops in time to save what it has.
+model overlaps with the vote. SAM is slow and changes nothing where the other two agree, so it is only asked where they overlap by less than SAME. The
+most needed photographs come first and the job stops in time to save what it has.
 """
 
 import csv
@@ -29,6 +30,7 @@ from skullbench.paste import chance, emptied  # noqa: E402
 from skullbench.photos import Shards, index, read  # noqa: E402
 from skullid.species import SPECIES  # noqa: E402
 
+SAME = 0.95
 start = time.time()
 cards = torch.cuda.device_count()
 if cards and "CARD" not in os.environ:  # one process for every card
@@ -149,7 +151,7 @@ models = [birefnet("BiRefNet", True), birefnet("BiRefNet_dynamic", False), words
 if fast and todo:
     models[2].rehearse([opened(r["name"]) for r in todo[:6]])
 say("models ready")
-spent, shards = np.zeros(len(models)), Shards(f"/kaggle/working/outline-{part}")
+asked, spent, shards = 0, np.zeros(len(models)), Shards(f"/kaggle/working/outline-{part}")
 with open(f"/kaggle/working/outline-{part}.csv", "w") as f, open(f"/kaggle/working/ground-{part}.csv", "w") as g, ThreadPoolExecutor(1) as early:
     outlines, grounds = csv.writer(f, lineterminator="\n"), csv.writer(g, lineterminator="\n")
     outlines.writerow(["name", "file", "area", "unsure", "biggest", "agree", "least"])
@@ -163,13 +165,16 @@ with open(f"/kaggle/working/outline-{part}.csv", "w") as f, open(f"/kaggle/worki
         try:
             im, found = now.result(), []
             for k, m in enumerate(models):
+                if k == 2 and overlap(*found) >= SAME:
+                    break
                 t = time.time()
                 found.append(m(im))
                 spent[k] += time.time() - t
+            asked += len(found) == 3
         except Exception as e:  # one odd photograph must not stop the rest
             say(r["name"], repr(e)[:200])
             continue
-        vote = np.median(found, 0)
+        vote = np.median(found, 0)  # of two, this is their mean
         near = sorted(overlap(m, vote) for m in found)
         small = im.copy()
         if r["role"] != "trial":
@@ -178,7 +183,7 @@ with open(f"/kaggle/working/outline-{part}.csv", "w") as f, open(f"/kaggle/worki
         worth, held, stem = ground.outline(alpha), io.BytesIO(), ground.stem(r["name"])
         alpha.save(held, "PNG")
         shards.add(f"outline/{stem}.png", held.getvalue())
-        row = dict(name=r["name"], file=f"outline/{stem}.png", **{k: round(v, 4) for k, v in worth.items()}, agree=round(near[1], 4), least=round(near[0], 4))
+        row = dict(name=r["name"], file=f"outline/{stem}.png", **{k: round(v, 4) for k, v in worth.items()}, agree=round(near[-2], 4), least=round(near[0], 4))
         outlines.writerow(row.values())
         if r["role"] == "teach" and r["world"] == "finds" and ground.believed(row):
             bare = emptied(np.asarray(small, np.float32), np.asarray(alpha) > 40, chance(r["name"], 7))
@@ -189,6 +194,6 @@ with open(f"/kaggle/working/outline-{part}.csv", "w") as f, open(f"/kaggle/worki
                 grounds.writerow([r["name"], f"empty/{stem}.jpg", *ground.tint(small, alpha)])
         if n % 50 == 0:
             f.flush()
-            say(n, "of", len(todo), "seconds for each model", (spent / (n + 1)).round(2).tolist())
+            say(n, "of", len(todo), "seconds for each model", (spent / (n + 1)).round(2).tolist(), "third asked", asked)
 shards.close()
 say("done")
