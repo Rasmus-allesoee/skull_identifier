@@ -15,17 +15,18 @@ Rules, results and counts are in the [protocol](experiments/E018-scarce/protocol
 - **Pasting barely helped against the ground.** On another finder's ground the second and fourth run get 142 and 157 of 277 where their own ground gives 223 and 221.
 - **Outlines come from a vote of three models**, BiRefNet general, BiRefNet dynamic and SAM 2.1 guided by words. It cuts 2 of 96 finds wrong, dynamic alone 4 and
   lite 10. Table in the protocol.
-- **On Kaggle on 25 December:** `.local/push18` starts outline-0 to -4 and ways as machines get free, log in runs/E018/live-outline.txt. They run up to 12 hours each and
-  save what they have. swap-museum-0 and -1 paste museum skulls for the naming step. swap-finds-0 to -2 are not needed any more. A TPU probe named tpu waits in the queue.
+- **The outlines are good.** 100 random cut-outs of finds were judged by eye, none failed and two have a small flaw. 95% of finds pass the rule for teaching.
+- **On Kaggle:** `.local/night18` runs through the night of 26 December, log in the session's task output. It waits for outline-5 to -9 on processors, starts outline-gpu0 and
+  -gpu1 when the GPU quota resets at 01:00, fetches everything into runs/E018/outlines and then starts lay-0 to -3, which paste museum skulls of the scarce species.
 
 Next steps:
 
-1. Fetch the outlines, score the drawn pictures among them again and judge at least 96 cut-outs and swapped pictures of finds and of museum skulls by eye.
-2. When the GPU quota resets on 26 December at 01:00, run outline-gpu for the photographs that are left, about 2 to 3 hours. Then free-try as a rehearsal, then free-a and
-   free-gap, about 6 of 30 hours. free.py scores the photograph, the skull alone and both together, and repeats the ground test.
-3. Judge free-a by the three conditions in the protocol and free-gap against the 155 of 339 of the fourth run.
-4. If it passes, train once more with the spent tests, export, freeze sharpness, agreement and margin, commit the freeze and confirm once against E017.
-5. Report every species and view, two photographs, strangers, the ground test and the owner's skulls. Then README, index, D019, lessons and a new brief.
+1. Judge a few dozen of the new outlines and of the pasted skulls by eye. Then free-try as a rehearsal, then free-a and free-gap side by side, about 5 of 30 GPU hours.
+2. Fetch both and run freeze18.py on free-a. It compares the photograph, the skull alone and both together. Judge free-a by the three conditions in the protocol and free-gap
+   against the 155 of 339 of the fourth run. free-mean averages the weights of free-a and tune-c of E017 for a fraction of an hour and may be judged the same way.
+3. If it passes, free-final teaches everyone and describes the locked photographs. Write frozen.json with freeze18.py, commit it, run confirm18.py once and read it with tell18.py.
+4. If the skull alone or both wins, the identifier needs an outline model on the owner's Mac, and the locked photographs must be cut out by that same model.
+5. Export, report every species and view, two photographs, strangers, the ground test and the owner's skulls. Then README, index, D019, lessons and a new brief.
 
 `.local/cloud18 run|status|log|get|quota` controls these jobs, `.local/push18 JOB...` starts them in turn and `.local/watch18 JOB N` waits. Artportalen was searched
 with the owner's key and holds almost no skull photographs. Its site turns programs away, so no picture was fetched.

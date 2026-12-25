@@ -140,7 +140,14 @@ cloth laid on the grounds of finds, and there the colour alone tells bone from c
 - The vote was judged knowing which it was, on the 24 finds where any model had failed or come close. The other 72 were good in every model.
 - **SAM is only asked where the two BiRefNets overlap by less than 0.95**, 15 of 120 photographs. That catches every failure above but the fur, changes the
   known outlines by less than half a point and saves over half of the time. The first 1,600 photographs got the full vote on processors.
+- **The first 1,491 real outlines hold up.** The rule for teaching accepts 1,423 of them. Of 100 random accepted finds none is cut wrong, one keeps a strip of ruler and one a
+  shadow. What it rejects are knives, lighters, boots, loose jaws and blurred edges. [Verdicts](outlines-looked.csv)
 - [Scores](../../results/E018/outlines.csv) · [Verdicts](outlines-judged.csv) · segment18.py makes and scores the pictures.
+
+## Are the names of the teachers right, 25 December
+
+Finders were split into five groups and each group was named by the untrained encoder after learning from the others. 86% of 12,100 finds get their own name. Only 42 get another
+one with a share above 90% and less than 3% for their own, 15 of them fox and dog. Wrong names are rare, so nothing was removed.
 
 ## Locked before training
 
