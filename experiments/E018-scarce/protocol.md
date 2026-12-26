@@ -157,17 +157,21 @@ Both together is the best way of looking, so it is the one judged. What the erro
 | Right of 304 | Own ground | Another finder's | Unseen grounds | Grey |
 | --- | ---: | ---: | ---: | ---: |
 | E017, photograph | 252 | 169 | 174 | 214 |
+| Long run, photograph | 245 | 215 | 211 | 241 |
+| Long run, skull alone | 241 | 241 | 243 | 243 |
+| Long run, both together | 248 | **239** | 242 | 243 |
 | Short run, photograph | 227 | 180 | 177 | 208 |
 | Short run, skull alone | 208 | 214 | 212 | 210 |
 | Short run, both together | 228 | 212 | 210 | 211 |
 
-The skull alone is what frees an answer from the ground. The short run reaches that without any find of fox, badger or stone marten.
+The long run was scored at 08:20 and meets the third condition with 239, still with the naming step that pasted pictures taught. The skull alone is what frees an answer from the ground. The short run reaches that without any find of fox, badger or stone marten.
 
 **Pasted pictures hurt the last step.** In the short run the naming step gets 19 of the 46 scarce finds without them and 14 with them, for the photograph and for both together, and the mean moves
 by less than half a point. The strength of the correction hardly matters there.
+Without them the short run names 186 of the 339 instead of 189 and the others get 0.822 instead of 0.824, so little is lost.
 
 The same holds for the long run, learned again at 08:00 without pasted pictures. Both together then has a mean of 0.832 and names 15 of 46 instead of 5. On exactly the 44 finds that the rule
-was written for it names 13, one short of the 14 it needs, since the two others show one stoat that came later. **The rule stays, so this run still fails.** From here on no pasted picture teaches the
+was written for it names 13 instead of 4, one short of the 14 it needs, since the two others show one stoat that came later. **The rule stays, so this run still fails.** From here on no pasted picture teaches the
 naming step.
 
 **Two short runs, written before either started.** Both repeat the 2,000 steps without finds of fox, badger and stone marten and change one thing, so 189 of 339 and 0.824 are the numbers to beat.
