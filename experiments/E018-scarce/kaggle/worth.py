@@ -98,6 +98,16 @@ for run in SETTINGS["runs"]:
         seen["alone"] = described(visual, True)
         seen["both"] = unit(seen["photo"] + seen["alone"])
         layers = {w: stored(f"{home}/model-{w}.npz") for w in seen}
+        if SETTINGS.get("plain"):  # the naming step without pasted pictures
+            teach = [i for i, r in enumerate(held["rows"]) if r["role"] == "teach"]
+            some = {w: np.load(f"{home}/tuned-{w}.npy")[teach].astype(np.float32) for w in ("photo", "alone")}
+            some["both"] = unit(some["photo"] + some["alone"])
+            about = [np.array([held["rows"][i][k] for i in teach]) for k in ("label", "view", "world")]
+            sure = np.array([float(held["rows"][i]["trust"]) for i in teach])
+            for w in ("photo", "both"):
+                seen[f"{w} plain"] = seen[w]
+                layers[f"{w} plain"] = wide.fit(some[w], *about, sure, prior=1.0)
+        np.savez(f"/kaggle/working/ways-{run}.npz", photo=seen["photo"], alone=seen["alone"], pictures=pictures)
     for way, x in seen.items():
         guess = said(layers[way], x)
         out += [(run, way, *row) for row in zip(of, kind, right, guess, strict=True)]

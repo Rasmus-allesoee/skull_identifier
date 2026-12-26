@@ -152,6 +152,24 @@ Both together is the best way of looking, so it is the one judged. What the erro
   difference between them. A specialist for stoat, weasel, polecat and mink alone gets hardly above chance on the same vectors.
 - **A bonus for species with few finds is no cure.** Chosen on half of the finders and scored on the other half it gives 10 of 46 and leaves the mean where it was.
 
+**The new ground test, 304 finds, scored at 06:49.** E017 falls from 252 to 169 on another finder's ground, so the third condition needs 211.
+
+| Right of 304 | Own ground | Another finder's | Unseen grounds | Grey |
+| --- | ---: | ---: | ---: | ---: |
+| E017, photograph | 252 | 169 | 174 | 214 |
+| Short run, photograph | 227 | 180 | 177 | 208 |
+| Short run, skull alone | 208 | 214 | 212 | 210 |
+| Short run, both together | 228 | 212 | 210 | 211 |
+
+The skull alone is what frees an answer from the ground. The short run reaches that without any find of fox, badger or stone marten.
+
+**Pasted pictures hurt the last step.** In the short run the naming step gets 19 of the 46 scarce finds without them and 14 with them, for the photograph and for both together, and the mean moves
+by less than half a point. The strength of the correction hardly matters there.
+
+The same holds for the long run, learned again at 08:00 without pasted pictures. Both together then has a mean of 0.832 and names 15 of 46 instead of 5. On exactly the 44 finds that the rule
+was written for it names 13, one short of the 14 it needs, since the two others show one stoat that came later. **The rule stays, so this run still fails.** From here on no pasted picture teaches the
+naming step.
+
 **Two short runs, written before either started.** Both repeat the 2,000 steps without finds of fox, badger and stone marten and change one thing, so 189 of 339 and 0.824 are the numbers to beat.
 
 - **Shared.** Skulls on a new ground are a kind of their own, whoever photographed them, and compete with each other. It is kept if at least 206 of the 339 are right and the others do not lose more
@@ -159,7 +177,7 @@ Both together is the best way of looking, so it is the one judged. What the erro
 - **Broken.** One skull in five that is laid on a new ground first loses an end or a few pieces, up to 45% of what is seen, and is then not cropped. 54 were looked at and pass. It is kept if the mean
   over all species rises by half a point from 0.775 and at least 180 of the 339 are right.
 
-What is kept goes into the next long run, which is averaged with the first one and judged by the same three conditions.
+What is kept goes into the next long run with another random order, free-b, which is averaged with the first one and judged by the same three conditions on the same 44 finds.
 
 ## Which model cuts out the skull, 25 December
 
