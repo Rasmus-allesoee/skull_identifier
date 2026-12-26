@@ -17,7 +17,7 @@ from PIL import Image, ImageOps
 from skullid import worlds
 from skullid.crop import Masker, closeups, propose
 from skullid.encoders import SPECS, Encoder
-from skullid.evidence import OTHER, length_terms, posterior, together
+from skullid.evidence import OTHER, length_terms, posterior, telling, together
 from skullid.looks import Look, outline, usable
 from skullid.species import common, family
 
@@ -64,6 +64,7 @@ class Answer:
     used_length: bool
     other: float = 0.0  # share of all known species off the list together
     sides: tuple = ()  # the side each photograph seems to show, when the file knows sides
+    ruler: tuple = None  # two likely species of different size, when no length was given
 
     def text(self, top=3):
         lines = []
@@ -76,6 +77,9 @@ class Answer:
         lines += [f"{share:4.0%}  {common(k)} ({k})" for k, share in self.species[:top]]
         name, share = self.families[0]
         lines.append(f"Family: {name}, {share:.0%}")
+        if self.ruler:
+            sizes = " and ".join(f"{common(k)} about {mm:.0f} mm" for k, mm in self.ruler)
+            lines.append(f"Measuring the skull would help: {sizes}. Use --length.")
         return "\n".join(lines)
 
 
@@ -131,6 +135,7 @@ def answer(fitted, settings, vectors, mm=None, how="exact"):
         used_length=terms is not None,
         other=other,
         sides=tuple(side for _, side in found if side),
+        ruler=telling(lengths, ranked) if lengths and terms is None else None,
     )
 
 

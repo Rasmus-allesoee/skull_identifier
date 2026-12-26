@@ -52,6 +52,24 @@ def length_terms(model, mm, how="exact"):
     return terms
 
 
+def telling(model, ranked, least=0.1):
+    """Two likely species that a ruler would tell apart, as ((name, mm), (name, mm)), or None.
+
+    ranked holds (species, share), best first. The lengths must differ by one and a half times what one species varies.
+    """
+    centres, own = model["centres"], model.get("own", {})
+    (first, _), *rest = ranked
+    for name, share in rest:
+        if share < least or first not in centres or name not in centres:
+            continue
+        spread = max(own.get(k, model["spread"]) for k in (first, name))
+        if abs(centres[first] - centres[name]) > 2 * math.hypot(
+            spread, model.get("regional", 0)
+        ):
+            return tuple((k, math.exp(centres[k])) for k in (first, name))
+    return None
+
+
 def posterior(scores, sharpness, *terms):
     """Species probabilities from image similarities and any available terms."""
     best = max(scores.values())

@@ -87,3 +87,18 @@ def test_the_identifier_looks_at_the_photograph_and_at_the_skull_alone():
     # Without an outline worth trusting the photograph is all there is.
     nothing = Image.new("L", im.size)
     assert np.allclose(seen(("photo", "alone"), lambda x: nothing), one(Look(grey=True)(im)))
+
+
+def test_a_ruler_is_only_asked_for_when_it_can_decide():
+    from skullid.evidence import telling
+
+    logs = {k: float(np.log(v)) for k, v in dict(hare=98, rabbit=80, cat=92, weasel=36).items()}
+    model = dict(centres=logs, spread=0.05)
+    assert [k for k, _ in telling(model, [("hare", 0.5), ("rabbit", 0.4)])] == [
+        "hare",
+        "rabbit",
+    ]
+    assert telling(model, [("hare", 0.5), ("cat", 0.4)]) is None  # too close in size
+    assert telling(model, [("hare", 0.95), ("rabbit", 0.05)]) is None  # already sure
+    assert telling(model, [("hare", 0.4), ("cat", 0.3), ("weasel", 0.2)])[1][0] == "weasel"
+    assert telling(model, [("bat", 0.5), ("hare", 0.4)]) is None  # no length known

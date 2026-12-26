@@ -1,7 +1,8 @@
 """Several trainings in a row on one TPU or on graphics cards, each described, named and scored like a run of free.py and worth.py.
 
 base holds what all arms share and arms what each one changes. Everything of an arm lands in a folder of its own, and what is finished stays when a later arm
-fails or the time runs out. No pasted picture teaches the naming step.
+fails or the time runs out. No pasted picture teaches the naming step. With everyone, the development finds teach too and the scores mean nothing. later names the
+locked sets that are described for the confirmation. They are never named here, and cut is the one outline model of the identifier that cut them.
 """
 
 import csv
@@ -68,6 +69,12 @@ if SETTINGS.get("rows_most"):  # a rehearsal
     everything = some
 drawn = {kind: [r for p in find(f"{kind}-[0-9]*.csv") for r in csv.DictReader(open(p))] for kind in ("outline", "ground")}
 masks = {r["name"]: where[r["file"]] for r in drawn["outline"] if ground.usable(r) and r["file"] in where}
+cuts = {r["name"]: where[r["file"]] for p in find(f"cut-{SETTINGS.get('cut')}.csv") for r in csv.DictReader(open(p)) if ground.usable(r)}
+later = sorted(n for n in where if n.split("/")[0] in SETTINGS.get("later", []))
+if later and not cuts:
+    sys.exit("The locked photographs were not cut")
+masks |= {n: cuts[n] for n in later if n in cuts}
+masks = {n: m for n, m in masks.items() if n not in later or n in cuts}
 truth = json.load(open(find("truth.json")[0]))
 ways = sorted(n for n in where if n.startswith("ways2/"))[: SETTINGS.get("ways_most")]
 say(len(everything), "rows", len(masks), "outlines", len(ways), "pictures of the ground test")
@@ -152,7 +159,7 @@ for name, change in SETTINGS["arms"].items():
         once.setdefault(r["name"], r)
     rows = list(once.values())
     rows = [r for r, k in zip(rows, wide.share(rows, settings["most"]), strict=True) if k]
-    all_names = [r["name"] for r in rows] + ways
+    all_names = [r["name"] for r in rows] + ways + later
     lists = [
         dict(file=str(folder / f"looks-{way}.npy"), alone=way == "alone", places=[(where[n], masks.get(n) if way == "alone" or settings.get("grey") else None) for n in all_names])
         for way in ("photo", "alone")
@@ -163,11 +170,15 @@ for name, change in SETTINGS["arms"].items():
     seen = {}
     for way in ("photo", "alone"):  # whole and two close-ups, weighted as in the identifier
         x = unit(np.load(folder / f"looks-{way}.npy").astype(np.float32))
-        seen[way] = unit(x[:, 0] + 0.5 * x[:, 1:].sum(1))
+        x = unit(x[:, 0] + 0.5 * x[:, 1:].sum(1))
+        seen[way], unseen = x[: len(rows) + len(ways)], x[len(rows) + len(ways) :]
         (folder / f"looks-{way}.npy").unlink()
-        np.save(folder / f"tuned-{way}.npy", seen[way].astype(np.float16))
+        np.save(folder / f"tuned-{way}.npy", seen[way][: len(rows)].astype(np.float16))
+        np.save(folder / f"ways-{way}.npy", seen[way][len(rows) :].astype(np.float16))
+        if later:
+            np.save(folder / f"later-{way}.npy", unseen.astype(np.float16))
     seen["both"] = unit(seen["photo"] + seen["alone"])
-    json.dump(dict(names=[r["name"] for r in rows], ways=ways, rows=[{k: r.get(k, "") for k in ("label", "view", "world", "who", "trust", "role")} for r in rows]), open(folder / "names.json", "w"))
+    json.dump(dict(names=[r["name"] for r in rows], ways=ways, later=later, rows=[{k: r.get(k, "") for k in ("label", "view", "world", "who", "trust", "role")} for r in rows]), open(folder / "names.json", "w"))
     for f in ("teach", "outlines", "grounds"):
         (folder / f"{f}.csv").unlink()
     try:
