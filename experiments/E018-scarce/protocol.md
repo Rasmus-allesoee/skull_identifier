@@ -272,6 +272,20 @@ only in grey. The plain middle of their similarities has the best mean so far, 0
 - The locked test is opened once. The pair or the grey model, whichever is frozen, is compared with E017. The other one and the colour model are named in the same go and reported, and they change nothing.
 - An arm of arms-2 that comes back before the freeze replaces the grey half only if the pair gains a full point of the mean with it and keeps 14 of 44.
 
+**Colour is not the main reason, the short grey run says at 20:13 on 26 December.** Without finds of fox, badger and stone marten among the teachers, grey pictures name 197 of their 339 finds. In colour it was
+186, and 206 were asked for, so the rule is missed.
+
+| Both ways of looking, no pasted pictures | Fox, of 188 | Badger, of 122 | Stone marten, of 29 | Others |
+| --- | ---: | ---: | ---: | ---: |
+| In colour | 98 | 88 | 0 | 0.822 |
+| In grey | 98 | 99 | 0 | 0.794 |
+| With their finds, long run in grey | 169 | 110 | 9 | |
+
+- What is lost goes to the nearest relative that finders do photograph. Foxes become raccoon dogs (44) and dogs (38), stone martens become pine martens (22 of 29).
+- So museum skulls alone teach the model a species that stands apart, such as the badger, and fail where a close relative has finds. That is the case of stoat and weasel beside the mink. The ground, the colour and the
+  competition between kinds were each part of it, and with all three removed the gap is still there. Finds of the species itself close it.
+- The grey half stays in the pair for what it was judged on, the three conditions, and not for this reason.
+
 ## Which model cuts out the skull, 25 December
 
 The owner asked for the most precise cut-outs before anything trains on them. Seven setups drew the same pictures. 88 have an exact outline, since they are museum skulls from green
