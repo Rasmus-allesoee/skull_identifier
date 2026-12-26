@@ -20,16 +20,19 @@ Rules, results and counts are in the [protocol](experiments/E018-scarce/protocol
 - **The ground hardly matters any more.** On another finder's ground free-a names 239 of 304 finds and E017 169. On their own ground they name 248 and 252.
 - **free-a misses one condition by one find.** With the photograph and the skull alone together, and no pasted picture in the naming step, its mean is 0.832 against 0.809 for E017. It names 13 of
   the 44 scarce finds, and 14 are needed. The locked test stays closed.
-- **Why, so far.** A museum polecat never competes with a finder's mink, and broken skulls are hard. The camera's angle is not the reason.
-- **On Kaggle:** gap-shared and gap-broken, one remedy each, with their rules in the protocol. free-b and worth-b are defined and wait for them.
+- **Colour gives the source away.** Even without its ground a skull is told apart as find or museum photograph in 99.6% of pairs, since Naturalis photographed under yellow light. It has
+  most stoats, weasels and polecats and one mink. The grey runs take the colour out while the encoder learns and before every answer.
+- **Dropped with their numbers in the protocol:** shared and broken skulls, sharper pictures, eleven changes of the naming step, a sense of size, mirrored and turned looks.
+- **BiRefNet dynamic alone cuts as well as the vote** for the identifier, and has cut the locked photographs in the job cutter.
+- **On Kaggle:** grey (6,000 steps) and gap-grey (2,000 steps without finds of three species) wait for graphics cards, arms-2 (seven grey variants) for the TPU.
 
 Next steps:
 
-1. Judge gap-shared and gap-broken by their rules in the protocol, against 189 of 339 for free-gap. Without pasted pictures free-gap has 186 and a mean of 0.771.
-2. Put what is kept into the settings of free-b, about 3.3 GPU hours, and average its weights with free-a. Judge that by the same three conditions, worth-b scores the ground test.
-3. If it passes, free-final teaches everyone and describes the locked photographs. Write frozen.json with freeze18.py, commit it, run confirm18.py once and read it with tell18.py.
-4. If the skull alone or both wins, the identifier needs an outline model on the owner's Mac, and the locked photographs must be cut out by that same model.
-5. Export, report every species and view, two photographs, strangers, the ground test and the owner's skulls. Then README, index, D019, lessons and a new brief.
+1. Judge gap-grey, grey and the arms of arms-2 by the rules in the protocol. Fetch them with `.local/wait18 JOB N` into runs/E018.
+2. If one meets the three conditions, start grey-final with its settings. It teaches everyone and describes the locked photographs. final-try is its rehearsal.
+3. Write frozen.json with freeze18.py, commit it, run confirm18.py once and read it with tell18.py.
+4. Export the encoder, store the model with `ways`, `grey` and `cutter`, and report every species and view, two photographs, strangers, the ground test and the owner's skulls. Then README,
+   index, D019, lessons and a new brief.
 
 `.local/cloud18 run|status|log|get|quota` controls these jobs, `.local/push18 JOB...` starts them in turn and `.local/watch18 JOB N` waits. Artportalen was searched
 with the owner's key and holds almost no skull photographs. Its site turns programs away, so no picture was fetched.
@@ -49,7 +52,7 @@ with the owner's key and holds almost no skull photographs. Its site turns progr
 
 ## Setup and data
 
-- No spend. Kaggle has 22.1 of 30 GPU hours until 2 January 2027 01:00. About 10 GiB free on the Mac.
+- No spend. Kaggle has 18.3 of 30 GPU hours and 20 TPU hours until 2 January 2027 01:00. About 17 GiB free on the Mac.
 - `python -m skullid PHOTO [PHOTO...] [--length MM] [--rough] [--box L,T,R,B]` names one skull, 23 seconds for two photographs. The default is
   runs/models/north-33-tuned.npz with runs/weights/bioclip25-skulls.onnx, 1.3 GB. `--model runs/models/north-33.npz` runs E016.
 - src/skullid/ has the recipe, the command and the pinned encoders. src/skullbench/ has locked sets, scoring (wide.py), museum crops without

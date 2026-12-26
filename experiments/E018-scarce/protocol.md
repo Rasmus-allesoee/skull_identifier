@@ -204,9 +204,19 @@ looks too large, which no museum photograph shows.
   fewer finds are right.
 - The locked photographs are cut in the same job and nothing more.
 
+**Dynamic alone is as good, 26 December at 15:30.** The first long run names the 2,135 tested finds, both ways of looking together.
+
+| Skull cut out by | Mean | Finds right |
+| --- | ---: | ---: |
+| The vote | 0.8315 | 1,840 |
+| BiRefNet dynamic | 0.8315 | 1,837 |
+| BiRefNet lite | 0.8277 | 1,828 |
+
+The identifier uses dynamic. The mirrored picture beside the photograph gives 0.8325 and all four ways of turning it 0.8331, which is far from the half point asked for, so neither is used.
+
 **The naming step has nothing left to give, 26 December.** On the vectors of the first long run, both ways of looking together, eleven changes were tried on free processors. Counting
 American kin as the European name, such as wapiti as red deer and American hares as hare, gives 0.823 for a base of 0.832. Taking out the directions in which finds and museum photographs differ,
-other weights between the two ways of looking, other shares of finds and other strengths all land between 0.828 and 0.835. Adding the answers of E017 gives 1,847 right instead of 1,838. The encoder decides.
+other weights between the two ways of looking, other shares of finds and other strengths all land between 0.828 and 0.835. Moving museum vectors onto finds, by their middle alone or by their spread too, gives 0.830 and 0.829 there, and 188 and 159 instead of 186 of the 339 finds in the run without their kind. Adding the answers of E017 gives 1,847 right instead of 1,838. The encoder decides.
 
 **What both models get wrong.** 202 of 2,133 finds are missed by E017 and by the long run. 96 random ones were looked at. About a third are fragments or badly broken. About a third
 could be told by size, from a finger, a hand or a shoe beside them. About ten look wrongly named by their finders. The rest are clear pictures of fox and dog, fox and raccoon dog, hare and rabbit, or two
