@@ -105,7 +105,7 @@ def scaled(x, name, device):
 
 
 def embed(name, model, places, size=224, make=whole, batch=64, workers=4, say=20):
-    """Vectors of shape photographs x images x features on every card there is.
+    """Vectors of shape photographs x images x features on every card there is, or on the processor.
 
     Each card keeps its own copy and gets its own part of every batch. torch's DataParallel copies the model
     again for each batch, which made two cards slower than one.
@@ -116,8 +116,10 @@ def embed(name, model, places, size=224, make=whole, batch=64, workers=4, say=20
     import torch
     from torch.utils.data import DataLoader
 
-    model = model.half().eval()
     cards = [torch.device("cuda", i) for i in range(torch.cuda.device_count())]
+    kind = torch.float16 if cards else torch.float32  # processors are slow in half precision
+    cards = cards or [torch.device("cpu")]
+    model = model.to(kind).eval()
     copies = [copy.deepcopy(model).to(c) for c in cards]
     data = DataLoader(
         Pictures(places, size, make), batch * len(cards), num_workers=workers, pin_memory=True
@@ -125,7 +127,7 @@ def embed(name, model, places, size=224, make=whole, batch=64, workers=4, say=20
 
     def run(i, x):
         with torch.inference_mode():
-            return copies[i](scaled(x, name, cards[i]).half()).float().cpu().numpy()
+            return copies[i](scaled(x, name, cards[i]).to(kind)).float().cpu().numpy()
 
     out, start = [], time.time()
     with ThreadPoolExecutor(len(cards)) as pool:

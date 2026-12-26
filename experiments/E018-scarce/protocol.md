@@ -249,6 +249,29 @@ the mix of the colours, the tones and the number of pixels vary. 96 pictures wer
   grounds compete whoever photographed them, now that they look alike, and tries twice the steps, 24 tuned blocks and a higher learning rate. The variant with the highest mean that meets the conditions is taken, and all are reported.
 - The choice among them is made on the 2,135 development finds, so their numbers will be a little too good. The locked test stays closed until one setting is frozen.
 
+**The long grey run meets all three conditions, scored at 19:25 on 26 December.** Both ways of looking together, no pasted pictures in the naming step.
+
+| 2,135 spent finds | Mean | Right | Scarce, of the same 44 | Another finder's ground, of 304 |
+| --- | ---: | ---: | ---: | ---: |
+| E017, on 2,133 of them | 0.809 | 1,821 | 7 | 169 |
+| First long run, in colour | **0.832** | **1,840** | 13 | 239 |
+| Long run in grey | 0.815 | 1,815 | **17** | 239 |
+
+Taking the colour out costs the common species 1.6 points and gives four more scarce finds. The gain is polecat, 5 of 8. Stoat and weasel stay at 1 of 13, so colour was not their only trouble.
+
+**The pair, written at 19:35 on 26 December, before its ground test and before either final training started.** The two runs fail on different finds. 1,730 are right in both, 110 only in colour, 85
+only in grey. The plain middle of their similarities has the best mean so far, 0.839 with 1,860 right, but only 13 of the 44, because the colour model pulls them to mink again.
+
+- Colour may therefore judge only between names that finders photograph often. The twelve names with fewer than 60 finds among the teachers get the similarity of the grey model alone. The others get the
+  middle of both, after the colour model is shifted so that its best common name is level with that of the grey one. 60 is the limit that the pasting has used since 25 December, and nothing else was tried but
+  the same rule for the five scarce names alone, which gives 0.834.
+- This was thought of after seeing that the plain pair lost the scarce finds, on the same finds that judge it. It scores 0.835, 1,851 right and 17 of 44. Only the locked test can say whether it holds.
+- *ground-a* describes the pictures of the ground test with the first long run once more, this time keeping the vectors. The pair is frozen if it names at least 211 of the 304 on another finder's ground.
+  Otherwise the grey model is frozen alone.
+- *grey-final* and *colour-final* repeat the two long runs with the development finds as teachers, 3.4 GPU hours each of the 14 left.
+- The locked test is opened once. The pair or the grey model, whichever is frozen, is compared with E017. The other one and the colour model are named in the same go and reported, and they change nothing.
+- An arm of arms-2 that comes back before the freeze replaces the grey half only if the pair gains a full point of the mean with it and keeps 14 of 44.
+
 ## Which model cuts out the skull, 25 December
 
 The owner asked for the most precise cut-outs before anything trains on them. Seven setups drew the same pictures. 88 have an exact outline, since they are museum skulls from green

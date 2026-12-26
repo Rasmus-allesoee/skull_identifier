@@ -174,4 +174,4 @@ with open("/kaggle/working/grounds.csv", "w") as f:
     csv.writer(f, lineterminator="\n").writerows(
         [("run", "way", "find", "ground", "species", "named"), *out]
     )
-say("done on", torch.cuda.get_device_name())
+say("done on", torch.cuda.get_device_name() if torch.cuda.is_available() else "processors")
