@@ -120,6 +120,17 @@ finder's ground they get 142 and 157 of 277 where their own ground gives 223 and
 Beside the long run, a short one of 2,000 steps goes without finds of fox, badger and stone marten. It is compared with the 155 of 339 of the fourth run and decides nothing about
 the three conditions, but it shows with 339 finds what 44 scarce ones cannot.
 
+**Second change, at 05:20 on 26 December, after the short run was scored and before the long one was.** The ground test of 24 December cut the skulls out with the small outline
+model. Of 30 finds that the short run lost on another ground about eight are damaged, with horns or most of the skull missing or a second skull left in the ground. An
+encoder that ignores the ground still fails those, so the test is made again with the voted outlines by grounds18.py.
+
+- The same finds, 304 of the 319 whose voted outline is believed. The other ground belongs to another species, and of forty random ones the one is taken that shows the least of the
+  patch where its own skull lay, 2.6% of the picture in the median. 32 random finds were looked at, and every skull is whole.
+- "Other" are grounds on which teachers lie too, as before. "Unseen" are those of other tested finds, which is what a user sends.
+- The third condition keeps its meaning. 222 was half of the way from 180 back to 264. On the new pictures the run must again close at least half of the gap that E017 shows there
+  between its own ground and another finder's. The way of looking that wins is the one judged, and the skull alone is cut out of the changed picture itself.
+- The old test is reported beside it with its old bar of 222.
+
 ## Which model cuts out the skull, 25 December
 
 The owner asked for the most precise cut-outs before anything trains on them. Seven setups drew the same pictures. 88 have an exact outline, since they are museum skulls from green

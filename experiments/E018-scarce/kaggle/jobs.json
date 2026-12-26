@@ -4222,5 +4222,108 @@
     "fresh"
    ]
   }
+ },
+ "outline-ways": {
+  "machine": "gpu",
+  "hours": 0.7,
+  "script": "outline.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "full",
+   "ways2"
+  ],
+  "after": [
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1"
+  ],
+  "settings": {
+   "most": 0,
+   "strangers": 0,
+   "blind": [
+    "ways2"
+   ],
+   "part": 0,
+   "parts": 1,
+   "seconds": 2000
+  }
+ },
+ "worth-gap": {
+  "machine": "gpu",
+  "hours": 0.7,
+  "script": "worth.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "ways2",
+   "table"
+  ],
+  "after": [
+   "outline-ways",
+   "tune-c",
+   "free-gap"
+  ],
+  "settings": {
+   "runs": [
+    "tune-c",
+    "free-gap"
+   ],
+   "naming": [
+    "free-gap"
+   ],
+   "scarce": [
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Sciurus vulgaris"
+   ]
+  }
+ },
+ "worth-a": {
+  "machine": "gpu",
+  "hours": 0.7,
+  "script": "worth.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "ways2",
+   "table"
+  ],
+  "after": [
+   "outline-ways",
+   "free-a"
+  ],
+  "settings": {
+   "runs": [
+    "free-a"
+   ],
+   "naming": [
+    "free-a"
+   ],
+   "scarce": [
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Sciurus vulgaris"
+   ]
+  }
  }
 }
