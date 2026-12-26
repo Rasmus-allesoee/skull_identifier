@@ -17,11 +17,11 @@ Rules, results and counts are in the [protocol](experiments/E018-scarce/protocol
   lite 10. Table in the protocol.
 - **The outlines are done and good.** 23,358 photographs have one. 484 random cut-outs were judged by eye, none is cut wrong and 29 have a small flaw.
 - **The scarce museum skulls are pasted**, 5,250 pictures of 1,750 skulls in runs/E018/lay. 96 were judged by eye and are sound.
-- **On Kaggle:** free-try, a rehearsal of 20 steps, since 02:35 on 26 December.
+- **On Kaggle:** free-a and free-gap since 03:04 on 26 December. The rehearsal free-try ran through every stage without a fault.
 
 Next steps:
 
-1. Read free-try, then start free-a and free-gap side by side, about 5 of 30 GPU hours.
+1. Wait for free-a and free-gap, about 5 of 30 GPU hours.
 2. Fetch both and run freeze18.py on free-a. It compares the photograph, the skull alone and both together. Judge free-a by the three conditions in the protocol and free-gap
    against the 155 of 339 of the fourth run. free-mean averages the weights of free-a and tune-c of E017 for a fraction of an hour and may be judged the same way.
 3. If it passes, free-final teaches everyone and describes the locked photographs. Write frozen.json with freeze18.py, commit it, run confirm18.py once and read it with tell18.py.
