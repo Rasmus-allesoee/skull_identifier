@@ -23,6 +23,7 @@ from skullbench.tune import tuned  # noqa: E402
 from skullid.species import SPECIES, family  # noqa: E402
 
 SETTINGS = json.loads(os.environ["JOB"])
+size = SETTINGS.get("size", 224)
 start = time.time()
 say = lambda *a: print(round(time.time() - start), "s", *a, flush=True)  # noqa: E731
 unit = lambda x: x / np.linalg.norm(x, axis=-1, keepdims=True).clip(1e-6)  # noqa: E731
@@ -49,7 +50,7 @@ say(len(pictures), "pictures,", len(masks), "with an outline")
 def described(visual, alone):
     places = [(where[n], masks.get(n) if alone else None) for n in pictures]
     x = unit(
-        gpu.embed("bioclip25", visual, places, 224, gpu.Seen(gpu.three), 32, say=100).astype(
+        gpu.embed("bioclip25", visual, places, size, gpu.Seen(gpu.three), SETTINGS.get("embed", 32), say=100).astype(
             np.float32
         )
     )
@@ -76,7 +77,7 @@ out = []
 for run in SETTINGS["runs"]:
     home = next(os.path.dirname(p) for p in find("tuned.pt") if f"/skull-{run}/" in p)
     held = json.load(open(f"{home}/names.json"))
-    visual = tuned(gpu.visual("bioclip25", 224), f"{home}/tuned.pt", 1.0)
+    visual = tuned(gpu.visual("bioclip25", size), f"{home}/tuned.pt", 1.0)
     seen = dict(photo=described(visual, False))
     if isinstance(
         held, list

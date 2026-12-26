@@ -4739,5 +4739,678 @@
     "free-b"
    ]
   }
+ },
+ "cutter": {
+  "machine": "gpu",
+  "hours": 1,
+  "script": "cutter.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1",
+   "free-a"
+  ],
+  "settings": {
+   "run": "free-a",
+   "cutters": [
+    "BiRefNet_dynamic",
+    "BiRefNet_lite"
+   ],
+   "locked": [
+    "fresh"
+   ],
+   "turned": [
+    "FLIP_LEFT_RIGHT",
+    "ROTATE_90",
+    "ROTATE_180"
+   ]
+  }
+ },
+ "arms-try": {
+  "machine": "cpu",
+  "hours": 1,
+  "script": "arms.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2",
+   "ways2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1",
+   "outline-ways"
+  ],
+  "settings": {
+   "install": "torch==2.8.0 torchvision==0.23.0 torch_xla==2.8.0 timm",
+   "env": {
+    "PJRT_DEVICE": "CPU",
+    "CPU_NUM_DEVICES": "8"
+   },
+   "rows_most": 12,
+   "ways_most": 60,
+   "scarce": [
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Sciurus vulgaris"
+   ],
+   "stop": 2400,
+   "base": {
+    "encoder": "toy",
+    "size": 224,
+    "blocks": 2,
+    "rate": 2e-05,
+    "decay": 0.8,
+    "heads": 0.001,
+    "scale": 20.0,
+    "weights": [
+     1.0,
+     0.5,
+     0.25
+    ],
+    "power": 0.5,
+    "finds": 0.6,
+    "listed": 2.0,
+    "batch": 64,
+    "steps": 40,
+    "say": 10,
+    "seconds": 600,
+    "most": 200,
+    "same": {
+     "Mustela richardsonii": "Mustela erminea"
+    },
+    "prior": 1,
+    "fit": {
+     "prior": 1.0
+    },
+    "mix": {
+     "finds": [
+      0.4,
+      0.3,
+      0.3
+     ],
+     "museum": [
+      0.2,
+      0.4,
+      0.4
+     ]
+    },
+    "look": 64
+   },
+   "arms": {
+    "one": {},
+    "two": {
+     "size": 336,
+     "steps": 12,
+     "broken": 0.2
+    }
+   }
+  }
+ },
+ "refit-0": {
+  "machine": "cpu",
+  "hours": 2,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [],
+  "after": [
+   "free-a"
+  ],
+  "settings": {
+   "run": "free-a",
+   "scarce": [
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Sciurus vulgaris"
+   ],
+   "arms": {
+    "base": {},
+    "kin": {
+     "same": {
+      "Martes americana": "Martes martes",
+      "Martes caurina": "Martes martes",
+      "Neogale frenata": "Mustela erminea",
+      "Mustela eversmanni": "Mustela putorius",
+      "Mustela nigripes": "Mustela putorius",
+      "Lepus californicus": "Lepus europaeus",
+      "Lepus timidus": "Lepus europaeus",
+      "Lepus americanus": "Lepus europaeus",
+      "Lepus saxatilis": "Lepus europaeus",
+      "Lepus alleni": "Lepus europaeus",
+      "Lepus townsendii": "Lepus europaeus",
+      "Lepus capensis": "Lepus europaeus",
+      "Lepus corsicanus": "Lepus europaeus",
+      "Sylvilagus floridanus": "Oryctolagus cuniculus",
+      "Sylvilagus audubonii": "Oryctolagus cuniculus",
+      "Sylvilagus bachmani": "Oryctolagus cuniculus",
+      "Sylvilagus palustris": "Oryctolagus cuniculus",
+      "Sylvilagus andinus": "Oryctolagus cuniculus",
+      "Sylvilagus transitionalis": "Oryctolagus cuniculus",
+      "Sylvilagus nuttallii": "Oryctolagus cuniculus",
+      "Sylvilagus aquaticus": "Oryctolagus cuniculus",
+      "Sylvilagus cunicularius": "Oryctolagus cuniculus",
+      "Cervus canadensis": "Cervus elaphus",
+      "Cervus nippon": "Cervus elaphus",
+      "Capreolus pygargus": "Capreolus capreolus",
+      "Erinaceus roumanicus": "Erinaceus europaeus",
+      "Erinaceus concolor": "Erinaceus europaeus",
+      "Meles leucurus": "Meles meles",
+      "Meles canescens": "Meles meles",
+      "Phoca largha": "Phoca vitulina",
+      "Nyctereutes viverrinus": "Nyctereutes procyonoides",
+      "Talpa caeca": "Talpa europaea",
+      "Talpa occidentalis": "Talpa europaea",
+      "Castor canadensis": "Castor fiber"
+     }
+    },
+    "kin_without_cottontails": {
+     "same": {
+      "Martes americana": "Martes martes",
+      "Martes caurina": "Martes martes",
+      "Neogale frenata": "Mustela erminea",
+      "Mustela eversmanni": "Mustela putorius",
+      "Mustela nigripes": "Mustela putorius",
+      "Lepus californicus": "Lepus europaeus",
+      "Lepus timidus": "Lepus europaeus",
+      "Lepus americanus": "Lepus europaeus",
+      "Lepus saxatilis": "Lepus europaeus",
+      "Lepus alleni": "Lepus europaeus",
+      "Lepus townsendii": "Lepus europaeus",
+      "Lepus capensis": "Lepus europaeus",
+      "Lepus corsicanus": "Lepus europaeus",
+      "Cervus canadensis": "Cervus elaphus",
+      "Cervus nippon": "Cervus elaphus",
+      "Capreolus pygargus": "Capreolus capreolus",
+      "Erinaceus roumanicus": "Erinaceus europaeus",
+      "Erinaceus concolor": "Erinaceus europaeus",
+      "Meles leucurus": "Meles meles",
+      "Meles canescens": "Meles meles",
+      "Phoca largha": "Phoca vitulina",
+      "Nyctereutes viverrinus": "Nyctereutes procyonoides",
+      "Talpa caeca": "Talpa europaea",
+      "Talpa occidentalis": "Talpa europaea",
+      "Castor canadensis": "Castor fiber"
+     }
+    },
+    "kin_dropped": {
+     "drop": [
+      "Capreolus pygargus",
+      "Castor canadensis",
+      "Cervus canadensis",
+      "Cervus nippon",
+      "Erinaceus concolor",
+      "Erinaceus roumanicus",
+      "Lepus alleni",
+      "Lepus americanus",
+      "Lepus californicus",
+      "Lepus capensis",
+      "Lepus corsicanus",
+      "Lepus saxatilis",
+      "Lepus timidus",
+      "Lepus townsendii",
+      "Martes americana",
+      "Martes caurina",
+      "Meles canescens",
+      "Meles leucurus",
+      "Mustela eversmanni",
+      "Mustela nigripes",
+      "Neogale frenata",
+      "Nyctereutes viverrinus",
+      "Phoca largha",
+      "Sylvilagus andinus",
+      "Sylvilagus aquaticus",
+      "Sylvilagus audubonii",
+      "Sylvilagus bachmani",
+      "Sylvilagus cunicularius",
+      "Sylvilagus floridanus",
+      "Sylvilagus nuttallii",
+      "Sylvilagus palustris",
+      "Sylvilagus transitionalis",
+      "Talpa caeca",
+      "Talpa occidentalis"
+     ]
+    }
+   }
+  }
+ },
+ "refit-1": {
+  "machine": "cpu",
+  "hours": 2,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [],
+  "after": [
+   "free-a"
+  ],
+  "settings": {
+   "run": "free-a",
+   "scarce": [
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Sciurus vulgaris"
+   ],
+   "arms": {
+    "mustelids": {
+     "same": {
+      "Martes americana": "Martes martes",
+      "Martes caurina": "Martes martes",
+      "Neogale frenata": "Mustela erminea",
+      "Mustela eversmanni": "Mustela putorius",
+      "Mustela nigripes": "Mustela putorius"
+     }
+    },
+    "martens": {
+     "same": {
+      "Martes americana": "Martes martes",
+      "Martes caurina": "Martes martes"
+     }
+    },
+    "erase3": {
+     "erase": 3
+    },
+    "erase10": {
+     "erase": 10
+    }
+   }
+  }
+ },
+ "refit-2": {
+  "machine": "cpu",
+  "hours": 2,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [],
+  "after": [
+   "free-a"
+  ],
+  "settings": {
+   "run": "free-a",
+   "scarce": [
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Sciurus vulgaris"
+   ],
+   "arms": {
+    "join": {
+     "join": true
+    },
+    "alone2": {
+     "weights": [
+      1,
+      2
+     ]
+    },
+    "shrink4": {
+     "fit": {
+      "shrinkage": 0.4
+     }
+    },
+    "shrink8": {
+     "fit": {
+      "shrinkage": 0.8
+     }
+    }
+   }
+  }
+ },
+ "refit-3": {
+  "machine": "cpu",
+  "hours": 2,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [],
+  "after": [
+   "free-a"
+  ],
+  "settings": {
+   "run": "free-a",
+   "scarce": [
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Sciurus vulgaris"
+   ],
+   "arms": {
+    "finds8": {
+     "fit": {
+      "finds": 0.8
+     }
+    },
+    "finds3": {
+     "fit": {
+      "finds": 0.3
+     }
+    },
+    "pull3": {
+     "fit": {
+      "pull": 0.0003
+     }
+    },
+    "pull03": {
+     "fit": {
+      "pull": 3e-05
+     }
+    }
+   }
+  }
+ },
+ "arms-1": {
+  "machine": "tpu",
+  "hours": 6.5,
+  "script": "arms.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2",
+   "ways2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1",
+   "outline-ways"
+  ],
+  "settings": {
+   "env": {
+    "PJRT_DEVICE": "TPU"
+   },
+   "scarce": [
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Sciurus vulgaris"
+   ],
+   "stop": 17000,
+   "base": {
+    "encoder": "bioclip25",
+    "size": 224,
+    "blocks": 12,
+    "rate": 2e-05,
+    "decay": 0.8,
+    "heads": 0.001,
+    "scale": 20.0,
+    "weights": [
+     1.0,
+     0.5,
+     0.25
+    ],
+    "power": 0.5,
+    "finds": 0.6,
+    "listed": 2.0,
+    "batch": 64,
+    "steps": 6000,
+    "say": 300,
+    "seconds": 6000,
+    "most": 200,
+    "same": {
+     "Mustela richardsonii": "Mustela erminea"
+    },
+    "prior": 1,
+    "fit": {
+     "prior": 1.0
+    },
+    "mix": {
+     "finds": [
+      0.4,
+      0.3,
+      0.3
+     ],
+     "museum": [
+      0.2,
+      0.4,
+      0.4
+     ]
+    },
+    "look": 128
+   },
+   "arms": {
+    "plain224": {
+     "seed": 2
+    },
+    "sharp336": {
+     "size": 336
+    },
+    "deep336": {
+     "size": 336,
+     "blocks": 24,
+     "decay": 0.85
+    },
+    "wide336": {
+     "size": 336,
+     "batch": 128,
+     "rate": 3e-05
+    },
+    "sharp448": {
+     "size": 448
+    }
+   }
+  }
+ },
+ "sharp-a": {
+  "machine": "gpu",
+  "hours": 4,
+  "script": "free.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "ways",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1",
+   "lay-0",
+   "lay-1",
+   "lay-2",
+   "lay-3",
+   "free-a"
+  ],
+  "settings": {
+   "encoder": "bioclip25",
+   "size": 336,
+   "blocks": 12,
+   "rate": 1e-05,
+   "decay": 0.8,
+   "heads": 0.001,
+   "scale": 20.0,
+   "weights": [
+    1.0,
+    0.5,
+    0.25
+   ],
+   "power": 0.5,
+   "finds": 0.6,
+   "listed": 2.0,
+   "batch": 16,
+   "steps": 3000,
+   "say": 200,
+   "check": 1500,
+   "seconds": 8500,
+   "most": 200,
+   "rows": "full.csv",
+   "same": {
+    "Mustela richardsonii": "Mustela erminea"
+   },
+   "prior": 1,
+   "fit": {
+    "prior": 1.0
+   },
+   "mix": {
+    "finds": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "museum": [
+     0.2,
+     0.4,
+     0.4
+    ]
+   },
+   "pasted": 0,
+   "enough": 60,
+   "trust": 0.3,
+   "begin": "free-a",
+   "embed": 16,
+   "seed": 3
+  }
+ },
+ "worth-sharp": {
+  "machine": "gpu",
+  "hours": 0.6,
+  "script": "worth.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "ways2",
+   "table"
+  ],
+  "after": [
+   "outline-ways",
+   "sharp-a"
+  ],
+  "settings": {
+   "runs": [
+    "sharp-a"
+   ],
+   "naming": [],
+   "scarce": [
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Sciurus vulgaris"
+   ],
+   "plain": true,
+   "size": 336,
+   "embed": 16
+  }
  }
 }

@@ -15,6 +15,7 @@ import os
 import sys
 import time
 from pathlib import Path
+from types import SimpleNamespace
 
 import numpy as np
 from PIL import Image, ImageEnhance, ImageOps
@@ -240,6 +241,76 @@ def tuned(visual, path, amount=1.0):
     return visual
 
 
+def begun(model, folder, names):
+    """Go on from an earlier run, at any picture size. Classes are matched by name, so some may be new."""
+    import torch
+
+    tuned(model.visual, Path(folder) / "tuned.pt")
+    held = torch.load(Path(folder) / "heads.pt", map_location="cpu", weights_only=True)
+    with torch.no_grad():
+        for head, new, old, found in zip(
+            model.heads, names, held["names"], held["heads"], strict=True
+        ):
+            at = {n: i for i, n in enumerate(old)}
+            for i, n in enumerate(new):
+                if n in at:
+                    head[i] = found[at[n]].to(head)
+    return model
+
+
+def prepare(settings, say=print):
+    """What a training needs apart from a machine, the photographs, how often each is drawn and what it competes with."""
+    rows = [r for r in csv.DictReader(open(settings["table"]))]
+    where = index(settings["images"])
+    rows = [r for r in rows if r["name"] in where]
+    teach = [r for r in rows if r["role"] == "teach"]
+    check = [r for r in rows if r["role"] == "check" and r["label"] in SPECIES]
+    names = [sorted({r[k] for r in teach}) for k in RANKS]
+    codes = [{n: i for i, n in enumerate(some)} for some in names]
+    targets = np.array([[c[r[k]] for k, c in zip(RANKS, codes, strict=True)] for r in teach])
+    say(len(teach), "teach", len(check), "check", "classes", [len(n) for n in names])
+    chance = chances(teach, settings["power"], settings["finds"], settings["listed"])
+    looks = [kind(r) for r in teach]
+    grounds = laid = found = None
+    if settings.get("mix"):
+        grounds = Grounds(
+            settings["outlines"], where, settings["mix"], settings.get("broken", 0.0)
+        )
+        say(len(grounds.alpha), "outlines", len(grounds.empty), "empty grounds")
+    if settings.get("prior"):
+        if settings.get("shared"):
+            laid, moved = len(set(looks)), np.array([grounds.moved(r) for r in teach])
+            found = [
+                pooled(targets[:, i], looks, chance, len(n), moved)[1]
+                for i, n in enumerate(names)
+            ]
+            say("on a new ground", round(float((chance * moved).sum()), 3))
+        else:
+            found = [
+                shares(targets[:, i], looks, chance, len(n))[1] for i, n in enumerate(names)
+            ]
+        kinds = [*np.unique(looks), "laid"]
+        say("kinds", {k: int((s > 0).sum()) for k, s in zip(kinds, found[0], strict=False)})
+    targets = np.column_stack([targets, np.unique(looks, return_inverse=True)[1]])
+    return SimpleNamespace(
+        rows=rows, where=where, teach=teach, check=check, names=names, targets=targets,
+        chance=np.cumsum(chance), shares=found, laid=laid, grounds=grounds,
+    )  # fmt: skip
+
+
+def drawn(ready, settings, seed):
+    """Endless teaching photographs from what prepare() found."""
+    places = [ready.where[r["name"]] for r in ready.teach]
+    return Draws(
+        ready.teach, places, ready.chance, ready.targets, settings["size"], seed, ready.grounds, ready.laid
+    )  # fmt: skip
+
+
+def pace(step, steps, warm):
+    """Share of the top learning rate. Rises over the first steps, then falls like half a cosine."""
+    return min((step + 1) / warm, 1) * 0.5 * (1 + math.cos(math.pi * min(step / steps, 1)))
+
+
 def main(settings):
     import torch
     import torch.distributed as dist
@@ -257,18 +328,13 @@ def main(settings):
     start, out = time.time(), Path(settings["out"])
     say = lambda *a: rank == 0 and print(round(time.time() - start), "s", *a, flush=True)  # noqa: E731
 
-    rows = [r for r in csv.DictReader(open(settings["table"]))]
-    where = index(settings["images"])
-    rows = [r for r in rows if r["name"] in where]
-    teach = [r for r in rows if r["role"] == "teach"]
-    check = [r for r in rows if r["role"] == "check" and r["label"] in SPECIES]
-    names = [sorted({r[k] for r in teach}) for k in RANKS]
-    codes = [{n: i for i, n in enumerate(some)} for some in names]
-    targets = np.array([[c[r[k]] for k, c in zip(RANKS, codes, strict=True)] for r in teach])
-    say(len(teach), "teach", len(check), "check", "classes", [len(n) for n in names])
-
+    ready = prepare(settings, say)
+    check, names, where = ready.check, ready.names, ready.where
     torch.manual_seed(settings.get("seed", 0))
-    model = build(settings, [len(n) for n in names]).to(here)
+    model = build(settings, [len(n) for n in names])
+    if settings.get("begin"):
+        begun(model, settings["begin"], names)
+    model = model.to(here)
     if settings.get("checkpointing"):
         model.visual.set_grad_checkpointing(True)
     parts = groups(
@@ -279,38 +345,10 @@ def main(settings):
         model, device_ids=[rank] if fast else None, gradient_as_bucket_view=True
     )
     scaler = torch.cuda.amp.GradScaler(init_scale=2.0**12, enabled=fast)
-    chance = chances(teach, settings["power"], settings["finds"], settings["listed"])
-    looks = [kind(r) for r in teach]
-    grounds = laid = None
-    if settings.get("mix"):
-        grounds = Grounds(
-            settings["outlines"], where, settings["mix"], settings.get("broken", 0.0)
-        )
-        say(len(grounds.alpha), "outlines", len(grounds.empty), "empty grounds")
-    prior = None
-    if settings.get("prior"):
-        if settings.get("shared"):
-            laid, moved = len(set(looks)), np.array([grounds.moved(r) for r in teach])
-            found = [
-                pooled(targets[:, i], looks, chance, len(n), moved) for i, n in enumerate(names)
-            ]
-            say("on a new ground", round(float((chance * moved).sum()), 3))
-        else:
-            found = [shares(targets[:, i], looks, chance, len(n)) for i, n in enumerate(names)]
-        prior = [torch.tensor(s, dtype=torch.float32, device=here) for _, s in found]
-        say(
-            "kinds",
-            {
-                k: int((s > 0).sum())
-                for k, s in zip([*np.unique(looks), "laid"], found[0][1], strict=False)
-            },
-        )
-    targets = np.column_stack([targets, np.unique(looks, return_inverse=True)[1]])
-    chance = np.cumsum(chance)
-    draws = Draws(
-        teach, [where[r["name"]] for r in teach], chance, targets, settings["size"],
-        rank + 1 + 100 * settings.get("seed", 0), grounds, laid,
-    )  # fmt: skip
+    prior = ready.shares and [
+        torch.tensor(s, dtype=torch.float32, device=here) for s in ready.shares
+    ]
+    draws = drawn(ready, settings, rank + 1 + 100 * settings.get("seed", 0))
     data = DataLoader(
         draws, settings["batch"], num_workers=max((os.cpu_count() or 2) // cards, 1), pin_memory=True,
         sampler=iter_forever(), persistent_workers=True, prefetch_factor=4,
@@ -330,7 +368,7 @@ def main(settings):
                 found = model(gpu.scaled(x[:, 0], settings["encoder"], here))[0]
             guess += [names[0][listed[i]] for i in found[:, listed].argmax(1).tolist()]
         model.train()
-        families = {r["label"]: r["family"] for r in rows}
+        families = {r["label"]: r["family"] for r in ready.rows}
         return wide.tally(
             [r["label"] for r in check], [r["view"] for r in check], guess, families
         )
@@ -352,7 +390,7 @@ def main(settings):
 
     model.train()
     for step, (x, y) in enumerate(data):
-        slow = min((step + 1) / warm, 1) * 0.5 * (1 + math.cos(math.pi * min(step / steps, 1)))
+        slow = pace(step, steps, warm)
         for g in best.param_groups:
             g["lr"] = g["top"] * slow
         y = y.to(here, non_blocking=True)

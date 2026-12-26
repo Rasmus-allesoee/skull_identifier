@@ -183,6 +183,43 @@ naming step.
 
 What is kept goes into the next long run with another random order, free-b, which is averaged with the first one and judged by the same three conditions on the same 44 finds.
 
+**Neither is kept, scored at 11:50 on 26 December.** Both together, with and without pasted pictures in the naming step:
+
+| | Right of 339 | Others | Mean over all | Scarce, of 46 |
+| --- | ---: | ---: | ---: | ---: |
+| Short run | 189, 186 | 0.824, 0.822 | 0.775, 0.771 | 14, 19 |
+| Shared | 156, 147 | 0.827, 0.819 | 0.769, 0.760 | 14, 17 |
+| Broken | 183, 184 | 0.826, 0.818 | 0.775, 0.768 | 14, 16 |
+
+Letting museum skulls and finds compete on new grounds makes it worse, so the missing comparison was not the reason. free-b therefore changes only the random order.
+
+**Looked at again.** The 21 finds of stoat, weasel and polecat are clear photographs. In five a hand gives the size away. Small skulls are photographed from very near, so the near end
+looks too large, which no museum photograph shows.
+
+**One model to cut the skull out, and more looks, written before the trial started at 12:05.** The vote of three models is too heavy for the owner's computer.
+
+- The tested finds are cut by BiRefNet dynamic alone and by BiRefNet lite alone and named by the first long run, both ways of looking together. Dynamic is taken if its mean is at most half a point below that
+  of the vote. Otherwise dynamic and general cut together. Lite is only reported, since the owner prefers a precise cut to a quick one.
+- The finds are also described mirrored, turned by a quarter and upside down. The mean of the photograph and its mirror, or of all four, is taken if it gains at least half a point and no
+  fewer finds are right.
+- The locked photographs are cut in the same job and nothing more.
+
+**The naming step has nothing left to give, 26 December.** On the vectors of the first long run, both ways of looking together, eleven changes were tried on free processors. Counting
+American kin as the European name, such as wapiti as red deer and American hares as hare, gives 0.823 for a base of 0.832. Taking out the directions in which finds and museum photographs differ,
+other weights between the two ways of looking, other shares of finds and other strengths all land between 0.828 and 0.835. Adding the answers of E017 gives 1,847 right instead of 1,838. The encoder decides.
+
+**What both models get wrong.** 202 of 2,133 finds are missed by E017 and by the long run. 96 random ones were looked at. About a third are fragments or badly broken. About a third
+could be told by size, from a finger, a hand or a shoe beside them. About ten look wrongly named by their finders. The rest are clear pictures of fox and dog, fox and raccoon dog, hare and rabbit, or two
+martens, where finer detail should help.
+
+**Sharper pictures, written at 13:20 before either run started.**
+
+- *sharp-a* goes on from the first long run for 3,000 steps of 32 photographs at 336 pixels with half the learning rate. It costs a third of a new run. It takes the place of the first long
+  run if its mean is at least half a point higher and no fewer finds are right, and is then judged by the three conditions.
+- *arms-1* waits for Kaggle's TPU, whose 20 free hours a week are unused. One process drives its eight chips, since the machine refused one process for each. It repeats the long run with another order and then
+  tries 336 pixels, 24 tuned blocks instead of 12, twice the photographs in a step, and 448 pixels. The same measure picks at most one of them, and all are reported.
+- The choice among them is made on the 2,135 development finds, so their numbers will be a little too good. The locked test stays closed until one setting is frozen.
+
 ## Which model cuts out the skull, 25 December
 
 The owner asked for the most precise cut-outs before anything trains on them. Seven setups drew the same pictures. 88 have an exact outline, since they are museum skulls from green
