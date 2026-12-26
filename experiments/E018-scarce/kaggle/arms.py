@@ -1,4 +1,4 @@
-"""Several trainings in a row on one TPU, each described, named and scored like a run of free.py and worth.py.
+"""Several trainings in a row on one TPU or on graphics cards, each described, named and scored like a run of free.py and worth.py.
 
 base holds what all arms share and arms what each one changes. Everything of an arm lands in a folder of its own, and what is finished stays when a later arm
 fails or the time runs out. No pasted picture teaches the naming step.
@@ -31,15 +31,22 @@ here = os.environ | dict(PYTHONPATH=str(work / "code"), OMP_NUM_THREADS="1", TF_
 # These describe one worker for every chip, while one process drives all chips here. They go when the machine refuses to start with them.
 ALONE = ("TPU_PROCESS_ADDRESSES", "CLOUD_TPU_TASK_ID", "TPU_WORKER_HOSTNAMES", "TPU_WORKER_ID")
 say("set by the machine", {k: v for k, v in os.environ.items() if k.startswith(("TPU", "CLOUD_TPU", "PJRT", "XLA"))})
+CARDS = len(subprocess.run("nvidia-smi -L", shell=True, capture_output=True, text=True).stdout.splitlines())
 unit = lambda x: x / np.linalg.norm(x, axis=-1, keepdims=True).clip(1e-6)  # noqa: E731
 find = lambda name: sorted(glob.glob(f"/kaggle/input/**/{name}", recursive=True))  # noqa: E731
 
 
 def run(what, settings, folder):
-    """One step on the chips in a process of its own. True when it worked."""
+    """One step on the chips or cards in a process of its own. True when it worked."""
     path = folder / f"{what}.json"
+    if CARDS:  # there a batch belongs to one card
+        settings = settings | dict(batch=settings["batch"] // CARDS)
+        python = ["torchrun", f"--nproc_per_node={CARDS}"] if what == "train" else [sys.executable]
+        command = [*python, "-m", "skullbench." + dict(train="tune", describe="gpu")[what], str(path)]
+    else:
+        command = [sys.executable, "-m", "skullbench.chips", what, str(path)]
     path.write_text(json.dumps(settings))
-    with subprocess.Popen([sys.executable, "-m", "skullbench.chips", what, str(path)], env=here, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True) as p:
+    with subprocess.Popen(command, env=here, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True) as p:
         for line in p.stdout:
             if "Warning" not in line and "warn" not in line:
                 print(line[:600], end="", flush=True)
@@ -64,12 +71,14 @@ masks = {r["name"]: where[r["file"]] for r in drawn["outline"] if ground.usable(
 truth = json.load(open(find("truth.json")[0]))
 ways = sorted(n for n in where if n.startswith("ways2/"))[: SETTINGS.get("ways_most")]
 say(len(everything), "rows", len(masks), "outlines", len(ways), "pictures of the ground test")
+THREE = ("Vulpes vulpes", "Meles meles", "Martes foina")
 names, families = sorted(SPECIES), {k: family(k) for k in SPECIES}
 
 
 def tables(settings, folder):
     """The photographs of one arm and what may be laid under them, as files for the training."""
-    rows = everything
+    away = settings.get("away", [])
+    rows = [r for r in everything if not (r["role"] == "teach" and r["world"] == "finds" and r["label"] in away)]
     for a, b in settings.get("same", {}).items():
         there = next(r for r in rows if r["label"] == b)
         rows = [r | {k: there[k] for k in ("label", "genus", "family")} if r["label"] == a else r for r in rows]
@@ -108,7 +117,7 @@ def scored(settings, folder, rows, seen, tested):
         found, other = named(fitted, x[check])
         np.save(folder / f"found-{way}.npy", found.astype(np.float32))
         guess = np.array(names)[found.argmax(1)]
-        row = dict(way=way, **wide.tally(label[check], view[check], guess, families), scarce=int((guess == label[check])[few].sum()))
+        row = dict(way=way, **wide.tally(label[check], view[check], guess, families), scarce=int((guess == label[check])[few].sum()), three=int((guess == label[check])[np.isin(label[check], THREE)].sum()))
         if strangers.any():
             row |= wide.refusal(found, other, *named(fitted, x[strangers]))
         said = np.array(names)[named(fitted, y)[0].argmax(1)]
@@ -145,10 +154,10 @@ for name, change in SETTINGS["arms"].items():
     rows = [r for r, k in zip(rows, wide.share(rows, settings["most"]), strict=True) if k]
     all_names = [r["name"] for r in rows] + ways
     lists = [
-        dict(file=str(folder / f"looks-{way}.npy"), places=[(where[n], masks.get(n) if way == "alone" else None) for n in all_names])
+        dict(file=str(folder / f"looks-{way}.npy"), alone=way == "alone", places=[(where[n], masks.get(n) if way == "alone" or settings.get("grey") else None) for n in all_names])
         for way in ("photo", "alone")
     ]
-    if not run("describe", dict(lists=lists, encoder=settings["encoder"], size=settings["size"], tuned=str(folder / "tuned.pt"), batch=settings.get("look", 128)), folder):
+    if not run("describe", dict(lists=lists, encoder=settings["encoder"], size=settings["size"], tuned=str(folder / "tuned.pt"), batch=settings.get("look", 128), grey=settings.get("grey", False)), folder):
         say("FAILED", name, "while it described")
         continue
     seen = {}

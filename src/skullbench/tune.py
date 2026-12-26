@@ -28,7 +28,7 @@ from skullid.species import SPECIES
 RANKS = ("label", "genus", "family")
 
 
-def changed(im, size, rng):
+def changed(im, size, rng, much=0.4):
     """One view of a skull as another person might have photographed it."""
     way = rng.random()
     if way < 0.35:
@@ -48,7 +48,7 @@ def changed(im, size, rng):
     if turn:
         im = im.rotate(turn, Image.Resampling.BILINEAR, expand=True)
     for change in (ImageEnhance.Brightness, ImageEnhance.Contrast, ImageEnhance.Color):
-        im = change(im).enhance(rng.uniform(0.6, 1.4))
+        im = change(im).enhance(rng.uniform(1 - much, 1 + much))
     if rng.random() < 0.15:
         im = ImageOps.grayscale(im).convert("RGB")
     if rng.random() < 0.25:
@@ -121,11 +121,11 @@ class Grounds:
     """Outlines of skulls and empty grounds of finds, and how often a skull keeps its own ground.
 
     mix gives the shares of its own, an even and another finder's ground, for finds and for museum skulls. Skulls without a
-    believed outline keep their own ground.
+    believed outline keep their own ground. grey takes the colour out of every picture and gives all skulls the same tones.
     """
 
-    def __init__(self, folder, where, mix, broken=0.0):
-        self.broken = broken
+    def __init__(self, folder, where, mix, broken=0.0, grey=False):
+        self.broken, self.grey = broken, grey
         outlines, empty = (
             [r for r in csv.DictReader(open(Path(folder) / n)) if r["file"] in where]
             for n in ("outlines.csv", "grounds.csv")
@@ -143,20 +143,31 @@ class Grounds:
         return 1 - self.mix[mine][0] if row["name"] in self.alpha else 0.0
 
     def view(self, im, row, size, rng):
-        """The skull on a ground drawn for it, or None when it keeps its own."""
+        """The skull on a ground drawn for it or on its own, and whether the ground is new."""
         mine = "finds" if row["world"] == "finds" else "museum"
         way = ground.WAYS[int(np.searchsorted(self.mix[mine], rng.random(), side="right"))]
-        if way == "own" or row["name"] not in self.alpha:
-            return None
-        alpha = Image.open(io.BytesIO(read(self.alpha[row["name"]]))).convert("L")
+        alpha = None
+        if row["name"] in self.alpha and (way != "own" or self.grey):
+            alpha = Image.open(io.BytesIO(read(self.alpha[row["name"]]))).convert("L")
+        much = 0.4
+        if self.grey:  # the tones are set anew before every answer, so they vary less
+            im, much = ground.reshot(im, alpha, rng), 0.25
+        if way == "own" or alpha is None:
+            return changed(im, size, rng, much), False
         other = wanted = None
         if way == "other":
             place, wanted = self.empty[rng.integers(len(self.empty))]
             other = Image.open(io.BytesIO(read(place))).convert("RGB")
+            if self.grey:
+                other, wanted = (
+                    ground.greyed(other),
+                    [float(np.mean(wanted[:3]))] * 3 + wanted[3:],
+                )
         # A museum skull takes on more of the colour of what finders photograph.
         pull = (0.0, 0.6) if mine == "finds" else (0.3, 1.0)
         out = ground.swapped(im, alpha, rng, size, other, wanted, pull, self.broken)
-        return gpu.square(ground.weathered(out, rng), size)
+        out = ground.greyed(out) if self.grey else out
+        return gpu.square(ground.weathered(out, rng, much), size), True
 
 
 class Draws:
@@ -177,12 +188,13 @@ class Draws:
             j = min(j, len(self.rows) - 1)
             try:
                 with Image.open(io.BytesIO(read(self.places[j]))) as im:
-                    im = im.convert("RGB")
-                    out = self.grounds and self.grounds.view(im, self.rows[j], self.size, rng)
-                if out is None:
-                    return changed(im, self.size, rng), self.targets[j]
+                    im, moved = im.convert("RGB"), False
+                    if self.grounds:
+                        out, moved = self.grounds.view(im, self.rows[j], self.size, rng)
+                    else:
+                        out = changed(im, self.size, rng)
                 about = self.targets[j]
-                if self.laid is not None:
+                if self.laid is not None and moved:
                     about = np.append(about[:-1], self.laid)
                 return out, about
             except OSError:
@@ -274,7 +286,11 @@ def prepare(settings, say=print):
     grounds = laid = found = None
     if settings.get("mix"):
         grounds = Grounds(
-            settings["outlines"], where, settings["mix"], settings.get("broken", 0.0)
+            settings["outlines"],
+            where,
+            settings["mix"],
+            settings.get("broken", 0.0),
+            settings.get("grey", False),
         )
         say(len(grounds.alpha), "outlines", len(grounds.empty), "empty grounds")
     if settings.get("prior"):
@@ -360,9 +376,11 @@ def main(settings):
         """Names by the species head alone, on whole crops. Quicker and lower than the full recipe."""
         listed = [i for i, n in enumerate(names[0]) if n in SPECIES]
         model.eval()
-        guess = []
+        look, guess = gpu.Seen(gpu.whole, False, settings.get("grey", False)), []
         for x in DataLoader(
-            gpu.Pictures([where[r["name"]] for r in check], settings["size"]), 64, num_workers=2
+            gpu.Pictures([where[r["name"]] for r in check], settings["size"], look),
+            64,
+            num_workers=2,
         ):
             with torch.inference_mode(), half():
                 found = model(gpu.scaled(x[:, 0], settings["encoder"], here))[0]

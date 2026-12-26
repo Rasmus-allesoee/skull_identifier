@@ -63,6 +63,39 @@ def tint(im, alpha):
     return [*a.mean(0).round(1).tolist(), round(float(a.std()), 1)]
 
 
+def greyed(im):
+    return ImageOps.grayscale(im).convert("RGB")
+
+
+def levelled(im, alpha=None, mix=(0.5, 0.4, 0.1), low=0.08, high=0.92):
+    """A grey picture in which every skull has the same darkest and brightest tones.
+
+    Museum skulls glow yellow under old lamps and finds are grey, so colour alone tells the two apart, and with them the
+    species that only museums have. The tones are measured on the skull when its outline is known. mix says how much each
+    colour counts.
+    """
+    x = np.asarray(im.convert("RGB"), np.float32) @ np.float32(mix)
+    some = x
+    if alpha is not None:
+        alpha = (
+            alpha if alpha.size == im.size else alpha.resize(im.size, Image.Resampling.BILINEAR)
+        )
+        some = x[np.asarray(alpha) > 200]
+        some = some if some.size > 200 else x
+    dark, bright = np.quantile(some, [0.02, 0.98])
+    x = 255 * low + (x - dark) * 255 * (high - low) / max(bright - dark, 25.0)
+    return Image.fromarray(np.clip(x, 0, 255).astype(np.uint8)).convert("RGB")
+
+
+def reshot(im, alpha, rng):
+    """levelled() as it varies from one photographer to another, sometimes with as few pixels as a museum's crops have."""
+    if rng.random() < 0.5:
+        im = im.copy()
+        im.thumbnail((int(rng.uniform(200, 500)),) * 2, Image.Resampling.BICUBIC)
+    mix = rng.dirichlet((3.0, 3.0, 1.0))
+    return levelled(im, alpha, mix, rng.uniform(0.0, 0.2), rng.uniform(0.75, 1.0))
+
+
 def quiet(size, rng):
     """An even ground of any quiet colour, sometimes with squares as on cutting mats. Lit from one side."""
     way = rng.random()
@@ -210,10 +243,10 @@ def swapped(im, alpha, rng, size, ground=None, wanted=None, pull=(0.0, 0.6), bro
     return laid(skull, alpha, under, rng)
 
 
-def weathered(im, rng):
+def weathered(im, rng, much=0.4):
     """The light, colour and loss of detail that differ between cameras."""
     for change in (ImageEnhance.Brightness, ImageEnhance.Contrast, ImageEnhance.Color):
-        im = change(im).enhance(rng.uniform(0.6, 1.4))
+        im = change(im).enhance(rng.uniform(1 - much, 1 + much))
     if rng.random() < 0.15:
         im = ImageOps.grayscale(im).convert("RGB")
     if rng.random() < 0.25:

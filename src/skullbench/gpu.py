@@ -5,7 +5,10 @@ vectors made here match those of the shipped ONNX file.
 """
 
 import io
+import json
+import sys
 import time
+from pathlib import Path
 
 import numpy as np
 from PIL import Image, ImageOps
@@ -59,13 +62,17 @@ def three(im):
 
 
 class Seen:
-    """Looks at a skull alone when an outline comes with the photograph, and at the photograph otherwise."""
+    """Looks at a skull alone when an outline comes with the photograph, and at the photograph otherwise.
 
-    def __init__(self, make):
-        self.make = make
+    With grey the colour goes and the tones are set by the outline. alone=False uses the outline only for that.
+    """
+
+    def __init__(self, make, alone=True, grey=False):
+        self.make, self.alone, self.grey = make, alone, grey
 
     def __call__(self, im, alpha=None):
-        return self.make(im) if alpha is None else ground.views(im, alpha)
+        im = ground.levelled(im, alpha) if self.grey else im
+        return ground.views(im, alpha) if self.alone and alpha is not None else self.make(im)
 
 
 class Pictures:
@@ -145,6 +152,20 @@ def embed(name, model, places, size=224, make=whole, batch=64, workers=4, say=20
     return np.concatenate(out)
 
 
+def describe(work):
+    """Vectors of every look at every photograph, one file for each list of places. The same job as chips.describe."""
+    from skullbench.tune import tuned
+
+    model = tuned(visual(work["encoder"], work["size"]), work["tuned"], 1.0)
+    for w in work["lists"]:
+        places = [(tuple(p), m and tuple(m)) for p, m in w["places"]]
+        look = Seen(three, w["alone"], work.get("grey", False))
+        np.save(
+            w["file"],
+            embed(work["encoder"], model, places, work["size"], look, work["batch"], say=200),
+        )
+
+
 def toy(width=32, blocks=3):
     """A tiny encoder with the parts of a real one, to rehearse the training code without a card."""
     import torch
@@ -170,3 +191,7 @@ def toy(width=32, blocks=3):
             return self.ln_post(x).mean(1) @ self.proj
 
     return Toy()
+
+
+if __name__ == "__main__":
+    describe(json.loads(Path(sys.argv[1]).read_text()))

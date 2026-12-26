@@ -146,7 +146,7 @@ def describe(work):
     for w in work["lists"]:
         places = [(tuple(p), m and tuple(m)) for p, m in w["places"]]
         data = DataLoader(
-            gpu.Pictures(places, size, gpu.Seen(gpu.three)), batch, num_workers=workers(24), prefetch_factor=2
+            gpu.Pictures(places, size, gpu.Seen(gpu.three, w["alone"], work.get("grey", False))), batch, num_workers=workers(24), prefetch_factor=2
         )  # fmt: skip
         lists.append((w["file"], len(places), iter(data)))
     chips = Chips()

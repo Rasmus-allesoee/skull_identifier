@@ -4891,14 +4891,17 @@
       0.4
      ]
     },
-    "look": 64
+    "look": 64,
+    "grey": true
    },
    "arms": {
-    "one": {},
-    "two": {
-     "size": 336,
-     "steps": 12,
-     "broken": 0.2
+    "one": {
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "shared": true
     }
    }
   }
@@ -5169,123 +5172,6 @@
    }
   }
  },
- "arms-1": {
-  "machine": "tpu",
-  "hours": 6.5,
-  "script": "arms.py",
-  "modules": [
-   "skullbench",
-   "skullid"
-  ],
-  "datasets": [
-   "bank",
-   "full",
-   "unseen",
-   "fresh",
-   "fresh2",
-   "ways2"
-  ],
-  "after": [
-   "crops-a",
-   "crops-b0",
-   "crops-b1",
-   "crops-b2",
-   "crops-b3",
-   "museum-0",
-   "museum-1",
-   "museum-2",
-   "museum-3",
-   "outline-0",
-   "outline-1",
-   "outline-2",
-   "outline-3",
-   "outline-4",
-   "outline-5",
-   "outline-6",
-   "outline-7",
-   "outline-8",
-   "outline-9",
-   "outline-gpu0",
-   "outline-gpu1",
-   "outline-ways"
-  ],
-  "settings": {
-   "env": {
-    "PJRT_DEVICE": "TPU"
-   },
-   "scarce": [
-    "Mustela erminea",
-    "Mustela nivalis",
-    "Mustela putorius",
-    "Martes martes",
-    "Sciurus vulgaris"
-   ],
-   "stop": 17000,
-   "base": {
-    "encoder": "bioclip25",
-    "size": 224,
-    "blocks": 12,
-    "rate": 2e-05,
-    "decay": 0.8,
-    "heads": 0.001,
-    "scale": 20.0,
-    "weights": [
-     1.0,
-     0.5,
-     0.25
-    ],
-    "power": 0.5,
-    "finds": 0.6,
-    "listed": 2.0,
-    "batch": 64,
-    "steps": 6000,
-    "say": 300,
-    "seconds": 6000,
-    "most": 200,
-    "same": {
-     "Mustela richardsonii": "Mustela erminea"
-    },
-    "prior": 1,
-    "fit": {
-     "prior": 1.0
-    },
-    "mix": {
-     "finds": [
-      0.4,
-      0.3,
-      0.3
-     ],
-     "museum": [
-      0.2,
-      0.4,
-      0.4
-     ]
-    },
-    "look": 128
-   },
-   "arms": {
-    "plain224": {
-     "seed": 2
-    },
-    "sharp336": {
-     "size": 336
-    },
-    "deep336": {
-     "size": 336,
-     "blocks": 24,
-     "decay": 0.85
-    },
-    "wide336": {
-     "size": 336,
-     "batch": 128,
-     "rate": 3e-05
-    },
-    "sharp448": {
-     "size": 448
-    }
-   }
-  }
- },
  "sharp-a": {
   "machine": "gpu",
   "hours": 4,
@@ -5411,6 +5297,432 @@
    "plain": true,
    "size": 336,
    "embed": 16
+  }
+ },
+ "align-gap": {
+  "machine": "cpu",
+  "hours": 2,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [],
+  "after": [
+   "free-gap"
+  ],
+  "settings": {
+   "run": "free-gap",
+   "scarce": [
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Sciurus vulgaris"
+   ],
+   "arms": {
+    "base": {},
+    "mean": {
+     "align": "mean"
+    },
+    "spread": {
+     "align": "spread"
+    },
+    "mean_noprior": {
+     "align": "mean",
+     "fit": {
+      "prior": 0.0
+     }
+    },
+    "spread_noprior": {
+     "align": "spread",
+     "fit": {
+      "prior": 0.0
+     }
+    }
+   }
+  }
+ },
+ "align-a": {
+  "machine": "cpu",
+  "hours": 2,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [],
+  "after": [
+   "free-a"
+  ],
+  "settings": {
+   "run": "free-a",
+   "scarce": [
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Sciurus vulgaris"
+   ],
+   "arms": {
+    "base": {},
+    "mean": {
+     "align": "mean"
+    },
+    "spread": {
+     "align": "spread"
+    },
+    "mean_noprior": {
+     "align": "mean",
+     "fit": {
+      "prior": 0.0
+     }
+    },
+    "spread_noprior": {
+     "align": "spread",
+     "fit": {
+      "prior": 0.0
+     }
+    }
+   }
+  }
+ },
+ "grey": {
+  "machine": "gpu",
+  "hours": 5,
+  "script": "arms.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2",
+   "ways2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1",
+   "outline-ways"
+  ],
+  "settings": {
+   "scarce": [
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Sciurus vulgaris"
+   ],
+   "stop": 20000,
+   "base": {
+    "encoder": "bioclip25",
+    "size": 224,
+    "blocks": 12,
+    "rate": 2e-05,
+    "decay": 0.8,
+    "heads": 0.001,
+    "scale": 20.0,
+    "weights": [
+     1.0,
+     0.5,
+     0.25
+    ],
+    "power": 0.5,
+    "finds": 0.6,
+    "listed": 2.0,
+    "batch": 64,
+    "steps": 6000,
+    "say": 300,
+    "seconds": 14000,
+    "most": 200,
+    "same": {
+     "Mustela richardsonii": "Mustela erminea"
+    },
+    "prior": 1,
+    "fit": {
+     "prior": 1.0
+    },
+    "mix": {
+     "finds": [
+      0.4,
+      0.3,
+      0.3
+     ],
+     "museum": [
+      0.2,
+      0.4,
+      0.4
+     ]
+    },
+    "look": 64,
+    "grey": true,
+    "check": 3000
+   },
+   "arms": {
+    "grey": {}
+   }
+  }
+ },
+ "gap-grey": {
+  "machine": "gpu",
+  "hours": 3,
+  "script": "arms.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2",
+   "ways2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1",
+   "outline-ways"
+  ],
+  "settings": {
+   "scarce": [
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Sciurus vulgaris"
+   ],
+   "stop": 20000,
+   "base": {
+    "encoder": "bioclip25",
+    "size": 224,
+    "blocks": 12,
+    "rate": 2e-05,
+    "decay": 0.8,
+    "heads": 0.001,
+    "scale": 20.0,
+    "weights": [
+     1.0,
+     0.5,
+     0.25
+    ],
+    "power": 0.5,
+    "finds": 0.6,
+    "listed": 2.0,
+    "batch": 64,
+    "steps": 6000,
+    "say": 300,
+    "seconds": 14000,
+    "most": 200,
+    "same": {
+     "Mustela richardsonii": "Mustela erminea"
+    },
+    "prior": 1,
+    "fit": {
+     "prior": 1.0
+    },
+    "mix": {
+     "finds": [
+      0.4,
+      0.3,
+      0.3
+     ],
+     "museum": [
+      0.2,
+      0.4,
+      0.4
+     ]
+    },
+    "look": 64,
+    "grey": true,
+    "check": 1000
+   },
+   "arms": {
+    "gapgrey": {
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "steps": 2000
+    }
+   }
+  }
+ },
+ "arms-2": {
+  "machine": "tpu",
+  "hours": 6.5,
+  "script": "arms.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2",
+   "ways2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1",
+   "outline-ways"
+  ],
+  "settings": {
+   "env": {
+    "PJRT_DEVICE": "TPU"
+   },
+   "scarce": [
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Sciurus vulgaris"
+   ],
+   "stop": 17000,
+   "base": {
+    "encoder": "bioclip25",
+    "size": 224,
+    "blocks": 12,
+    "rate": 2e-05,
+    "decay": 0.8,
+    "heads": 0.001,
+    "scale": 20.0,
+    "weights": [
+     1.0,
+     0.5,
+     0.25
+    ],
+    "power": 0.5,
+    "finds": 0.6,
+    "listed": 2.0,
+    "batch": 64,
+    "steps": 6000,
+    "say": 300,
+    "seconds": 6000,
+    "most": 200,
+    "same": {
+     "Mustela richardsonii": "Mustela erminea"
+    },
+    "prior": 1,
+    "fit": {
+     "prior": 1.0
+    },
+    "mix": {
+     "finds": [
+      0.4,
+      0.3,
+      0.3
+     ],
+     "museum": [
+      0.2,
+      0.4,
+      0.4
+     ]
+    },
+    "look": 128,
+    "grey": true
+   },
+   "arms": {
+    "gapgrey": {
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "steps": 2000
+    },
+    "grey": {
+     "seed": 1
+    },
+    "gapgreyshared": {
+     "away": [
+      "Vulpes vulpes",
+      "Meles meles",
+      "Martes foina"
+     ],
+     "steps": 2000,
+     "shared": true
+    },
+    "greyshared": {
+     "shared": true
+    },
+    "greylong": {
+     "steps": 12000,
+     "seed": 2
+    },
+    "greydeep": {
+     "blocks": 24,
+     "decay": 0.85,
+     "seed": 3
+    },
+    "greyfast": {
+     "rate": 5e-05,
+     "seed": 4
+    }
+   }
   }
  }
 }

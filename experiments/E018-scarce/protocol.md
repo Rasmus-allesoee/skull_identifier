@@ -212,12 +212,31 @@ other weights between the two ways of looking, other shares of finds and other s
 could be told by size, from a finger, a hand or a shoe beside them. About ten look wrongly named by their finders. The rest are clear pictures of fox and dog, fox and raccoon dog, hare and rabbit, or two
 martens, where finer detail should help.
 
-**Sharper pictures, written at 13:20 before either run started.**
+**Sharper pictures were planned at 13:20 and dropped at 13:30, before anything ran.** E017 at 336 pixels, scored on all 2,133 finds for the first time, names 1,826 against 1,821 at 224 and its mean is lower. Its
+earlier gain came from 972 of them. A sense of size does not help either. Untuned vectors guess the length of skulls from families they never saw with an error of 30%, and put weasel, stoat, mink, marten,
+otter and badger in the right order, but added to the answers this gains nothing at any weight.
 
-- *sharp-a* goes on from the first long run for 3,000 steps of 32 photographs at 336 pixels with half the learning rate. It costs a third of a new run. It takes the place of the first long
-  run if its mean is at least half a point higher and no fewer finds are right, and is then judged by the three conditions.
-- *arms-1* waits for Kaggle's TPU, whose 20 free hours a week are unused. One process drives its eight chips, since the machine refused one process for each. It repeats the long run with another order and then
-  tries 336 pixels, 24 tuned blocks instead of 12, twice the photographs in a step, and 448 pixels. The same measure picks at most one of them, and all are reported.
+**What still tells finds from museum photographs, 26 December.** The skull alone on grey, described by the first long run, is told apart as find or museum photograph in 99.6% of pairs, in genera that the
+test never saw. So the ground is gone and the source is not. It lies in the colour. Measured on the bone of 1,000 teachers:
+
+| Median | Finds | Museum | Pairs told apart by it alone |
+| --- | ---: | ---: | ---: |
+| Saturation | 0.15 | 0.48 | 93% |
+| Red minus blue | 0.07 | 0.31 | 93% |
+| Long side of the crop, pixels | 672 | 322 | 92% |
+
+Naturalis photographed under yellow light, and it is where the stoats, weasels and polecats come from. It has one mink. So yellow means stoat and grey means mink, which costs nothing to learn. Up to now the colour of a
+museum skull moved towards that of finds in only 40% of the draws, and only part of the way. Fifteen simple measurements tell the two kinds apart in 98% of pairs. With equal white balance and tones it is
+still 97%, and 87% once the colour is gone.
+
+**Grey pictures, written at 13:55 before any of these runs started.** Every photograph becomes grey, and the darkest and brightest tones on the skull are the same for all, while the encoder learns and before every answer. While it learns,
+the mix of the colours, the tones and the number of pixels vary. 96 pictures were looked at, half of them from museums, and I could not tell which.
+
+- *gap-grey* repeats the 2,000 steps without finds of fox, badger and stone marten. Colour is the reason, at least in part, if 206 of the 339 are right instead of 186.
+- *grey* repeats the long run of 6,000 steps. It is judged by the three conditions, both ways of looking together and no pasted pictures in the naming step. It takes the place of the first long run
+  if it also meets them where that one failed.
+- *arms-2* waits for Kaggle's TPU, whose 20 free hours a week are unused. One process drives its eight chips, since the machine refused one process for each. It repeats both runs with other random orders, lets skulls on new
+  grounds compete whoever photographed them, now that they look alike, and tries twice the steps, 24 tuned blocks and a higher learning rate. The variant with the highest mean that meets the conditions is taken, and all are reported.
 - The choice among them is made on the 2,135 development finds, so their numbers will be a little too good. The locked test stays closed until one setting is frozen.
 
 ## Which model cuts out the skull, 25 December

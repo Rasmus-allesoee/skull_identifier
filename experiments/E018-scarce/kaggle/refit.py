@@ -1,7 +1,8 @@
 """Learn only the naming step again, on the vectors a finished run left behind. No graphics card needed.
 
 Every arm changes one thing. same counts one species as another, drop leaves species out, fit changes the recipe, erase takes out the directions in which finds and
-museum photographs of one class differ, and join puts both ways of looking side by side instead of adding them up. Pasted pictures never teach.
+museum photographs of one class differ, and join puts both ways of looking side by side instead of adding them up. align moves every museum vector to where the finds are, by the
+mean of the two worlds or by their spread as well, both measured on classes that have finds and museum photographs. Pasted pictures never teach.
 """
 
 import glob
@@ -41,6 +42,34 @@ def erased(z, own, much):
     return unit(z - z @ axes.T @ axes), len(gaps)
 
 
+def aligned(z, own, how, shrinkage=0.3):
+    """Museum vectors moved to the finds. Every class with both kinds counts the same."""
+    kinds, gaps, spread = world[teach] == "finds", [], {True: [], False: []}
+    for key in sorted(set(zip(own, view[teach], strict=True))):
+        here = (own == key[0]) & (view[teach] == key[1])
+        if min((here & kinds).sum(), (here & ~kinds).sum()) < 5:
+            continue
+        means = {k: z[teach][here & (kinds == k)].mean(0) for k in (True, False)}
+        gaps.append((means[True], means[False]))
+        for k in (True, False):
+            some = z[teach][here & (kinds == k)]
+            spread[k].append((some - means[k])[:200].T @ (some - means[k])[:200] / (min(len(some), 200) - 1))
+    there, here = np.mean([g[0] for g in gaps], 0), np.mean([g[1] for g in gaps], 0)
+    move = np.eye(z.shape[1])
+    if how == "spread":
+        root = {}
+        for k, power in ((False, -0.5), (True, 0.5)):
+            c = np.mean(spread[k], 0)
+            c = (1 - shrinkage) * c + shrinkage * np.trace(c) / len(c) * np.eye(len(c))
+            values, axes = np.linalg.eigh(c)
+            root[k] = (axes * values**power) @ axes.T
+        move = root[False] @ root[True]
+    out, museum = z.copy(), world != "finds"
+    out[museum] = (z[museum] - here) @ move + there
+    return unit(out.astype(np.float32)), len(gaps)
+
+
+THREE = ("Vulpes vulpes", "Meles meles", "Martes foina")
 out = []
 for name, arm in SETTINGS["arms"].items():
     own = np.array([arm.get("same", {}).get(k, k) for k in label[teach]])
@@ -49,11 +78,14 @@ for name, arm in SETTINGS["arms"].items():
     if arm.get("erase"):
         z, many = erased(z, own, arm["erase"])
         say(name, many, "classes have both kinds")
+    if arm.get("align"):
+        z, many = aligned(z, own, arm["align"])
+        say(name, many, "classes have both kinds")
     keep = ~np.isin(own, arm.get("drop", []))
     fitted = wide.fit(z[teach][keep], own[keep], view[teach][keep], world[teach][keep], trust[teach][keep], **(dict(prior=1.0) | arm.get("fit", {})))
     found, other = wide.named(fitted, wide.scores(fitted, z[check]), names)
     guess = np.array(names)[found.argmax(1)]
-    row = dict(arm=name, **wide.tally(label[check], view[check], guess, families), scarce=int((guess == label[check])[few].sum()))
+    row = dict(arm=name, **wide.tally(label[check], view[check], guess, families), scarce=int((guess == label[check])[few].sum()), three=int((guess == label[check])[np.isin(label[check], THREE)].sum()))
     kin = np.isin(label[strangers], list(arm.get("same", {})))
     theirs, off = wide.named(fitted, wide.scores(fitted, z[strangers]), names)
     row |= wide.refusal(found, other, theirs[~kin], off[~kin]) | dict(kin=int(kin.sum()))

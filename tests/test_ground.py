@@ -94,14 +94,13 @@ def test_teachers_draw_grounds_only_with_a_believed_outline(tmp_path):
     assert set(some.alpha) == {"x/a.jpg"} and len(some.empty) == 1
     rng = np.random.default_rng(0)
     kept = [
-        some.view(im, dict(name="x/a.jpg", world="finds"), 64, rng) is None for _ in range(300)
+        not some.view(im, dict(name="x/a.jpg", world="finds"), 64, rng)[1] for _ in range(300)
     ]
     assert 0.3 < np.mean(kept) < 0.5
     assert all(
-        some.view(im, dict(name="x/a.jpg", world="museums"), 64, rng) is not None
-        for _ in range(20)
+        some.view(im, dict(name="x/a.jpg", world="museums"), 64, rng)[1] for _ in range(20)
     )
-    assert some.view(im, dict(name="x/b.jpg", world="finds"), 64, rng) is None
+    assert not some.view(im, dict(name="x/b.jpg", world="finds"), 64, rng)[1]
 
 
 def test_a_photograph_with_an_outline_is_seen_alone(tmp_path):
@@ -148,3 +147,37 @@ def test_skulls_on_new_grounds_compete_whoever_photographed_them():
     assert share[kinds.index("finds"), 0] == 0 and share[kinds.index("museum"), 1] == 0
     assert np.allclose(share[2], np.array([0.4, 0.18]) / 0.58)
     assert [kinds[i] for i in at] == looks
+
+
+def test_yellow_and_grey_skulls_look_the_same_when_levelled():
+    rng = np.random.default_rng(0)
+    bone = rng.uniform(0.3, 1, (60, 80, 1))
+    alpha = Image.new("L", (80, 60))
+    alpha.paste(255, (10, 10, 70, 50))
+    lamps = dict(museum=(200, 130, 50), find=(150, 150, 145))
+    seen = {}
+    for who, lamp in lamps.items():
+        im = Image.fromarray((bone * lamp).astype(np.uint8))
+        out = np.asarray(ground.levelled(im, alpha), float)
+        assert (out[..., 0] == out[..., 2]).all()
+        seen[who] = out[10:50, 10:70, 0]
+    assert np.abs(seen["museum"] - seen["find"]).mean() < 4
+    assert np.quantile(seen["find"], 0.5) > 60
+
+
+def test_a_grey_look_uses_the_outline_for_tones_and_keeps_the_ground():
+    from skullbench import gpu
+
+    im = Image.fromarray(np.full((60, 80, 3), (90, 60, 20), np.uint8))
+    im.paste((220, 180, 120), (20, 20, 60, 40))
+    im.paste((180, 140, 80), (20, 20, 40, 40))
+    alpha = Image.new("L", im.size)
+    alpha.paste(255, (20, 20, 60, 40))
+    photo = gpu.Seen(gpu.whole, alone=False, grey=True)(im, alpha)[0]
+    assert (
+        photo.size == im.size
+        and photo.getpixel((50, 30))[0] > 230
+        and photo.getpixel((2, 2))[0] < 10
+    )
+    alone = gpu.Seen(gpu.whole, grey=True)(im, alpha)
+    assert len(alone) == 3 and alone[0].getpixel((0, 0)) == (128, 128, 128)
