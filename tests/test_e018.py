@@ -71,11 +71,8 @@ def test_the_identifier_looks_at_the_photograph_and_at_the_skull_alone():
 
     def seen(ways, cutter):
         some = Identifier.__new__(Identifier)
-        some.settings, some.encode, some.cutter = (
-            dict(ways=ways, grey=True, cutter="x"),
-            encode,
-            cutter,
-        )
+        some.settings = dict(ways=ways, grey=True, cutter="x")
+        some.members, some.encoders, some.cutter = [some.settings], [encode], cutter
         return some.vector(im)
 
     def one(look):
@@ -87,6 +84,40 @@ def test_the_identifier_looks_at_the_photograph_and_at_the_skull_alone():
     # Without an outline worth trusting the photograph is all there is.
     nothing = Image.new("L", im.size)
     assert np.allclose(seen(("photo", "alone"), lambda x: nothing), one(Look(grey=True)(im)))
+
+
+def test_colour_has_no_say_about_the_few():
+    from skullid.evidence import OTHER, guarded
+
+    colour = {"mink": 0.9, "otter": 0.5, "stoat": 0.1, OTHER: 0.2}
+    grey = {"mink": 0.4, "otter": 0.45, "stoat": 0.5, OTHER: 0.0}
+    found = guarded(colour, grey, {"stoat"})
+    assert max(found, key=found.get) == "stoat" and found["stoat"] == 0.5
+    # The best common name of both is level at 0.45, so the middle of mink is that of 0.45 and 0.4.
+    assert np.isclose(found["mink"], 0.425) and np.isclose(found["otter"], 0.25)
+    assert np.isclose(found[OTHER], -0.125)
+
+
+def test_two_models_answer_from_one_file(tmp_path, monkeypatch):
+    from skullid import identify
+    from skullid.species import SPECIES
+
+    monkeypatch.setitem(identify.SPECS, "one", identify.SPECS["bioclip2"])
+    names = np.array(sorted(SPECIES)[:3])
+    fitted = dict(centre=np.zeros(3), matrix=np.eye(3), names=names, directions=np.eye(3))
+    how = dict(sharpness=16, outside=[], ways=["photo"])
+    for part, name in (("colour", "bioclip2"), ("grey", "one")):
+        identify.save(tmp_path / f"{part}.npz", fitted, name, grey=part == "grey", **how)
+    path = tmp_path / "pair.npz"
+    top = dict(few=[names[2]], sharpness=16, threshold=-9.0, refusal="similarity")
+    identify.save_pair(path, tmp_path / "colour.npz", tmp_path / "grey.npz", **top)
+    model, settings = identify.load(path)
+    assert [m["grey"] for m in settings["members"]] == [False, True]
+    assert model["names"].tolist() == names.tolist()
+    one = np.array([[1, 0.2, 0], [0.2, 0.1, 0.9]])  # colour says the first, grey the third
+    assert identify.answer(model, settings, one).species[0][0] == names[2]
+    two = identify.answer(model, settings, [one, one[::-1]])
+    assert len(two.species) == 3 and two.listed
 
 
 def test_a_ruler_is_only_asked_for_when_it_can_decide():

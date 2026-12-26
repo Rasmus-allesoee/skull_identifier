@@ -29,7 +29,9 @@ def arguments(argv=None):
     p.add_argument("--top", type=int, default=3, help="how many species to list")
     p.add_argument("--save-crop", type=Path, help="write the part of the photo that was used")
     p.add_argument("--model", type=Path, default=MODEL)
-    p.add_argument("--weights", type=Path, help="the encoder, found by the name in the model")
+    p.add_argument(
+        "--weights", type=Path, nargs="+", help="the encoders, found by the names in the model"
+    )
     args = p.parse_args(argv)
     if args.box:
         try:
@@ -43,9 +45,12 @@ def arguments(argv=None):
     for path in (*args.photos, args.model):
         if not path.exists():
             p.error(f"{path} is missing")
-    args.weights = args.weights or weights_of(load(args.model)[1])
-    if not args.weights.exists():
-        p.error(f"{args.weights} is missing")
+    if args.weights is None:
+        settings = load(args.model)[1]
+        args.weights = [weights_of(how) for how in settings.get("members", [settings])]
+    for path in args.weights:
+        if not path.exists():
+            p.error(f"{path} is missing")
     return args
 
 

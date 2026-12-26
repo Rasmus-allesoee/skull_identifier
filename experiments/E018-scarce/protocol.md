@@ -249,7 +249,7 @@ the mix of the colours, the tones and the number of pixels vary. 96 pictures wer
   grounds compete whoever photographed them, now that they look alike, and tries twice the steps, 24 tuned blocks and a higher learning rate. The variant with the highest mean that meets the conditions is taken, and all are reported.
 - The choice among them is made on the 2,135 development finds, so their numbers will be a little too good. The locked test stays closed until one setting is frozen.
 
-**The long grey run meets all three conditions, scored at 19:25 on 26 December.** Both ways of looking together, no pasted pictures in the naming step.
+**The long grey run meets all three conditions, scored at 19:28 on 26 December.** Both ways of looking together, no pasted pictures in the naming step.
 
 | 2,135 spent finds | Mean | Right | Scarce, of the same 44 | Another finder's ground, of 304 |
 | --- | ---: | ---: | ---: | ---: |
@@ -259,7 +259,7 @@ the mix of the colours, the tones and the number of pixels vary. 96 pictures wer
 
 Taking the colour out costs the common species 1.6 points and gives four more scarce finds. The gain is polecat, 5 of 8. Stoat and weasel stay at 1 of 13, so colour was not their only trouble.
 
-**The pair, written at 19:35 on 26 December, before its ground test and before either final training started.** The two runs fail on different finds. 1,730 are right in both, 110 only in colour, 85
+**The pair, written at 19:30 on 26 December, before its ground test and before either final training started.** The two runs fail on different finds. 1,730 are right in both, 110 only in colour, 85
 only in grey. The plain middle of their similarities has the best mean so far, 0.839 with 1,860 right, but only 13 of the 44, because the colour model pulls them to mink again.
 
 - Colour may therefore judge only between names that finders photograph often. The twelve names with fewer than 60 finds among the teachers get the similarity of the grey model alone. The others get the

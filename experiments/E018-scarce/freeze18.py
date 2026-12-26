@@ -1,28 +1,34 @@
-"""Set the confidence of one run on development finds and store the way of looking that won. Scores no locked photograph.
+"""Set the confidence of the models of E018 on development finds and store what will be asked once. Scores no locked photograph.
 
-freeze18.py RUN [--write WAY FINAL]. RUN is a folder that free.py filled without the development finds. Every way of looking is named with the
-shipped code, the photograph, the skull alone and both together. Sharpness, the worth of a second photograph and the margin for another mammal
-follow as in E017. --write puts them in frozen.json for the run FINAL, which was taught by everyone with the same settings.
+freeze18.py plain RUN OUT       learns the naming step of an earlier run again without its pasted pictures
+freeze18.py show RUN [RUN]      names the development finds with one model, or with a colour and a grey one that answer together
+freeze18.py write COLOUR GREY COLOUR-FINAL GREY-FINAL
+
+A run is a folder that arms.py filled without the development finds. A final was taught by everyone with the same settings. The shipped code does the
+naming. Sharpness, the worth of a second photograph and the margin for another mammal follow as in E017. write puts the pair in
+frozen.json, and beside it each of its halves, which are only reported.
 """
 
 import json
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from itertools import combinations
 from pathlib import Path
 
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "E017-tuning"))
-from final17 import AGREE, COST, SHARP, joined, loss, outside, similar  # noqa: E402
+from final17 import AGREE, COST, SHARP, joined, loss, outside  # noqa: E402
 
 from skullbench import sets, wide  # noqa: E402
 from skullbench.common import rows  # noqa: E402
 from skullid.evidence import OTHER, posterior  # noqa: E402
+from skullid.identify import paired, seen  # noqa: E402
 from skullid.species import SPECIES, family  # noqa: E402
 
 FROZEN = Path(__file__).resolve().parent / "frozen.json"
-WAYS = ("photo", "alone", "both")
+WAY = "both"
+FEW = 60  # finds among the teachers, below which colour has no say. The limit of the pasting on 25 December
 SCARCE = (
     "Mustela erminea", "Mustela nivalis", "Mustela putorius", "Martes martes", "Sciurus vulgaris", "Talpa europaea", "Erinaceus europaeus",
     "Pipistrellus pipistrellus", "Plecotus auritus", "Myotis mystacinus",
@@ -39,6 +45,46 @@ def vectors(folder, way, which="tuned"):
 def model_of(folder, way):
     with np.load(Path(folder) / f"model-{way}.npz") as stored:
         return {k: stored[k] for k in stored}
+
+
+def held_by(folder):
+    return json.loads((Path(folder) / "names.json").read_text())
+
+
+def few_of(folder):
+    """The listed names that finders hardly photographed."""
+    count = Counter(r["label"] for r in held_by(folder)["rows"] if r["role"] == "teach" and r["world"] == "finds")
+    return sorted(k for k in SPECIES if count[k] < FEW)
+
+
+def arm(folders, few=(), later=False):
+    """(model, settings, vectors by photograph) of one run, or of a colour and a grey run that answer together."""
+    models = [model_of(f, WAY) for f in folders]
+    how = [dict(outside=outside(m), sharpness=float(m["blend"])) for m in models]
+    x = []
+    for f in folders:
+        held = held_by(f)
+        x.append(dict(zip(held["later" if later else "names"], vectors(f, WAY, "later" if later else "tuned"), strict=True)))
+    if len(folders) == 1:
+        return models[0], how[0], x[0]
+    return paired(models), dict(members=how, few=list(few)), {n: np.stack([one[n] for one in x]) for n in x[0]}
+
+
+def without_pasted(folder, out):
+    """The same run with a naming step that no pasted picture taught."""
+    held, out = held_by(folder), Path(out)
+    out.mkdir(parents=True, exist_ok=True)
+    keep = [i for i, r in enumerate(held["rows"]) if r["role"] != "pasted"]
+    mine = [held["rows"][i] for i in keep]
+    for w in ("photo", "alone"):
+        np.save(out / f"tuned-{w}.npy", np.load(Path(folder) / f"tuned-{w}.npy")[keep])
+    (out / "names.json").write_text(json.dumps(dict(names=[held["names"][i] for i in keep], rows=mine)))
+    teach = np.array([r["role"] == "teach" for r in mine])
+    label, view, world = (np.array([r[k] for r in mine])[teach] for k in ("label", "view", "world"))
+    fitted = wide.fit(vectors(out, WAY)[teach], label, view, world, np.array([float(r["trust"] or 0) for r in mine])[teach], prior=1.0)
+    names, sides = zip(*fitted["keys"], strict=True)
+    arrays = dict(centre=fitted["style"][0], matrix=fitted["style"][1], directions=fitted["directions"], offsets=fitted["offsets"])
+    np.savez(out / f"model-{WAY}.npz", names=np.array(names), sides=np.array(sides), blend=16.0, **{k: v.cpu().numpy() for k, v in arrays.items()})
 
 
 def skulls():
@@ -64,12 +110,13 @@ def lead(s):
     return s[OTHER] - max(v for k, v in s.items() if k != OTHER)
 
 
-def settled(folder, way):
-    """(settings, report) of one way of looking on the development finds."""
-    held = json.loads((Path(folder) / "names.json").read_text())
+def settled(folders, few=()):
+    """(settings, report) of one arm on the development finds."""
+    model, how, x = arm(folders, few)
+    held = held_by(folders[0])
     check = [i for i, r in enumerate(held["rows"]) if r["role"] == "check"]
     mine, names = [held["rows"][i] for i in check], [held["names"][i] for i in check]
-    found = similar(model_of(folder, way), vectors(folder, way)[check])
+    found = [seen(model, how, x[n])[0] for n in names]
     listed = [i for i, r in enumerate(mine) if r["label"] in SPECIES and r["world"] == "finds"]
     away = [i for i, r in enumerate(mine) if r["label"] not in SPECIES]
     column = lambda k: [mine[i][k] for i in listed]  # noqa: E731
@@ -96,13 +143,16 @@ def settled(folder, way):
 
 
 if __name__ == "__main__":
-    folder = sys.argv[1]
-    held = {way: settled(folder, way) for way in WAYS}
-    for way, (how, report) in held.items():
-        print(way, how, *(f"\n   {k}: {v}" for k, v in report.items()))
-    if "--write" in sys.argv:
-        way, final = sys.argv[sys.argv.index("--write") + 1 :]
-        model = model_of(final, way)
-        keep = dict(way=way, development=folder, folder=final, outside=len(outside(model))) | held[way][0]
-        FROZEN.write_text(json.dumps(dict(E018=keep), indent=1) + "\n")
-        print("wrote", FROZEN)
+    what, *folders = sys.argv[1:]
+    if what == "plain":
+        without_pasted(*folders)
+    elif what == "show":
+        how, report = settled(folders, few_of(folders[-1]))
+        print(how, *(f"\n   {k}: {v}" for k, v in report.items()))
+    elif what == "write":
+        colour, grey, *finals = folders
+        few, frozen = few_of(grey), {}
+        for name, development, final in (("E018", [colour, grey], finals), ("grey alone", [grey], finals[1:]), ("colour alone", [colour], finals[:1])):
+            frozen[name] = dict(development=development, folders=final, few=few) | settled(development, few)[0]
+        FROZEN.write_text(json.dumps(frozen, indent=1) + "\n")
+        print("wrote", FROZEN, json.dumps(frozen))

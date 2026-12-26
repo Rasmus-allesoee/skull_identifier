@@ -5,6 +5,9 @@ differ, and how well the best name must fit to count as listed. A species may ha
 direction per side, whose shares add up, so nobody has to say which side a photograph shows. The
 file may also know species off the list, which only ever answer together as another mammal.
 Length is optional and only used when the file carries skull lengths.
+
+A file may hold two members, each with an encoder of its own. They look at the same photograph in their own way
+and answer together, but the first has no say about the few names that hardly any finder photographed.
 """
 
 import json
@@ -17,7 +20,7 @@ from PIL import Image, ImageOps
 from skullid import worlds
 from skullid.crop import Masker, closeups, propose
 from skullid.encoders import SPECS, Encoder
-from skullid.evidence import OTHER, length_terms, posterior, telling, together
+from skullid.evidence import OTHER, guarded, length_terms, posterior, telling, together
 from skullid.looks import Look, outline, usable
 from skullid.species import common, family
 
@@ -40,14 +43,38 @@ def save(path, fitted, encoder=ENCODER, **settings):
     np.savez_compressed(path, settings=json.dumps(settings, sort_keys=True), **arrays)
 
 
+def save_pair(path, first, second, **settings):
+    """Two saved models as one file. settings holds the few and everything about the answer they give together."""
+    arrays, members = {}, []
+    for i, member in enumerate((first, second)):
+        fitted, how = load(member)
+        arrays |= {f"{i}.{k}": v for k, v in fitted.items()}
+        members.append(how)
+    settings = json.dumps(settings | dict(members=members), sort_keys=True)
+    np.savez_compressed(path, settings=settings, **arrays)
+
+
 def load(path=MODEL):
     with np.load(path, allow_pickle=False) as stored:
-        fitted = {k: stored[k] for k in ARRAYS + OPTIONAL if k in stored}
         settings = json.loads(str(stored["settings"]))
-    known = SPECS.get(settings["encoder"])
-    if known is None or settings["encoder_sha"] != known.sha:
-        raise ValueError("Model was fitted on another encoder")
-    return fitted, settings
+        parts = [
+            {k: stored[start + k] for k in ARRAYS + OPTIONAL if start + k in stored}
+            for start in (
+                [f"{i}." for i in range(len(settings["members"]))]
+                if "members" in settings
+                else [""]
+            )
+        ]
+    for how in settings.get("members", [settings]):
+        known = SPECS.get(how["encoder"])
+        if known is None or how["encoder_sha"] != known.sha:
+            raise ValueError("Model was fitted on another encoder")
+    return (paired(parts) if "members" in settings else parts[0]), settings
+
+
+def paired(parts):
+    """What answer() expects of two fitted models that answer together."""
+    return dict(names=parts[0]["names"], members=parts)
 
 
 def weights_of(settings):
@@ -107,13 +134,27 @@ def by_name(fitted, settings, vector):
     return {k: together(v, blend) for k, v in names.items()}, side
 
 
+def seen(fitted, settings, vector):
+    """by_name, for one model or for two that answer together. Then vector holds one row per member."""
+    if "members" not in fitted:
+        return by_name(fitted, settings, vector)
+    (first, _), (second, side) = (
+        by_name(f, s, v)
+        for f, s, v in zip(fitted["members"], settings["members"], vector, strict=True)
+    )
+    return guarded(first, second, set(settings["few"])), side
+
+
 def answer(fitted, settings, vectors, mm=None, how="exact"):
     """Turn the image vectors of one skull, and a length if there is one, into ranked names.
 
     vectors is one vector or a list with one per photograph. Several are averaged as similarities.
     Together they are more certain than one, though less than independent photographs would be.
+    With two members every photograph has two vectors.
     """
-    found = [by_name(fitted, settings, v) for v in np.atleast_2d(np.asarray(vectors, float))]
+    x = np.asarray(vectors, float)
+    x = x.reshape(-1, *([len(fitted["members"])] if "members" in fitted else []), x.shape[-1])
+    found = [seen(fitted, settings, v) for v in x]
     named = {k: float(np.mean([one[k] for one, _ in found])) for k in found[0][0]}
     best = fit_of(np.array([s for k, s in named.items() if k != OTHER]), settings)
     if OTHER in named:
@@ -139,14 +180,36 @@ def answer(fitted, settings, vectors, mm=None, how="exact"):
     )
 
 
+def looked(encode, settings, crop, alpha=None):
+    """What one encoder makes of a crop, as its model asks for it."""
+    if settings.get("ways"):
+        cut, found = alpha is not None, {}
+        for alone in {w == "alone" and cut for w in settings["ways"]}:
+            whole, *ends = (
+                encode(im) for im in Look(alone, settings.get("grey", False))(crop, alpha)
+            )
+            found[alone] = worlds.blend(whole, ends)
+        return worlds.unit(sum(found[w == "alone" and cut] for w in settings["ways"]))
+    whole = encode(crop)
+    if not settings.get("close"):
+        return whole
+    return worlds.blend(whole, [encode(im) for im in closeups(crop)])
+
+
 class Identifier:
     """Load once, then name as many skulls as needed."""
 
     def __init__(self, model=MODEL, weights=None, threads=3):
         self.fitted, self.settings = load(model)
-        weights = weights or weights_of(self.settings)
-        self.encode, self.masker = Encoder(self.settings["encoder"], weights, threads), None
-        self.cutter = None
+        self.members = self.settings.get("members", [self.settings])
+        weights = (
+            weights if isinstance(weights, (list, tuple)) else [weights] * len(self.members)
+        )
+        self.encoders = [
+            Encoder(how["encoder"], w or weights_of(how), threads)
+            for how, w in zip(self.members, weights, strict=True)
+        ]
+        self.masker = self.cutter = None
 
     def crop(self, im, box=None):
         """The stated box, or the object that stands out most."""
@@ -164,7 +227,7 @@ class Identifier:
         if self.cutter is None:
             from skullid.outline import Outliner
 
-            self.cutter = Outliner(self.settings["cutter"])
+            self.cutter = Outliner(self.members[0]["cutter"])
         small = crop.copy()
         small.thumbnail((1024, 1024))
         alpha = self.cutter(small)
@@ -176,20 +239,14 @@ class Identifier:
         """The whole skull, joined with close-ups of both ends when the recipe asks for them.
 
         A model may look twice, at the photograph and at the skull cut out of it, and add up what it sees.
+        Two members give one row each.
         """
-        if self.settings.get("ways"):
-            alpha, grey = self.outline(crop), self.settings.get("grey", False)
-            seen = {}
-            for alone in {w == "alone" and alpha is not None for w in self.settings["ways"]}:
-                whole, *ends = (self.encode(im) for im in Look(alone, grey)(crop, alpha))
-                seen[alone] = worlds.blend(whole, ends)
-            return worlds.unit(
-                sum(seen[w == "alone" and alpha is not None] for w in self.settings["ways"])
-            )
-        whole = self.encode(crop)
-        if not self.settings.get("close"):
-            return whole
-        return worlds.blend(whole, [self.encode(im) for im in closeups(crop)])
+        alpha = self.outline(crop) if any(how.get("ways") for how in self.members) else None
+        rows = [
+            looked(encode, how, crop, alpha)
+            for encode, how in zip(self.encoders, self.members, strict=True)
+        ]
+        return np.stack(rows) if "members" in self.settings else rows[0]
 
     def __call__(self, paths, box=None, mm=None, how="exact"):
         """Name the one skull shown in one or more photographs. Returns the answer and the boxes."""

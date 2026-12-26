@@ -81,6 +81,17 @@ def posterior(scores, sharpness, *terms):
     return {k: w / total for k, w in weight.items()}
 
 
+def guarded(first, second, few):
+    """One set of similarities from two models of which the first must not judge the few.
+
+    The few are names that hardly any finder photographed. The first model sees colour, which there tells the source of a photograph and
+    not the species. Its best common name is made level with that of the second model, then the common names get the middle of both.
+    """
+    common = [k for k in second if k not in few and k != OTHER]
+    shift = max(second[k] for k in common) - max(first[k] for k in common)
+    return {k: v if k in few else (first[k] + shift + v) / 2 for k, v in second.items()}
+
+
 def together(scores, sharpness):
     """One similarity for several species, so that their probabilities add up."""
     best = max(scores)
