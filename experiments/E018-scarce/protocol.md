@@ -142,6 +142,9 @@ cloth laid on the grounds of finds, and there the colour alone tells bone from c
   known outlines by less than half a point and saves over half of the time. The first 1,600 photographs got the full vote on processors.
 - **The first 1,491 real outlines hold up.** The rule for teaching accepts 1,423 of them. Of 100 random accepted finds none is cut wrong, one keeps a strip of ruler and one a
   shadow. What it rejects are knives, lighters, boots, loose jaws and blurred edges. [Verdicts](outlines-looked.csv)
+- **The second round holds up too.** It added 2,062 outlines on processors, 1,958 of them believed. 96 random cut-outs from museums and 96 from finds were judged by eye.
+  None is cut wrong. Ten keep something small besides the skull, such as a museum string, a grass stalk or, once, the stick that a skull was hung on.
+- **On the graphics cards the vote takes 0.85 seconds a photograph.** Half precision finds the same boxes and masks on six photographs per card, so it is used.
 - Cropping of the teaching views, measured on 2,700 draws from 900 skulls: 52% keep nearly the whole skull, the others about three quarters, and 1.3%
   less than half. The identifier's own two close-ups keep a median of 71%, so the encoder practises what it will be shown. E017 learned with the
   same shares. Tuning without cut views has not been tried.

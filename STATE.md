@@ -15,7 +15,7 @@ Rules, results and counts are in the [protocol](experiments/E018-scarce/protocol
 - **Pasting barely helped against the ground.** On another finder's ground the second and fourth run get 142 and 157 of 277 where their own ground gives 223 and 221.
 - **Outlines come from a vote of three models**, BiRefNet general, BiRefNet dynamic and SAM 2.1 guided by words. It cuts 2 of 96 finds wrong, dynamic alone 4 and
   lite 10. Table in the protocol.
-- **The outlines are good.** 100 random cut-outs of finds were judged by eye, none failed and two have a small flaw. 95% of finds pass the rule for teaching.
+- **The outlines are good.** 196 random cut-outs of finds and 96 of museum skulls were judged by eye, none failed and twelve have a small flaw. 95% pass the rule for teaching.
 - **On Kaggle:** `.local/night18` runs through the night of 26 December, log in the session's task output. It waits for outline-5 to -9 on processors, starts outline-gpu0 and
   -gpu1 when the GPU quota resets at 01:00, fetches everything into runs/E018/outlines and then starts lay-0 to -3, which paste museum skulls of the scarce species.
 
