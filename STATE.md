@@ -1,4 +1,4 @@
-# State · 25 December 2026
+# State · 26 December 2026
 
 **E018 under way, see below. E017 is still the default model, confirmed once.**
 The goal is reliable identification of unfamiliar skulls in user photographs, ranked species
@@ -17,13 +17,15 @@ Rules, results and counts are in the [protocol](experiments/E018-scarce/protocol
   lite 10. Table in the protocol.
 - **The outlines are done and good.** 23,358 photographs have one. 484 random cut-outs were judged by eye, none is cut wrong and 29 have a small flaw.
 - **The scarce museum skulls are pasted**, 5,250 pictures of 1,750 skulls in runs/E018/lay. 96 were judged by eye and are sound.
-- **On Kaggle:** free-a and free-gap since 03:04 on 26 December. The rehearsal free-try ran through every stage without a fault.
+- **The first long run without a ground to lean on fails.** free-a gets 0.824 against 0.809 for E017 with the photograph and the skull alone together, but 5 of 46 scarce finds, and 14 are needed.
+- **Why, so far.** A museum polecat never competes with a finder's mink, and broken skulls are hard. The camera's angle is not the reason.
+- **On Kaggle:** gap-shared and gap-broken, one remedy each, started after worth-gap and worth-a, which score the new ground test and the naming step.
 
 Next steps:
 
-1. Wait for free-a and free-gap, about 5 of 30 GPU hours.
-2. Fetch both and run freeze18.py on free-a. It compares the photograph, the skull alone and both together. Judge free-a by the three conditions in the protocol and free-gap
-   against the 155 of 339 of the fourth run. free-mean averages the weights of free-a and tune-c of E017 for a fraction of an hour and may be judged the same way.
+1. Read runs/E018/worth-gap and worth-a. E017's numbers on the new pictures set what the third condition needs.
+2. Judge gap-shared and gap-broken by their rules in the protocol, against 189 of 339 for free-gap. What is kept goes into the next long run, about 3.3 GPU hours, whose weights are averaged with free-a.
+   Judge that by the same three conditions.
 3. If it passes, free-final teaches everyone and describes the locked photographs. Write frozen.json with freeze18.py, commit it, run confirm18.py once and read it with tell18.py.
 4. If the skull alone or both wins, the identifier needs an outline model on the owner's Mac, and the locked photographs must be cut out by that same model.
 5. Export, report every species and view, two photographs, strangers, the ground test and the owner's skulls. Then README, index, D019, lessons and a new brief.
@@ -46,7 +48,7 @@ with the owner's key and holds almost no skull photographs. Its site turns progr
 
 ## Setup and data
 
-- No spend. Kaggle has about 0.3 GPU hours until 26 December 01:00 and then 30 a week. About 25 GiB free on the Mac.
+- No spend. Kaggle has 22.4 of 30 GPU hours until 2 January 2027 01:00. About 10 GiB free on the Mac.
 - `python -m skullid PHOTO [PHOTO...] [--length MM] [--rough] [--box L,T,R,B]` names one skull, 23 seconds for two photographs. The default is
   runs/models/north-33-tuned.npz with runs/weights/bioclip25-skulls.onnx, 1.3 GB. `--model runs/models/north-33.npz` runs E016.
 - src/skullid/ has the recipe, the command and the pinned encoders. src/skullbench/ has locked sets, scoring (wide.py), museum crops without

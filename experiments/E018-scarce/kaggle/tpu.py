@@ -64,5 +64,8 @@ if __name__ == "__main__":
 '''
 open("/kaggle/working/part.py", "w").write(PART)
 start = time.time()
-done = subprocess.run([sys.executable, "/kaggle/working/part.py"], env=os.environ | dict(PJRT_DEVICE="TPU"), capture_output=True, text=True, timeout=SETTINGS["seconds"])
+print("set by the machine", sorted(k for k in os.environ if "TPU" in k or "XLA" in k), flush=True)
+# These describe one worker for the whole machine, while every chip gets a process of its own here.
+here = {k: v for k, v in os.environ.items() if k not in ("TPU_PROCESS_ADDRESSES", "CLOUD_TPU_TASK_ID", "TPU_WORKER_HOSTNAMES", "TPU_WORKER_ID")}
+done = subprocess.run([sys.executable, "/kaggle/working/part.py"], env=here | dict(PJRT_DEVICE="TPU"), capture_output=True, text=True, timeout=SETTINGS["seconds"])
 print(done.stdout[-3000:], done.stderr[-3500:], done.returncode, round(time.time() - start), "s", flush=True)
