@@ -18,6 +18,7 @@ from skullid import worlds
 from skullid.crop import Masker, closeups, propose
 from skullid.encoders import SPECS, Encoder
 from skullid.evidence import OTHER, length_terms, posterior, together
+from skullid.looks import Look, outline, usable
 from skullid.species import common, family
 
 MODEL = Path("runs/models/north-33-tuned.npz")
@@ -140,6 +141,7 @@ class Identifier:
         self.fitted, self.settings = load(model)
         weights = weights or weights_of(self.settings)
         self.encode, self.masker = Encoder(self.settings["encoder"], weights, threads), None
+        self.cutter = None
 
     def crop(self, im, box=None):
         """The stated box, or the object that stands out most."""
@@ -152,8 +154,33 @@ class Identifier:
             raise ValueError("The box lies outside the photograph")
         return im.crop(box), list(box)
 
+    def outline(self, crop):
+        """Outline of the skull at no more than 640 pixels, as the teachers have it, or None when it cannot be trusted."""
+        if self.cutter is None:
+            from skullid.outline import Outliner
+
+            self.cutter = Outliner(self.settings["cutter"])
+        small = crop.copy()
+        small.thumbnail((1024, 1024))
+        alpha = self.cutter(small)
+        small.thumbnail((640, 640))
+        alpha = alpha.resize(small.size, Image.Resampling.BOX)
+        return alpha if usable(outline(alpha)) else None
+
     def vector(self, crop):
-        """The whole skull, joined with close-ups of both ends when the recipe asks for them."""
+        """The whole skull, joined with close-ups of both ends when the recipe asks for them.
+
+        A model may look twice, at the photograph and at the skull cut out of it, and add up what it sees.
+        """
+        if self.settings.get("ways"):
+            alpha, grey = self.outline(crop), self.settings.get("grey", False)
+            seen = {}
+            for alone in {w == "alone" and alpha is not None for w in self.settings["ways"]}:
+                whole, *ends = (self.encode(im) for im in Look(alone, grey)(crop, alpha))
+                seen[alone] = worlds.blend(whole, ends)
+            return worlds.unit(
+                sum(seen[w == "alone" and alpha is not None] for w in self.settings["ways"])
+            )
         whole = self.encode(crop)
         if not self.settings.get("close"):
             return whole

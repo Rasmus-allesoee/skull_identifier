@@ -24,14 +24,15 @@ from PIL import Image  # noqa: E402
 from skullbench import gpu, ground  # noqa: E402
 from skullbench.photos import Shards, index, read  # noqa: E402
 from skullbench.tune import tuned  # noqa: E402
+from skullid.looks import Look  # noqa: E402
 from skullid.outline import Outliner  # noqa: E402
 
 
-class Turned(gpu.Seen):
+class Turned(Look):
     """The same looks after the photograph and its outline were mirrored or turned."""
 
-    def __init__(self, make, how):
-        super().__init__(make)
+    def __init__(self, how):
+        super().__init__(alone=True)
         self.how = getattr(Image.Transpose, how)
 
     def __call__(self, im, alpha=None):
@@ -97,10 +98,10 @@ def described(some, make):
 
 json.dump(tested, open(work / "tested.json", "w"))
 for short, some in masks.items():
-    np.save(work / f"alone-{short}.npy", described(some, gpu.Seen(gpu.three)))
+    np.save(work / f"alone-{short}.npy", described(some, Look(alone=True)))
     say("described with", short, sum(n in some for n in tested), "outlined")
 for how in SETTINGS["turned"]:
     for way, some in (("photo", {}), ("alone", masks["vote"])):
-        np.save(work / f"{way}-{how.lower()}.npy", described(some, Turned(gpu.three, how)))
+        np.save(work / f"{way}-{how.lower()}.npy", described(some, Turned(how)))
         say("described", way, how)
 say("done")

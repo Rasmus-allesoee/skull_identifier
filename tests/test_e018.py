@@ -53,3 +53,37 @@ def test_a_training_is_prepared_the_same_way_on_every_machine(tmp_path):
     assert ready.shares[0].tolist() == [[0, 1], [1, 0]]
     picture, about = tune.drawn(ready, settings, 1)[0]
     assert picture.shape == (32, 32, 3) and len(about) == 4
+
+
+def test_the_identifier_looks_at_the_photograph_and_at_the_skull_alone():
+    from PIL import Image
+
+    from skullid.identify import Identifier
+    from skullid.looks import Look
+
+    im = Image.fromarray(np.full((60, 100, 3), (60, 90, 40), np.uint8))
+    im.paste((230, 200, 140), (20, 15, 80, 45))
+    im.paste((160, 130, 80), (30, 20, 40, 30))
+    alpha = Image.new("L", im.size)
+    alpha.paste(255, (20, 15, 80, 45))
+    encode = lambda x: np.asarray(x.convert("RGB").resize((4, 4)), float).ravel() + 1  # noqa: E731
+    unit = lambda x: x / np.linalg.norm(x)  # noqa: E731
+
+    def seen(ways, cutter):
+        some = Identifier.__new__(Identifier)
+        some.settings, some.encode, some.cutter = (
+            dict(ways=ways, grey=True, cutter="x"),
+            encode,
+            cutter,
+        )
+        return some.vector(im)
+
+    def one(look):
+        whole, *ends = (unit(encode(x)) for x in look)
+        return unit(whole + 0.5 * sum(ends))
+
+    photo, alone = one(Look(grey=True)(im, alpha)), one(Look(True, True)(im, alpha))
+    assert np.allclose(seen(("photo", "alone"), lambda x: alpha), unit(photo + alone))
+    # Without an outline worth trusting the photograph is all there is.
+    nothing = Image.new("L", im.size)
+    assert np.allclose(seen(("photo", "alone"), lambda x: nothing), one(Look(grey=True)(im)))

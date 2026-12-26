@@ -20,6 +20,7 @@ import torch  # noqa: E402
 from skullbench import gpu, ground, wide  # noqa: E402
 from skullbench.photos import index  # noqa: E402
 from skullbench.tune import tuned  # noqa: E402
+from skullid.looks import Look  # noqa: E402
 from skullid.species import SPECIES, family  # noqa: E402
 
 SETTINGS = json.loads(os.environ["JOB"])
@@ -50,7 +51,7 @@ say(len(pictures), "pictures,", len(masks), "with an outline")
 def described(visual, alone):
     places = [(where[n], masks.get(n) if alone else None) for n in pictures]
     x = unit(
-        gpu.embed("bioclip25", visual, places, size, gpu.Seen(gpu.three), SETTINGS.get("embed", 32), say=100).astype(
+        gpu.embed("bioclip25", visual, places, size, Look(alone=True), SETTINGS.get("embed", 32), say=100).astype(
             np.float32
         )
     )

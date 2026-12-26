@@ -376,7 +376,7 @@ def main(settings):
         """Names by the species head alone, on whole crops. Quicker and lower than the full recipe."""
         listed = [i for i, n in enumerate(names[0]) if n in SPECIES]
         model.eval()
-        look, guess = gpu.Seen(gpu.whole, False, settings.get("grey", False)), []
+        look, guess = gpu.grey if settings.get("grey") else gpu.whole, []
         for x in DataLoader(
             gpu.Pictures([where[r["name"]] for r in check], settings["size"], look),
             64,

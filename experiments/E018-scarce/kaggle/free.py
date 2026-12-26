@@ -79,6 +79,7 @@ else:
 
 from skullbench import gpu  # noqa: E402
 from skullbench.tune import tuned  # noqa: E402
+from skullid.looks import Look  # noqa: E402
 from skullid.species import SPECIES  # noqa: E402
 
 names = sorted(SPECIES)
@@ -112,7 +113,7 @@ visual = tuned(gpu.visual(SETTINGS["encoder"], SETTINGS["size"]), work / "tuned.
 def described(some, alone=False):
     """Whole and two close-ups, weighted as in the identifier. alone cuts the skull out first, where its outline is good."""
     places = [(where[n], masks.get(n) if alone else None) for n in some]
-    x = gpu.embed(SETTINGS["encoder"], visual, places, SETTINGS["size"], gpu.Seen(gpu.three), SETTINGS.get("embed", 32), say=100).astype(np.float32)
+    x = gpu.embed(SETTINGS["encoder"], visual, places, SETTINGS["size"], Look(alone=True), SETTINGS.get("embed", 32), say=100).astype(np.float32)
     x /= np.linalg.norm(x, axis=-1, keepdims=True).clip(1e-6)
     x = x[:, 0] + 0.5 * x[:, 1:].sum(1)
     return x / np.linalg.norm(x, axis=-1, keepdims=True).clip(1e-6)

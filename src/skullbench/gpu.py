@@ -13,10 +13,10 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageOps
 
-from skullbench import ground
 from skullbench.photos import read
 from skullid.crop import closeups
 from skullid.encoders import CLIP, IMAGENET
+from skullid.looks import Look, levelled
 
 NAMES = {
     "bioclip2": "hf-hub:imageomics/bioclip-2",
@@ -61,18 +61,8 @@ def three(im):
     return [im, *closeups(im)]
 
 
-class Seen:
-    """Looks at a skull alone when an outline comes with the photograph, and at the photograph otherwise.
-
-    With grey the colour goes and the tones are set by the outline. alone=False uses the outline only for that.
-    """
-
-    def __init__(self, make, alone=True, grey=False):
-        self.make, self.alone, self.grey = make, alone, grey
-
-    def __call__(self, im, alpha=None):
-        im = ground.levelled(im, alpha) if self.grey else im
-        return ground.views(im, alpha) if self.alone and alpha is not None else self.make(im)
+def grey(im):
+    return [levelled(im)]
 
 
 class Pictures:
@@ -159,7 +149,7 @@ def describe(work):
     model = tuned(visual(work["encoder"], work["size"]), work["tuned"], 1.0)
     for w in work["lists"]:
         places = [(tuple(p), m and tuple(m)) for p, m in w["places"]]
-        look = Seen(three, w["alone"], work.get("grey", False))
+        look = Look(w["alone"], work.get("grey", False))
         np.save(
             w["file"],
             embed(work["encoder"], model, places, work["size"], look, work["batch"], say=200),

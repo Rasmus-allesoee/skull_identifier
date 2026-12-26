@@ -11,6 +11,8 @@ import zlib
 import numpy as np
 from PIL import Image, ImageFilter
 
+from skullid.looks import largest
+
 LONG = 640  # pixels on the long side of the finished picture
 LEAST = 0.06  # share of the picture that a mask must cover to be believed
 
@@ -18,18 +20,6 @@ LEAST = 0.06  # share of the picture that a mask must cover to be believed
 def chance(name, seed=0):
     """Random numbers of its own for every skull. The end of a file name is the same for all of them."""
     return np.random.default_rng([seed, zlib.crc32(name.encode())])
-
-
-def largest(mask):
-    """The biggest connected thing in a mask, without holes that light shines through by mistake."""
-    from scipy import ndimage as nd
-
-    marks, count = nd.label(mask)
-    if not count:
-        return mask
-    size = np.bincount(marks.ravel())
-    size[0] = 0
-    return marks == size.argmax()
 
 
 def flat_ground(a):

@@ -107,6 +107,7 @@ def test_a_photograph_with_an_outline_is_seen_alone(tmp_path):
     import io
 
     from skullbench import gpu
+    from skullid.looks import Look
 
     im, alpha = skull()
     for n, x in (("a.jpg", im), ("a.png", alpha)):
@@ -115,7 +116,7 @@ def test_a_photograph_with_an_outline_is_seen_alone(tmp_path):
         (tmp_path / n).write_bytes(held.getvalue())
     place = lambda n: (str(tmp_path / n), 0, (tmp_path / n).stat().st_size)  # noqa: E731
     places = [(place("a.jpg"), place("a.png")), (place("a.jpg"), None), place("a.jpg")]
-    alone, plain, bare = (gpu.Pictures(places, 64, gpu.Seen(gpu.three))[i] for i in range(3))
+    alone, plain, bare = (gpu.Pictures(places, 64, Look(alone=True))[i] for i in range(3))
     assert alone.shape == plain.shape == (3, 64, 64, 3)
     assert (plain == bare).all()
     green = lambda a: ((a[..., 1] > 200) & (a[..., 0] < 60)).mean()  # noqa: E731
@@ -166,18 +167,18 @@ def test_yellow_and_grey_skulls_look_the_same_when_levelled():
 
 
 def test_a_grey_look_uses_the_outline_for_tones_and_keeps_the_ground():
-    from skullbench import gpu
+    from skullid.looks import Look
 
     im = Image.fromarray(np.full((60, 80, 3), (90, 60, 20), np.uint8))
     im.paste((220, 180, 120), (20, 20, 60, 40))
     im.paste((180, 140, 80), (20, 20, 40, 40))
     alpha = Image.new("L", im.size)
     alpha.paste(255, (20, 20, 60, 40))
-    photo = gpu.Seen(gpu.whole, alone=False, grey=True)(im, alpha)[0]
+    photo = Look(grey=True)(im, alpha)[0]
     assert (
         photo.size == im.size
         and photo.getpixel((50, 30))[0] > 230
         and photo.getpixel((2, 2))[0] < 10
     )
-    alone = gpu.Seen(gpu.whole, grey=True)(im, alpha)
+    alone = Look(alone=True, grey=True)(im, alpha)
     assert len(alone) == 3 and alone[0].getpixel((0, 0)) == (128, 128, 128)

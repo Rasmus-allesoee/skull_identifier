@@ -212,7 +212,7 @@ other weights between the two ways of looking, other shares of finds and other s
 could be told by size, from a finger, a hand or a shoe beside them. About ten look wrongly named by their finders. The rest are clear pictures of fox and dog, fox and raccoon dog, hare and rabbit, or two
 martens, where finer detail should help.
 
-**Sharper pictures were planned at 13:20 and dropped at 13:30, before anything ran.** E017 at 336 pixels, scored on all 2,133 finds for the first time, names 1,826 against 1,821 at 224 and its mean is lower. Its
+**Sharper pictures were planned at 12:50 and dropped at 13:05, before anything ran.** E017 at 336 pixels, scored on all 2,133 finds for the first time, names 1,826 against 1,821 at 224 and its mean is lower. Its
 earlier gain came from 972 of them. A sense of size does not help either. Untuned vectors guess the length of skulls from families they never saw with an error of 30%, and put weasel, stoat, mink, marten,
 otter and badger in the right order, but added to the answers this gains nothing at any weight.
 
@@ -229,7 +229,7 @@ Naturalis photographed under yellow light, and it is where the stoats, weasels a
 museum skull moved towards that of finds in only 40% of the draws, and only part of the way. Fifteen simple measurements tell the two kinds apart in 98% of pairs. With equal white balance and tones it is
 still 97%, and 87% once the colour is gone.
 
-**Grey pictures, written at 13:55 before any of these runs started.** Every photograph becomes grey, and the darkest and brightest tones on the skull are the same for all, while the encoder learns and before every answer. While it learns,
+**Grey pictures, written at 13:15 before any of these runs started.** Every photograph becomes grey, and the darkest and brightest tones on the skull are the same for all, while the encoder learns and before every answer. While it learns,
 the mix of the colours, the tones and the number of pixels vary. 96 pictures were looked at, half of them from museums, and I could not tell which.
 
 - *gap-grey* repeats the 2,000 steps without finds of fox, badger and stone marten. Colour is the reason, at least in part, if 206 of the 339 are right instead of 186.
