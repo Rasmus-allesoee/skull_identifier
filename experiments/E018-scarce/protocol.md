@@ -144,7 +144,9 @@ cloth laid on the grounds of finds, and there the colour alone tells bone from c
   shadow. What it rejects are knives, lighters, boots, loose jaws and blurred edges. [Verdicts](outlines-looked.csv)
 - **The second round holds up too.** It added 2,062 outlines on processors, 1,958 of them believed. 96 random cut-outs from museums and 96 from finds were judged by eye.
   None is cut wrong. Ten keep something small besides the skull, such as a museum string, a grass stalk or, once, the stick that a skull was hung on.
-- **On the graphics cards the vote takes 0.85 seconds a photograph.** Half precision finds the same boxes and masks on six photographs per card, so it is used.
+- **The last round finished on graphics cards.** 19,709 outlines took 2.1 GPU hours, 0.85 seconds a photograph. Half precision finds the same boxes and masks on six
+  photographs per card, so it was used. 23,358 photographs now have an outline. In this round 92% of the listed finds that teach and 97% of the listed museum skulls are
+  believed. Of 192 more random cut-outs none is cut wrong and 17 have a small flaw. In all rounds that is 0 of 484 cut wrong.
 - Cropping of the teaching views, measured on 2,700 draws from 900 skulls: 52% keep nearly the whole skull, the others about three quarters, and 1.3%
   less than half. The identifier's own two close-ups keep a median of 71%, so the encoder practises what it will be shown. E017 learned with the
   same shares. Tuning without cut views has not been tried.

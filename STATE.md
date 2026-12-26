@@ -15,13 +15,12 @@ Rules, results and counts are in the [protocol](experiments/E018-scarce/protocol
 - **Pasting barely helped against the ground.** On another finder's ground the second and fourth run get 142 and 157 of 277 where their own ground gives 223 and 221.
 - **Outlines come from a vote of three models**, BiRefNet general, BiRefNet dynamic and SAM 2.1 guided by words. It cuts 2 of 96 finds wrong, dynamic alone 4 and
   lite 10. Table in the protocol.
-- **The outlines are good.** 196 random cut-outs of finds and 96 of museum skulls were judged by eye, none failed and twelve have a small flaw. 95% pass the rule for teaching.
-- **On Kaggle:** `.local/night18` runs through the night of 26 December, log in the session's task output. It waits for outline-5 to -9 on processors, starts outline-gpu0 and
-  -gpu1 when the GPU quota resets at 01:00, fetches everything into runs/E018/outlines and then starts lay-0 to -3, which paste museum skulls of the scarce species.
+- **The outlines are done and good.** 23,358 photographs have one. 484 random cut-outs were judged by eye, none is cut wrong and 29 have a small flaw.
+- **On Kaggle:** lay-0 to -3 paste museum skulls of the scarce species on processors since 02:25 on 26 December. They go to runs/E018/lay.
 
 Next steps:
 
-1. Judge a few dozen of the new outlines and of the pasted skulls by eye. Then free-try as a rehearsal, then free-a and free-gap side by side, about 5 of 30 GPU hours.
+1. Judge 96 of the pasted skulls by eye. Then free-try as a rehearsal, then free-a and free-gap side by side, about 5 of 30 GPU hours.
 2. Fetch both and run freeze18.py on free-a. It compares the photograph, the skull alone and both together. Judge free-a by the three conditions in the protocol and free-gap
    against the 155 of 339 of the fourth run. free-mean averages the weights of free-a and tune-c of E017 for a fraction of an hour and may be judged the same way.
 3. If it passes, free-final teaches everyone and describes the locked photographs. Write frozen.json with freeze18.py, commit it, run confirm18.py once and read it with tell18.py.
