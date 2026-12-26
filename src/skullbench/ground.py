@@ -145,16 +145,44 @@ def cutaway(size, rng):
     return 0, 0, w, h
 
 
-def swapped(im, alpha, rng, size, ground=None, wanted=None, pull=(0.0, 0.6)):
+def chipped(alpha, rng, most=0.45):
+    """The outline of a skull that lost an end or a few smaller pieces, with an uneven line where it broke."""
+    a = np.asarray(alpha)
+    y, x = np.nonzero(a > 128)
+    if len(x) < 100:
+        return alpha
+    h, w = a.shape
+    grid = np.mgrid[0:h, 0:w].astype(np.float32)
+    rough = Image.fromarray(rng.standard_normal((7, 7)).astype(np.float32))
+    rough = np.asarray(rough.resize((w, h), Image.Resampling.BICUBIC))
+    if rng.random() < 0.6:  # an end, from any side
+        turn = rng.uniform(0, 2 * np.pi)
+        reach = grid[1] * np.cos(turn) + grid[0] * np.sin(turn) + rough * 0.04 * max(h, w)
+        gone = reach > np.quantile(reach[y, x], 1 - rng.uniform(0.1, most))
+    else:
+        gone = np.zeros((h, w), bool)
+        for _ in range(int(rng.integers(1, 4))):
+            at = int(rng.integers(len(x)))
+            wide, high = rng.uniform(0.06, 0.18, 2) * max(h, w)
+            far = ((grid[1] - x[at]) / wide) ** 2 + ((grid[0] - y[at]) / high) ** 2
+            gone |= far + 0.4 * rough < 1
+    return Image.fromarray(np.where(gone, 0, a).astype(np.uint8))
+
+
+def swapped(im, alpha, rng, size, ground=None, wanted=None, pull=(0.0, 0.6), broken=0.0):
     """One view of a skull on another ground, or on an even one when ground is None. Its own ground is gone.
 
     wanted is the tint of the skull that lay on the ground, and pull says how far the new one moves towards it.
+    broken is how often the skull loses a part, as many skulls of finders have.
     """
     alpha = alpha if alpha.size == im.size else alpha.resize(im.size, Image.Resampling.BILINEAR)
     own = tint(im, alpha) if wanted else None
     layer = im.copy()
     layer.putalpha(alpha)
     layer.thumbnail((int(size * 1.7),) * 2, Image.Resampling.BICUBIC)
+    less = broken > 0 and rng.random() < broken
+    if less:
+        layer.putalpha(chipped(layer.getchannel("A"), rng))
     if rng.random() < 0.6:
         layer = layer.transform(
             layer.size, Image.Transform.PERSPECTIVE, warp(layer.size, rng, 0.07), Image.Resampling.BILINEAR
@@ -166,7 +194,8 @@ def swapped(im, alpha, rng, size, ground=None, wanted=None, pull=(0.0, 0.6)):
     if turn:
         layer = layer.rotate(turn, Image.Resampling.BILINEAR, expand=True)
     # Cut last, so that a cut through bone lies at the edge of the picture as in a real close-up.
-    part = layer.crop(cutaway(layer.size, rng))
+    # A broken skull stays whole, or hardly anything of it would be left.
+    part = layer if less else layer.crop(cutaway(layer.size, rng))
     layer = part if ImageStat.Stat(part.getchannel("A")).mean[0] > 255 * LEAST else layer
     if (
         rng.random() < 0.5

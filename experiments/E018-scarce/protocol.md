@@ -120,7 +120,7 @@ finder's ground they get 142 and 157 of 277 where their own ground gives 223 and
 Beside the long run, a short one of 2,000 steps goes without finds of fox, badger and stone marten. It is compared with the 155 of 339 of the fourth run and decides nothing about
 the three conditions, but it shows with 339 finds what 44 scarce ones cannot.
 
-**Second change, at 05:20 on 26 December, after the short run was scored and before the long one was.** The ground test of 24 December cut the skulls out with the small outline
+**Second change, at 05:14 on 26 December, after the short run was scored and before the long one was.** The ground test of 24 December cut the skulls out with the small outline
 model. Of 30 finds that the short run lost on another ground about eight are damaged, with horns or most of the skull missing or a second skull left in the ground. An
 encoder that ignores the ground still fails those, so the test is made again with the voted outlines by grounds18.py.
 
@@ -130,6 +130,36 @@ encoder that ignores the ground still fails those, so the test is made again wit
 - The third condition keeps its meaning. 222 was half of the way from 180 back to 264. On the new pictures the run must again close at least half of the gap that E017 shows there
   between its own ground and another finder's. The way of looking that wins is the one judged, and the skull alone is cut out of the changed picture itself.
 - The old test is reported beside it with its old bar of 222.
+
+**The short run without finds of fox, badger and stone marten.** The photograph and the skull alone together name 189 of 339, against 155 for the fourth run, and the other species fall from
+0.833 to 0.824. Badger 94 of 122, fox 95 of 188, stone marten 0 of 29.
+
+**The long run, scored at 06:40 on 26 December, fails the second condition.** The locked test stays closed.
+
+| 2,135 spent finds | Mean | Right | Scarce, of 46 |
+| --- | ---: | ---: | ---: |
+| E017, on 2,133 of them | 0.809 | 1,821 | 7 of 44 |
+| Photograph | 0.808 | 1,817 | 6 |
+| Skull alone | 0.800 | 1,782 | 16 |
+| Both together | **0.824** | **1,839** | 5 |
+
+Both together is the best way of looking, so it is the one judged. What the errors say:
+
+- **The right species is close.** It is among the first two answers for 29 of the 46. In photographs by other museums the same model names 8 of 8 stoats and 15 of 16 pine martens.
+- **The angle is not the reason.** 105 finds of fox and badger from the short run were sorted by eye without seeing the answers. Straight ones are right in 41 of 56, turned ones in 24 of 36.
+- **Broken skulls are hard.** 3 of 13 are right in the short run and 8 of 13 in the long one, where whole skulls reach 87 of 92.
+- **The correction has a price.** A museum skull on a finder's ground still counts as a museum photograph. A museum polecat therefore never competes with a finder's mink, and nothing teaches the
+  difference between them. A specialist for stoat, weasel, polecat and mink alone gets hardly above chance on the same vectors.
+- **A bonus for species with few finds is no cure.** Chosen on half of the finders and scored on the other half it gives 10 of 46 and leaves the mean where it was.
+
+**Two short runs, written before either started.** Both repeat the 2,000 steps without finds of fox, badger and stone marten and change one thing, so 189 of 339 and 0.824 are the numbers to beat.
+
+- **Shared.** Skulls on a new ground are a kind of their own, whoever photographed them, and compete with each other. It is kept if at least 206 of the 339 are right and the others do not lose more
+  than half a point.
+- **Broken.** One skull in five that is laid on a new ground first loses an end or a few pieces, up to 45% of what is seen, and is then not cropped. 54 were looked at and pass. It is kept if the mean
+  over all species rises by half a point from 0.775 and at least 180 of the 339 are right.
+
+What is kept goes into the next long run, which is averaged with the first one and judged by the same three conditions.
 
 ## Which model cuts out the skull, 25 December
 

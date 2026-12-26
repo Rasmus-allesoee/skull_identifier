@@ -92,6 +92,17 @@ def shares(targets, kinds, chance, size):
     return at, mass / mass.sum(1, keepdims=True)
 
 
+def pooled(targets, looks, chance, size, moved):
+    """shares() when skulls laid on a new ground are a kind of their own, whoever photographed them.
+
+    moved is how often each photograph is laid on a new ground. There a museum polecat competes with the mink of a finder, which
+    it never does while the two count as different kinds. The new kind is the last row.
+    """
+    at, own = shares(targets, looks, chance * (1 - moved), size)
+    mass = np.bincount(targets, chance * moved, minlength=size)
+    return at, np.vstack([own, mass / mass.sum()])
+
+
 def named_loss(found, target, kinds, share, smooth=0.1):
     """Cross entropy, among the classes that a kind of photograph really has when share is given."""
     import torch
@@ -112,7 +123,8 @@ class Grounds:
     believed outline keep their own ground.
     """
 
-    def __init__(self, folder, where, mix):
+    def __init__(self, folder, where, mix, broken=0.0):
+        self.broken = broken
         outlines, empty = (
             [r for r in csv.DictReader(open(Path(folder) / n)) if r["file"] in where]
             for n in ("outlines.csv", "grounds.csv")
@@ -123,6 +135,11 @@ class Grounds:
             (where[r["file"]], [float(r[k]) for k in ("red", "green", "blue", "spread")])
             for r in empty
         ]
+
+    def moved(self, row):
+        """How often this photograph is laid on a new ground."""
+        mine = "finds" if row["world"] == "finds" else "museum"
+        return 1 - self.mix[mine][0] if row["name"] in self.alpha else 0.0
 
     def view(self, im, row, size, rng):
         """The skull on a ground drawn for it, or None when it keeps its own."""
@@ -137,14 +154,15 @@ class Grounds:
             other = Image.open(io.BytesIO(read(place))).convert("RGB")
         # A museum skull takes on more of the colour of what finders photograph.
         pull = (0.0, 0.6) if mine == "finds" else (0.3, 1.0)
-        out = ground.swapped(im, alpha, rng, size, other, wanted, pull)
+        out = ground.swapped(im, alpha, rng, size, other, wanted, pull, self.broken)
         return gpu.square(ground.weathered(out, rng), size)
 
 
 class Draws:
     """Endless teaching photographs. Every worker and card has its own order."""
 
-    def __init__(self, rows, places, chance, targets, size, seed, grounds=None):
+    def __init__(self, rows, places, chance, targets, size, seed, grounds=None, laid=None):
+        self.laid = laid  # the kind of a skull on a new ground, when that is a kind of its own
         self.rows, self.places, self.chance = rows, places, chance
         self.targets, self.size, self.seed, self.grounds = targets, size, seed, grounds
 
@@ -160,7 +178,12 @@ class Draws:
                 with Image.open(io.BytesIO(read(self.places[j]))) as im:
                     im = im.convert("RGB")
                     out = self.grounds and self.grounds.view(im, self.rows[j], self.size, rng)
-                    return changed(im, self.size, rng) if out is None else out, self.targets[j]
+                if out is None:
+                    return changed(im, self.size, rng), self.targets[j]
+                about = self.targets[j]
+                if self.laid is not None:
+                    about = np.append(about[:-1], self.laid)
+                return out, about
             except OSError:
                 continue
 
@@ -258,23 +281,35 @@ def main(settings):
     scaler = torch.cuda.amp.GradScaler(init_scale=2.0**12, enabled=fast)
     chance = chances(teach, settings["power"], settings["finds"], settings["listed"])
     looks = [kind(r) for r in teach]
+    grounds = laid = None
+    if settings.get("mix"):
+        grounds = Grounds(
+            settings["outlines"], where, settings["mix"], settings.get("broken", 0.0)
+        )
+        say(len(grounds.alpha), "outlines", len(grounds.empty), "empty grounds")
     prior = None
     if settings.get("prior"):
-        found = [shares(targets[:, i], looks, chance, len(n)) for i, n in enumerate(names)]
+        if settings.get("shared"):
+            laid, moved = len(set(looks)), np.array([grounds.moved(r) for r in teach])
+            found = [
+                pooled(targets[:, i], looks, chance, len(n), moved) for i, n in enumerate(names)
+            ]
+            say("on a new ground", round(float((chance * moved).sum()), 3))
+        else:
+            found = [shares(targets[:, i], looks, chance, len(n)) for i, n in enumerate(names)]
         prior = [torch.tensor(s, dtype=torch.float32, device=here) for _, s in found]
         say(
             "kinds",
-            {k: int((s > 0).sum()) for k, s in zip(np.unique(looks), found[0][1], strict=True)},
+            {
+                k: int((s > 0).sum())
+                for k, s in zip([*np.unique(looks), "laid"], found[0][1], strict=False)
+            },
         )
     targets = np.column_stack([targets, np.unique(looks, return_inverse=True)[1]])
     chance = np.cumsum(chance)
-    grounds = None
-    if settings.get("mix"):
-        grounds = Grounds(settings["outlines"], where, settings["mix"])
-        say(len(grounds.alpha), "outlines", len(grounds.empty), "empty grounds")
     draws = Draws(
         teach, [where[r["name"]] for r in teach], chance, targets, settings["size"],
-        rank + 1 + 100 * settings.get("seed", 0), grounds,
+        rank + 1 + 100 * settings.get("seed", 0), grounds, laid,
     )  # fmt: skip
     data = DataLoader(
         draws, settings["batch"], num_workers=max((os.cpu_count() or 2) // cards, 1), pin_memory=True,

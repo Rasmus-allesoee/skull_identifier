@@ -4325,5 +4325,197 @@
     "Sciurus vulgaris"
    ]
   }
+ },
+ "gap-shared": {
+  "machine": "gpu",
+  "hours": 2.5,
+  "script": "free.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "ways",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1",
+   "lay-0",
+   "lay-1",
+   "lay-2",
+   "lay-3"
+  ],
+  "settings": {
+   "encoder": "bioclip25",
+   "size": 224,
+   "blocks": 12,
+   "rate": 2e-05,
+   "decay": 0.8,
+   "heads": 0.001,
+   "scale": 20.0,
+   "weights": [
+    1.0,
+    0.5,
+    0.25
+   ],
+   "power": 0.5,
+   "finds": 0.6,
+   "listed": 2.0,
+   "batch": 32,
+   "steps": 2000,
+   "say": 200,
+   "check": 1000,
+   "seconds": 7000,
+   "most": 200,
+   "rows": "full.csv",
+   "same": {
+    "Mustela richardsonii": "Mustela erminea"
+   },
+   "prior": 1,
+   "fit": {
+    "prior": 1.0
+   },
+   "mix": {
+    "finds": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "museum": [
+     0.2,
+     0.4,
+     0.4
+    ]
+   },
+   "pasted": 3,
+   "enough": 60,
+   "trust": 0.3,
+   "away": [
+    "Vulpes vulpes",
+    "Meles meles",
+    "Martes foina"
+   ],
+   "shared": true
+  }
+ },
+ "gap-broken": {
+  "machine": "gpu",
+  "hours": 2.5,
+  "script": "free.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "ways",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1",
+   "lay-0",
+   "lay-1",
+   "lay-2",
+   "lay-3"
+  ],
+  "settings": {
+   "encoder": "bioclip25",
+   "size": 224,
+   "blocks": 12,
+   "rate": 2e-05,
+   "decay": 0.8,
+   "heads": 0.001,
+   "scale": 20.0,
+   "weights": [
+    1.0,
+    0.5,
+    0.25
+   ],
+   "power": 0.5,
+   "finds": 0.6,
+   "listed": 2.0,
+   "batch": 32,
+   "steps": 2000,
+   "say": 200,
+   "check": 1000,
+   "seconds": 7000,
+   "most": 200,
+   "rows": "full.csv",
+   "same": {
+    "Mustela richardsonii": "Mustela erminea"
+   },
+   "prior": 1,
+   "fit": {
+    "prior": 1.0
+   },
+   "mix": {
+    "finds": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "museum": [
+     0.2,
+     0.4,
+     0.4
+    ]
+   },
+   "pasted": 3,
+   "enough": 60,
+   "trust": 0.3,
+   "away": [
+    "Vulpes vulpes",
+    "Meles meles",
+    "Martes foina"
+   ],
+   "broken": 0.2
+  }
  }
 }

@@ -121,3 +121,30 @@ def test_a_photograph_with_an_outline_is_seen_alone(tmp_path):
     assert (plain == bare).all()
     green = lambda a: ((a[..., 1] > 200) & (a[..., 0] < 60)).mean()  # noqa: E731
     assert green(plain) > 0.2 and green(alone) == 0
+
+
+def test_a_broken_skull_loses_a_part_and_gains_none():
+    _, alpha = skull()
+    full = np.asarray(alpha) > 128
+    lost = []
+    for seed in range(60):
+        left = np.asarray(ground.chipped(alpha, np.random.default_rng(seed))) > 128
+        assert not (left & ~full).any()
+        lost.append(1 - left.sum() / full.sum())
+    assert min(lost) > 0 and max(lost) < 0.6 and 0.05 < np.mean(lost) < 0.35
+    nothing = Image.new("L", (50, 50))
+    assert ground.chipped(nothing, np.random.default_rng(0)) is nothing
+
+
+def test_skulls_on_new_grounds_compete_whoever_photographed_them():
+    from skullbench import tune
+
+    # A polecat from a museum, a mink from a finder, and a mink that has no outline.
+    targets, looks = np.array([0, 1, 1]), ["museum", "finds", "finds"]
+    chance, moved = np.array([0.5, 0.3, 0.2]), np.array([0.8, 0.6, 0.0])
+    at, share = tune.pooled(targets, looks, chance, 2, moved)
+    kinds = sorted(set(looks))
+    assert share.shape == (3, 2) and np.allclose(share.sum(1), 1)
+    assert share[kinds.index("finds"), 0] == 0 and share[kinds.index("museum"), 1] == 0
+    assert np.allclose(share[2], np.array([0.4, 0.18]) / 0.58)
+    assert [kinds[i] for i in at] == looks
