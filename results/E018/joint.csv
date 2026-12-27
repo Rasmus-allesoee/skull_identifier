@@ -1,0 +1,41 @@
+part,arm,views,pairs,together,one_photograph,family
+finds,E018,all,99,83,0.83333333,98
+finds,E018,above + side,32,27,0.828125,32
+finds,E018,below + above,30,26,0.85,30
+finds,E018,below + side,37,30,0.82432432,36
+finds,grey alone,all,99,81,0.81313131,98
+finds,grey alone,above + side,32,26,0.796875,32
+finds,grey alone,below + above,30,25,0.85,30
+finds,grey alone,below + side,37,30,0.7972973,36
+finds,colour alone,all,99,87,0.83838384,98
+finds,colour alone,above + side,32,29,0.859375,32
+finds,colour alone,below + above,30,27,0.83333333,30
+finds,colour alone,below + side,37,31,0.82432432,36
+finds,E017 shipped,all,99,89,0.81818182,98
+finds,E017 shipped,above + side,32,30,0.84375,32
+finds,E017 shipped,below + above,30,27,0.8,30
+finds,E017 shipped,below + side,37,32,0.81081081,36
+collections,E018,all,196,173,0.8494898,196
+collections,E018,above + side,67,58,0.82089552,67
+collections,E018,below + above,65,59,0.86923077,65
+collections,E018,below + side,63,56,0.85714286,63
+collections,E018,side + above,1,0,1.0,1
+collections,grey alone,all,196,172,0.82653061,196
+collections,grey alone,above + side,67,57,0.79850746,67
+collections,grey alone,below + above,65,58,0.85384615,65
+collections,grey alone,below + side,63,57,0.82539683,63
+collections,grey alone,side + above,1,0,1.0,1
+collections,colour alone,all,196,175,0.85204082,195
+collections,colour alone,above + side,67,59,0.85074627,67
+collections,colour alone,below + above,65,61,0.86923077,65
+collections,colour alone,below + side,63,55,0.83333333,62
+collections,colour alone,side + above,1,0,1.0,1
+collections,E017 shipped,all,196,147,0.72959184,194
+collections,E017 shipped,above + side,67,50,0.73134328,67
+collections,E017 shipped,below + above,65,50,0.74615385,65
+collections,E017 shipped,below + side,63,47,0.70634921,61
+collections,E017 shipped,side + above,1,0,1.0,1
+strangers,E018,all,0,0,0.0,0
+strangers,grey alone,all,0,0,0.0,0
+strangers,colour alone,all,0,0,0.0,0
+strangers,E017 shipped,all,0,0,0.0,0

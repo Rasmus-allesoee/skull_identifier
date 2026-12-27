@@ -370,6 +370,27 @@ species has enough skulls. That figure and the mean over all species decide what
 E017 as shipped and the new model name every locked photograph. Every species and view, two photographs of one skull, strangers and the owner's
 skulls are reported.
 
+**Opened once, at 2:54 on 27 December.** The pair is much better on skulls from collections that never taught and no better on finds.
+
+| Mean over species, and photographs right | E017 | Pair | Won and lost | Colour alone | Grey alone |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Finds, 275 | 0.832, 218 | 0.819, 215 | 19 and 22, p 0.76 | 0.839, 216 | 0.808, 207 |
+| Collections, 396 | 0.773, 302 | **0.857, 332** | 47 and 17, p 0.0002 | 0.833, 329 | 0.840, 327 |
+| Scarce species among the finds, 27 | 12 | 15 | 6 and 3, p 0.51 | | |
+| Scarce species in collections, 117 | 81 | **92** | 17 and 6, p 0.035 | | |
+| Two photographs, 99 pairs of finds | **89** | 83 | | 87 | 81 |
+| Two photographs, 196 pairs in collections | 147 | **173** | | 175 | 172 |
+| Strangers refused, of 385 | **278** | 250 | | 255 | 240 |
+| Listed animals turned away, of 671 | 96 | **52** | | 50 | 66 |
+
+- **Claimed.** Skulls from new collections, on average over species 86% against 77%. Scarce species there 92 of 117 against 81. Nothing is claimed for finds. The gain there lies between -7.9 and +5.2 points, and
+  on the 2,133 development finds the pair was 1.4 points ahead with 1,850 right against 1,821.
+- Stoat goes from 0 to 13 of 24 over both parts, and the four mustelids among the finds from 3 to 9 of 18. Weasel falls from 7 to 4 of 9.
+- **Size is not what was lost.** The lost finds looked like a pattern, hares called rabbits, roe deer called red deer and otters called mink, as if E017 had read the size from the ground. The development finds
+  say otherwise. Names of another size are given 158 times by E017 and 156 times by the pair, and hares are called rabbits 25 and 16 times. The pattern was chance.
+- Adding E017 as a third voice gives 1,862 right in development with a third of the say, 0.5 points more in the mean. That is not worth a third encoder.
+- The owner's skulls are named on the owner's Mac when it is free. The locked sets are spent and count as development from now on.
+
 ## Machines and budget
 
 No money. Free Kaggle hours only, 7 GPU hours until 26 December 01:00 and 30 a week after that. Heavy work runs there, since the Mac is shared.
