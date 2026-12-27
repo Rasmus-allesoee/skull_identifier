@@ -1,0 +1,79 @@
+{
+ "E018": {
+  "development": [
+   "runs/E018/colour",
+   "runs/E018/grey/grey"
+  ],
+  "folders": [
+   "runs/E018/colour-final/final",
+   "runs/E018/grey-final/final"
+  ],
+  "few": [
+   "Erinaceus europaeus",
+   "Halichoerus grypus",
+   "Lutra lutra",
+   "Martes martes",
+   "Mustela erminea",
+   "Mustela nivalis",
+   "Mustela putorius",
+   "Myotis mystacinus",
+   "Pipistrellus pipistrellus",
+   "Plecotus auritus",
+   "Sciurus vulgaris",
+   "Talpa europaea"
+  ],
+  "sharpness": 16,
+  "agreement": 0.5,
+  "margin": -0.12092
+ },
+ "grey alone": {
+  "development": [
+   "runs/E018/grey/grey"
+  ],
+  "folders": [
+   "runs/E018/grey-final/final"
+  ],
+  "few": [
+   "Erinaceus europaeus",
+   "Halichoerus grypus",
+   "Lutra lutra",
+   "Martes martes",
+   "Mustela erminea",
+   "Mustela nivalis",
+   "Mustela putorius",
+   "Myotis mystacinus",
+   "Pipistrellus pipistrellus",
+   "Plecotus auritus",
+   "Sciurus vulgaris",
+   "Talpa europaea"
+  ],
+  "sharpness": 16,
+  "agreement": 0.25,
+  "margin": -0.12785
+ },
+ "colour alone": {
+  "development": [
+   "runs/E018/colour"
+  ],
+  "folders": [
+   "runs/E018/colour-final/final"
+  ],
+  "few": [
+   "Erinaceus europaeus",
+   "Halichoerus grypus",
+   "Lutra lutra",
+   "Martes martes",
+   "Mustela erminea",
+   "Mustela nivalis",
+   "Mustela putorius",
+   "Myotis mystacinus",
+   "Pipistrellus pipistrellus",
+   "Plecotus auritus",
+   "Sciurus vulgaris",
+   "Talpa europaea"
+  ],
+  "sharpness": 16,
+  "agreement": 0.5,
+  "margin": -0.11502
+ }
+}

@@ -288,6 +288,18 @@ only in grey. The plain middle of their similarities has the best mean so far, 0
   competition between kinds were each part of it, and with all three removed the gap is still there. Finds of the species itself close it.
 - The grey half stays in the pair for what it was judged on, the three conditions, and not for this reason.
 
+**The pair passes the ground test and is frozen, 2:40 on 27 December.** It names 243 of the 304 finds on another finder's ground, and 211 were asked for. No arm of arms-2 came back in time.
+
+| Right of 304 | Their own ground | Another finder's | One no teacher lies on | Plain grey |
+| --- | ---: | ---: | ---: | ---: |
+| E017 | 252 | 169 | | 214 |
+| Colour half | 253 | 239 | 241 | 243 |
+| Grey half | 246 | 239 | 238 | 244 |
+| **Pair** | **256** | **243** | 241 | **247** |
+
+- The [table](../../results/E018/grounds-pair.csv) has every answer. frozen.json holds the pair with both final trainings and, only to be reported, each half alone.
+- Both encoders run on the owner's Mac. Six development photographs each give the same vectors there as on Kaggle, with cosines from 0.995 to 1. Copies with weights of eight bits fall to 0.97 and are not used.
+
 ## Which model cuts out the skull, 25 December
 
 The owner asked for the most precise cut-outs before anything trains on them. Seven setups drew the same pictures. 88 have an exact outline, since they are museum skulls from green

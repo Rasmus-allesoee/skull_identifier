@@ -40,6 +40,13 @@ SPECS = {
     "bioclip25-skulls": Spec(
         "f84c10d3aed1c98f68a428ca9a391400195b7b4745e8204250382451c16c3143", 1024, CLIP, False
     ),
+    # The two that answer together since E018. Both learned to look past the ground, the second without colour.
+    "bioclip25-colour": Spec(
+        "2f6c09d61a263e2430e5c00f75a1ecabf4321df4b789a6725a13c20414df4f56", 1024, CLIP, False
+    ),
+    "bioclip25-grey": Spec(
+        "596243c934ab9c74335a3c334d67ead7fd596e0dbd885ec79099e7d009324ac6", 1024, CLIP, False
+    ),
 }
 
 
