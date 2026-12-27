@@ -24,7 +24,7 @@ from skullid.evidence import OTHER, guarded, length_terms, posterior, telling, t
 from skullid.looks import Look, outline, usable
 from skullid.species import common, family
 
-MODEL = Path("runs/models/north-33-tuned.npz")
+MODEL = Path("runs/models/north-33-pair.npz")
 WEIGHTS = Path("runs/weights")  # one file per encoder, named after it
 ENCODER = "bioclip2"
 ARRAYS = ("centre", "matrix", "names", "directions")

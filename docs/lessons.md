@@ -127,3 +127,19 @@ Keep only findings that change how we work. Revise when stronger evidence arrive
   drawing them more often lost a point. [E017](../experiments/E017-tuning/README.md)
 - **Read robots.txt before the first request.** Five photographs had been fetched from a museum server that asks AI agents to stay away.
   The same files lay on Wikimedia Commons, which allows it with a contact address and waiting times. [E017](../experiments/E017-tuning/README.md)
+- **Measure what the background is worth before the first long run.** Lay the same skull on another ground and count. Two experiments went by before anybody
+  did, and the model had been getting a third of its answers from the ground. [E018](../experiments/E018-scarce/README.md)
+- **A scarce class loses because its rivals are common in the same kind of picture.** Every finder's mink taught that finds are not stoats. Let a photograph compete only with
+  classes that its own kind of picture holds. [E018](../experiments/E018-scarce/README.md)
+- **Two kinds of picture may never compete when one of them is missing for a class.** Then nothing teaches the difference between a museum polecat and a finder's mink. Only finds of
+  the class close that gap. [E018](../experiments/E018-scarce/README.md)
+- **A shortcut that is easy to measure need not be the reason.** Colour told finds from museum skulls in 93% of pairs, and taking it out gave back 11 of 339 finds. Run the short test before telling the story. [E018](../experiments/E018-scarce/README.md)
+- **Check a pattern in the errors on the larger set.** 41 changed answers looked like a lost sense of size, and 2,133 finds showed no trace of it. [E018](../experiments/E018-scarce/README.md)
+- **Two models with different blind spots can share the work.** Give the one that is misled no say about the classes where it is misled. [E018](../experiments/E018-scarce/README.md)
+- **Pasted pictures may teach the encoder and should not teach the naming step.** Leaving them out there gave nine more scarce finds. [E018](../experiments/E018-scarce/README.md)
+- **Compare outline models before anything is trained on their outlines.** The quick one cut 10 of 96 finds wrong and the best 2. Faults in a test's own pictures also
+  looked like faults of the model. [E018](../experiments/E018-scarce/README.md)
+- **A gain on part of the finds can vanish on all.** Sharper pictures gained on 972 finds and gave five more on 2,133. [E018](../experiments/E018-scarce/README.md)
+- **A test of 275 cannot see a gain of one point.** Say before opening it how large a gain it can show, and keep collections apart from finds. [E018](../experiments/E018-scarce/README.md)
+- **Read the rules of the site that holds the pictures before asking anyone to sign up.** The records of Artportalen are open to programs, its pictures are not. [E018](../experiments/E018-scarce/README.md)
+- **Give a slow job twice the time you think it needs.** One was cut off at two thirds after six hours. [E018](../experiments/E018-scarce/README.md)

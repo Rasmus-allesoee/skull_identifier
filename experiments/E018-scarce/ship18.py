@@ -1,4 +1,4 @@
-"""Pack what E018 froze for skullid, then name the owner's skulls with it and with the E017 model.
+"""Pack what E018 froze for skullid, then name the owner's skulls with it, beside the answers that E017 gave.
 
 ship18.py pack | own. Lengths per species are those of E017. Each encoder must lie in runs/weights and be pinned in skullid.encoders.
 """
@@ -12,7 +12,7 @@ from final17 import outside
 from freeze18 import WAY, model_of
 
 from skullbench import own
-from skullbench.common import digest, write
+from skullbench.common import digest, rows, write
 from skullid.identify import Identifier, load, save, save_pair
 from skullid.species import SPECIES
 
@@ -47,11 +47,10 @@ def pack():
 
 
 def test():
-    table = []
-    for arm, path in (("E017", SHIPPED), ("E018", NEW)):
-        identifier = Identifier(path)
-        table += own.score(arm, identifier.fitted, identifier.settings, own.vectors(identifier))
-        del identifier  # two encoders of the new model need the room
+    table = [r for r in rows("results/E017/own.csv") if r["arm"] == "E017"]  # the same photographs and the same model file
+    table = [r | {k: int(r[k]) for k in ("hit", "accepted", "listed", "family")} for r in table]
+    identifier = Identifier(NEW)
+    table += own.score("E018", identifier.fitted, identifier.settings, own.vectors(identifier))
     print(*own.told(table), sep="\n")
     write("results/E018/own.csv", table)
 

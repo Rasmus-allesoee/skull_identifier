@@ -1,7 +1,7 @@
 # Skulls from outside iNaturalist v1
 
-**Role.** Five sets, locked on 24 December 2026 before any model named them. `scarce-finds-v1`, `scarce-collections-v1` and `scarce-strangers-v1` are the
-test of E018 and may not teach. `scarce-teachers-v1` and `scarce-teachers-v2` teach.
+**Role.** Five sets, locked on 24 December 2026 before any model named them. `scarce-finds-v1`, `scarce-collections-v1` and `scarce-strangers-v1` were
+scored once, on 27 December 2026 for E018, and are spent. They may teach from now on. `scarce-teachers-v1` and `scarce-teachers-v2` teach.
 **Source.** Finds come from Naturbasen, Artsobservasjoner, Arter.dk, naturgucker, Mammals of Russia, iMammalia, Biofokus and Explore Your Shore. Collections are
 21 museums and websites, and shops, that never taught, among them the Swedish Museum of Natural History, Skull Base, Animal Diversity Web, Wikimedia Commons, Lapland, Tampere, Rotterdam,
 Harvard, Yale, the Field Museum, Florence and web shops. Teachers are new skulls from Vancouver, Tallinn, Kansas and Porvoo, which taught before. Strangers

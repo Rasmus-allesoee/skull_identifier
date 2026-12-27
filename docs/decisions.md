@@ -135,3 +135,11 @@ once a random sample of their source passes, and never score. A setting that cos
 out. "Another mammal" may now be described as refusing about four in five strangers, not as a safe guard. Do not claim that finds of
 stoat, weasel, polecat, pine marten, red squirrel or bats are recognised. Hundreds of museum skulls of the first three did not change that. Revisit when a way is found
 to make them carry over, or when a phone needs a smaller model.
+
+**D019 · Two models that cannot lean on the background answer together** — [E018](../experiments/E018-scarce/README.md). Extends D018 and is the new default. A colour and a
+grey encoder look at the photograph and at the skull cut out of it, and the colour one has no say about the twelve names that finders hardly photographed. It is confirmed on skulls from new
+collections at 86% of species against 77% for E017. On finds it is level with E017, 215 against 218 of 275, so no gain may be claimed there. It was chosen because it is ahead on all
+finds together, 2,065 against 2,039 of 2,408, and because another background costs it 13 of 304 finds where it costs E017 83. Every skull that teaches gets a new ground most of the times it is drawn, a
+photograph competes only with species that its own kind of picture holds, and pasted pictures never teach the naming step. The price is about 40 seconds a photograph on the Intel Mac, where E017 takes 12, and fewer strangers refused, 65 against 72%.
+E017 stays as `--model runs/models/north-33-tuned.npz`. Museum skulls alone do not teach finds of a species whose relative finders photograph often, so do not collect more of
+them for that. Revisit when finds of small mustelids exist, or when one model can do the work of both.

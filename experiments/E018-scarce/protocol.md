@@ -391,6 +391,12 @@ skulls are reported.
 - Adding E017 as a third voice gives 1,862 right in development with a third of the say, 0.5 points more in the mean. That is not worth a third encoder.
 - The owner's skulls are named on the owner's Mac when it is free. The locked sets are spent and count as development from now on.
 
+**Which model becomes the default, written at 3:38 on 27 December before the owner's skulls were named.** The pair does, unless it names at least three fewer of the owner's skulls than E017, whose 13 listed
+skulls give 29 of 39 over the three single sides. The reasons are 2,065 right against 2,039 on the 2,408 finds of development and test together, 332 against 302 of 396 on new collections, and 243 against
+169 of 304 on another finder's ground. Against it speak 83 instead of 89 of 99 pairs of finds, 250 instead of 278 of 385 strangers refused and about 40 instead of 12 seconds for a photograph. E017 stays available as the quick one.
+
+**The pair is the default, 4:19 on 27 December.** It names 32 of the 39 single photographs of the owner's skulls. With their lengths it is 34 against 37 for E017.
+
 ## Machines and budget
 
 No money. Free Kaggle hours only, 7 GPU hours until 26 December 01:00 and 30 a week after that. Heavy work runs there, since the Mac is shared.

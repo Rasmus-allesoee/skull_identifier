@@ -2,7 +2,7 @@
 
 An animal skull identifier for [Skull Collection](https://github.com/Rasmus-allesoee/skull_website). The research goal is to identify a previously unseen specimen from one or more photographs and know when the evidence supports only a broader taxon.
 
-**Status** · [Thirty-three northern European mammals from three sides](experiments/E017-tuning/README.md). On finder photographs it had never seen, it named the right species for 88% of skulls seen from below, 92% from above and 82% from the side. Two photographs of the same skull from different sides are right for 95%, against 88% for one. Finds of stoats, weasels, polecats and pine martens still mostly get the wrong name, red squirrels and bats could not be tested, and one in five animals that are not on the list still gets the name of a relative. A research prototype, not ready for real use.
+**Status** · [Thirty-three northern European mammals from three sides](experiments/E018-scarce/README.md). On clean skulls from museums, websites and shops it had never seen, it names 86% of species on average, and on photographs by people who found a skull outdoors 82%. It judges the skull and hardly the background. A second photograph from another side and a measured length both help. Weasels, stoats, polecats and martens found outdoors are still often confused, and one in three animals that are not on the list gets the name of a relative. A research prototype, not ready for real use.
 
 [Current state](STATE.md) · [Research plan](docs/plan.md) · [Experiments](experiments/INDEX.md) · [Source inventory](datasets/README.md) · [Working agreement](AGENTS.md)
 
@@ -17,10 +17,10 @@ Browse the [species counts](results/E001/naturalis-species.csv), [museum and fie
 Photograph the skull from below, from above or from the side. Two sides are clearly better than one. Then run
 
 ```sh
-PYTHONPATH=src .local/e006/bin/python -m skullid below.jpg side.jpg --length 82
+PYTHONPATH=src .local/torch/bin/python -m skullid below.jpg side.jpg --length 82
 ```
 
-It finds the skull in each photograph, works out the view by itself, ignores the length if you leave it out, and prints the best species with its family. A length that is badly wrong does more harm than none. This needs the encoder and the fitted model, which stay local because they build on photographs we may not share. See [E017](experiments/E017-tuning/README.md) for how to rebuild them.
+It finds the skull in each photograph, works out the view by itself, ignores the length if you leave it out, and prints the best species with its family. A length that is badly wrong does more harm than none. This needs the encoder and the fitted model, which stay local because they build on photographs we may not share. See [E018](experiments/E018-scarce/README.md) for how to rebuild them.
 
 ## Get started
 
