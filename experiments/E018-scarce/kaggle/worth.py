@@ -31,7 +31,8 @@ unit = lambda x: x / np.linalg.norm(x, axis=-1, keepdims=True).clip(1e-6)  # noq
 find = lambda name: sorted(glob.glob(f"/kaggle/input/**/{name}", recursive=True))  # noqa: E731
 where, listed = index("/kaggle/input"), sorted(SPECIES)
 truth = json.load(open(find("truth.json")[0]))
-pictures = sorted(n for n in where if n.startswith("ways2/"))
+grounds = tuple(f"-{g}." for g in SETTINGS.get("grounds", ("own", "other", "unseen", "grey")))  # a slow machine can take some of them
+pictures = sorted(n for n in where if n.startswith("ways2/") and any(g in n for g in grounds))
 worth = {
     r["name"]: r
     for p in find("outline-[0-9]*.csv")

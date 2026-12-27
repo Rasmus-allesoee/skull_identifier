@@ -6154,8 +6154,38 @@
   }
  },
  "ground-a": {
+  "machine": "gpu",
+  "hours": 1,
+  "script": "worth.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "ways2",
+   "table"
+  ],
+  "after": [
+   "outline-ways",
+   "free-a"
+  ],
+  "settings": {
+   "runs": [
+    "free-a"
+   ],
+   "plain": true,
+   "scarce": [
+    "Mustela erminea",
+    "Mustela nivalis",
+    "Mustela putorius",
+    "Martes martes",
+    "Sciurus vulgaris"
+   ]
+  }
+ },
+ "ground-other": {
   "machine": "cpu",
-  "hours": 6,
+  "hours": 5,
   "script": "worth.py",
   "modules": [
    "skullbench",
@@ -6181,6 +6211,9 @@
     "Mustela putorius",
     "Martes martes",
     "Sciurus vulgaris"
+   ],
+   "grounds": [
+    "other"
    ]
   }
  },

@@ -268,6 +268,8 @@ only in grey. The plain middle of their similarities has the best mean so far, 0
 - This was thought of after seeing that the plain pair lost the scarce finds, on the same finds that judge it. It scores 0.835, 1,851 right and 17 of 44. Only the locked test can say whether it holds.
 - *ground-a* describes the pictures of the ground test with the first long run once more, this time keeping the vectors. The pair is frozen if it names at least 211 of the 304 on another finder's ground.
   Otherwise the grey model is frozen alone.
+  It was cut off at 1:31 on 27 December by the six hours it had been given, before anything was named. It now runs on a graphics card, and *ground-other* describes the 304 deciding pictures
+  alone on a processor. Whichever comes back first is judged by the same rule.
 - *grey-final* and *colour-final* repeat the two long runs with the development finds as teachers, 3.4 GPU hours each of the 14 left.
 - The locked test is opened once. The pair or the grey model, whichever is frozen, is compared with E017. The other one and the colour model are named in the same go and reported, and they change nothing.
 - An arm of arms-2 that comes back before the freeze replaces the grey half only if the pair gains a full point of the mean with it and keeps 14 of 44.
