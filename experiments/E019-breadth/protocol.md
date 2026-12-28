@@ -126,3 +126,11 @@ The new naming step is confirmed if, with the country, the first name is right f
 
 **Blair's pictures are not dropped if the quick test fails, 28 December.** The owner wants them used, and the quick test only shows what the naming step can learn while the encoders stay as they are. Whatever it says, the photographs and renderings of all sixteen species also get their own arm in the training after 2 January, where the encoders learn from them too.
 They stay in the shipped model if that arm is at least as good on the development finds as the one without them.
+
+**3D skulls on Sketchfab, searched to the end on 28 December, 16:39.** 2,462 searches, one for each genus of living mammals and each kind of animal with "skull" and "cranium", gave 2,969 downloadable models. [Every model](../../results/E019/models3d.csv)
+
+- 907 are named after one species and look by their words like a natural skull, 304 species in all without our own. 203 of these are on our list and 101 are new to it, 70 have three models or more. They weigh 50 GB. A further 1,088 name no species, such as "deer skull", and would have to be looked at one by one.
+- Of 96 random ones 81 show a skull of the species that the words say. The others were an axe, a chandelier, three lower jaws, two whole skeletons, a sketch, an x-ray and the like. Filters now catch ten of these. Every model has to be looked at before it teaches.
+- **256 are marked by their makers as not to be used for AI and stay out.** That is a direct no, unlike a licence that is silent about it. Our owner's six stay out as well, since they are the private test.
+- Common animals have the most models, dog 62, cat 43 and wolf 29. Scans of the Mammal Research Institute of Poland and of museums in Wyoming, Rhode Island and La Rochelle hold most of the rare ones. Many Polish scans are grey, which only the colour half of the pair would notice.
+- Downloading needs a token of the owner. That waits until the test with Blair's renderings says how to use them.
