@@ -2,6 +2,7 @@
 
 For the development pair every arm is scored at home from what is stored here, one score per name for each development find. For the pair that is shipped only the chosen arm is
 learned, and its layer is kept. Nobody from the locked test teaches, with any photograph.
+An arm may name which kinds of a job teach, such as {"kinds": {"blair-see": ["photos"]}}, and as which world they count.
 """
 
 import csv
@@ -47,18 +48,29 @@ def held(run):
     return rows, x[keep]
 
 
-def more(run):
+def more(run, arm):
     """The new finds as the same encoder saw them. While progress is measured, nobody who measures it may teach, since many of these are further pictures of the same skull."""
     not_these = set(away["locked"]) | (set() if run.endswith("-final") else set(away["check"]))
     rows, x = [], []
     for job in SETTINGS["more"]:
+        kinds = arm.get("kinds", {}).get(job)
+        if kinds == []:
+            continue
         folder = os.path.dirname(
             next(p for p in find("names.json") if f"/skull-{job}/all/" in p)
         )
         names = json.load(open(f"{folder}/names.json"))
         some, y = [about[n] for n in names], both(folder, f"{run}-")
-        keep = [i for i, r in enumerate(some) if r["who"] not in not_these]
-        rows += [dict(some[i], role="teach", reviewed="0") for i in keep]
+        keep = [
+            i
+            for i, r in enumerate(some)
+            if r["who"] not in not_these and (kinds is None or r["kind"] in kinds)
+        ]
+        world = arm.get("world", {}).get(job)
+        rows += [
+            dict(some[i], role="teach", reviewed="0", world=world or some[i]["world"])
+            for i in keep
+        ]
         x.append(y[keep])
     return rows, np.concatenate(x)
 
@@ -66,7 +78,7 @@ def more(run):
 def learned(run, arm):
     rows, x = held(run)
     if arm.get("more", 1):
-        new, y = more(run)
+        new, y = more(run, arm)
         known = Counter(r["label"] for r in rows if r["role"] == "teach") + Counter(
             r["label"] for r in new
         )

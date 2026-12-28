@@ -116,13 +116,22 @@ json.dump(
     dict(names=[n for n, c in zip(names, check, strict=True) if c]),
     open("/kaggle/working/checked.json", "w"),
 )
+
+
 def looked(eye):
     """One vector per photograph from one eye, whole skull and close-ups together."""
     model = gpu.visual(eye["encoder"], eye["size"])
     if eye.get("run"):  # one half of the pair with four windows
         model = tuned(model, of_run("tuned.pt", eye["run"]), 1.0)
-        return unit(described(eye["encoder"], model, Close(eye["grey"]), eye["size"], True, eye["batch"]).sum(1))
-    first, names[:] = list(names), names[:64]  # a few photographs first, so that a fault costs seconds
+        return unit(
+            described(
+                eye["encoder"], model, Close(eye["grey"]), eye["size"], True, eye["batch"]
+            ).sum(1)
+        )
+    first, names[:] = (
+        list(names),
+        names[:64],
+    )  # a few photographs first, so that a fault costs seconds
     try:
         described(eye["encoder"], model, Look(), eye["size"], False, eye["batch"])
     finally:

@@ -505,5 +505,256 @@
    "keep": true,
    "long": 800
   }
+ },
+ "blair-see": {
+  "machine": "gpu",
+  "hours": 1,
+  "script": "blair_see.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [],
+  "after": [
+   "blair-keep",
+   "free-gap",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1",
+   "free-a",
+   "grey",
+   "gap-grey",
+   "colour-final",
+   "grey-final"
+  ],
+  "settings": {
+   "each": 5,
+   "trust": 0.3,
+   "runs": {
+    "free-a": false,
+    "grey": true,
+    "gap-grey": true,
+    "colour-final": false,
+    "grey-final": true
+   }
+  }
+ },
+ "blair-gap": {
+  "machine": "cpu",
+  "hours": 6,
+  "script": "refit.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/wide.py",
+   "skullbench/sides.py",
+   "skullbench/common.py",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds",
+   "blair-see",
+   "gap-grey"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv",
+    "blair.csv"
+   ],
+   "more": [
+    "more-finds",
+    "blair-see"
+   ],
+   "runs": [
+    "gap-grey"
+   ],
+   "arms": {
+    "none": {
+     "more": 0
+    },
+    "photos": {
+     "kinds": {
+      "more-finds": [],
+      "blair-see": [
+       "photos"
+      ]
+     }
+    },
+    "even": {
+     "kinds": {
+      "more-finds": [],
+      "blair-see": [
+       "even"
+      ]
+     }
+    },
+    "found": {
+     "kinds": {
+      "more-finds": [],
+      "blair-see": [
+       "found"
+      ]
+     }
+    },
+    "found-as-finds": {
+     "kinds": {
+      "more-finds": [],
+      "blair-see": [
+       "found"
+      ]
+     },
+     "world": {
+      "blair-see": "finds"
+     }
+    },
+    "photos-found": {
+     "kinds": {
+      "more-finds": [],
+      "blair-see": [
+       "photos",
+       "found"
+      ]
+     }
+    }
+   }
+  }
+ },
+ "blair-free-a": {
+  "machine": "cpu",
+  "hours": 6,
+  "script": "refit.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/wide.py",
+   "skullbench/sides.py",
+   "skullbench/common.py",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds",
+   "blair-see"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv",
+    "blair.csv"
+   ],
+   "more": [
+    "more-finds",
+    "blair-see"
+   ],
+   "runs": [
+    "free-a"
+   ],
+   "arms": {
+    "photos": {
+     "kinds": {
+      "blair-see": [
+       "photos"
+      ]
+     }
+    },
+    "found": {
+     "kinds": {
+      "blair-see": [
+       "found"
+      ]
+     }
+    },
+    "photos-found": {
+     "kinds": {
+      "blair-see": [
+       "photos",
+       "found"
+      ]
+     }
+    }
+   }
+  }
+ },
+ "blair-grey": {
+  "machine": "cpu",
+  "hours": 6,
+  "script": "refit.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/wide.py",
+   "skullbench/sides.py",
+   "skullbench/common.py",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds",
+   "blair-see"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv",
+    "blair.csv"
+   ],
+   "more": [
+    "more-finds",
+    "blair-see"
+   ],
+   "runs": [
+    "grey"
+   ],
+   "arms": {
+    "photos": {
+     "kinds": {
+      "blair-see": [
+       "photos"
+      ]
+     }
+    },
+    "found": {
+     "kinds": {
+      "blair-see": [
+       "found"
+      ]
+     }
+    },
+    "photos-found": {
+     "kinds": {
+      "blair-see": [
+       "photos",
+       "found"
+      ]
+     }
+    }
+   }
+  }
  }
 }
