@@ -756,5 +756,56 @@
     }
    }
   }
+ },
+ "crops-new": {
+  "machine": "cpu",
+  "hours": 4,
+  "script": "../../E017-tuning/kaggle/crops.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/common.py",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-new",
+   "tools"
+  ],
+  "settings": {
+   "picks": "new-picks.csv",
+   "part": 0,
+   "parts": 1,
+   "most": 1000000,
+   "threads": 24,
+   "long": 672
+  }
+ },
+ "new-finds": {
+  "machine": "gpu",
+  "hours": 2.5,
+  "script": "more.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-new"
+  ],
+  "after": [
+   "crops-new",
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final"
+  ],
+  "settings": {
+   "rows": "new.csv",
+   "runs": {
+    "colour-final": false,
+    "grey-final": true,
+    "free-a": false,
+    "grey": true
+   }
+  }
  }
 }
