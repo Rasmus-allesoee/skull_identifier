@@ -207,3 +207,16 @@ The arms with renderings of blair-gap are therefore void. The arm with photograp
 
 **The next unseen test is drawn, 28 December, 20:25, before anything of the January training exists.** Nobody is left whom no model learned from, apart from the raccoons and deer of the last search. So people with at most three photographs stop teaching, 1,424 photographs in all. aside.py drew 779 finds of 201 species from as many people, with northern species from Europe first. 18 were left out by eye, such as lower jaws, teeth alone, a coin and a finger.
 The encoders of January start from their public weights and never meet these people. The shipped pair has met them, so on this set it cannot be the rival. It is compared on the development finds.
+
+**The next unseen test is locked, 28 December, 20:33.** world-finds-v2 holds 761 finds of 200 species from 761 people, 261 of them northern. Three have no place. The list of people who may never teach now has 1,148 names. The copy on Kaggle is still the old one, so it must be renewed before the January training.
+
+**Blair's photographs with the current pair, 28 December, 20:36.** The development pair knows the fox from finds. Its naming step learned the photographs beside the left-out finds, which count half as in the arm *half*. [Table](../../results/E019/sixteen.csv)
+
+| Right first name, whole list with the place | Without | With the photographs |
+| --- | ---: | ---: |
+| Finds of the sixteen species, of 283 | 233 | 226 |
+| Northern finds, of 2,078 | 1,780 | 1,764 |
+| All others, of 806 | 411 | 411 |
+
+- **The photographs do not join the naming step.** They had to win 6 of the 283 and lose 7, all of them foxes. Museum pictures help a species that has no finds and cost one that has them.
+- Only 283 finds and ten of the sixteen species can be measured here, and two thirds of these finds are foxes. The renderings are tested in the same way once they are cut out.

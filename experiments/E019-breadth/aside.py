@@ -90,6 +90,9 @@ def lock():
     from skullbench import sets
 
     leads = {str(r["id"]): r for r in map(json.loads, open("runs/E017/leads.jsonl"))}
+    # The raccoons and deer of the last search are not among the leads, GBIF knows where they lay
+    number = {r["name"]: r["record"] for r in csv.DictReader(open("runs/E019/upload/new/new.csv"))}
+    bones = {r["catalogNumber"]: r for r in map(json.loads, open("runs/E019/place/bones.jsonl"))}
     some, records, images = list(csv.DictReader(open(OUT / "aside.csv"))), [], {}
     with tarfile.open("runs/E019/looks-aside/looks-0.tar") as tar:
         for i, r in enumerate(some, 1):
@@ -98,10 +101,14 @@ def lock():
             photo = Path(r["name"]).stem
             key = f"20-w{len(records) + 1:04}{r['view'][0]}"
             images[key] = Image.open(io.BytesIO(tar.extractfile(r["name"]).read())).convert("RGB")
-            lead = leads.get(photo, {})  # the raccoons and deer of GBIF are not among the leads
+            lead = leads.get(photo)
+            if not lead:
+                b = bones[number[r["name"]]]
+                at = [b["decimalLatitude"], b["decimalLongitude"]]
+                lead = dict(record=b["catalogNumber"], created=(b["eventDate"] or "")[:10], where=at if at[0] is not None else None)
             records.append(
                 dict(key=key, label=r["label"], view=r["view"], quality="", source="iNaturalist", kind="find", url=f"https://www.inaturalist.org/photos/{photo}", id=photo, name=r["name"],
-                     record=lead.get("record", ""), finder=r["who"], date=lead.get("created", ""), place=lead.get("where", ""), pixels=digest(images[key].tobytes()))
+                     record=lead["record"], finder=r["who"], date=lead["created"], place=lead["where"], pixels=digest(images[key].tobytes()))
             )  # fmt: skip
     path = Path("runs/E019/upload/away/away.json")
     away = json.loads(path.read_text())

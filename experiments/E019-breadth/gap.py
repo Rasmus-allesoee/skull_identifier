@@ -1,7 +1,8 @@
 """Do Blair's photographs and renderings bring back the foxes that an encoder never saw as finds?
 
 Reads what kaggle/refit.py stored for gap-grey, whose teachers hold no find of a fox, badger or stone marten, and names the development finds among the 33 northern mammals.
-gap.py FOLDER...   writes results/E019/gap.csv
+gap.py FOLDER...      writes results/E019/gap.csv
+gap.py pair ARM...    does the same for the development pair with all finds, against the arm half, and writes results/E019/sixteen.csv
 Run with PYTHONPATH=src .local/museum/bin/python
 """
 
@@ -51,5 +52,42 @@ def main(*folders):
         w.writerows(out)
 
 
+def pair(*arms, few=20):
+    """What the pair gains on the sixteen species of Blair and loses elsewhere, among the 33 and in the whole world with the place."""
+    from mistakes import Bench
+    from place import HOME
+    from thin import Arm
+
+    sixteen = {r["label"] for r in csv.DictReader(open("runs/E019/blair-see/blair.csv"))}
+    b = Bench()
+    with np.load(HOME / "seen-every.npz") as z:
+        seen = {k: z[k] for k in z}
+    rows = seen["rows"]
+    truth, finds = b.truth[rows], b.finds[rows]
+    theirs, north, out = np.isin(truth, list(sixteen)), np.isin(truth, list(SPECIES)), []
+    for arm in ("half", *arms):
+        a = Arm("runs/E019/thin", f"{arm}@{few}", seen, rows)
+        k, s = a.pair(np.isin(a.names, list(SPECIES)))
+        short = k[s.argmax(1)] == truth
+        k, s = a.pair(np.ones(len(a.names), bool))
+        plain, placed = (k[v.argmax(1)] == truth for v in (s, s + a.place(np.ones(len(k), bool))))
+        row = dict(arm=arm, northern_33=int(short[finds & north].sum()))
+        for name, hit in dict(alone=plain, place=placed).items():
+            row |= {
+                f"sixteen_{name}": int(hit[finds & theirs].sum()),
+                f"northern_{name}": int(hit[finds & north].sum()),
+                f"rest_{name}": int(hit[finds & ~north & ~theirs].sum()),
+            }
+        out.append(row)
+        print(*(f"{x}={v}" for x, v in row.items()), flush=True)
+        each = {x: int(placed[finds & (truth == x)].sum()) for x in sorted(sixteen)}
+        print("  ", {x: f"{v}/{int((finds & (truth == x)).sum())}" for x, v in each.items()})
+    print("finds:", int((finds & theirs).sum()), "of the sixteen,", int((finds & north).sum()), "northern,", int((finds & ~north & ~theirs).sum()), "others")  # fmt: skip
+    with open("results/E019/sixteen.csv", "w", newline="") as f:
+        w = csv.DictWriter(f, list(out[0]), lineterminator="\n")
+        w.writeheader()
+        w.writerows(out)
+
+
 if __name__ == "__main__":
-    main(*sys.argv[1:])
+    pair(*sys.argv[2:]) if sys.argv[1] == "pair" else main(*sys.argv[1:])
