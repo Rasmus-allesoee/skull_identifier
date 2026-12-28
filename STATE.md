@@ -13,7 +13,7 @@ suggestions and a calibrated higher-taxon fallback.
 - **Confirmed on people whom no model ever saw.** On world-finds-v1, 435 finds of 143 species, the first name is right for 275 with only the country and 312 at the exact place, where the version before had 218 and 239. When it speaks it is right 89 and 92% of the time. The gain came from 7,663 finds that had been left out, taught to the naming step alone.
 - **Depth decides.** Names with 100 teaching finds or more are right for 76% of unseen finds with only a country, with ten to 29 for half, with one or two for hardly any.
 - **Two opinions on where the skull is.** A small and a large model each draw a box, and where they differ both places are looked at. On 1,731 whole photographs of finds 1,035 are right instead of 993, chosen on half of the finders and gaining 2.4 points on the other half.
-- **Renderings of 3D skulls look promising.** They bring back 23 or 24 of the 188 hidden foxes, Blair's photographs 9. The renderings had not been cut out properly, so the repeat (blair-cut, blair-gap-cut) decides. With the pair, which knows finds of foxes, the photographs cost 7 of 283 and stay out of the naming step.
+- **Renderings of 3D skulls stand in for missing finds.** Five scanned foxes bring back 25 of the 90 hidden foxes that the encoder got wrong, Blair's photographs 9, and no other animal pays in sum. For the pair, which knows finds of foxes, both cost a little, 229 and 226 of 283 against 233. So they teach names with few or no finds, and stay out of the naming step for the rest.
 - **Real measurements keep most of the gain.** 175 lengths that people wrote beside their record lie within 12% of the typical one when measured, 17% when guessed. A ruler still gives 3.9 of the 4.7 points that made-up lengths promised.
 - [E018](experiments/E018-scarce/README.md) · On 396 photographs from new collections the pair names 86% of species on average, E017 77%. On 275 new finds it is level, 215 against 218 right. D019.
 - **The background hardly matters any more.** On another finder's ground 243 of 304 finds are right and 256 on their own. E017 gets 169 and 252.
@@ -33,14 +33,14 @@ suggestions and a calibrated higher-taxon fallback.
 
 ## Setup and data
 
-- No spend. Kaggle has about 2 of 30 GPU hours and 17.6 TPU hours until 2 January 2027 01:00. About 13 GiB free on the Mac.
+- No spend. Kaggle has 1.6 of 30 GPU hours and 17.6 TPU hours until 2 January 2027 01:00. About 13 GiB free on the Mac.
 - `python -m skullid PHOTO [PHOTO...] [--place Denmark] [--length MM] [--rough] [--box L,T,R,B]` names one skull, about two minutes for two photographs with loading. `--place photo` reads the place from a phone picture. The default is
   runs/models/world-pair.npz and the table runs/models/places.npz with bioclip25-colour.onnx and bioclip25-grey.onnx in runs/weights, 1.3 GB each. `--model runs/models/north-33-tuned.npz` runs E017 in 23 seconds.
 - Run it with .local/torch and PYTHONPATH=src, since the outline needs torch. Use .venv for make check and .local/museum for scoring stored vectors.
 - src/skullid/ has the recipe, the command and the pinned encoders. src/skullbench/ has locked sets, scoring (wide.py), museum crops without
   cards (cards.py), new grounds (ground.py), sheets for judging crops (look.py), the owner's test (own.py), words for a table (tell.py) and Kaggle (cloud.py).
 - `.local/cloud18 run|status|log|get|quota` controls the jobs in experiments/E018-scarce/kaggle, `.local/push18 JOB...` starts them in turn and `.local/wait18 JOB N` waits and fetches. Run heavy work there.
-- **Jobs of E019** use `.local/cloud19`, `.local/push19` and `.local/wait19` and lie in experiments/E019-breadth/kaggle. Running or queued on 28 December, 21:10: blair-cut (graphics card), then blair-gap-cut, blair-cut-free-a and blair-cut-grey, and sort-3.
+- **Jobs of E019** use `.local/cloud19`, `.local/push19` and `.local/wait19` and lie in experiments/E019-breadth/kaggle. Running on 28 December, 22:40: sort-3, until about midnight.
 - The private Kaggle datasets hold every crop, outline, empty ground and teaching table. Keep them, storage is free.
 - Cards with confounds: [references](datasets/naturalis-palatal.md) ·
   [panel](datasets/independent-palatal.md) · [confirmation](datasets/confirm-fox-squirrel.md) ·
@@ -64,7 +64,7 @@ Place, length and careful answers are done and shipped, see the [protocol](exper
 1. The left-out finds have taught the naming step and the pair with 834 mammals is the default. The version before is kept as runs/models/world-pair-e18.npz.
 2. A better eye is settled. DINOv3 as a third voice gains 0.7 points and close windows on teeth nothing, so neither joins. DINOv3-L is the first choice for the small fast model.
 3. sort-0 to sort-3 pick the skulls among 36,165 new photographs, nearly all white-tailed deer, raccoon, opossum and mule deer. 9,417 of three quarters are cropped and passed a look at 96, for the January training. sort-3 is the last quarter. Then `more.py picked` and crops-new again.
-4. blair-gap-cut tells whether clean renderings bring back hidden foxes (`gap.py`), and blair-cut-free-a and blair-cut-grey what they do for the pair (`gap.py pair found photos-found`). Photographs and renderings get an arm of their own in the next training in any case. Sketchfab has 907 more usable models of 304 species, see [models3d.csv](results/E019/models3d.csv).
+4. Blair's pictures are scored, see above. They get an arm of their own in the next training in any case. **Sketchfab is next**, 907 usable models of 304 species, see [models3d.csv](results/E019/models3d.csv). It waits for the owner's token in ~/.skull/sketchfab, which is never printed. Thin and new names first, close relatives rendered alike, every model looked at before it teaches.
 
 The owner has accepted the licence of DINOv3, and timm/vit_large_patch16_dinov3.lvd1689m needs no form.
 

@@ -236,3 +236,33 @@ The encoders of January start from their public weights and never meet these peo
 - What it says when it is sure stays as right as before, 92.2% against 91.7%, for slightly more finds.
 - **It is in the tool.** The model file asks for it with *second_box*, and older files look once as before. The two places of one photograph count as half a photograph each, so they make nobody surer. It costs one more outline per photograph, about nine seconds on the Mac, and twelve more looks for one photograph in five.
 - The peccary whose eye socket was cropped is now named first, with 42%. The bad crop still counts as half, so the tool calls itself unsure there.
+
+**The hidden foxes with clean renderings, 28 December, 22:25. Rule 1 holds.** The skulls are now cut out of their ground. All 96 random pictures on even ground and all 96 on the grounds of finds show one whole skull with a clean edge. [Every arm](../../results/E019/gap.csv)
+
+| Teachers added for all sixteen species | Fox, of 188 | Won and lost | Badger, of 122 | All other finds right, of 1,947 |
+| --- | ---: | ---: | ---: | ---: |
+| None | 98 | | 99 | 1,450 |
+| Blair's photographs | 107 | | 94 | 1,450 |
+| Renderings on even ground | 120 | 25 and 3 | 93 | 1,449 |
+| **Renderings on the grounds of finds** | **123** | 27 and 2 | 93 | 1,450 |
+| The same, counted as finds | 124 | 27 and 1 | 100 | 1,448 |
+| Photographs and renderings | 113 | 17 and 2 | 93 | 1,449 |
+
+- The rule asked for at least 20 more foxes than nothing and for more than the photographs bring. Renderings bring 22 to 26 and beat the photographs in every form (20 won, 4 lost). Nobody else pays for it in sum, but ten animals are wrongly called fox where five were.
+- **Five fox skulls did this,** seen from every side. So a scan is worth far more than one photograph, and a species with a few scans and no finds has much to gain.
+- It is one species, one half of the pair and a naming step on an encoder that never saw these pictures. 65 foxes are still wrong, nearly all called dog or raccoon dog.
+- Cutting them out properly changed little, one or two foxes. The encoder looks at the skull more than at the ground by now.
+
+**The renderings with the pair, which knows finds of foxes. Rule 2 fails.** [Table](../../results/E019/sixteen.csv)
+
+| Right first name, whole list with the place | Without | Photographs | Renderings | Both |
+| --- | ---: | ---: | ---: | ---: |
+| Finds of the sixteen species, of 283 | 233 | 226 | 229 | 229 |
+| Northern finds, of 2,078 | 1,780 | 1,764 | 1,760 | 1,761 |
+| All others, of 806 | 411 | 411 | 409 | 411 |
+
+- **Neither joins the naming step for species that have finds.** Together the two tests say the same thing as Blair's photographs did. Pictures made for us help where finds are missing and get in the way where they are plenty.
+- **What follows for Sketchfab.** Models teach first of all the names with few or no finds, 101 of them new to the list. Whether renderings also help rich names once the encoders learn from them is the question of the January arm, which Blair's pictures have in any case.
+- Close relatives have to be rendered alike, or "looks rendered" becomes the mark of a species.
+
+**The rules of Sketchfab, read 28 December, 22:35, before asking the owner for a token.** robots.txt closes only /admin, /i and the redirects for phones. The terms forbid collecting content to publish or pass on, which we do not do, and using models marked NoAI, which stay out. The agreement for the interface is written for apps and wants every user signed in with their own account, so downloads run with the owner's token, one at a time. Maker and licence of every model are kept in models3d.csv.
