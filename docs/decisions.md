@@ -143,3 +143,7 @@ finds together, 2,065 against 2,039 of 2,408, and because another background cos
 photograph competes only with species that its own kind of picture holds, and pasted pictures never teach the naming step. The price is about 40 seconds a photograph on the Intel Mac, where E017 takes 12, and fewer strangers refused, 65 against 72%.
 E017 stays as `--model runs/models/north-33-tuned.npz`. Museum skulls alone do not teach finds of a species whose relative finders photograph often, so do not collect more of
 them for that. Revisit when finds of small mustelids exist, or when one model can do the work of both.
+
+**D020 · Breadth counts as much as accuracy** — asked for by the owner on 28 December 2026. The list of 33 northern names came from E014 and was never meant to stay. The encoders of E018 already learned 680 species and
+the tool keeps quiet about 647 of them. A species joins the list when enough teachers from different people exist and unseen photographs show what it costs its relatives, not because it lives in Denmark. Hard species
+such as stoat, weasel and polecat get their share of the work and no more. Report accuracy on the old list, on the new names and over all of them, so that neither goal hides the other. Mammals come first and birds after them.

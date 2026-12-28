@@ -12,7 +12,7 @@ Read STATE.md and check Git status. Follow links relevant to the question.
 Before changing direction, check the experiment index, decisions and docs/lessons.md. Respect
 uncommitted work. Leave the website and other projects untouched unless in scope.
 
-The aim is the strongest honestly evaluated identifier for unfamiliar skulls.
+The aim is the strongest honestly evaluated identifier for unfamiliar skulls, over as many species as the evidence can carry.
 Explain biological and ML tradeoffs in plain language. Challenge assumptions,
 including the current plan. A default is a starting point, never a veto on ideas.
 

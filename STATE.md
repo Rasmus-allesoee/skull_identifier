@@ -47,22 +47,28 @@ suggestions and a calibrated higher-taxon fallback.
 
 ## Next prompt
 
-Start E019. Let the identifier use where a skull was found and how long it is, since the photograph alone is close to its limit. The best model misses one find in seven in development and one in five in the test. A third of those looked at are broken and a third
-could be told by their size.
+Start E019. Make the identifier broad as well as accurate, see D020. The encoders already know 680 species and the tool names 33. A rough probe on development photographs, not tuned and with one rule for the place, scripts in scratch/E019:
 
-First read before training, since the GPU hours only come back on 2 January. Audit the research on few examples per species, on carrying museum pictures over to photographs by the public, on rendered 3D skulls and on teaching one small
-model from two large ones. Rank the ideas by expected gain, cost and what speaks against them in E011 to E018, and name the cheapest test for each.
+| Names allowed | Old 33, right | with the place | among three | New names, right | with the place | among three |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 33 | 87% | 89% | 98% | | | |
+| 101, 30 or more photographs | 75% | 82% | 96% | 65% | 71% | 93% |
+| 279, 10 or more | 72% | 80% | 95% | 56% | 64% | 91% |
 
-One test is already clear. [Blair and others](https://doi.org/10.1371/journal.pone.0329482) lift 85.3 to 95.1% on real photographs by adding renders of 3D scans, all in one studio. Render their 29 red foxes and 30 American mink on the grounds
-of finds, take our finds of fox away and see whether the renders bring back more than the 98 of 188 that museum photographs do. Only then look for 3D stoats, weasels and polecats. Render every close relative the same way, or none.
+First audit the research, before anything is trained. Few examples per species, long lists with close relatives, museum pictures carried over to photographs by the public, rendered 3D skulls, answers that stop at genus or
+family when the species is unsure, and one small model taught by two large ones. Rank the ideas by expected gain for all species, cost and what speaks against them in E011 to E018, and name the cheapest test for each.
 
-Then location. The finds already have coordinates in runs/E017/leads.jsonl, with a mark for Europe. Count how often each of the 33 names and its look-alikes occur per region from open GBIF counts, turn that into a mild prior with a floor, so that an
-imported skull can still win, and test it on the development finds with whole finders and regions left out. Report finds from Europe and Denmark apart from America. Check strangers too, since fishers and North American otters do not live here.
+Then breadth with the place. The finds have coordinates in runs/E017/leads.jsonl. Turn open GBIF counts per region into a mild prior with a floor, so that an imported skull can still win. Find the longest list whose
+gain for new names is worth what the old ones lose, and answer with genus or family where species cannot be told. Test with whole finders and regions left out, Europe apart from the rest. The strangers of all spent sets may teach now.
 
-Then length. Look for finds with a ruler, coin or hand in the picture, measure at least 60 of them by eye and see whether the gain of the simulation holds with real measurements. Let the command ask for a length only when it can change the answer.
+Then length. Measure at least 60 finds with a ruler, coin or hand in the picture by eye and see whether the gain of the simulation holds. Ask for a length only when it can change the answer. New names need typical lengths as well.
 
-Then one more training round on the free Kaggle hours after 2 January. Judge the 6,274 unjudged likely skulls by eye, let them and all spent sets teach, and set 600 finds of whole finders aside before anything is trained. Those
+Then 3D skulls, for as many species as there are. Put all 16 species of [Blair and others](https://doi.org/10.1371/journal.pone.0329482) on Kaggle and collect the models on Sketchfab, whose downloads need the owner's token. Render them on the grounds of finds under
+varied light and angles. Before they teach everything, hide the finds of fox, coyote, skunk, bobcat, black bear and mink and see how much the renders bring back beyond museum photographs. Fox alone stands at 98 of 188. Render close relatives the same way, or none.
+Never let the owner's own models teach, since they show skulls of the private test. They may serve as a further test from all angles.
+
+Then one training round on the free Kaggle hours after 2 January. Judge the 6,274 unjudged likely skulls by eye, let them and all spent sets teach, and set 600 finds of whole finders aside before anything is trained, old and new names both. Those
 have taught E017 and E018, so train the recipe of E018 again without them as the baseline. Try once whether one encoder that sees half of its pictures in grey can do the work of both,
 and whether a small one taught by the pair comes close, since the pair is slow.
 
-Freeze one setting, open the 600 finds once and report every species and view, two photographs, strangers and my own skulls against E018, with and without location and length.
+Freeze one setting, open the 600 finds once and report every species and view, old and new names apart, two photographs, strangers and my own skulls against E018, with and without place and length.
