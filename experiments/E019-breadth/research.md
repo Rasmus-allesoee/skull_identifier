@@ -40,6 +40,21 @@ Finds with a known place. The place is one rough rule without any tuning. Length
 **Family is nearly always right,** 94% on 101 names and 95% with the place. With the place known, a tool that aims at nine right answers in ten and otherwise says genus or family would name a species for 79% of finds, and be right on 89% of those.
 SpeciesNet by Google names one for 83% and is right on 94.5%.
 
+## A general AI does as well as our pair
+
+The rival apps publish no score, and the one that names its engine sends the photograph to a general AI. So we tried one. A fresh Claude Opus 5.6 without access to anything else named 90 development finds, three of each of 30 species from different finders, choosing among our 33 names. [Every answer](../../results/E019/rival.csv)
+
+| Of 90 finds | Our pair | General AI |
+| --- | ---: | ---: |
+| Right | 67 | 67 |
+| Right among three | 85 | 80 |
+| Right family | 87 | 85 |
+| Species with under 60 teaching finds, 27 | 14 | 12 |
+
+- **They fail on different skulls.** Each is right alone on 10. Where both agree, 57 of 64 are right, and one of them is right on 77 of 90.
+- **Joining them is not solved.** One rule fixed before looking, our name when they agree or ours is at least 90% sure and otherwise the name of the AI, gives 69.
+- **What it does not show.** 90 finds cannot see a difference under about ten points. Our settings were chosen on these finds, which favours us. The AI was given the 33 names and took ten minutes, most sheets twice, which no app does. It may have met some of the photographs when it was trained. It saw no place and no length, and neither did ours.
+
 ## What the research says
 
 | Part | What we learned | What it changes |
@@ -88,9 +103,10 @@ A stand-in for idea 4 was tried on stored answers. An untuned encoder that is ri
 | 4 | Mix the weights before and after tuning, 1 hour. Then a close look at the teeth, 1 to 2 hours. Then DINO untuned as a third eye, 1 to 2 hours. Tune one only if it wins | less than half a point for mixed weights, less than one point for the others |
 | 5 | A small network taught by the pair on 40,000 finds, beside the same one taught plainly | more than 3 points behind the pair |
 
+**A sixth joined on the same day.** A general AI is the rival in every later test, with the same place and length as ours, and a partner to try. In a broader study joining a second encoder was usually better, and the one language model that won cost 300 times as much. It would also send the photograph to a paid service, so it can never be the only way to an answer.
+
 **These wait, with the reason.**
 
-- **A language model as judge between the first three.** It gained 6 points for a weak model. In a broader study joining a second encoder was usually better, and the one language model that won cost 300 times as much. Try it if idea 4 fails.
 - **More schooling on unnamed bone pictures.** It gained up to 10 points in new places with 340,000 pictures, on six of the largest graphics cards. We have about 110,000 pictures and one free card.
 - **Small added weights instead of tuning 12 blocks.** Three studies favour them for rare names and new places. It becomes an arm of the next training, not a test of its own.
 - **A border around every species against strangers.** First see how many strangers the longer list turns into names.

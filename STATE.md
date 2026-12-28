@@ -7,6 +7,7 @@ suggestions and a calibrated higher-taxon fallback.
 ## Current evidence
 
 - [E019 audit](experiments/E019-breadth/research.md) · 81 sources and all 284 wrong answers. The right name was second or third in 231, and in 191 the two animals differ in size by a quarter or more. Broken skulls explain little.
+- **A general AI ties with our pair,** 67 of 90 development finds each when it is given our 33 names. They fail on different skulls, and one of the two is right on 77. It is the rival in every later test, D021. [Answers](results/E019/rival.csv)
 - **Place and a ruler together would carry a list of 97 names,** 87% on old names against 75% from the photograph alone. The lengths were made up and the place is one rough rule, so this is a guide and not a result.
 - [E018](experiments/E018-scarce/README.md) · On 396 photographs from new collections the pair names 86% of species on average, E017 77%. On 275 new finds it is level, 215 against 218 right. D019.
 - **The background hardly matters any more.** On another finder's ground 243 of 304 finds are right and 256 on their own. E017 gets 169 and 252.
@@ -69,4 +70,4 @@ Then one training round on the free Kaggle hours after 2 January. Judge the 6,27
 old and new names both. Check their names by eye, since about 16 of the 284 mistakes were faults of the test. Take the skulls of AnimalClue's test part first, about 513 records of 151 species with the file list open, so that the result can be set beside the only published benchmark. Those finds have taught E017 and E018, so train the recipe of E018 again without them as the baseline. Try once whether one encoder that sees half of its pictures in grey can do the work of both,
 whether small added weights do better than tuning 12 blocks, and whether a small network taught by the pair comes within 3 points, since the pair is slow.
 
-Freeze one setting, open the 600 finds once and report every species and view, old and new names apart, two photographs, strangers and my own skulls against E018, with and without place and length.
+Freeze one setting, open the 600 finds once and report every species and view, old and new names apart, two photographs, strangers and my own skulls against E018 and against a general AI that names them blind, with and without place and length.
