@@ -19,7 +19,7 @@ and look-alike from another continent. An idea can only win what its cause holds
 | 6. Knowing when it is unsure | How to stop at genus or family, and how to refuse what is not on the list | 65% of strangers refused, no answer at genus |
 | 7. A better eye | Newer encoders, sharper pictures, teaching on unnamed bone photographs first, and looking at teeth and other parts | BioCLIP 2.5, last 12 of 32 blocks tuned |
 | 8. Small and fast | How to teach one small model by the two large ones, for a website or a phone | About 40 seconds a photograph on this Mac |
-| 9. More photographs | Which open sources hold skulls of species we lack, and which photographs are most worth judging by eye | 680 species, 101 of them with 30 or more |
+| 9. More photographs | Which open sources hold skulls of species we lack, and which photographs are most worth judging by eye | 680 species, 100 of them with 30 or more |
 
 **How a source counts.** The paper itself is read, not only its summary. For each we note what was tested, whether the test had other animals, other photographers and photographs by the public, what the gain was against a fair
 rival, whether code, weights or data are open, and whether anybody repeated it. A gain within one studio is written down as that. Papers behind a paywall go on a list for the owner.
