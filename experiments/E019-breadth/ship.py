@@ -1,6 +1,6 @@
 """Give the pair of E018 the world list. The encoders and directions stay as they are, only what the file knows about the answer grows.
 
-ship.py pack [FOLDER ARM LIMITS LEAST]   writes runs/models/world-pair.npz from the pair, the lengths of sizes.py and the limits of careful.py, and with the
+ship.py pack [FOLDER ARM LIMITS LEAST MARGIN]   writes runs/models/world-pair.npz from the pair, the lengths of sizes.py and the limits of careful.py, and with the
                                    naming step of an arm of kaggle/refit.py instead of that of E018 when one is given
 ship.py check      names the development finds with the shipped code and tables, to see that they do what the experiment did
 Run with PYTHONPATH=src .local/museum/bin/python
@@ -17,7 +17,7 @@ import numpy as np
 from careful import MIX
 
 from skullid.identify import load
-from skullid.species import world
+from skullid.species import SPECIES, world
 
 OLD, NEW = Path("runs/models/north-33-pair.npz"), Path("runs/models/world-pair.npz")
 FINAL = Path("runs/E018/colour-final/final/names.json")
@@ -25,7 +25,7 @@ LIMITS = (0.603, 0.911, 0.58)  # set by careful.py on the first half of the find
 FEW = 60
 
 
-def pack(folder=None, arm=None, limits=None, least=FEW):
+def pack(folder=None, arm=None, limits=None, least=FEW, margin=None):
     today = {k: v[0] for k, v in world().items()}
     if folder:
         count = json.loads((Path(folder) / f"{arm}-grey-final-finds.json").read_text())
@@ -57,6 +57,12 @@ def pack(folder=None, arm=None, limits=None, least=FEW):
             if {f"{i}.{k}" for k in z} != {k for k in held if k.startswith(f"{i}.")}:
                 raise ValueError("The new layer has other parts than the old one")
             held |= {f"{i}.{k}": z[k] for k in z}
+            # Without a place only the northern names answer, and every other name the layer knows speaks for another mammal.
+            learned = {str(k) for k in z["names"]}
+            settings["members"][i]["outside"] = sorted(learned - set(SPECIES))
+    if folder:
+        settings["few"] = [k for k in SPECIES if count.get(k, 0) < int(least)]
+        settings["margin"] = float(margin)
     np.savez_compressed(NEW, settings=json.dumps(settings, sort_keys=True), **held)
     print(
         NEW,

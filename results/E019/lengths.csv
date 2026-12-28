@@ -1,4 +1,5 @@
 species,typical_mm,spread,source
+Abrocoma bennettii,47.8,0.135,body mass
 Acinonyx jubatus,226.0,0.094,literature
 Aepyceros melampus,237.5,0.094,literature
 Aepyprymnus rufescens,72.8,0.094,literature
@@ -31,8 +32,11 @@ Arctocephalus pusillus,310.9,0.143,body mass
 Arctocephalus townsendi,265.2,0.143,body mass
 Arctonyx albogularis,131.2,0.143,body mass
 Arielulus circumdatus,20.9,0.215,body mass
+Artibeus jamaicensis,31.2,0.215,body mass
+Artibeus lituratus,33.9,0.215,body mass
 Arvicola amphibius,38.9,0.135,body mass
 Arvicola destructor,38.9,0.135,body mass
+Arvicola sapidus,46.1,0.135,body mass
 Asellia tridens,22.2,0.215,body mass
 Aselliscus tricuspidatus,16.1,0.215,body mass
 Atelerix algirus,50.0,0.094,literature
@@ -46,6 +50,7 @@ Balaenoptera physalus,1520.4,0.215,body mass
 Bassariscus astutus,75.4,0.094,literature
 Bathyergus suillus,65.6,0.135,body mass
 Bettongia gaimardi,80.3,0.176,body mass
+Bettongia lesueur,77.1,0.176,body mass
 Blarina brevicauda,22.1,0.094,literature
 Blarina carolinensis,21.6,0.099,body mass
 Blastocerus dichotomus,321.3,0.156,body mass
@@ -54,11 +59,13 @@ Bos bonasus,473.9,0.094,literature
 Bos gaurus,556.2,0.156,body mass
 Bos grunniens,487.7,0.156,body mass
 Bos taurus,480.0,0.175,E018
+Boselaphus tragocamelus,415.6,0.094,literature
 Brachyphylla cavernarum,31.5,0.215,body mass
 Bradypus variegatus,77.2,0.094,literature
 Bubalus bubalis,580.0,0.156,body mass
 Budorcas taxicolor,420.6,0.156,body mass
 Cabassous centralis,96.9,0.125,body mass
+Caenolestes condorensis,34.4,0.215,body mass
 Callorhinus ursinus,224.2,0.143,body mass
 Callosciurus notatus,45.4,0.135,body mass
 Callospermophilus lateralis,42.6,0.094,literature
@@ -90,6 +97,7 @@ Cavia tschudii,70.4,0.135,body mass
 Cebus imitator,86.0,0.131,body mass
 Centronycteris maximiliani,26.0,0.215,body mass
 Cephalophorus natalensis,174.7,0.156,body mass
+Cephalophus silvicultor,272.0,0.156,body mass
 Cephalorhynchus hectori,223.4,0.215,body mass
 Ceratotherium simum,758.6,0.12,body mass
 Cercartetus nana,20.2,0.094,literature
@@ -139,8 +147,10 @@ Crocidura russula,20.5,0.099,body mass
 Crocuta crocuta,232.7,0.143,body mass
 Cryptomys hottentotus,34.1,0.135,body mass
 Ctenomys australis,54.6,0.135,body mass
+Ctenomys maulinus,45.8,0.135,body mass
 Ctenomys minutus,36.1,0.135,body mass
 Cuniculus paca,154.7,0.094,literature
+Cuniculus taczanowskii,113.5,0.094,literature
 Cynictis penicillata,65.9,0.143,body mass
 Cynomops abrasus,29.4,0.215,body mass
 Cynomops paranus,21.8,0.215,body mass
@@ -154,6 +164,8 @@ Damaliscus lunatus,338.8,0.156,body mass
 Damaliscus pygargus,289.8,0.156,body mass
 Dasyprocta fuliginosa,111.8,0.094,literature
 Dasyprocta iacki,95.6,0.135,body mass
+Dasyprocta leporina,95.8,0.135,body mass
+Dasyprocta variegata,95.6,0.135,body mass
 Dasypus fenestratus,97.0,0.094,literature
 Dasypus mexicanus,97.0,0.094,literature
 Dasypus novemcinctus,97.0,0.094,literature
@@ -163,6 +175,7 @@ Dasyurus viverrinus,78.0,0.094,literature
 Delphinapterus leucas,565.3,0.215,body mass
 Delphinus delphis,254.2,0.215,body mass
 Dendrohyrax arboreus,85.2,0.094,literature
+Desmodus rotundus,28.9,0.215,body mass
 Diceros bicornis,547.7,0.094,literature
 Diclidurus scutatus,22.5,0.215,body mass
 Didelphis albiventris,86.5,0.094,literature
@@ -170,13 +183,18 @@ Didelphis aurita,99.8,0.094,literature
 Didelphis marsupialis,86.3,0.143,body mass
 Didelphis pernigra,98.9,0.094,literature
 Didelphis virginiana,102.7,0.094,literature
+Dinaromys bogdanovi,31.4,0.135,body mass
+Dipodomys ordii,38.5,0.094,literature
+Dipodomys simulans,33.4,0.135,body mass
 Dolichotis salinicola,79.3,0.094,literature
 Dugong dugon,367.0,0.215,body mass
 Ectophylla macconelli,18.6,0.215,body mass
 Eidolon dupreanum,53.3,0.215,body mass
 Eidolon helvum,51.0,0.215,body mass
+Elephas maximus,844.0,0.215,body mass
 Eliomys quercinus,38.4,0.135,body mass
 Ellobius talpinus,28.6,0.135,body mass
+Ellobius tancrei,31.5,0.135,body mass
 Enhydra lutris,135.8,0.094,literature
 Eothenomys colurnus,23.4,0.135,body mass
 Epomophorus gambianus,42.7,0.215,body mass
@@ -199,8 +217,10 @@ Euphractus sexcinctus,112.9,0.094,literature
 Falsistrellus mordax,26.0,0.215,body mass
 Felis catus,92.0,0.135,E018
 Felis lybica,111.6,0.143,body mass
+Felis nigripes,79.5,0.143,body mass
 Felis silvestris,111.6,0.143,body mass
 Feresa attenuata,314.6,0.215,body mass
+Galago moholi,40.6,0.131,body mass
 Galictis cuja,72.9,0.143,body mass
 Galidia elegans,68.8,0.143,body mass
 Genetta felina,87.2,0.094,literature
@@ -210,6 +230,8 @@ Geomys attwateri,40.9,0.135,body mass
 Geomys bursarius,45.1,0.135,body mass
 Geomys pinetis,48.4,0.094,literature
 Georychus capensis,44.1,0.135,body mass
+Geosciurus inauris,60.2,0.135,body mass
+Gerbilliscus afer,37.3,0.135,body mass
 Giraffa giraffa,586.1,0.156,body mass
 Glaucomys oregonensis,40.4,0.135,body mass
 Glaucomys volans,34.6,0.094,literature
@@ -253,10 +275,12 @@ Hipposideros papua,22.6,0.215,body mass
 Hipposideros ruber,21.0,0.215,body mass
 Hipposideros vittatus,22.6,0.215,body mass
 Histiotus velatus,21.4,0.215,body mass
+Holochilus brasiliensis,41.8,0.135,body mass
 Holochilus chacarius,45.1,0.135,body mass
 Hydrochoerus hydrochaeris,223.0,0.094,literature
 Hydrochoerus isthmius,165.4,0.135,body mass
 Hydromys chrysogaster,54.3,0.094,literature
+Hydropotes inermis,174.8,0.156,body mass
 Hydrurga leptonyx,376.1,0.143,body mass
 Hylochoerus meinertzhageni,376.4,0.156,body mass
 Hyperoodon ampullatus,726.8,0.215,body mass
@@ -267,7 +291,9 @@ Hypsugo savii,18.1,0.215,body mass
 Hystrix africaeaustralis,149.9,0.135,body mass
 Hystrix brachyura,125.9,0.135,body mass
 Hystrix cristata,135.4,0.094,literature
+Ictidomys mexicanus,49.0,0.094,literature
 Ictidomys tridecemlineatus,38.2,0.094,literature
+Ictonyx striatus,63.8,0.094,literature
 Isoodon fusciventer,73.7,0.215,body mass
 Isoodon macrourus,87.7,0.215,body mass
 Kerodon rupestris,68.9,0.094,literature
@@ -299,8 +325,10 @@ Lepus californicus,93.4,0.094,literature
 Lepus capensis,83.5,0.129,body mass
 Lepus corsicanus,87.5,0.129,body mass
 Lepus europaeus,98.0,0.135,E018
+Lepus microtis,80.1,0.129,body mass
 Lepus saxatilis,89.3,0.129,body mass
 Lepus timidus,93.9,0.129,body mass
+Lepus tolai,77.8,0.129,body mass
 Lepus townsendii,92.7,0.094,literature
 Lissonycteris angolensis,35.3,0.215,body mass
 Lonchophylla thomasi,18.7,0.215,body mass
@@ -347,6 +375,7 @@ Martes flavigula,94.3,0.143,body mass
 Martes foina,78.6,0.127,E018
 Martes martes,82.2,0.127,E018
 Mazama americana,209.0,0.094,literature
+Mazama temama,191.8,0.156,body mass
 Megaderma spasma,26.6,0.215,body mass
 Megaptera novaeangliae,1337.0,0.215,body mass
 Megascapheus bottae,40.2,0.094,literature
@@ -364,11 +393,13 @@ Melogale subaurantiaca,78.7,0.143,body mass
 Mephitis macroura,63.8,0.094,literature
 Mephitis mephitis,73.3,0.094,literature
 Mesoplodon grayi,695.5,0.215,body mass
+Microcavia australis,51.0,0.094,literature
 Microtus agrestis,27.7,0.135,body mass
 Microtus arvalis,25.6,0.135,body mass
 Microtus californicus,31.6,0.135,body mass
 Microtus drummondii,28.4,0.094,literature
 Microtus lavernedii,28.2,0.135,body mass
+Microtus lusitanicus,28.2,0.135,body mass
 Microtus montanus,29.2,0.135,body mass
 Microtus oaxacensis,27.9,0.135,body mass
 Microtus ochrogaster,29.1,0.135,body mass
@@ -417,6 +448,7 @@ Myotis mystacinus,14.0,0.127,E018
 Myotis nattereri,18.9,0.215,body mass
 Myotis septentrionalis,19.4,0.215,body mass
 Myotis velifer,20.5,0.215,body mass
+Myotis yumanensis,17.1,0.215,body mass
 Mystacina tuberculata,22.3,0.215,body mass
 Naemorhedus griseus,218.2,0.156,body mass
 Nanonycteris veldkampii,25.7,0.215,body mass
@@ -474,6 +506,7 @@ Nyctinomops laticaudatus,22.3,0.215,body mass
 Nyctinomops macrotis,23.7,0.215,body mass
 Nyctophilus microtis,18.9,0.215,body mass
 Nyctophilus timoriensis,21.2,0.215,body mass
+Ochotona thomasi,40.0,0.129,body mass
 Octodon degus,45.1,0.135,body mass
 Odobenus rosmarus,509.4,0.143,body mass
 Odocoileus hemionus,270.1,0.094,literature
@@ -483,8 +516,10 @@ Ondatra zibethicus,65.0,0.135,E018
 Orcinus orca,837.3,0.215,body mass
 Oreamnos americanus,293.5,0.094,literature
 Oreotragus oreotragus,177.5,0.156,body mass
+Ornithorhynchus anatinus,92.8,0.094,literature
 Orthogeomys grandis,58.0,0.135,body mass
 Orycteropus afer,251.3,0.094,literature
+Oryctolagus algirus,77.9,0.129,body mass
 Oryctolagus cuniculus,77.0,0.15,E018
 Oryx gazella,425.5,0.094,literature
 Oryx leucoryx,310.7,0.094,literature
@@ -496,6 +531,7 @@ Otocolobus manul,99.6,0.143,body mass
 Otocyon megalotis,109.5,0.094,literature
 Otolemur crassicaudatus,67.9,0.131,body mass
 Otomops martiensseni,29.3,0.215,body mass
+Otomys irroratus,38.4,0.135,body mass
 Otomys karoensis,39.9,0.135,body mass
 Otomys unisulcatus,37.2,0.135,body mass
 Otospermophilus variegatus,62.8,0.094,literature
@@ -508,12 +544,14 @@ Pagophilus groenlandicus,285.9,0.143,body mass
 Paguma larvata,109.7,0.143,body mass
 Panthera leo,330.5,0.094,literature
 Panthera onca,218.2,0.094,literature
+Panthera pardus,196.2,0.094,literature
 Panthera uncia,168.5,0.094,literature
 Papio anubis,144.1,0.131,body mass
 Papio cynocephalus,181.8,0.094,literature
 Papio papio,144.7,0.131,body mass
 Papio ursinus,201.0,0.094,literature
 Paradoxurus hermaphroditus,101.0,0.143,body mass
+Parahyaena brunnea,208.8,0.143,body mass
 Paraxerus cepapi,46.2,0.135,body mass
 Pecari tajacu,200.9,0.094,literature
 Pedetes capensis,88.0,0.094,literature
@@ -521,6 +559,7 @@ Pekania pennanti,107.1,0.094,literature
 Penthetor lucasi,29.4,0.215,body mass
 Perameles gunnii,76.1,0.215,body mass
 Perameles nasuta,79.7,0.094,literature
+Perameles pallescens,65.3,0.215,body mass
 Perognathus inornatus,19.5,0.135,body mass
 Perognathus mollipilosus,20.1,0.135,body mass
 Peromyscus aztecus,27.3,0.135,body mass
@@ -540,6 +579,8 @@ Petaurus notatus,46.1,0.176,body mass
 Petrogale assimilis,106.7,0.176,body mass
 Petrogale lateralis,106.4,0.176,body mass
 Petrogale penicillata,119.6,0.176,body mass
+Petrogale rothschildi,106.2,0.176,body mass
+Petromus typicus,46.3,0.135,body mass
 Phacochoerus africanus,309.5,0.094,literature
 Phascogale calurus,33.2,0.141,body mass
 Phascogale tapoatafa,50.4,0.141,body mass
@@ -572,6 +613,7 @@ Potos flavus,76.7,0.094,literature
 Priodontes maximus,189.8,0.125,body mass
 Procapra gutturosa,218.4,0.156,body mass
 Procavia capensis,97.5,0.094,literature
+Procyon cancrivorus,125.3,0.143,body mass
 Procyon lotor,106.3,0.094,literature
 Pronolagus randensis,87.1,0.129,body mass
 Pronolagus rupestris,85.8,0.129,body mass
@@ -582,13 +624,18 @@ Pseudois nayaur,259.4,0.156,body mass
 Pseudorca crassidens,562.8,0.215,body mass
 Pteronotus parnellii,24.9,0.215,body mass
 Pteropus mariannus,60.2,0.215,body mass
+Pteropus poliocephalus,67.8,0.215,body mass
+Pteropus scapulatus,57.1,0.215,body mass
 Pudu puda,146.1,0.094,literature
 Puma concolor,199.0,0.094,literature
 Pusa caspica,231.6,0.143,body mass
 Pusa hispida,240.2,0.143,body mass
 Pygoderma bilabiatum,24.5,0.215,body mass
 Rangifer tarandus,359.5,0.094,literature
+Raphicerus campestris,128.3,0.094,literature
+Raphicerus melanotis,165.5,0.156,body mass
 Rattus fuscipes,39.3,0.135,body mass
+Rattus lutreolus,37.6,0.135,body mass
 Rattus norvegicus,45.0,0.175,E018
 Rattus rattus,40.8,0.135,body mass
 Redunca arundinum,264.6,0.094,literature
@@ -625,6 +672,7 @@ Rhinolophus stheno,19.3,0.215,body mass
 Rhinolophus trifoliatus,23.2,0.215,body mass
 Rhinophylla pumilio,20.4,0.215,body mass
 Rhynchonycteris naso,16.1,0.215,body mass
+Rousettus aegyptiacus,42.6,0.215,body mass
 Rupicapra pyrenaica,222.0,0.156,body mass
 Rupicapra rupicapra,228.5,0.156,body mass
 Rusa timorensis,277.2,0.156,body mass
@@ -636,7 +684,9 @@ Saccopteryx canescens,15.3,0.215,body mass
 Saccopteryx leptura,17.2,0.215,body mass
 Saiga tatarica,236.7,0.156,body mass
 Saimiri macrodon,60.2,0.131,body mass
+Sapajus apella,87.8,0.094,literature
 Sarcophilus harrisii,134.1,0.094,literature
+Sauromys petrophilus,22.8,0.215,body mass
 Scalopus aquaticus,37.7,0.099,body mass
 Scapanus latimanus,34.4,0.099,body mass
 Scapanus occultus,34.3,0.099,body mass
@@ -670,6 +720,7 @@ Sorex ornatus,17.2,0.099,body mass
 Sorex samniticus,19.5,0.099,body mass
 Sorex vagrans,17.8,0.099,body mass
 Sousa chinensis,361.7,0.215,body mass
+Spalax giganteus,47.4,0.135,body mass
 Spalax microphthalmus,57.0,0.135,body mass
 Spermophilus citellus,54.3,0.135,body mass
 Spermophilus major,50.2,0.135,body mass
@@ -679,7 +730,9 @@ Sphaeronycteris toxophyllum,23.6,0.215,body mass
 Spilogale angustifrons,58.5,0.143,body mass
 Spilogale gracilis,55.9,0.094,literature
 Spilogale leucoparia,58.5,0.143,body mass
+Sturnira koopmanhilli,25.3,0.215,body mass
 Sturnira lilium,25.1,0.215,body mass
+Sturnira perla,25.3,0.215,body mass
 Styloctenium wallacei,45.8,0.215,body mass
 Subulo gouazoubira,188.3,0.156,body mass
 Suncus etruscus,13.6,0.099,body mass
@@ -721,6 +774,7 @@ Taxidea taxus,124.9,0.094,literature
 Tayassu pecari,243.6,0.094,literature
 Thomomys talpoides,37.4,0.135,body mass
 Thoopterus nigrescens,35.0,0.215,body mass
+Thrichomys laurentius,50.1,0.135,body mass
 Thryonomys swinderianus,101.8,0.135,body mass
 Thylogale billardierii,105.9,0.094,literature
 Thylogale stigmatica,106.0,0.176,body mass
@@ -736,7 +790,11 @@ Tursiops aduncus,362.1,0.215,body mass
 Tursiops truncatus,362.1,0.215,body mass
 Tylonycteris pachypus,16.1,0.215,body mass
 Tylonycteris robustula,19.4,0.215,body mass
+Urocitellus beldingi,44.6,0.094,literature
+Urocitellus columbianus,52.9,0.094,literature
+Urocitellus elegans,44.6,0.094,literature
 Urocyon cinereoargenteus,114.9,0.094,literature
+Urocyon littoralis,97.6,0.094,literature
 Uroderma bilobatum,23.6,0.215,body mass
 Ursus americanus,263.4,0.094,literature
 Ursus arctos,327.9,0.094,literature
@@ -757,21 +815,25 @@ Vulpes velox,114.0,0.094,literature
 Vulpes vulpes,140.8,0.127,E018
 Vulpes zerda,78.8,0.143,body mass
 Wallabia bicolor,118.5,0.094,literature
+Zaedyus pichiy,65.5,0.094,literature
 Zalophus californianus,288.8,0.143,body mass
 Zalophus wollebaeki,288.8,0.143,body mass
+Zapus montanus,24.8,0.135,body mass
 Ziphius cavirostris,799.6,0.215,body mass
-Andinocervus rufinus,267.2,0.3,relatives
-Bisbalus citus,267.2,0.3,relatives
+Andinocervus rufinus,258.6,0.3,relatives
+Bisbalus citus,258.6,0.3,relatives
 Fukomys damarensis,46.2,0.3,relatives
 Hipposideridae caffer,21.9,0.3,relatives
 Hipposideridae cervinus,21.9,0.3,relatives
+Lupulella adusta,131.6,0.3,relatives
 Macronycteris vittata,21.9,0.3,relatives
 Megascapheus umbrinus,44.1,0.3,relatives
-Menetes berdmorei,60.8,0.3,relatives
-Neopteryx frosti,34.1,0.3,relatives
-Notocitellus annulatus,60.8,0.3,relatives
+Menetes berdmorei,59.3,0.3,relatives
+Neopteryx frosti,36.2,0.3,relatives
+Notocitellus annulatus,59.3,0.3,relatives
 Otospermophilus beecheyi,62.8,0.3,relatives
 Otospermophilus douglasii,62.8,0.3,relatives
-Ozimops planiceps,24.7,0.3,relatives
-Urocitellus richardsonii,60.9,0.3,relatives
-Xerospermophilus tereticaudus,60.9,0.3,relatives
+Ozimops planiceps,24.6,0.3,relatives
+Urocitellus parryii,47.2,0.3,relatives
+Urocitellus richardsonii,47.2,0.3,relatives
+Xerospermophilus tereticaudus,58.8,0.3,relatives
