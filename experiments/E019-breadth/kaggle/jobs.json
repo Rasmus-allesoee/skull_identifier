@@ -664,21 +664,9 @@
       "blair-see": [
        "photos"
       ]
-     }
-    },
-    "found": {
-     "kinds": {
-      "blair-see": [
-       "found"
-      ]
-     }
-    },
-    "photos-found": {
-     "kinds": {
-      "blair-see": [
-       "photos",
-       "found"
-      ]
+     },
+     "trust": {
+      "more-finds": 0.5
      }
     }
    }
@@ -722,21 +710,9 @@
       "blair-see": [
        "photos"
       ]
-     }
-    },
-    "found": {
-     "kinds": {
-      "blair-see": [
-       "found"
-      ]
-     }
-    },
-    "photos-found": {
-     "kinds": {
-      "blair-see": [
-       "photos",
-       "found"
-      ]
+     },
+     "trust": {
+      "more-finds": 0.5
      }
     }
    }
@@ -956,6 +932,255 @@
    "arms": {
     "half": {
      "trust": 0.5
+    }
+   }
+  }
+ },
+ "blair-cut": {
+  "machine": "gpu",
+  "hours": 1,
+  "script": "blair_see.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [],
+  "after": [
+   "blair-keep",
+   "free-gap",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1",
+   "free-a",
+   "grey",
+   "gap-grey",
+   "colour-final",
+   "grey-final"
+  ],
+  "settings": {
+   "each": 5,
+   "trust": 0.3,
+   "runs": {
+    "free-a": false,
+    "grey": true,
+    "gap-grey": true,
+    "colour-final": false,
+    "grey-final": true
+   },
+   "kinds": [
+    "renders"
+   ]
+  }
+ },
+ "blair-gap-cut": {
+  "machine": "cpu",
+  "hours": 6,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds",
+   "blair-see",
+   "gap-grey",
+   "blair-cut"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv",
+    "blair.csv"
+   ],
+   "more": [
+    "more-finds",
+    "blair-see",
+    "blair-cut"
+   ],
+   "runs": [
+    "gap-grey"
+   ],
+   "arms": {
+    "even": {
+     "kinds": {
+      "more-finds": [],
+      "blair-see": [],
+      "blair-cut": [
+       "even"
+      ]
+     }
+    },
+    "found": {
+     "kinds": {
+      "more-finds": [],
+      "blair-see": [],
+      "blair-cut": [
+       "found"
+      ]
+     }
+    },
+    "found-as-finds": {
+     "kinds": {
+      "more-finds": [],
+      "blair-see": [],
+      "blair-cut": [
+       "found"
+      ]
+     },
+     "world": {
+      "blair-cut": "finds"
+     }
+    },
+    "photos-found": {
+     "kinds": {
+      "more-finds": [],
+      "blair-see": [
+       "photos"
+      ],
+      "blair-cut": [
+       "found"
+      ]
+     }
+    }
+   }
+  }
+ },
+ "blair-cut-free-a": {
+  "machine": "cpu",
+  "hours": 6,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds",
+   "blair-see",
+   "blair-cut"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv",
+    "blair.csv"
+   ],
+   "more": [
+    "more-finds",
+    "blair-see",
+    "blair-cut"
+   ],
+   "runs": [
+    "free-a"
+   ],
+   "arms": {
+    "found": {
+     "kinds": {
+      "blair-see": [],
+      "blair-cut": [
+       "found"
+      ]
+     },
+     "trust": {
+      "more-finds": 0.5
+     }
+    },
+    "photos-found": {
+     "kinds": {
+      "blair-see": [
+       "photos"
+      ],
+      "blair-cut": [
+       "found"
+      ]
+     },
+     "trust": {
+      "more-finds": 0.5
+     }
+    }
+   }
+  }
+ },
+ "blair-cut-grey": {
+  "machine": "cpu",
+  "hours": 6,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds",
+   "blair-see",
+   "blair-cut"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv",
+    "blair.csv"
+   ],
+   "more": [
+    "more-finds",
+    "blair-see",
+    "blair-cut"
+   ],
+   "runs": [
+    "grey"
+   ],
+   "arms": {
+    "found": {
+     "kinds": {
+      "blair-see": [],
+      "blair-cut": [
+       "found"
+      ]
+     },
+     "trust": {
+      "more-finds": 0.5
+     }
+    },
+    "photos-found": {
+     "kinds": {
+      "blair-see": [
+       "photos"
+      ],
+      "blair-cut": [
+       "found"
+      ]
+     },
+     "trust": {
+      "more-finds": 0.5
+     }
     }
    }
   }

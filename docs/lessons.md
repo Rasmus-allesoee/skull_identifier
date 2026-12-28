@@ -151,3 +151,4 @@ Keep only findings that change how we work. Revise when stronger evidence arrive
 - **Read the project's own notes before searching outside.** The closest published test was named on our source register since E001 and three rounds of searching missed it. [E019](../experiments/E019-breadth/research.md)
 - **Judge a sample before a big download.** Records marked dead looked like 160,000 leads and held 1 skull in 288. [E019](../experiments/E019-breadth/research.md)
 - **Give a slow job twice the time you think it needs.** One was cut off at two thirds after six hours. [E018](../experiments/E018-scarce/README.md)
+- **Look at what the encoder gets, not only at the raw pictures.** The renderings were judged good, but the step after them cut nothing out and the next job had already begun. A job that makes pictures should stop itself when its outlines cannot be used. [E019](../experiments/E019-breadth/protocol.md)

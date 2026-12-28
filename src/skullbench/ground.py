@@ -12,7 +12,7 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageOps, ImageStat
 
 from skullbench.paste import warp
 from skullid.crop import CLOSE
-from skullid.looks import AGREE, SURE, alone, greyed, levelled, outline, usable, views
+from skullid.looks import AGREE, SURE, alone, greyed, largest, levelled, outline, usable, views
 
 __all__ = (
     "alone",
@@ -41,6 +41,23 @@ def believed(row):
         and float(row["biggest"]) > ONE
         and float(row.get("agree", 1)) > AGREE
     )
+
+
+def keyed(im, far=7, least=40):
+    """Outline of a rendered skull that lies on one flat colour, found from the edge of the picture.
+
+    Shaded bone may have the colour of the ground too, but never flat over an area, so only flat areas of at least this many pixels are ground.
+    """
+    from scipy import ndimage as nd
+
+    a = np.asarray(im.convert("RGB"), np.float32)
+    edge = np.concatenate([v.reshape(-1, 3) for v in (a[:4], a[-4:], a[:, :4], a[:, -4:])])
+    flat = np.abs(nd.uniform_filter(a, (3, 3, 1)) - np.median(edge, 0)).max(-1) < far
+    marks, _ = nd.label(flat)
+    size = np.bincount(marks.ravel())
+    size[0] = 0
+    bone = nd.binary_erosion(largest((size < least)[marks]))  # the filter widened it by a pixel
+    return Image.fromarray((bone * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.7))
 
 
 def tint(im, alpha):

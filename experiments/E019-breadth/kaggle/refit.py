@@ -2,7 +2,7 @@
 
 For the development pair every arm is scored at home from what is stored here, one score per name for each development find. For the pair that is shipped only the chosen arm is
 learned, and its layer is kept. Nobody from the locked test teaches, with any photograph.
-An arm may name which kinds of a job teach, such as {"kinds": {"blair-see": ["photos"]}}, and as which world they count.
+An arm may name which kinds of a job teach, such as {"kinds": {"blair-see": ["photos"]}}, as which world they count, and how much each job is trusted.
 """
 
 import csv
@@ -24,7 +24,9 @@ say = lambda *a: print(round(time.time() - start), "s", *a, flush=True)  # noqa:
 unit = lambda x: x / np.linalg.norm(x, axis=-1, keepdims=True).clip(1e-6)  # noqa: E731
 find = lambda name: sorted(glob.glob(f"/kaggle/input/**/{name}", recursive=True))  # noqa: E731
 of_run = lambda name, run: next(p for p in find(name) if f"/skull-{run}/" in p)  # noqa: E731
-about = {r["name"]: r for p in SETTINGS["rows"] for r in csv.DictReader(open(find(p)[0]))}
+about = {
+    r["name"]: r for p in SETTINGS["rows"] for f in find(p) for r in csv.DictReader(open(f))
+}
 away = json.load(
     open(find("away.json")[0])
 )  # finders of the locked test, and those whose finds measure progress
@@ -66,11 +68,13 @@ def more(run, arm):
             for i, r in enumerate(some)
             if r["who"] not in not_these and (kinds is None or r["kind"] in kinds)
         ]
-        world = arm.get("world", {}).get(job)
+        world, trust = arm.get("world", {}).get(job), arm.get("trust", 1.0)
+        trust = trust.get(job, 1.0) if isinstance(trust, dict) else trust
         rows += [
-            dict(some[i], role="teach", reviewed="0", world=world or some[i]["world"])
+            dict(some[i], role="teach", reviewed="0", world=world or some[i]["world"],
+                 trust=float(some[i]["trust"]) * trust)
             for i in keep
-        ]
+        ]  # fmt: skip
         x.append(y[keep])
     return rows, np.concatenate(x)
 
@@ -84,10 +88,7 @@ def learned(run, arm):
         )
         keep = [i for i, r in enumerate(new) if known[r["label"]] >= 2]
         rows, x = (
-            rows
-            + [
-                dict(new[i], trust=float(new[i]["trust"]) * arm.get("trust", 1.0)) for i in keep
-            ],
+            rows + [new[i] for i in keep],
             np.concatenate([x, y[keep]]),
         )
     some = wide.share(rows, arm.get("most", 200))

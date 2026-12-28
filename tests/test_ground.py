@@ -182,3 +182,19 @@ def test_a_grey_look_uses_the_outline_for_tones_and_keeps_the_ground():
     )
     alone = Look(alone=True, grey=True)(im, alpha)
     assert len(alone) == 3 and alone[0].getpixel((0, 0)) == (128, 128, 128)
+
+
+def test_a_rendering_is_cut_out_of_its_flat_ground():
+    ys, xs = np.mgrid[:200, :300]
+    solid = ((xs - 150) / 110) ** 2 + ((ys - 100) / 70) ** 2 < 1
+    arch = ((xs - 110) / 14) ** 2 + ((ys - 100) / 14) ** 2 < 1  # the ground shows through
+    a = np.full((200, 300, 3), 48, np.float32)
+    a[solid] = (200, 180, 150)
+    a[90:94, 200:205] = 48  # a dark spot in the bone, too small to be ground
+    a[arch] = 48
+    a += np.random.default_rng(1).normal(0, 0.8, a.shape)
+    alpha = np.asarray(ground.keyed(Image.fromarray(a.clip(0, 255).astype(np.uint8)))) > 128
+    wanted = solid & ~arch
+    assert (alpha == wanted).mean() > 0.99
+    assert alpha[92, 202] and not alpha[100, 110] and not alpha[5, 5]
+    assert ground.usable(ground.outline(Image.fromarray((alpha * 255).astype(np.uint8))))

@@ -1,6 +1,6 @@
 """Describe photographs and renderings of Blair and others with the encoders of E018, for the naming step.
 
-Every skull gives the same number of pictures from each side. A photograph is cut out with the outline model of the identifier. A rendering has a clear ground already and is
+Every skull gives the same number of pictures from each side. A photograph is cut out with the outline model of the identifier. A rendering lies on one flat grey, is cut out by that colour and is
 used twice, on an even ground and on the empty ground of a find with the light of what lay there. Everything is cropped as the identifier crops, and sheets are kept to look at.
 """
 
@@ -32,7 +32,9 @@ say = lambda *a: print(round(time.time() - start), "s", *a, flush=True)  # noqa:
 unit = lambda x: x / np.linalg.norm(x, axis=-1, keepdims=True).clip(1e-6)  # noqa: E731
 find = lambda name: sorted(glob.glob(f"/kaggle/input/**/{name}", recursive=True))  # noqa: E731
 rows = [
-    r for kind in ("photos", "renders") for r in csv.DictReader(open(find(f"{kind}.csv")[0]))
+    r
+    for kind in SETTINGS.get("kinds", ["photos", "renders"])
+    for r in csv.DictReader(open(find(f"{kind}.csv")[0]))
 ]
 where, cards = index(nearby("/kaggle/input", "/tmp/photos")), torch.cuda.device_count()
 grounds = [r for r in csv.DictReader(open(find("grounds.csv")[0])) if r["file"] in where]
@@ -91,8 +93,8 @@ def photographs(some):
 def rendering(job):
     r, seed = job
     rng = np.random.default_rng([19, seed])
-    im = Image.open(io.BytesIO(read(where[r["name"]]))).convert("RGBA")
-    skull, alpha = close(im.convert("RGB"), im.getchannel("A"), 0.1)
+    im = Image.open(io.BytesIO(read(where[r["name"]]))).convert("RGB")
+    skull, alpha = close(im, ground.keyed(im), 0.1)
     out = [
         kept("even", r, ground.laid(skull, alpha, ground.quiet(skull.size, rng), rng), alpha)
     ]
@@ -118,7 +120,9 @@ def sheet(kind, some):
     page.save(work / f"{kind}.jpg", quality=85)
 
 
-made = photographs([r for r in picked if r["kind"] == "photos"])
+made = photographs(
+    [r for r in picked if r["kind"] == "photos"]
+)  # none when only renderings are asked for
 say(len(made), "photographs cut out")
 with ThreadPoolExecutor(4) as pool:
     jobs = [(r, i) for i, r in enumerate(picked) if r["kind"] == "renders"]
@@ -129,9 +133,12 @@ say(
     Counter(r["kind"] for r in made),
     Counter(ground.usable(r) for r in made),
 )
-for kind in ("photos", "even", "found"):
+for kind in sorted({r["kind"] for r in made}):
     mine = [r for r in made if r["kind"] == kind]
     sheet(kind, [mine[i] for i in rng.permutation(len(mine))[:96]])
+    # In the first run no rendering was cut out, and only the sheet showed it
+    if np.mean([ground.usable(r) for r in mine]) < 0.9:
+        raise SystemExit(f"Too few outlines of {kind} can be used")
 folder = work / "all"
 folder.mkdir()
 json.dump([r["name"] for r in made], open(folder / "names.json", "w"))
