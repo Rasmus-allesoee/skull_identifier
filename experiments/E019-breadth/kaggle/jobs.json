@@ -418,5 +418,97 @@
     "renders_split2.zip"
    ]
   }
+ },
+ "refit-free-a": {
+  "machine": "cpu",
+  "hours": 6,
+  "script": "refit.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/wide.py",
+   "skullbench/sides.py",
+   "skullbench/common.py",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv"
+   ],
+   "more": [
+    "more-finds"
+   ],
+   "runs": [
+    "free-a"
+   ],
+   "arms": {
+    "old": {
+     "more": 0
+    },
+    "all": {},
+    "all400": {
+     "most": 400
+    },
+    "half": {
+     "trust": 0.5
+    }
+   }
+  }
+ },
+ "refit-grey": {
+  "machine": "cpu",
+  "hours": 6,
+  "script": "refit.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/wide.py",
+   "skullbench/sides.py",
+   "skullbench/common.py",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv"
+   ],
+   "more": [
+    "more-finds"
+   ],
+   "runs": [
+    "grey"
+   ],
+   "arms": {
+    "old": {
+     "more": 0
+    },
+    "all": {},
+    "all400": {
+     "most": 400
+    },
+    "half": {
+     "trust": 0.5
+    }
+   }
+  }
  }
 }

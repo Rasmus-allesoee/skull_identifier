@@ -92,3 +92,6 @@ Finds of finders whom no model ever saw are set aside first as the new locked te
 Four species make up a third, North American otter, collared peccary, grey fox and raccoon. Nobody in it may teach with any photograph.
 
 **The left-out finds may teach.** Of 96 random crops 93 show a skull with a name that fits. The others are two pictures of leaves and one eye socket.
+
+**A trap found at 14:50, before anything was taught.** The hidden codes of finders are built in two ways in our tables, so they had never matched. By their true numbers nobody in world-finds-v1 ever taught, as it should be. But 4,795 of the 7,663 left-out finds come from people whose finds measure progress, 1,628 from the very same record.
+E017 had left them out for that reason. They do not teach while progress is measured, and join only in the version that is shipped. So development sees 2,868 new finds and the shipped version more than twice as many, and the gain on development is a lower bound.

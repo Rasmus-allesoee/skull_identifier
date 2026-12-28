@@ -24,16 +24,43 @@ rng = random.Random(3)
 for name in SETTINGS["files"]:
     path = f"{held}/{name}"
     url = f"https://zenodo.org/records/15038538/files/{name}?download=1"
-    subprocess.run(["curl", "-sSL", "--retry", "5", "-C", "-", "-A", "skull-identifier-research/0.1 (open-source hobby research)", "-o", path, url], check=True)
+    subprocess.run(
+        [
+            "curl",
+            "-sSL",
+            "--retry",
+            "5",
+            "-C",
+            "-",
+            "-A",
+            "skull-identifier-research/0.1 (open-source hobby research)",
+            "-o",
+            path,
+            url,
+        ],
+        check=True,
+    )
     say(name, os.path.getsize(path) // 10**6, "MB")
     z = zipfile.ZipFile(path)
-    pictures = [i.filename for i in z.infolist() if re.search(r"\.(jpe?g|png|tiff?)$", i.filename, re.I) and "__MACOSX" not in i.filename]
+    pictures = [
+        i.filename
+        for i in z.infolist()
+        if re.search(r"\.(jpe?g|png|tiff?)$", i.filename, re.I) and "__MACOSX" not in i.filename
+    ]
     with open(f"/kaggle/working/{name}.csv", "w") as f:
         csv.writer(f, lineterminator="\n").writerows([("name",), *((p,) for p in pictures)])
     groups = defaultdict(list)
     for p in pictures:
         groups[os.path.dirname(p)].append(p)
-    say(len(pictures), "pictures in", len(groups), "folders", Counter({k: len(v) for k, v in groups.items()}).most_common(40), pictures[:5], rng.sample(pictures, min(12, len(pictures))))
+    say(
+        len(pictures),
+        "pictures in",
+        len(groups),
+        "folders",
+        Counter({k: len(v) for k, v in groups.items()}).most_common(40),
+        pictures[:5],
+        rng.sample(pictures, min(12, len(pictures))),
+    )
     some = rng.sample(pictures, min(96, len(pictures)))
     page = Image.new("RGB", (12 * 170, 8 * 190), "white")
     pen = ImageDraw.Draw(page)

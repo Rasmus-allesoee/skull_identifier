@@ -7,10 +7,12 @@ maps.py bones   every checked mammal record of iNaturalist in GBIF that is marke
 Everything lands in runs/E019/place. A second start goes on where the first one stopped.
 """
 
+import csv
 import json
 import struct
 import sys
 import time
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -152,7 +154,8 @@ def names():
             r["label"]
             for r in json.loads(Path(f"runs/E018/{run}/names.json").read_text())["rows"]
         }
-    known = sorted(known)
+    count = Counter(r["label"] for r in csv.DictReader(open("runs/E019/upload/more/more.csv")))
+    known = sorted(known | {k for k, n in count.items() if n >= 2})  # and the finds that had been left out
 
     def one(k):
         found = {}

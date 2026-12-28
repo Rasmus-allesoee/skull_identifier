@@ -11,7 +11,9 @@ from PIL import Image
 from skullbench.photos import Shards, index, read
 
 SETTINGS = json.loads(os.environ["JOB"])
-rows = list(csv.DictReader(open(glob.glob(f"/kaggle/input/**/{SETTINGS['rows']}", recursive=True)[0])))
+rows = list(
+    csv.DictReader(open(glob.glob(f"/kaggle/input/**/{SETTINGS['rows']}", recursive=True)[0]))
+)
 where, out, kept = index("/kaggle/input"), Shards("/kaggle/working/looks"), 0
 for r in rows:
     if r["look"] == "1" and r["name"] in where:

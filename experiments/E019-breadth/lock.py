@@ -26,7 +26,9 @@ def drawn():
     """One photograph per finder and species in the order of a hash, at most forty per species, then sorted by how many there are."""
     rows = {r["name"]: r for r in csv.DictReader(open("runs/E019/upload/more/more.csv"))}
     seen, count, out = set(), Counter(), []
-    for r in sorted((r for r in rows.values() if r["fresh"] == "1"), key=lambda r: digest("19" + r["name"])):
+    for r in sorted(
+        (r for r in rows.values() if r["fresh"] == "1"), key=lambda r: digest("19" + r["name"])
+    ):
         key = r["who"], r["label"]
         if key not in seen and count[r["label"]] < CAP:
             seen.add(key)
@@ -45,10 +47,25 @@ if __name__ == "__main__":
                 continue
             photo = Path(r["name"]).stem
             key = f"19-w{len(records) + 1:04}{r['view'][0]}"
-            images[key] = Image.open(io.BytesIO(tar.extractfile(r["name"]).read())).convert("RGB")
+            images[key] = Image.open(io.BytesIO(tar.extractfile(r["name"]).read())).convert(
+                "RGB"
+            )
             records.append(
                 dict(key=key, label=r["label"], view=r["view"], quality="", source="iNaturalist", kind="find", url=f"https://www.inaturalist.org/photos/{photo}", id=photo, name=r["name"],
                      record=r["record"], finder=r["who"], date=leads[photo]["created"], place=leads[photo]["where"], pixels=digest(images[key].tobytes()))
             )  # fmt: skip
-    print(len(some), "drawn,", len(bad), "left out,", len(records), "locked", sets.save_photos(NAME, records, images))
-    print(len({r["label"] for r in records}), "species", Counter(r["label"] for r in records).most_common(12), Counter(r["view"] for r in records))
+    print(
+        len(some),
+        "drawn,",
+        len(bad),
+        "left out,",
+        len(records),
+        "locked",
+        sets.save_photos(NAME, records, images),
+    )
+    print(
+        len({r["label"] for r in records}),
+        "species",
+        Counter(r["label"] for r in records).most_common(12),
+        Counter(r["view"] for r in records),
+    )
