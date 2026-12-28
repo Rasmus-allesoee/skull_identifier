@@ -37,7 +37,7 @@ suggestions and a calibrated higher-taxon fallback.
 - src/skullid/ has the recipe, the command and the pinned encoders. src/skullbench/ has locked sets, scoring (wide.py), museum crops without
   cards (cards.py), new grounds (ground.py), sheets for judging crops (look.py), the owner's test (own.py), words for a table (tell.py) and Kaggle (cloud.py).
 - `.local/cloud18 run|status|log|get|quota` controls the jobs in experiments/E018-scarce/kaggle, `.local/push18 JOB...` starts them in turn and `.local/wait18 JOB N` waits and fetches. Run heavy work there.
-- **Jobs of E019** use `.local/cloud19`, `.local/push19` and `.local/wait19` and lie in experiments/E019-breadth/kaggle. Running or queued since 28 December: eyes-try and more-finds on graphics cards, thumbs-extra on a processor. arms-2 was cut off on the TPU after one of seven arms.
+- **Jobs of E019** use `.local/cloud19`, `.local/push19` and `.local/wait19` and lie in experiments/E019-breadth/kaggle. Running or queued since 28 December: eyes-try and more-finds on graphics cards, sort-0 to sort-2 and blair-look on processors, sort-3 not started. arms-2 was cut off on the TPU after one of seven arms.
 - The private Kaggle datasets hold every crop, outline, empty ground and teaching table. Keep them, storage is free.
 - Cards with confounds: [references](datasets/naturalis-palatal.md) ·
   [panel](datasets/independent-palatal.md) · [confirmation](datasets/confirm-fox-squirrel.md) ·
@@ -46,7 +46,7 @@ suggestions and a calibrated higher-taxon fallback.
 - The owner approved all collected photographs for local use and for private training copies. Never publish the photographs.
 - The owner's own skull photographs are a private test in agent_context/, runs/E014/own and runs/E016/own. Never use
   them as references and never upload them.
-- **Reserve.** Every locked set is spent and may teach. No unseen test is left. 6,274 likely skulls from the sources reserved for the test of E018 were never judged and may teach once they are.
+- **Reserve.** world-finds-v1 is the only unseen test, 437 finds of 143 species by people whom no model ever saw. It is opened once, after the naming step has learned the finds that were left out. Every other locked set is spent and may teach. 6,274 likely skulls from the sources reserved for the test of E018 were never judged and may teach once they are.
 - iNaturalist, Observation.org, Artportalen's site, Paris, Berkeley, Chicago, London, MorphoSource and Naturalis's own server refuse automated access. Naturalis photographs come from Wikimedia
   Commons, with the project link as contact address, two at a time.
 - **No Google Cloud.** Ask before using any future credit. The new Mac arrives on 5 January 2027 and is not planned for before. D017.
@@ -56,13 +56,14 @@ suggestions and a calibrated higher-taxon fallback.
 Continue E019 on the branch exp/E019-breadth. The audit is done, see [research.md](experiments/E019-breadth/research.md) for the ranked ideas, the cheapest test of each and the result that ends it.
 Make the identifier broad as well as accurate, see D020. The encoders already know 680 species and the tool names 33.
 
-First the place. The finds have coordinates in runs/E017/leads.jsonl. Turn open GBIF counts per region into a mild prior with a floor, so that an imported skull can still win. Choose the floor on half of the finders, and test on the other half and
-on regions left out, Europe apart from the rest. Find the longest list whose gain for new names is worth what the old ones lose. Name a species when it is sure, and genus or family otherwise. A rough rule gave 82% of old names on 101 names where the photograph alone gives 75%,
-and family is right for 95%. mistakes.py in the experiment holds that baseline.
+Place, length and careful answers are done and shipped, see the [protocol](experiments/E019-breadth/protocol.md). What they lack is depth for thin names. The next steps, in this order.
 
-Then length. Measure at least 60 finds with a ruler, coin or hand in the picture by eye and see whether half of the simulated gain holds. Ask for a length only when it can change the answer. Typical lengths of new names come from MammalBase or, until then, from body mass to about 15%.
+1. Fetch the job more-finds when it is done. It describes 7,663 finds that E017 and E018 left out, with the encoders as they are. Teach only the naming step with them, by the rule in the protocol, without anybody from world-finds-v1. Choose on the development finds, then ship and open world-finds-v1 once.
+2. Read eyes-try, then start eyes. DINOv3, DINOv2 and a close look at the teeth, each worth keeping if it gains a point.
+3. sort-0 to sort-3 pick the skulls among 36,165 new photographs, nearly all white-tailed deer, raccoon, opossum and mule deer. Then crop, describe and teach as in step 1.
+4. blair-look shows the 14,467 photographs and the renderings of Blair and others. Fisher, otter, wolverine and lynx are thin names, so the photographs may teach once 96 of them have been looked at.
 
-**Before 2 January 01:00, while 6.9 free GPU hours last,** three cheap tests of a better eye. Mix the weights from before and after tuning, 1 hour. Take a close look at the teeth, 1 to 2 hours. Add DINOv2 and DINOv3 untuned as a third eye, 1 to 2 hours.
+**Before 2 January 01:00, while 6.9 free GPU hours last,** two cheap tests of a better eye, both in the job eyes. Mixed weights are out, E017 had tried them.
 The owner has accepted the licence of DINOv3, and timm/vit_large_patch16_dinov3.lvd1689m needs no form. Tune a third encoder only if the untuned one gains a point.
 
 Then 3D skulls, for as many species as there are. Search for them exhaustively first, as [audit.md](experiments/E019-breadth/audit.md) describes. Put all 16 species of [Blair and others](https://doi.org/10.1371/journal.pone.0329482) on Kaggle and add what the search finds. Downloads from Sketchfab need the owner's token. Render them on the grounds of finds under

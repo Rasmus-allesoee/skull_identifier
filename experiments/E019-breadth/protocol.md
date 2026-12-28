@@ -87,3 +87,8 @@ opossum and mule deer.
 
 **Rule for teaching them, written at 14:35 before any was described.** The encoders stay as they are, only the naming step learns. It is chosen on the development finds with the development encoders and may cost the northern names at most half a point on the list of 33 and on the world list with a place. The other names must gain at least 3 points.
 Finds of finders whom no model ever saw are set aside first as the new locked test, are looked at by eye, and are opened once.
+
+**The new test, locked at 14:55 before any of it was described.** world-finds-v1 holds 437 finds of 143 species, one per finder and species and at most forty per species, all from people whom no model ever saw. 499 were drawn by lot and looked at one by one. 62 showed a hand, a leaf, a pen, a pelvis, a lower jaw or a single tooth and fell out.
+Four species make up a third, North American otter, collared peccary, grey fox and raccoon. Nobody in it may teach with any photograph.
+
+**The left-out finds may teach.** Of 96 random crops 93 show a skull with a name that fits. The others are two pictures of leaves and one eye socket.

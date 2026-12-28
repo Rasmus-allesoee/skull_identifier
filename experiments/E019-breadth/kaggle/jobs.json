@@ -269,5 +269,154 @@
    "parts": 1,
    "most": 1000000
   }
+ },
+ "looks": {
+  "machine": "cpu",
+  "hours": 1,
+  "script": "looks.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py"
+  ],
+  "datasets": [
+   "e19-more"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3"
+  ],
+  "settings": {
+   "rows": "more.csv"
+  }
+ },
+ "sort-0": {
+  "machine": "cpu",
+  "hours": 6,
+  "script": "sort.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/gpu.py",
+   "skullid"
+  ],
+  "datasets": [
+   "leads"
+  ],
+  "after": [
+   "thumbs-extra",
+   "views-all"
+  ],
+  "settings": {
+   "encoders": [
+    "bioclip2",
+    "dinov2-b"
+   ],
+   "amount": 0.001,
+   "part": 0,
+   "parts": 4,
+   "from": "skull-thumbs-extra"
+  }
+ },
+ "sort-1": {
+  "machine": "cpu",
+  "hours": 6,
+  "script": "sort.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/gpu.py",
+   "skullid"
+  ],
+  "datasets": [
+   "leads"
+  ],
+  "after": [
+   "thumbs-extra",
+   "views-all"
+  ],
+  "settings": {
+   "encoders": [
+    "bioclip2",
+    "dinov2-b"
+   ],
+   "amount": 0.001,
+   "part": 1,
+   "parts": 4,
+   "from": "skull-thumbs-extra"
+  }
+ },
+ "sort-2": {
+  "machine": "cpu",
+  "hours": 6,
+  "script": "sort.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/gpu.py",
+   "skullid"
+  ],
+  "datasets": [
+   "leads"
+  ],
+  "after": [
+   "thumbs-extra",
+   "views-all"
+  ],
+  "settings": {
+   "encoders": [
+    "bioclip2",
+    "dinov2-b"
+   ],
+   "amount": 0.001,
+   "part": 2,
+   "parts": 4,
+   "from": "skull-thumbs-extra"
+  }
+ },
+ "sort-3": {
+  "machine": "cpu",
+  "hours": 6,
+  "script": "sort.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/gpu.py",
+   "skullid"
+  ],
+  "datasets": [
+   "leads"
+  ],
+  "after": [
+   "thumbs-extra",
+   "views-all"
+  ],
+  "settings": {
+   "encoders": [
+    "bioclip2",
+    "dinov2-b"
+   ],
+   "amount": 0.001,
+   "part": 3,
+   "parts": 4,
+   "from": "skull-thumbs-extra"
+  }
+ },
+ "blair-look": {
+  "machine": "cpu",
+  "hours": 3,
+  "script": "blair.py",
+  "modules": [
+   "skullbench/__init__.py"
+  ],
+  "datasets": [],
+  "settings": {
+   "files": [
+    "photos.zip",
+    "renders_split2.zip"
+   ]
+  }
  }
 }
