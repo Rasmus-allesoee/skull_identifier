@@ -123,3 +123,6 @@ Ground and light are the same for all sixteen, so they say nothing about the spe
 
 **How world-finds-v1 is opened, written at 16:26 before any arm was scored.** Once, by unseen.py, with the tool as it was shipped at 13:30 and with the chosen arm. Every find is named without a place, with only its country, and at its exact place with a table that holds nothing its finder ever recorded.
 The new naming step is confirmed if, with the country, the first name is right for at least 5 points more of the 437 finds, and if at least 85% of what the tool says is right. If only the first holds it is shipped, since it is better than what it replaces, and the limits are looked at again on development finds.
+
+**Blair's pictures are not dropped if the quick test fails, 28 December.** The owner wants them used, and the quick test only shows what the naming step can learn while the encoders stay as they are. Whatever it says, the photographs and renderings of all sixteen species also get their own arm in the training after 2 January, where the encoders learn from them too.
+They stay in the shipped model if that arm is at least as good on the development finds as the one without them.
