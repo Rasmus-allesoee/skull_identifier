@@ -24,11 +24,15 @@ unit = lambda x: x / np.linalg.norm(x, axis=-1, keepdims=True).clip(1e-6)  # noq
 find = lambda name: sorted(glob.glob(f"/kaggle/input/**/{name}", recursive=True))  # noqa: E731
 of_run = lambda name, run: next(p for p in find(name) if f"/skull-{run}/" in p)  # noqa: E731
 about = {r["name"]: r for p in SETTINGS["rows"] for r in csv.DictReader(open(find(p)[0]))}
-away = json.load(open(find("away.json")[0]))  # finders of the locked test, and those whose finds measure progress
+away = json.load(
+    open(find("away.json")[0])
+)  # finders of the locked test, and those whose finds measure progress
 
 
 def both(folder, stem=""):
-    return unit(sum(np.load(f"{folder}/{stem}{w}.npy").astype(np.float32) for w in ("photo", "alone")))
+    return unit(
+        sum(np.load(f"{folder}/{stem}{w}.npy").astype(np.float32) for w in ("photo", "alone"))
+    )
 
 
 def held(run):
@@ -36,7 +40,10 @@ def held(run):
     path = of_run("names.json", run)
     rows, x = json.load(open(path))["rows"], both(os.path.dirname(path), "tuned-")
     keep = [i for i, r in enumerate(rows) if r["role"] in ("teach", "check")]
-    rows = [dict(rows[i], reviewed="1", role="teach" if run.endswith("-final") else rows[i]["role"]) for i in keep]
+    rows = [
+        dict(rows[i], reviewed="1", role="teach" if run.endswith("-final") else rows[i]["role"])
+        for i in keep
+    ]
     return rows, x[keep]
 
 
@@ -45,7 +52,9 @@ def more(run):
     not_these = set(away["locked"]) | (set() if run.endswith("-final") else set(away["check"]))
     rows, x = [], []
     for job in SETTINGS["more"]:
-        folder = os.path.dirname(next(p for p in find("names.json") if f"/skull-{job}/all/" in p))
+        folder = os.path.dirname(
+            next(p for p in find("names.json") if f"/skull-{job}/all/" in p)
+        )
         names = json.load(open(f"{folder}/names.json"))
         some, y = [about[n] for n in names], both(folder, f"{run}-")
         keep = [i for i, r in enumerate(some) if r["who"] not in not_these]
@@ -58,14 +67,32 @@ def learned(run, arm):
     rows, x = held(run)
     if arm.get("more", 1):
         new, y = more(run)
-        known = Counter(r["label"] for r in rows if r["role"] == "teach") + Counter(r["label"] for r in new)
+        known = Counter(r["label"] for r in rows if r["role"] == "teach") + Counter(
+            r["label"] for r in new
+        )
         keep = [i for i, r in enumerate(new) if known[r["label"]] >= 2]
-        rows, x = rows + [dict(new[i], trust=float(new[i]["trust"]) * arm.get("trust", 1.0)) for i in keep], np.concatenate([x, y[keep]])
+        rows, x = (
+            rows
+            + [
+                dict(new[i], trust=float(new[i]["trust"]) * arm.get("trust", 1.0)) for i in keep
+            ],
+            np.concatenate([x, y[keep]]),
+        )
     some = wide.share(rows, arm.get("most", 200))
     rows, x = [r for r, k in zip(rows, some, strict=True) if k], x[some]
-    label, view, world, role = (np.array([r[k] for r in rows]) for k in ("label", "view", "world", "role"))
+    label, view, world, role = (
+        np.array([r[k] for r in rows]) for k in ("label", "view", "world", "role")
+    )
     trust, teach = np.array([float(r["trust"] or 0) for r in rows]), role == "teach"
-    fitted = wide.fit(x[teach], label[teach], view[teach], world[teach], trust[teach], prior=1.0, **arm.get("fit", {}))
+    fitted = wide.fit(
+        x[teach],
+        label[teach],
+        view[teach],
+        world[teach],
+        trust[teach],
+        prior=1.0,
+        **arm.get("fit", {}),
+    )
     finds = Counter(label[teach & (world == "finds")])
     return rows, x, fitted, finds
 
@@ -79,15 +106,38 @@ for name, arm in SETTINGS["arms"].items():
         json.dump(dict(finds), open(f"{stem}-finds.json", "w"))
         if run.endswith("-final"):
             species, sides = zip(*fitted["keys"], strict=True)
-            arrays = dict(centre=fitted["style"][0], matrix=fitted["style"][1], directions=fitted["directions"], offsets=fitted["offsets"])
-            np.savez(f"{stem}.npz", names=np.array(species), sides=np.array(sides), blend=16.0, **{k: v.cpu().numpy() for k, v in arrays.items()})
+            arrays = dict(
+                centre=fitted["style"][0],
+                matrix=fitted["style"][1],
+                directions=fitted["directions"],
+                offsets=fitted["offsets"],
+            )
+            np.savez(
+                f"{stem}.npz",
+                names=np.array(species),
+                sides=np.array(sides),
+                blend=16.0,
+                **{k: v.cpu().numpy() for k, v in arrays.items()},
+            )
             continue
         check = np.array([r["role"] == "check" for r in rows])
         s, keys = wide.scores(fitted, x[check]), np.array([k for k, _ in fitted["keys"]])
         listed = np.unique(keys)
         out = np.stack([wide.worlds.added(s[:, keys == k], 16.0) for k in listed], 1)
         truth = np.array([r["label"] for r in rows])[check]
-        finds_of = np.array([r["world"] == "finds" for r in rows])[check] & np.isin(truth, listed)
-        say("SAID", name, run, int((listed[out.argmax(1)] == truth)[finds_of].sum()), "of", int(finds_of.sum()), "among", len(listed), "names")
+        finds_of = np.array([r["world"] == "finds" for r in rows])[check] & np.isin(
+            truth, listed
+        )
+        say(
+            "SAID",
+            name,
+            run,
+            int((listed[out.argmax(1)] == truth)[finds_of].sum()),
+            "of",
+            int(finds_of.sum()),
+            "among",
+            len(listed),
+            "names",
+        )
         np.savez_compressed(f"{stem}.npz", names=listed, scores=out.astype(np.float32))
 say("done")

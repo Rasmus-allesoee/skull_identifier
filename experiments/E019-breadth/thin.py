@@ -1,0 +1,208 @@
+"""Do the finds that had been left out make the thin names better, and what do they cost the northern ones?
+
+Reads what kaggle/refit.py stored for each arm and names the development finds with it, alone and with the place. Places, limits and halves are those of careful.py.
+thin.py read              reads the maps of all names at every development find, a few names at a time
+thin.py FOLDER [ARM...]   scores the arms
+Run with PYTHONPATH=src .local/museum/bin/python
+"""
+
+import csv
+import json
+import sys
+from pathlib import Path
+
+import numpy as np
+import place
+from careful import levels, limit, world
+from length import PLACE
+from mistakes import FEW, SHARP, Bench
+from place import EVERYWHERE, HOME, OUT, mixed
+
+from skullid.species import SPECIES
+
+
+def read(portion=60):
+    """What place.prepare does, for every name that has a map and for the chosen width alone. Takes little memory."""
+    known = json.loads((HOME / "names.json").read_text())
+    with np.load(HOME / "seen.npz") as z:
+        old = {k: z[k] for k in ("rows", "lat", "lon", "who")}
+    b, names = Bench(), sorted(known)
+    _, points = place.finds(b)
+    at = {k: j for j, k in enumerate(names)}
+    login, own, dots = {}, {}, {}
+    for p in points.values():
+        if p[3] and p[4]:
+            login.setdefault(p[3], set()).add(p[4])
+        if p[0] in at:
+            dots.setdefault(at[p[0]], []).append(p[1:])
+            y, x = place.cell(p[1], p[2])
+            for w in {p[3] or p[4], p[4] or p[3]}:
+                mine = own.setdefault(at[p[0]], {}).setdefault(w, {})
+                mine[int(y), int(x)] = mine.get((int(y), int(x)), 0) + 1
+    y, x = place.cell(old["lat"], old["lon"])
+    down, across = place.kernels(75)
+    seen, bones = (np.zeros((len(y), len(names)), np.float32) for _ in range(2))
+    total, there = np.zeros(len(names)), lambda k: (HOME / "grids" / f"{k}.npz").exists()
+    here = {}
+    for i, w in enumerate(old["who"]):
+        here.setdefault(str(w), []).append(i)
+    for a in range(0, len(names), portion):
+        some = names[a : a + portion]
+        maps = np.stack(
+            [
+                place.grid(k) if there(k) else np.zeros((place.ROWS, place.COLUMNS), np.float32)
+                for k in some
+            ]
+        )
+        for k, v in known.items():  # GBIF counts it under another of our names too
+            if v["part_of"] in some and there(k):
+                i = some.index(v["part_of"])
+                maps[i] = (maps[i] - place.grid(k)).clip(0)
+        bent = np.log1p(maps)
+        total[a : a + len(some)] = bent.sum((1, 2))
+        seen[:, a : a + len(some)] = place.smooth(bent, 75)[:, y, x].T
+        for j in range(len(some)):
+            for w, mine in own.get(a + j, {}).items():
+                for i in here.get(w, ()):
+                    for (cy, cx), n in mine.items():
+                        had = maps[j, cy, cx]
+                        seen[i, a + j] -= (
+                            (np.log1p(had) - np.log1p(max(had - n, 0)))
+                            * down[y[i], cy]
+                            * across[y[i], (x[i] - cx) % place.COLUMNS]
+                        )
+    la, lo = np.radians(old["lat"]), np.radians(old["lon"])
+    for j, some in dots.items():
+        pa, po = np.radians([p[0] for p in some]), np.radians([p[1] for p in some])
+        c = np.sin(la)[:, None] * np.sin(pa) + np.cos(la)[:, None] * np.cos(pa) * np.cos(
+            po - lo[:, None]
+        )
+        near = np.exp(-((6371 * np.arccos(np.clip(c, -1, 1)) / PLACE["width"]) ** 2) / 2)
+        for q, p in enumerate(some):  # not the finder's own
+            for w in (
+                {p[2]} | {w for w, names_of in login.items() if p[3] and p[3] in names_of}
+                if p[3]
+                else {p[2]}
+            ):
+                near[here.get(w, []), q] = 0
+        bones[:, j] = near.sum(1)
+    np.savez_compressed(
+        HOME / "seen-every.npz",
+        names=np.array(names),
+        total=total,
+        **{"bent-75": seen.clip(0), f"bones-{PLACE['width']}": bones},
+        **old,
+    )
+    print(len(names), "names read at", len(y), "finds")
+
+
+class Arm:
+    """The scores of one arm for the development finds that have a place."""
+
+    def __init__(self, folder, arm, seen, rows):
+        both = [np.load(Path(folder) / f"{arm}-{run}.npz") for run in ("free-a", "grey")]
+        self.names = [str(k) for k in both[0]["names"]]
+        if self.names != [str(k) for k in both[1]["names"]]:
+            raise ValueError("The two halves know different names")
+        self.colour, self.grey = (z["scores"][rows] for z in both)
+        self.finds = json.loads((Path(folder) / f"{arm}-grey-finds.json").read_text())
+        at = {str(k): i for i, k in enumerate(seen["names"])}
+        self.at = np.array([at.get(k, -1) for k in self.names])
+        self.seen = seen
+
+    def pair(self, keep):
+        k = np.array(self.names)[keep]
+        a, b = self.colour[:, keep], self.grey[:, keep]
+        few = np.array([self.finds.get(x, 0) < FEW for x in k])
+        shift = b[:, ~few].max(1) - a[:, ~few].max(1)
+        return k, np.where(few, b, (a + shift[:, None] + b) / 2) * SHARP
+
+    def place(self, keep):
+        i = self.at[keep]
+        k = np.array(self.names)[keep]
+        sightings, bones = (
+            np.where(i >= 0, self.seen[f][:, i], 0)
+            for f in ("bent-75", f"bones-{PLACE['width']}")
+        )
+        everywhere = np.isin(k, EVERYWHERE)
+        unknown = (np.where(i >= 0, self.seen["total"][i], 0) == 0) & ~everywhere
+        x = mixed(sightings, bones, everywhere, unknown, PLACE)
+        x = (x / x.max(1, keepdims=True)) ** PLACE["power"]
+        return np.log(PLACE["floor"] + (1 - PLACE["floor"]) * x)
+
+
+def main(folder, *arms):
+    b = Bench()
+    with np.load(HOME / "seen-every.npz") as z:
+        seen = {k: z[k] for k in z}
+    rows = seen["rows"]
+    truth, finds, who, listed = b.truth[rows], b.finds[rows], seen["who"], world()
+    people = np.unique(who)
+    first = np.isin(
+        who, np.random.default_rng(19).choice(people, len(people) // 2, replace=False)
+    )
+    old = np.isin(truth, list(SPECIES))
+    kin = {r["name"]: r["family"] for r in listed.values()} | {
+        k: v["family"]
+        for k, v in json.loads((HOME / "names.json").read_text()).items()
+        if k not in listed
+    }
+    today = lambda k: listed[k]["species"] if k in listed else k  # noqa: E731
+    def groups(ks):
+        return [
+            np.array([today(k) for k in ks]),
+            np.array([today(k).split()[0] for k in ks]),
+            np.array([kin.get(k) or k for k in ks]),
+        ]  # noqa: E731
+    share = lambda m: round(100 * float(m.mean()), 1) if m.size else ""  # noqa: E731
+    out = []
+    for arm in arms or ("old", "all", "all400", "half"):
+        a = Arm(folder, arm, seen, rows)
+        short, full = np.isin(a.names, list(SPECIES)), np.ones(len(a.names), bool)
+        k, s = a.pair(short)
+        row = dict(
+            arm=arm,
+            names=len(a.names),
+            northern_33=share((k[s.argmax(1)] == truth)[finds & old]),
+        )
+        k, s = a.pair(full)
+        s = s + a.place(full)
+        hit = k[s.argmax(1)] == truth
+        thin = np.array([a.finds.get(t, 0) < 30 for t in truth])
+        base = getattr(main, "thin", None)
+        main.thin = base if base is not None else thin  # thin as it was before the new finds
+        row |= dict(
+            northern_place=share(hit[finds & old]),
+            others_place=share(hit[finds & ~old]),
+            thin_place=share(hit[finds & main.thin]),
+            all_place=share(hit[finds]),
+        )
+        found, right = levels(s, groups(k)), []
+        right = [name == t for (name, _), t in zip(found, groups(truth), strict=True)]
+        some, limits = finds & first, []
+        for (_, sure), ok in zip(found, right, strict=True):
+            limits.append(round(limit(sure[some], ok[some]), 3))
+            some = some & (sure < limits[-1])
+        said = np.select(
+            [sure >= v for (_, sure), v in zip(found, limits, strict=True)], [0, 1, 2], 3
+        )
+        test = finds & ~first
+        good = sum(int(right[i][test & (said == i)].sum()) for i in range(3))
+        row |= {
+            f"says_{n}": share(said[test] == i)
+            for i, n in enumerate(("species", "genus", "family", "nothing"))
+        }
+        row |= dict(
+            right_when_it_speaks=round(100 * good / int((test & (said < 3)).sum()), 1),
+            limits=json.dumps(limits),
+        )
+        out.append(row)
+        print(*(f"{x}={v}" for x, v in row.items()), flush=True)
+    with open(OUT / "thin.csv", "w", newline="") as f:
+        w = csv.DictWriter(f, list(out[0]), lineterminator="\n")
+        w.writeheader()
+        w.writerows(out)
+
+
+if __name__ == "__main__":
+    read() if sys.argv[1] == "read" else main(*sys.argv[1:])

@@ -155,7 +155,9 @@ def names():
             for r in json.loads(Path(f"runs/E018/{run}/names.json").read_text())["rows"]
         }
     count = Counter(r["label"] for r in csv.DictReader(open("runs/E019/upload/more/more.csv")))
-    known = sorted(known | {k for k, n in count.items() if n >= 2})  # and the finds that had been left out
+    known = sorted(
+        known | {k for k, n in count.items() if n >= 2}
+    )  # and the finds that had been left out
 
     def one(k):
         found = {}

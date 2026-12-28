@@ -23,10 +23,12 @@ start = time.time()
 say = lambda *a: print(round(time.time() - start), "s", *a, flush=True)  # noqa: E731
 find = lambda name: glob.glob(f"/kaggle/input/**/{name}", recursive=True)[0]  # noqa: E731
 torch.set_num_threads(os.cpu_count())
+
+
 def unit(x):
-    return (
-    torch.nn.functional.normalize(torch.as_tensor(np.asarray(x, np.float32)), dim=-1) * 5
-)  # noqa: E731
+    return torch.nn.functional.normalize(torch.as_tensor(np.asarray(x, np.float32)), dim=-1) * 5  # noqa: E731
+
+
 ids = [r["id"] for r in csv.DictReader(open(find("chances.csv")))]
 judged = {r["id"]: r for r in csv.DictReader(open(find("labels.csv")))}
 known = [i for i, k in enumerate(ids) if k in judged]
