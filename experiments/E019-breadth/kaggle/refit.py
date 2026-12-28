@@ -116,21 +116,22 @@ for name, arm in SETTINGS["arms"].items():
         say(name, run, teach, "teachers,", len(fitted["keys"]), "classes")
         stem = f"/kaggle/working/{name}-{run}"
         json.dump(dict(finds), open(f"{stem}-finds.json", "w"))
-        if run.endswith("-final"):
-            species, sides = zip(*fitted["keys"], strict=True)
-            arrays = dict(
-                centre=fitted["style"][0],
-                matrix=fitted["style"][1],
-                directions=fitted["directions"],
-                offsets=fitted["offsets"],
-            )
-            np.savez(
-                f"{stem}.npz",
-                names=np.array(species),
-                sides=np.array(sides),
-                blend=16.0,
-                **{k: v.cpu().numpy() for k, v in arrays.items()},
-            )
+        species, sides = zip(*fitted["keys"], strict=True)
+        arrays = dict(
+            centre=fitted["style"][0],
+            matrix=fitted["style"][1],
+            directions=fitted["directions"],
+            offsets=fitted["offsets"],
+        )
+        final = run.endswith("-final")
+        np.savez(
+            f"{stem}.npz" if final else f"{stem}-layer.npz",
+            names=np.array(species),
+            sides=np.array(sides),
+            blend=16.0,
+            **{k: v.cpu().numpy() for k, v in arrays.items()},
+        )
+        if final:
             continue
         check = np.array([r["role"] == "check" for r in rows])
         s, keys = wide.scores(fitted, x[check]), np.array([k for k, _ in fitted["keys"]])

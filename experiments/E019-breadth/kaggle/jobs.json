@@ -792,5 +792,77 @@
     "grey": true
    }
   }
+ },
+ "ship-colour": {
+  "machine": "cpu",
+  "hours": 6,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv"
+   ],
+   "more": [
+    "more-finds"
+   ],
+   "runs": [
+    "colour-final"
+   ],
+   "arms": {
+    "half": {
+     "trust": 0.5
+    }
+   }
+  }
+ },
+ "ship-grey": {
+  "machine": "cpu",
+  "hours": 6,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv"
+   ],
+   "more": [
+    "more-finds"
+   ],
+   "runs": [
+    "grey-final"
+   ],
+   "arms": {
+    "half": {
+     "trust": 0.5
+    }
+   }
+  }
  }
 }

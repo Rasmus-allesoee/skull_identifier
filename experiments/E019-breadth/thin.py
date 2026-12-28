@@ -2,7 +2,7 @@
 
 Reads what kaggle/refit.py stored for each arm and names the development finds with it, alone and with the place. Places, limits and halves are those of careful.py.
 thin.py read              reads the maps of all names at every development find, a few names at a time
-thin.py FOLDER [ARM...]   scores the arms
+thin.py FOLDER [ARM...]   scores the arms. ARM@20 lets the colour half speak about every name with 20 finds, where the pair of E018 asked for 60
 Run with PYTHONPATH=src .local/museum/bin/python
 """
 
@@ -100,6 +100,8 @@ class Arm:
     """The scores of one arm for the development finds that have a place."""
 
     def __init__(self, folder, arm, seen, rows):
+        arm, _, few = arm.partition("@")
+        self.few = int(few or FEW)
         both = [np.load(Path(folder) / f"{arm}-{run}.npz") for run in ("free-a", "grey")]
         self.names = [str(k) for k in both[0]["names"]]
         if self.names != [str(k) for k in both[1]["names"]]:
@@ -113,7 +115,7 @@ class Arm:
     def pair(self, keep):
         k = np.array(self.names)[keep]
         a, b = self.colour[:, keep], self.grey[:, keep]
-        few = np.array([self.finds.get(x, 0) < FEW for x in k])
+        few = np.array([self.finds.get(x, 0) < self.few for x in k])
         shift = b[:, ~few].max(1) - a[:, ~few].max(1)
         return k, np.where(few, b, (a + shift[:, None] + b) / 2) * SHARP
 
@@ -158,9 +160,13 @@ def main(folder, *arms):
 
     share = lambda m: round(100 * float(m.mean()), 1) if m.size else ""  # noqa: E731
     out = []
-    for arm in arms or ("old", "all", "all400", "half"):
+    for arm in arms or (
+        "old",
+        *(f"{a}@{n}" for a in ("old", "all", "all400", "half") for n in (20, 60)),
+    ):
         a = Arm(folder, arm, seen, rows)
         short, full = np.isin(a.names, list(SPECIES)), np.ones(len(a.names), bool)
+        # In whole numbers beside the shares, since the rule asks for half a point.
         k, s = a.pair(short)
         row = dict(
             arm=arm,
@@ -178,6 +184,10 @@ def main(folder, *arms):
             others_place=share(hit[finds & ~old]),
             thin_place=share(hit[finds & main.thin]),
             all_place=share(hit[finds]),
+            northern_right=int(hit[finds & old].sum()),
+            others_right=int(hit[finds & ~old].sum()),
+            northern_second=share(hit[finds & old & ~first]),
+            others_second=share(hit[finds & ~old & ~first]),
         )
         found, right = levels(s, groups(k)), []
         right = [name == t for (name, _), t in zip(found, groups(truth), strict=True)]
