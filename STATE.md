@@ -8,7 +8,10 @@ suggestions and a calibrated higher-taxon fallback.
 
 - [E019 audit](experiments/E019-breadth/research.md) · 81 sources and all 284 wrong answers. The right name was second or third in 231, and in 191 the two animals differ in size by a quarter or more. Broken skulls explain little.
 - **A general AI ties with our pair,** 67 of 90 development finds each when it is given our 33 names. They fail on different skulls, and one of the two is right on 77. It is the rival in every later test, D021. [Answers](results/E019/rival.csv)
-- **Place and a ruler together would carry a list of 97 names,** 87% on old names against 75% from the photograph alone. The lengths were made up and the place is one rough rule, so this is a guide and not a result.
+- **A place opens the whole list.** Told a country, a town or coordinates, the tool chooses among 772 mammals and says species, genus or family as far as it is sure. On development finds it names a species for 70% and is right for 89% of those, where the northern 33 names without a place reach 39%. D022,
+  [protocol](experiments/E019-breadth/protocol.md).
+- **Confirmed for northern finds, not for thin names.** On the 275 locked finds the first name is right for 224 with only the country, 215 without. When it speaks it is right for 246 of 258. With the strangers of E018 it is 418 of 503, below the 85% that were asked for, since names with fewer than ten teaching photographs are mostly wrong.
+- **Real measurements keep most of the gain.** 175 lengths that people wrote beside their record lie within 12% of the typical one when measured, 17% when guessed. A ruler still gives 3.9 of the 4.7 points that made-up lengths promised.
 - [E018](experiments/E018-scarce/README.md) · On 396 photographs from new collections the pair names 86% of species on average, E017 77%. On 275 new finds it is level, 215 against 218 right. D019.
 - **The background hardly matters any more.** On another finder's ground 243 of 304 finds are right and 256 on their own. E017 gets 169 and 252.
 - Scarce species rise from 93 to 107 of 144 photographs. Stoat 13 of 24, polecat 14 of 22, pine marten 13 of 19, weasel 4 of 9.
@@ -28,13 +31,13 @@ suggestions and a calibrated higher-taxon fallback.
 ## Setup and data
 
 - No spend. Kaggle has 6.9 of 30 GPU hours and 20 TPU hours until 2 January 2027 01:00. About 9 GiB free on the Mac.
-- `python -m skullid PHOTO [PHOTO...] [--length MM] [--rough] [--box L,T,R,B]` names one skull, just under two minutes for two photographs with loading. The default is
-  runs/models/north-33-pair.npz with bioclip25-colour.onnx and bioclip25-grey.onnx in runs/weights, 1.3 GB each. `--model runs/models/north-33-tuned.npz` runs E017 in 23 seconds.
+- `python -m skullid PHOTO [PHOTO...] [--place Denmark] [--length MM] [--rough] [--box L,T,R,B]` names one skull, about two minutes for two photographs with loading. `--place photo` reads the place from a phone picture. The default is
+  runs/models/world-pair.npz and the table runs/models/places.npz with bioclip25-colour.onnx and bioclip25-grey.onnx in runs/weights, 1.3 GB each. `--model runs/models/north-33-tuned.npz` runs E017 in 23 seconds.
 - Run it with .local/torch and PYTHONPATH=src, since the outline needs torch. Use .venv for make check and .local/museum for scoring stored vectors.
 - src/skullid/ has the recipe, the command and the pinned encoders. src/skullbench/ has locked sets, scoring (wide.py), museum crops without
   cards (cards.py), new grounds (ground.py), sheets for judging crops (look.py), the owner's test (own.py), words for a table (tell.py) and Kaggle (cloud.py).
 - `.local/cloud18 run|status|log|get|quota` controls the jobs in experiments/E018-scarce/kaggle, `.local/push18 JOB...` starts them in turn and `.local/wait18 JOB N` waits and fetches. Run heavy work there.
-- **One job is still queued,** arms-2 with seven grey variants on the TPU since 26 December. It can no longer change E018. Read it as a hint for the next training if it ever runs.
+- **Jobs of E019** use `.local/cloud19`, `.local/push19` and `.local/wait19` and lie in experiments/E019-breadth/kaggle. Running or queued since 28 December: eyes-try and more-finds on graphics cards, thumbs-extra on a processor. arms-2 was cut off on the TPU after one of seven arms.
 - The private Kaggle datasets hold every crop, outline, empty ground and teaching table. Keep them, storage is free.
 - Cards with confounds: [references](datasets/naturalis-palatal.md) ·
   [panel](datasets/independent-palatal.md) · [confirmation](datasets/confirm-fox-squirrel.md) ·

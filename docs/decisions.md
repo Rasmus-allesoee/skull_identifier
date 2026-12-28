@@ -148,6 +148,10 @@ them for that. Revisit when finds of small mustelids exist, or when one model ca
 the tool keeps quiet about 647 of them. A species joins the list when enough teachers from different people exist and unseen photographs show what it costs its relatives, not because it lives in Denmark. Hard species
 such as stoat, weasel and polecat get their share of the work and no more. Report accuracy on the old list, on the new names and over all of them, so that neither goal hides the other. Mammals come first. Birds and other classes follow once the owner is satisfied with them.
 
-**D021 · A general AI is the rival to beat** — [E019](../experiments/E019-breadth/research.md#a-general-ai-does-as-well-as-our-pair). The owner wants something new or the best of its kind. On 90 development finds a general AI that was given our 33 names was right 67 times, as often as the pair of E018. So being better than
-E017 is no longer enough. Every milestone test also asks a general AI, blind, on the same photographs and with the same place and length. Do not claim to be better than what people can already use until a locked test shows it. Revisit the purpose of the project if the tool with place and length
-does not beat it clearly.
+**D021 · A general AI is a yardstick, not a reason to stop** — [E019](../experiments/E019-breadth/research.md#a-general-ai-does-as-well-as-our-pair). On 90 development finds a general AI that was given our 33 names was right 67 times, as often as the pair of E018. Many finders use one, so every milestone test also
+asks a general AI, blind, on the same photographs and with the same place and length. The owner said on 28 December 2026 that the tool keeps its value even when it is beaten, since it is free, private and runs on the finder's own computer, where a language model is costly and heavy. Do not claim to be better than what people can already
+use until a locked test shows it.
+
+**D022 · A place opens the world list** — [E019](../experiments/E019-breadth/protocol.md). Told where a skull was found, the tool chooses among 772 mammals, weighs each by sightings and bone finds nearby and says species, genus or family as far as it is sure. Without a place it keeps to the northern 33 names, since the long list alone costs the
+old ones 15 points. A country is enough. An impossible species still counts 3% of the likeliest one, because skulls are bought and carried home. The table ships with the model and nothing is sent anywhere. Lengths expect the errors people make, broken skulls among them. Species with fewer than ten teaching photographs are often wrong, so depth for
+those comes before more names.

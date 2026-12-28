@@ -1,0 +1,777 @@
+species,typical_mm,spread,source
+Acinonyx jubatus,226.0,0.094,literature
+Aepyceros melampus,237.5,0.094,literature
+Aepyprymnus rufescens,72.8,0.094,literature
+Ailurops ursinus,132.5,0.176,body mass
+Akodon azarae,25.2,0.135,body mass
+Alcelaphus buselaphus,355.2,0.156,body mass
+Alces alces,560.0,0.15,E018
+Alexandromys oeconomus,27.5,0.094,literature
+Alouatta caraya,124.0,0.094,literature
+Alouatta macconnelli,107.4,0.131,body mass
+Alouatta palliata,117.8,0.094,literature
+Ametrida centurio,21.0,0.215,body mass
+Ammotragus lervia,305.8,0.156,body mass
+Anoura caudifer,21.1,0.215,body mass
+Anoura geoffroyi,23.2,0.215,body mass
+Antechinus agilis,27.5,0.141,body mass
+Antechinus flavipes,33.4,0.141,body mass
+Antechinus mimetes,33.7,0.141,body mass
+Antechinus minimus,28.3,0.094,literature
+Antidorcas marsupialis,229.1,0.156,body mass
+Antilocapra americana,266.6,0.094,literature
+Aplodontia rufa,70.1,0.094,literature
+Apodemus agrarius,23.9,0.135,body mass
+Apodemus flavicollis,26.8,0.135,body mass
+Apodemus sylvaticus,24.2,0.135,body mass
+Arctocephalus australis,237.3,0.143,body mass
+Arctocephalus forsteri,265.3,0.143,body mass
+Arctocephalus gazella,261.8,0.143,body mass
+Arctocephalus pusillus,310.9,0.143,body mass
+Arctocephalus townsendi,265.2,0.143,body mass
+Arctonyx albogularis,131.2,0.143,body mass
+Arielulus circumdatus,20.9,0.215,body mass
+Arvicola amphibius,38.9,0.135,body mass
+Arvicola destructor,38.9,0.135,body mass
+Asellia tridens,22.2,0.215,body mass
+Aselliscus tricuspidatus,16.1,0.215,body mass
+Atelerix algirus,50.0,0.094,literature
+Atilax paludinosus,105.9,0.094,literature
+Axis axis,280.8,0.156,body mass
+Axis porcinus,236.2,0.156,body mass
+Balaena mysticetus,1757.1,0.215,body mass
+Balaenoptera acutorostrata,835.6,0.215,body mass
+Balaenoptera musculus,2113.8,0.215,body mass
+Balaenoptera physalus,1520.4,0.215,body mass
+Bassariscus astutus,75.4,0.094,literature
+Bathyergus suillus,65.6,0.135,body mass
+Bettongia gaimardi,80.3,0.176,body mass
+Blarina brevicauda,22.1,0.094,literature
+Blarina carolinensis,21.6,0.099,body mass
+Blastocerus dichotomus,321.3,0.156,body mass
+Bos bison,519.0,0.156,body mass
+Bos bonasus,473.9,0.094,literature
+Bos gaurus,556.2,0.156,body mass
+Bos grunniens,487.7,0.156,body mass
+Bos taurus,480.0,0.175,E018
+Brachyphylla cavernarum,31.5,0.215,body mass
+Bradypus variegatus,77.2,0.094,literature
+Bubalus bubalis,580.0,0.156,body mass
+Budorcas taxicolor,420.6,0.156,body mass
+Cabassous centralis,96.9,0.125,body mass
+Callorhinus ursinus,224.2,0.143,body mass
+Callosciurus notatus,45.4,0.135,body mass
+Callospermophilus lateralis,42.6,0.094,literature
+Caluromys lanatus,62.1,0.143,body mass
+Camelus bactrianus,539.1,0.094,literature
+Camelus dromedarius,485.7,0.156,body mass
+Canis aureus,137.5,0.143,body mass
+Canis familiaris,190.0,0.313,E018
+Canis latrans,170.2,0.094,literature
+Canis lupaster,151.6,0.143,body mass
+Canis lupus,234.8,0.094,literature
+Canis lycaon,151.6,0.143,body mass
+Canis simensis,153.6,0.143,body mass
+Capra hircus,230.0,0.15,judged
+Capra ibex,280.9,0.156,body mass
+Capra sibirica,334.6,0.156,body mass
+Capreolus capreolus,195.0,0.135,E018
+Capreolus pygargus,242.9,0.156,body mass
+Capricornis crispus,245.6,0.156,body mass
+Capricornis swinhoei,280.4,0.156,body mass
+Capromys pilorides,111.6,0.135,body mass
+Caracal caracal,146.0,0.143,body mass
+Castor canadensis,128.6,0.094,literature
+Castor fiber,140.0,0.15,E018
+Cavia aperea,58.7,0.135,body mass
+Cavia fulgida,49.4,0.135,body mass
+Cavia porcellus,64.4,0.135,body mass
+Cavia tschudii,70.4,0.135,body mass
+Cebus imitator,86.0,0.131,body mass
+Centronycteris maximiliani,26.0,0.215,body mass
+Cephalophorus natalensis,174.7,0.156,body mass
+Cephalorhynchus hectori,223.4,0.215,body mass
+Ceratotherium simum,758.6,0.12,body mass
+Cercartetus nana,20.2,0.094,literature
+Cercopithecus mitis,112.8,0.094,literature
+Cerdocyon thous,109.1,0.094,literature
+Cervus canadensis,433.9,0.094,literature
+Cervus elaphus,360.0,0.175,E018
+Cervus nippon,229.5,0.094,literature
+Chaerephon bivittatus,23.3,0.215,body mass
+Chaerephon major,23.2,0.215,body mass
+Chaerephon nigeriae,25.1,0.215,body mass
+Chaerephon plicatus,25.7,0.215,body mass
+Chaerephon pumilus,21.2,0.215,body mass
+Chaetophractus villosus,101.7,0.125,body mass
+Chionomys nivalis,29.0,0.135,body mass
+Chiroderma villosum,26.3,0.215,body mass
+Chlorocebus pygerythrus,99.3,0.094,literature
+Choloepus didactylus,138.5,0.431,body mass
+Choloepus hoffmanni,133.9,0.431,body mass
+Chrotopterus auritus,36.7,0.215,body mass
+Civettictis civetta,147.2,0.094,literature
+Clethrionomys gapperi,23.5,0.135,body mass
+Clethrionomys glareolus,23.8,0.135,body mass
+Clethrionomys rutilus,23.5,0.135,body mass
+Coelops frithii,19.1,0.215,body mass
+Coendou baturitensis,97.8,0.135,body mass
+Coendou longicaudatus,97.8,0.135,body mass
+Coendou mexicanus,79.5,0.094,literature
+Coendou prehensilis,104.5,0.135,body mass
+Coendou quichua,97.8,0.135,body mass
+Coendou spinosus,64.9,0.135,body mass
+Conepatus chinga,69.0,0.094,literature
+Conepatus leuconotus,70.9,0.094,literature
+Conepatus semistriatus,77.6,0.094,literature
+Connochaetes gnou,352.4,0.156,body mass
+Connochaetes taurinus,376.7,0.156,body mass
+Cormura brevirostris,20.2,0.215,body mass
+Craseomys rufocanus,27.9,0.135,body mass
+Cratogeomys castanops,48.6,0.135,body mass
+Cratogeomys fumosus,41.4,0.135,body mass
+Cratogeomys merriami,55.2,0.135,body mass
+Cricetomys gambianus,75.1,0.094,literature
+Cricetus cricetus,55.5,0.135,body mass
+Crocidura cyanea,19.7,0.099,body mass
+Crocidura leucodon,21.1,0.099,body mass
+Crocidura russula,20.5,0.099,body mass
+Crocuta crocuta,232.7,0.143,body mass
+Cryptomys hottentotus,34.1,0.135,body mass
+Ctenomys australis,54.6,0.135,body mass
+Ctenomys minutus,36.1,0.135,body mass
+Cuniculus paca,154.7,0.094,literature
+Cynictis penicillata,65.9,0.143,body mass
+Cynomops abrasus,29.4,0.215,body mass
+Cynomops paranus,21.8,0.215,body mass
+Cynomys gunnisoni,66.1,0.135,body mass
+Cynomys leucurus,60.6,0.094,literature
+Cynomys ludovicianus,63.6,0.094,literature
+Cynomys mexicanus,68.3,0.135,body mass
+Cynopterus sphinx,31.4,0.215,body mass
+Dama dama,266.0,0.156,body mass
+Damaliscus lunatus,338.8,0.156,body mass
+Damaliscus pygargus,289.8,0.156,body mass
+Dasyprocta fuliginosa,111.8,0.094,literature
+Dasyprocta iacki,95.6,0.135,body mass
+Dasypus fenestratus,97.0,0.094,literature
+Dasypus mexicanus,97.0,0.094,literature
+Dasypus novemcinctus,97.0,0.094,literature
+Dasyurus geoffroii,82.3,0.141,body mass
+Dasyurus maculatus,97.5,0.094,literature
+Dasyurus viverrinus,78.0,0.094,literature
+Delphinapterus leucas,565.3,0.215,body mass
+Delphinus delphis,254.2,0.215,body mass
+Dendrohyrax arboreus,85.2,0.094,literature
+Diceros bicornis,547.7,0.094,literature
+Diclidurus scutatus,22.5,0.215,body mass
+Didelphis albiventris,86.5,0.094,literature
+Didelphis aurita,99.8,0.094,literature
+Didelphis marsupialis,86.3,0.143,body mass
+Didelphis pernigra,98.9,0.094,literature
+Didelphis virginiana,102.7,0.094,literature
+Dolichotis salinicola,79.3,0.094,literature
+Dugong dugon,367.0,0.215,body mass
+Ectophylla macconelli,18.6,0.215,body mass
+Eidolon dupreanum,53.3,0.215,body mass
+Eidolon helvum,51.0,0.215,body mass
+Eliomys quercinus,38.4,0.135,body mass
+Ellobius talpinus,28.6,0.135,body mass
+Enhydra lutris,135.8,0.094,literature
+Eothenomys colurnus,23.4,0.135,body mass
+Epomophorus gambianus,42.7,0.215,body mass
+Eptesicus fuscus,24.1,0.215,body mass
+Equus asinus,420.0,0.12,judged
+Equus caballus,540.0,0.201,E018
+Equus quagga,482.5,0.094,literature
+Equus zebra,422.7,0.12,body mass
+Erethizon dorsatum,103.6,0.094,literature
+Erignathus barbatus,352.6,0.143,body mass
+Erinaceus concolor,55.0,0.103,body mass
+Erinaceus europaeus,52.3,0.127,E018
+Erinaceus roumanicus,56.2,0.103,body mass
+Erophylla sezekorni,23.5,0.215,body mass
+Eschrichtius robustus,1302.5,0.215,body mass
+Eubalaena australis,1241.2,0.215,body mass
+Eumetopias jubatus,384.8,0.143,body mass
+Eumops trumbulli,28.7,0.215,body mass
+Euphractus sexcinctus,112.9,0.094,literature
+Falsistrellus mordax,26.0,0.215,body mass
+Felis catus,92.0,0.135,E018
+Felis lybica,111.6,0.143,body mass
+Felis silvestris,111.6,0.143,body mass
+Feresa attenuata,314.6,0.215,body mass
+Galictis cuja,72.9,0.143,body mass
+Galidia elegans,68.8,0.143,body mass
+Genetta felina,87.2,0.094,literature
+Genetta fieldiana,85.7,0.143,body mass
+Genetta genetta,87.2,0.094,literature
+Geomys attwateri,40.9,0.135,body mass
+Geomys bursarius,45.1,0.135,body mass
+Geomys pinetis,48.4,0.094,literature
+Georychus capensis,44.1,0.135,body mass
+Giraffa giraffa,586.1,0.156,body mass
+Glaucomys oregonensis,40.4,0.135,body mass
+Glaucomys volans,34.6,0.094,literature
+Glauconycteris argentata,20.2,0.215,body mass
+Glauconycteris beatrix,19.0,0.215,body mass
+Glis glis,39.6,0.135,body mass
+Globicephala macrorhynchus,472.2,0.215,body mass
+Globicephala melas,485.2,0.215,body mass
+Glossophaga longirostris,22.4,0.215,body mass
+Glossophaga soricina,20.6,0.215,body mass
+Grampus griseus,396.1,0.215,body mass
+Gulo gulo,139.5,0.094,literature
+Halichoerus grypus,240.0,0.219,E018
+Handleyomys melanotis,30.4,0.135,body mass
+Helarctos malayanus,248.0,0.094,literature
+Hemiechinus auritus,51.5,0.094,literature
+Hemitragus jemlahicus,279.8,0.156,body mass
+Herpailurus yagouaroundi,125.0,0.143,body mass
+Herpestes ichneumon,99.9,0.094,literature
+Herpestes pulverulentus,69.2,0.094,literature
+Herpestes sanguineus,64.0,0.094,literature
+Heterogeomys hispidus,58.0,0.135,body mass
+Heterohyrax brucei,76.5,0.094,literature
+Heteromys pictus,32.0,0.094,literature
+Hippopotamus amphibius,667.5,0.156,body mass
+Hipposideros ater,17.8,0.215,body mass
+Hipposideros beatus,18.4,0.215,body mass
+Hipposideros bicolor,19.6,0.215,body mass
+Hipposideros caffer,20.3,0.215,body mass
+Hipposideros calcaratus,22.6,0.215,body mass
+Hipposideros cervinus,19.7,0.215,body mass
+Hipposideros cineraceus,15.8,0.215,body mass
+Hipposideros cyclops,28.8,0.215,body mass
+Hipposideros diadema,31.8,0.215,body mass
+Hipposideros fuliginosus,22.6,0.215,body mass
+Hipposideros galeritus,20.7,0.215,body mass
+Hipposideros gigas,40.9,0.215,body mass
+Hipposideros larvatus,25.0,0.215,body mass
+Hipposideros macrobullatus,22.6,0.215,body mass
+Hipposideros papua,22.6,0.215,body mass
+Hipposideros ruber,21.0,0.215,body mass
+Hipposideros vittatus,22.6,0.215,body mass
+Histiotus velatus,21.4,0.215,body mass
+Holochilus chacarius,45.1,0.135,body mass
+Hydrochoerus hydrochaeris,223.0,0.094,literature
+Hydrochoerus isthmius,165.4,0.135,body mass
+Hydromys chrysogaster,54.3,0.094,literature
+Hydrurga leptonyx,376.1,0.143,body mass
+Hylochoerus meinertzhageni,376.4,0.156,body mass
+Hyperoodon ampullatus,726.8,0.215,body mass
+Hyperoodon planifrons,702.2,0.215,body mass
+Hypsugo imbricatus,18.1,0.215,body mass
+Hypsugo macrotis,17.1,0.215,body mass
+Hypsugo savii,18.1,0.215,body mass
+Hystrix africaeaustralis,149.9,0.135,body mass
+Hystrix brachyura,125.9,0.135,body mass
+Hystrix cristata,135.4,0.094,literature
+Ictidomys tridecemlineatus,38.2,0.094,literature
+Isoodon fusciventer,73.7,0.215,body mass
+Isoodon macrourus,87.7,0.215,body mass
+Kerodon rupestris,68.9,0.094,literature
+Kobus ellipsiprymnus,379.7,0.156,body mass
+Kobus kob,294.2,0.094,literature
+Lagenorhynchus albirostris,322.9,0.215,body mass
+Lagidium viscacia,79.4,0.135,body mass
+Lagostomus maximus,103.9,0.094,literature
+Lagothrix lagothricha,107.7,0.131,body mass
+Lama glama,290.4,0.156,body mass
+Lama guanicoe,298.0,0.094,literature
+Lama pacos,290.4,0.156,body mass
+Lama vicugna,228.2,0.094,literature
+Lasiorhinus latifrons,173.3,0.176,body mass
+Lasiurus borealis,21.9,0.215,body mass
+Lasiurus ega,21.8,0.215,body mass
+Lavia frons,26.3,0.215,body mass
+Lemmiscus curtatus,26.0,0.135,body mass
+Lemmus sibiricus,31.1,0.135,body mass
+Lemmus trimucronatus,33.4,0.135,body mass
+Leopardus geoffroyi,124.7,0.143,body mass
+Leopardus pardalis,130.3,0.094,literature
+Leopardus wiedii,101.6,0.143,body mass
+Leopoldamys edwardsi,50.7,0.135,body mass
+Leptonycteris curasoae,26.7,0.215,body mass
+Lepus alleni,100.3,0.129,body mass
+Lepus americanus,77.2,0.094,literature
+Lepus californicus,93.4,0.094,literature
+Lepus capensis,83.5,0.129,body mass
+Lepus corsicanus,87.5,0.129,body mass
+Lepus europaeus,98.0,0.135,E018
+Lepus saxatilis,89.3,0.129,body mass
+Lepus timidus,93.9,0.129,body mass
+Lepus townsendii,92.7,0.094,literature
+Lissonycteris angolensis,35.3,0.215,body mass
+Lonchophylla thomasi,18.7,0.215,body mass
+Lonchorhina aurita,23.3,0.215,body mass
+Lontra canadensis,113.5,0.094,literature
+Lontra felina,143.3,0.143,body mass
+Lophostoma brasiliense,20.5,0.215,body mass
+Lophostoma schulzi,24.3,0.215,body mass
+Lophostoma silvicolum,28.6,0.215,body mass
+Loxodonta africana,1020.0,0.094,literature
+Lupulella mesomelas,131.6,0.143,body mass
+Lutra capensis,166.9,0.143,body mass
+Lutra lutra,112.0,0.135,E018
+Lycalopex culpaeus,133.2,0.143,body mass
+Lycalopex grisea,111.4,0.143,body mass
+Lycalopex gymnocerca,111.4,0.143,body mass
+Lycalopex sechurae,109.2,0.143,body mass
+Lycaon pictus,188.0,0.094,literature
+Lynx canadensis,127.2,0.094,literature
+Lynx rufus,113.0,0.094,literature
+Macaca cyclopis,105.1,0.131,body mass
+Macaca fascicularis,108.5,0.094,literature
+Macroderma gigas,41.8,0.215,body mass
+Macroglossus minimus,23.7,0.215,body mass
+Macrophyllum macrophyllum,19.4,0.215,body mass
+Macropus fuliginosus,172.2,0.176,body mass
+Macropus giganteus,185.6,0.176,body mass
+Macrotus californicus,21.6,0.215,body mass
+Macrotus waterhousii,23.6,0.215,body mass
+Mallomys istapantap,85.3,0.135,body mass
+Marmota baibacina,104.3,0.135,body mass
+Marmota broweri,92.5,0.094,literature
+Marmota caligata,98.0,0.094,literature
+Marmota caudata,106.1,0.135,body mass
+Marmota flaviventris,83.9,0.094,literature
+Marmota himalayana,104.3,0.135,body mass
+Marmota marmota,104.1,0.135,body mass
+Marmota monax,97.8,0.094,literature
+Marmota sibirica,104.3,0.135,body mass
+Marmota vancouverensis,111.8,0.135,body mass
+Martes americana,76.4,0.094,literature
+Martes caurina,83.2,0.143,body mass
+Martes flavigula,94.3,0.143,body mass
+Martes foina,78.6,0.127,E018
+Martes martes,82.2,0.127,E018
+Mazama americana,209.0,0.094,literature
+Megaderma spasma,26.6,0.215,body mass
+Megaptera novaeangliae,1337.0,0.215,body mass
+Megascapheus bottae,40.2,0.094,literature
+Megascapheus bulbivorus,52.9,0.135,body mass
+Megascapheus fulvus,40.2,0.094,literature
+Megascapheus laticeps,40.2,0.094,literature
+Megascapheus townsendii,48.4,0.135,body mass
+Meles anakuma,145.7,0.143,body mass
+Meles canescens,145.7,0.143,body mass
+Meles leucurus,145.7,0.143,body mass
+Meles meles,130.0,0.135,E018
+Mellivora capensis,133.5,0.094,literature
+Melogale personata,86.6,0.143,body mass
+Melogale subaurantiaca,78.7,0.143,body mass
+Mephitis macroura,63.8,0.094,literature
+Mephitis mephitis,73.3,0.094,literature
+Mesoplodon grayi,695.5,0.215,body mass
+Microtus agrestis,27.7,0.135,body mass
+Microtus arvalis,25.6,0.135,body mass
+Microtus californicus,31.6,0.135,body mass
+Microtus drummondii,28.4,0.094,literature
+Microtus lavernedii,28.2,0.135,body mass
+Microtus montanus,29.2,0.135,body mass
+Microtus oaxacensis,27.9,0.135,body mass
+Microtus ochrogaster,29.1,0.135,body mass
+Microtus oeconomus,27.5,0.094,literature
+Microtus pennsylvanicus,28.4,0.094,literature
+Microtus pinetorum,25.3,0.135,body mass
+Microtus subterraneus,22.8,0.135,body mass
+Microtus townsendii,30.8,0.135,body mass
+Mimetillus moloneyi,20.0,0.215,body mass
+Mimon crenulatum,22.6,0.215,body mass
+Miopithecus talapoin,68.6,0.131,body mass
+Mirounga angustirostris,518.6,0.143,body mass
+Mirounga leonina,574.1,0.143,body mass
+Molossus molossus,22.5,0.215,body mass
+Mops condylurus,27.1,0.215,body mass
+Mops mops,28.3,0.215,body mass
+Mormoops blainvillei,19.8,0.215,body mass
+Mormoops megalophylla,23.6,0.215,body mass
+Mosia nigrescens,15.2,0.215,body mass
+Muntiacus reevesi,177.6,0.156,body mass
+Mus musculus,23.3,0.135,body mass
+Mustela erminea,41.9,0.127,E018
+Mustela eversmanni,84.4,0.143,body mass
+Mustela lutreola,62.2,0.143,body mass
+Mustela nigripes,71.0,0.143,body mass
+Mustela nivalis,34.9,0.127,E018
+Mustela putorius,64.3,0.127,E018
+Myocastor coypus,118.0,0.135,body mass
+Myonycteris torquata,31.4,0.215,body mass
+Myospalax psilurus,48.2,0.135,body mass
+Myotis adversus,20.9,0.215,body mass
+Myotis albescens,17.6,0.215,body mass
+Myotis bechsteinii,20.3,0.215,body mass
+Myotis blythii,26.3,0.215,body mass
+Myotis brandtii,17.3,0.215,body mass
+Myotis capaccinii,19.5,0.215,body mass
+Myotis chiloensis,19.4,0.215,body mass
+Myotis dasycneme,23.2,0.215,body mass
+Myotis daubentonii,19.1,0.215,body mass
+Myotis grisescens,21.1,0.215,body mass
+Myotis horsfieldii,17.9,0.215,body mass
+Myotis lucifugus,19.2,0.215,body mass
+Myotis muricola,16.8,0.215,body mass
+Myotis myotis,26.8,0.215,body mass
+Myotis mystacinus,14.0,0.127,E018
+Myotis nattereri,18.9,0.215,body mass
+Myotis septentrionalis,19.4,0.215,body mass
+Myotis velifer,20.5,0.215,body mass
+Mystacina tuberculata,22.3,0.215,body mass
+Naemorhedus griseus,218.2,0.156,body mass
+Nanonycteris veldkampii,25.7,0.215,body mass
+Nasua narica,126.4,0.094,literature
+Nasua nasua,111.1,0.094,literature
+Nasua olivacea,108.6,0.143,body mass
+Natalus tumidirostris,18.1,0.215,body mass
+Neofiber alleni,48.5,0.135,body mass
+Neogale frenata,45.2,0.094,literature
+Neogale vison,61.2,0.127,E018
+Neomys fodiens,23.2,0.099,body mass
+Neophoca cinerea,316.0,0.143,body mass
+Neophocaena phocaenoides,198.1,0.215,body mass
+Neophocaena sunameri,198.1,0.215,body mass
+Neoromicia capensis,17.9,0.215,body mass
+Neoromicia guineensis,17.1,0.215,body mass
+Neoromicia nanus,15.8,0.215,body mass
+Neoromicia rendalli,18.2,0.215,body mass
+Neoromicia somalicus,15.4,0.215,body mass
+Neotamias townsendii,34.6,0.135,body mass
+Neotoma albigula,41.8,0.094,literature
+Neotoma bryanti,43.7,0.135,body mass
+Neotoma cinerea,49.6,0.094,literature
+Neotoma floridana,47.4,0.094,literature
+Neotoma fuscipes,45.7,0.135,body mass
+Neotoma lepida,38.9,0.094,literature
+Neotoma macrotis,46.4,0.135,body mass
+Neotoma mexicana,45.0,0.135,body mass
+Nesotragus moschatus,139.1,0.156,body mass
+Neurotrichus gibbsii,22.3,0.094,literature
+Ningaui yvonneae,20.9,0.141,body mass
+Noctilio albiventris,28.4,0.215,body mass
+Noctilio leporinus,28.0,0.215,body mass
+Notamacropus agilis,138.8,0.176,body mass
+Notamacropus eugenii,110.8,0.176,body mass
+Notamacropus irma,148.4,0.176,body mass
+Notamacropus rufogriseus,148.4,0.176,body mass
+Notiosorex crawfordi,16.8,0.099,body mass
+Notiosorex villai,17.0,0.099,body mass
+Notopteris macdonaldi,35.3,0.215,body mass
+Nyctalus noctula,27.7,0.215,body mass
+Nyctereutes procyonoides,120.0,0.135,E018
+Nyctereutes viverrinus,109.0,0.143,body mass
+Nycteris arge,21.1,0.215,body mass
+Nycteris grandis,28.0,0.215,body mass
+Nycteris hispida,19.4,0.215,body mass
+Nycteris javanica,24.2,0.215,body mass
+Nycteris macrotis,22.9,0.215,body mass
+Nycteris thebaica,20.2,0.215,body mass
+Nyctimene aello,37.6,0.215,body mass
+Nyctimene albiventer,28.0,0.215,body mass
+Nyctimene cephalotes,31.4,0.215,body mass
+Nyctimene vizcaccia,30.8,0.215,body mass
+Nyctinomops laticaudatus,22.3,0.215,body mass
+Nyctinomops macrotis,23.7,0.215,body mass
+Nyctophilus microtis,18.9,0.215,body mass
+Nyctophilus timoriensis,21.2,0.215,body mass
+Octodon degus,45.1,0.135,body mass
+Odobenus rosmarus,509.4,0.143,body mass
+Odocoileus hemionus,270.1,0.094,literature
+Odocoileus pandora,292.2,0.156,body mass
+Odocoileus virginianus,251.8,0.094,literature
+Ondatra zibethicus,65.0,0.135,E018
+Orcinus orca,837.3,0.215,body mass
+Oreamnos americanus,293.5,0.094,literature
+Oreotragus oreotragus,177.5,0.156,body mass
+Orthogeomys grandis,58.0,0.135,body mass
+Orycteropus afer,251.3,0.094,literature
+Oryctolagus cuniculus,77.0,0.15,E018
+Oryx gazella,425.5,0.094,literature
+Oryx leucoryx,310.7,0.094,literature
+Oryzomys mexicanus,29.4,0.094,literature
+Osphranter robustus,175.6,0.094,literature
+Osphranter rufus,193.8,0.176,body mass
+Otaria flavescens,318.1,0.143,body mass
+Otocolobus manul,99.6,0.143,body mass
+Otocyon megalotis,109.5,0.094,literature
+Otolemur crassicaudatus,67.9,0.131,body mass
+Otomops martiensseni,29.3,0.215,body mass
+Otomys karoensis,39.9,0.135,body mass
+Otomys unisulcatus,37.2,0.135,body mass
+Otospermophilus variegatus,62.8,0.094,literature
+Ovibos moschatus,409.9,0.094,literature
+Ovis ammon,323.8,0.094,literature
+Ovis aries,255.0,0.175,E018
+Ovis canadensis,291.2,0.094,literature
+Ozotoceros bezoarticus,231.1,0.156,body mass
+Pagophilus groenlandicus,285.9,0.143,body mass
+Paguma larvata,109.7,0.143,body mass
+Panthera leo,330.5,0.094,literature
+Panthera onca,218.2,0.094,literature
+Panthera uncia,168.5,0.094,literature
+Papio anubis,144.1,0.131,body mass
+Papio cynocephalus,181.8,0.094,literature
+Papio papio,144.7,0.131,body mass
+Papio ursinus,201.0,0.094,literature
+Paradoxurus hermaphroditus,101.0,0.143,body mass
+Paraxerus cepapi,46.2,0.135,body mass
+Pecari tajacu,200.9,0.094,literature
+Pedetes capensis,88.0,0.094,literature
+Pekania pennanti,107.1,0.094,literature
+Penthetor lucasi,29.4,0.215,body mass
+Perameles gunnii,76.1,0.215,body mass
+Perameles nasuta,79.7,0.094,literature
+Perognathus inornatus,19.5,0.135,body mass
+Perognathus mollipilosus,20.1,0.135,body mass
+Peromyscus aztecus,27.3,0.135,body mass
+Peromyscus furvus,27.1,0.135,body mass
+Peromyscus gossypinus,25.8,0.135,body mass
+Peromyscus leucopus,28.3,0.094,literature
+Peromyscus maniculatus,24.4,0.094,literature
+Peromyscus megalops,32.9,0.135,body mass
+Peromyscus melanotis,28.5,0.135,body mass
+Peromyscus sonoriensis,24.4,0.094,literature
+Peropteryx kappleri,20.5,0.215,body mass
+Peropteryx macrotis,17.6,0.215,body mass
+Peropteryx trinitatis,16.2,0.215,body mass
+Petauroides volans,51.9,0.094,literature
+Petaurus norfolcensis,46.1,0.176,body mass
+Petaurus notatus,46.1,0.176,body mass
+Petrogale assimilis,106.7,0.176,body mass
+Petrogale lateralis,106.4,0.176,body mass
+Petrogale penicillata,119.6,0.176,body mass
+Phacochoerus africanus,309.5,0.094,literature
+Phascogale calurus,33.2,0.141,body mass
+Phascogale tapoatafa,50.4,0.141,body mass
+Phascolarctos cinereus,140.7,0.094,literature
+Philantomba maxwellii,156.3,0.156,body mass
+Philantomba monticola,133.7,0.156,body mass
+Philetor brachypterus,21.7,0.215,body mass
+Phoca largha,263.6,0.143,body mass
+Phoca vitulina,195.0,0.219,E018
+Phocarctos hookeri,350.3,0.143,body mass
+Phocoena phocoena,226.8,0.215,body mass
+Phocoena spinipinnis,235.1,0.215,body mass
+Phyllonycteris poeyi,22.7,0.215,body mass
+Phyllostomus elongatus,30.8,0.215,body mass
+Phyllostomus hastatus,38.3,0.215,body mass
+Physeter macrocephalus,1091.8,0.215,body mass
+Pipistrellus ceylonicus,19.4,0.215,body mass
+Pipistrellus coromandra,16.6,0.215,body mass
+Pipistrellus pipistrellus,12.9,0.127,E018
+Pipistrellus rueppellii,18.7,0.215,body mass
+Pipistrellus stenopterus,23.4,0.215,body mass
+Platyrrhinus brachycephalus,22.8,0.215,body mass
+Platyrrhinus helleri,22.4,0.215,body mass
+Plecotus auritus,17.2,0.127,E018
+Plecotus austriacus,18.5,0.215,body mass
+Poecilogale albinucha,52.5,0.143,body mass
+Pontoporia blainvillei,210.6,0.215,body mass
+Potamochoerus larvatus,280.3,0.156,body mass
+Potos flavus,76.7,0.094,literature
+Priodontes maximus,189.8,0.125,body mass
+Procapra gutturosa,218.4,0.156,body mass
+Procavia capensis,97.5,0.094,literature
+Procyon lotor,106.3,0.094,literature
+Pronolagus randensis,87.1,0.129,body mass
+Pronolagus rupestris,85.8,0.129,body mass
+Proteles cristatus,134.5,0.094,literature
+Pseudocheirus occidentalis,59.3,0.094,literature
+Pseudocheirus peregrinus,59.3,0.094,literature
+Pseudois nayaur,259.4,0.156,body mass
+Pseudorca crassidens,562.8,0.215,body mass
+Pteronotus parnellii,24.9,0.215,body mass
+Pteropus mariannus,60.2,0.215,body mass
+Pudu puda,146.1,0.094,literature
+Puma concolor,199.0,0.094,literature
+Pusa caspica,231.6,0.143,body mass
+Pusa hispida,240.2,0.143,body mass
+Pygoderma bilabiatum,24.5,0.215,body mass
+Rangifer tarandus,359.5,0.094,literature
+Rattus fuscipes,39.3,0.135,body mass
+Rattus norvegicus,45.0,0.175,E018
+Rattus rattus,40.8,0.135,body mass
+Redunca arundinum,264.6,0.094,literature
+Reithrodontomys australis,23.2,0.135,body mass
+Reithrodontomys megalotis,21.0,0.094,literature
+Rhinolophus acuminatus,21.8,0.215,body mass
+Rhinolophus affinis,22.5,0.215,body mass
+Rhinolophus arcuatus,20.0,0.215,body mass
+Rhinolophus blasii,20.8,0.215,body mass
+Rhinolophus bocharicus,23.1,0.215,body mass
+Rhinolophus canuti,20.8,0.215,body mass
+Rhinolophus celebensis,20.8,0.215,body mass
+Rhinolophus clivosus,20.8,0.215,body mass
+Rhinolophus creaghi,20.8,0.215,body mass
+Rhinolophus deckenii,20.8,0.215,body mass
+Rhinolophus eloquens,24.7,0.215,body mass
+Rhinolophus euryale,20.2,0.215,body mass
+Rhinolophus euryotis,22.8,0.215,body mass
+Rhinolophus ferrumequinum,25.9,0.215,body mass
+Rhinolophus fumigatus,22.2,0.215,body mass
+Rhinolophus hildebrandtii,27.0,0.215,body mass
+Rhinolophus hipposideros,16.6,0.215,body mass
+Rhinolophus keyensis,18.1,0.215,body mass
+Rhinolophus landeri,20.3,0.215,body mass
+Rhinolophus luctus,29.1,0.215,body mass
+Rhinolophus madurensis,20.8,0.215,body mass
+Rhinolophus marshalli,17.0,0.215,body mass
+Rhinolophus mehelyi,22.7,0.215,body mass
+Rhinolophus philippinensis,21.1,0.215,body mass
+Rhinolophus pusillus,17.1,0.215,body mass
+Rhinolophus rouxii,21.8,0.215,body mass
+Rhinolophus sinicus,20.8,0.215,body mass
+Rhinolophus stheno,19.3,0.215,body mass
+Rhinolophus trifoliatus,23.2,0.215,body mass
+Rhinophylla pumilio,20.4,0.215,body mass
+Rhynchonycteris naso,16.1,0.215,body mass
+Rupicapra pyrenaica,222.0,0.156,body mass
+Rupicapra rupicapra,228.5,0.156,body mass
+Rusa timorensis,277.2,0.156,body mass
+Rusa unicolor,365.0,0.156,body mass
+Saccolaimus flaviventris,31.5,0.215,body mass
+Saccolaimus saccolaimus,31.0,0.215,body mass
+Saccopteryx bilineata,19.4,0.215,body mass
+Saccopteryx canescens,15.3,0.215,body mass
+Saccopteryx leptura,17.2,0.215,body mass
+Saiga tatarica,236.7,0.156,body mass
+Saimiri macrodon,60.2,0.131,body mass
+Sarcophilus harrisii,134.1,0.094,literature
+Scalopus aquaticus,37.7,0.099,body mass
+Scapanus latimanus,34.4,0.099,body mass
+Scapanus occultus,34.3,0.099,body mass
+Scapanus orarius,34.3,0.099,body mass
+Scapanus townsendii,34.3,0.099,body mass
+Sciurus aureogaster,56.5,0.135,body mass
+Sciurus carolinensis,54.8,0.127,E018
+Sciurus griseus,63.8,0.135,body mass
+Sciurus nebouxii,54.9,0.135,body mass
+Sciurus niger,61.1,0.094,literature
+Sciurus stramineus,55.7,0.135,body mass
+Sciurus vulgaris,50.6,0.127,E018
+Scotoecus hindei,20.9,0.215,body mass
+Scotoecus hirundo,19.7,0.215,body mass
+Scotonycteris ophiodon,35.5,0.215,body mass
+Scotonycteris zenkeri,25.5,0.215,body mass
+Scotophilus dinganii,26.7,0.215,body mass
+Scotophilus heathii,29.6,0.215,body mass
+Scotophilus kuhlii,25.2,0.215,body mass
+Scotophilus leucogaster,25.1,0.215,body mass
+Scotophilus viridis,25.0,0.215,body mass
+Semnopithecus schistaceus,126.9,0.131,body mass
+Setonix brachyurus,94.8,0.176,body mass
+Sigmodon hispidus,34.8,0.094,literature
+Sigmodon toltecus,39.8,0.135,body mass
+Sorex alpinus,19.4,0.099,body mass
+Sorex araneus,20.1,0.099,body mass
+Sorex bendirii,23.4,0.099,body mass
+Sorex minutus,16.3,0.099,body mass
+Sorex ornatus,17.2,0.099,body mass
+Sorex samniticus,19.5,0.099,body mass
+Sorex vagrans,17.8,0.099,body mass
+Sousa chinensis,361.7,0.215,body mass
+Spalax microphthalmus,57.0,0.135,body mass
+Spermophilus citellus,54.3,0.135,body mass
+Spermophilus major,50.2,0.135,body mass
+Spermophilus pygmaeus,43.1,0.135,body mass
+Sphaerias blanfordi,27.8,0.215,body mass
+Sphaeronycteris toxophyllum,23.6,0.215,body mass
+Spilogale angustifrons,58.5,0.143,body mass
+Spilogale gracilis,55.9,0.094,literature
+Spilogale leucoparia,58.5,0.143,body mass
+Sturnira lilium,25.1,0.215,body mass
+Styloctenium wallacei,45.8,0.215,body mass
+Subulo gouazoubira,188.3,0.156,body mass
+Suncus etruscus,13.6,0.099,body mass
+Sundasciurus tenuis,34.1,0.135,body mass
+Suricata suricatta,64.2,0.094,literature
+Sus philippensis,372.5,0.156,body mass
+Sus scrofa,340.0,0.219,E018
+Syconycteris australis,24.2,0.215,body mass
+Sylvicapra grimmia,185.0,0.156,body mass
+Sylvilagus andinus,72.5,0.129,body mass
+Sylvilagus aquaticus,87.5,0.094,literature
+Sylvilagus audubonii,66.0,0.129,body mass
+Sylvilagus bachmani,62.2,0.129,body mass
+Sylvilagus cunicularius,88.2,0.129,body mass
+Sylvilagus floridanus,74.1,0.094,literature
+Sylvilagus nuttallii,64.3,0.129,body mass
+Sylvilagus palustris,63.4,0.094,literature
+Sylvilagus transitionalis,64.5,0.129,body mass
+Syncerus caffer,511.4,0.156,body mass
+Tachyglossus aculeatus,107.5,0.094,literature
+Tadarida aegyptiaca,24.2,0.215,body mass
+Tadarida brasiliensis,22.0,0.215,body mass
+Talpa aquitania,35.8,0.099,body mass
+Talpa caeca,35.6,0.099,body mass
+Talpa europaea,36.5,0.127,E018
+Talpa occidentalis,32.2,0.099,body mass
+Tamandua mexicana,121.7,0.431,body mass
+Tamias striatus,41.6,0.094,literature
+Tamiasciurus hudsonicus,45.6,0.094,literature
+Taphozous hildegardeae,27.9,0.215,body mass
+Taphozous longimanus,26.7,0.215,body mass
+Taphozous mauritianus,27.5,0.215,body mass
+Taphozous melanopogon,27.0,0.215,body mass
+Taphozous nudiventris,28.7,0.215,body mass
+Taphozous perforatus,26.5,0.215,body mass
+Tapirus bairdii,421.0,0.094,literature
+Tapirus terrestris,391.0,0.094,literature
+Taxidea taxus,124.9,0.094,literature
+Tayassu pecari,243.6,0.094,literature
+Thomomys talpoides,37.4,0.135,body mass
+Thoopterus nigrescens,35.0,0.215,body mass
+Thryonomys swinderianus,101.8,0.135,body mass
+Thylogale billardierii,105.9,0.094,literature
+Thylogale stigmatica,106.0,0.176,body mass
+Thyroptera tricolor,16.5,0.215,body mass
+Tonatia bidens,27.4,0.215,body mass
+Tragelaphus oryx,504.0,0.156,body mass
+Tragelaphus strepsiceros,380.6,0.156,body mass
+Tragelaphus sylvaticus,245.9,0.156,body mass
+Triaenops persicus,22.3,0.215,body mass
+Trichechus manatus,417.4,0.215,body mass
+Trichosurus vulpecula,86.8,0.094,literature
+Tursiops aduncus,362.1,0.215,body mass
+Tursiops truncatus,362.1,0.215,body mass
+Tylonycteris pachypus,16.1,0.215,body mass
+Tylonycteris robustula,19.4,0.215,body mass
+Urocyon cinereoargenteus,114.9,0.094,literature
+Uroderma bilobatum,23.6,0.215,body mass
+Ursus americanus,263.4,0.094,literature
+Ursus arctos,327.9,0.094,literature
+Ursus maritimus,355.0,0.094,literature
+Urva auropunctata,67.3,0.143,body mass
+Urva urva,93.0,0.143,body mass
+Vampyrodes caraccioli,29.5,0.215,body mass
+Vampyrum spectrum,45.7,0.215,body mass
+Vespadelus pumilus,17.4,0.215,body mass
+Vombatus ursinus,158.7,0.094,literature
+Vormela peregusna,63.0,0.143,body mass
+Vulpes chama,98.4,0.143,body mass
+Vulpes corsac,95.4,0.143,body mass
+Vulpes lagopus,104.2,0.143,body mass
+Vulpes macrotis,109.6,0.094,literature
+Vulpes rueppellii,101.4,0.143,body mass
+Vulpes velox,114.0,0.094,literature
+Vulpes vulpes,140.8,0.127,E018
+Vulpes zerda,78.8,0.143,body mass
+Wallabia bicolor,118.5,0.094,literature
+Zalophus californianus,288.8,0.143,body mass
+Zalophus wollebaeki,288.8,0.143,body mass
+Ziphius cavirostris,799.6,0.215,body mass
+Andinocervus rufinus,267.2,0.3,relatives
+Bisbalus citus,267.2,0.3,relatives
+Fukomys damarensis,46.2,0.3,relatives
+Hipposideridae caffer,21.9,0.3,relatives
+Hipposideridae cervinus,21.9,0.3,relatives
+Macronycteris vittata,21.9,0.3,relatives
+Megascapheus umbrinus,44.1,0.3,relatives
+Menetes berdmorei,60.8,0.3,relatives
+Neopteryx frosti,34.1,0.3,relatives
+Notocitellus annulatus,60.8,0.3,relatives
+Otospermophilus beecheyi,62.8,0.3,relatives
+Otospermophilus douglasii,62.8,0.3,relatives
+Ozimops planiceps,24.7,0.3,relatives
+Urocitellus richardsonii,60.9,0.3,relatives
+Xerospermophilus tereticaudus,60.9,0.3,relatives

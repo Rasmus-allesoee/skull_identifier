@@ -1,0 +1,19 @@
+names,finds_in,knows,finds,old,new,all,per_species,among_three,surprise
+33,all countries,none,2010,87.0,,87.0,78.3,97.5,0.433
+33,all countries,exact place,2010,90.5,,90.5,82.3,98.3,0.311
+33,all countries,country,2010,90.1,,90.1,81.0,98.4,0.328
+33,without the nine largest,none,1042,84.8,,84.8,78.1,97.5,0.46
+33,without the nine largest,exact place,1042,87.7,,87.7,82.1,98.1,0.372
+33,without the nine largest,country,1042,87.7,,87.7,81.9,98.4,0.382
+101,all countries,none,2314,75.7,65.8,74.4,68.1,91.7,0.881
+101,all countries,exact place,2314,86.2,78.0,85.1,81.1,96.6,0.516
+101,all countries,country,2314,85.3,70.1,83.3,75.5,95.8,0.581
+101,without the nine largest,none,1134,75.0,64.1,74.1,67.9,91.2,0.885
+101,without the nine largest,exact place,1134,86.5,77.2,85.7,82.2,97.4,0.454
+101,without the nine largest,country,1134,86.1,76.1,85.3,80.5,97.8,0.471
+279,all countries,none,2459,72.7,56.8,69.8,61.1,87.6,1.147
+279,all countries,exact place,2459,85.4,73.1,83.1,76.7,96.1,0.588
+279,all countries,country,2459,84.6,64.8,81.0,70.4,95.0,0.675
+279,without the nine largest,none,1208,71.2,56.0,69.1,61.7,86.6,1.167
+279,without the nine largest,exact place,1208,85.5,72.9,83.8,78.1,96.8,0.535
+279,without the nine largest,country,1208,85.1,71.1,83.2,76.6,97.1,0.556

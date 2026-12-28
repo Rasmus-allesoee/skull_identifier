@@ -1,0 +1,177 @@
+"""Places, careful answers and broken skulls, on made-up numbers."""
+
+import json
+import math
+
+import numpy as np
+import pytest
+
+FOX, COYOTE, STOAT, MINK = "Vulpes vulpes", "Canis latrans", "Mustela erminea", "Neogale vison"
+NAMES = [COYOTE, STOAT, MINK, FOX]
+
+
+@pytest.fixture
+def table(tmp_path):
+    """A world of four species in which coyotes live in the west and foxes everywhere."""
+    from skullid.place import packed
+
+    west, east = [5.0, 0.2, 1.0, 3.0], [0.0, 1.0, 1.0, 5.0]
+    index = np.full((4, 8), -1, np.int32)
+    index[:2, :4], index[:2, 4:] = 0, 1
+    path = tmp_path / "places.npz"
+    np.savez(
+        path, settings=json.dumps(dict(power=0.5, floor=0.03)), names=np.array(NAMES), rows=packed([west, east]), index=index,
+        areas=packed([east, west]), area_titles=np.array(["Denmark", "Texas, United States"]), area_names=np.array(["denmark", "dk", "texas"]), area_rows=np.array([0, 0, 1]),
+        town_names=np.array(["paris", "paris"]), town_in=np.array(["France", "Texas, United States"]), town_lat=np.array([48.8, 33.6]), town_lon=np.array([2.3, -95.5]),
+    )  # fmt: skip
+    return path
+
+
+def test_shares_survive_being_packed_in_a_byte():
+    from skullid.place import opened, packed
+
+    x = np.array([[0.0, 1.0, 10.0, 100.0]])
+    assert opened(packed(x))[0] == pytest.approx([0, 0.01, 0.1, 1], abs=0.003)
+
+
+def test_a_place_is_a_country_a_town_or_coordinates(table):
+    from skullid.place import Places
+
+    places = Places(table)
+    denmark, texas = places.find("DK"), places.find("Texas")
+    assert denmark.text == "Denmark" and denmark.likely[FOX] == 1
+    assert denmark.likely[COYOTE] == pytest.approx(0.03) and texas.likely[COYOTE] == 1
+    assert places.find("Paris").text == "Paris, France"
+    assert places.find("paris, texas").likely[COYOTE] == 1
+    assert places.find("50, 10").likely[COYOTE] < 0.1
+    assert places.find("-80, 10") is None
+    with pytest.raises(ValueError, match="Denmark"):
+        places.find("Danmrk")
+    with pytest.raises(ValueError, match="latitude"):
+        places.find("156.15, 10.2")
+
+
+def test_a_phone_photograph_tells_its_place(tmp_path):
+    from PIL import Image
+    from PIL.TiffImagePlugin import IFDRational
+
+    from skullid.place import of_photograph
+
+    im, exif = Image.new("RGB", (8, 8)), Image.Exif()
+    im.save(tmp_path / "bare.jpg")
+    assert of_photograph(tmp_path / "bare.jpg") is None
+    gps = exif.get_ifd(0x8825)
+    gps |= {1: "N", 2: (IFDRational(56), IFDRational(9), IFDRational(0)), 3: "W", 4: (IFDRational(10), IFDRational(30), IFDRational(0))}  # fmt: skip
+    exif[0x8825] = gps
+    im.save(tmp_path / "phone.jpg", exif=exif)
+    assert of_photograph(tmp_path / "phone.jpg") == pytest.approx((56.15, -10.5))
+
+
+def test_the_answer_stops_at_the_rank_it_is_sure_of():
+    from skullid.evidence import level
+
+    family = {FOX: "dogs", COYOTE: "dogs", STOAT: "mustelids", "Mustela nivalis": "mustelids", MINK: "mustelids"}.get  # fmt: skip
+    limits = (0.6, 0.9, 0.58)
+    assert level([(FOX, 0.7), (COYOTE, 0.3)], limits, family) == ("species", FOX, 0.7)
+    two = [(STOAT, 0.5), ("Mustela nivalis", 0.45), (MINK, 0.05)]
+    assert level(two, limits, family)[:2] == ("genus", "Mustela")
+    assert level([(FOX, 0.4), (COYOTE, 0.4), (MINK, 0.2)], limits, family)[:2] == (
+        "family",
+        "dogs",
+    )
+    assert level([(FOX, 0.5), (MINK, 0.5)], limits, family) == ("unsure", None, 0.0)
+
+
+def test_a_broken_skull_may_be_shorter_but_not_longer():
+    from skullid.evidence import length_terms
+
+    model = dict(centres={"a": math.log(100)}, spread=0.1)
+    broken = model | dict(mix=(0.03, 0.2, 0.25, 0.35))
+    ratio = lambda mm: length_terms(broken, mm)["a"] / length_terms(model, mm)["a"]  # noqa: E731
+    assert (
+        ratio(65) > 2 > ratio(100)
+        and length_terms(broken, 65)["a"] > length_terms(broken, 154)["a"]
+    )
+    assert length_terms(model | dict(mix=(0.05, 0, 0, 0)), 90) == length_terms(model, 90)
+
+
+def test_a_place_opens_the_world_list(table):
+    from skullid import identify
+    from skullid.place import Places
+
+    fitted = dict(centre=np.zeros(4), matrix=np.eye(4), names=np.array(NAMES), directions=np.eye(4), sides=np.array(["side"] * 4), blend=16.0)  # fmt: skip
+    lengths = dict(
+        centres={
+            COYOTE: math.log(200),
+            FOX: math.log(140),
+            STOAT: math.log(42),
+            MINK: math.log(61),
+        },
+        spread=0.1,
+    )
+    plain = dict(
+        sharpness=16, threshold=-9, refusal="similarity", outside=[COYOTE], margin=-0.1
+    )
+    settings = plain | dict(world=dict(few=[], limits=(0.6, 0.9, 0.58), lengths=lengths))
+    places, x = Places(table), [0.72, 0, 0, 0.68]
+    without = identify.answer(fitted, settings, x)
+    assert COYOTE not in dict(without.species) and without.sure_of == () and not without.place
+    west, east = (
+        identify.answer(fitted, settings, x, spot=places.find(p)) for p in ("Texas", "Denmark")
+    )
+    assert west.species[0][0] == COYOTE and east.species[0][0] == FOX
+    assert (
+        east.sure_of[:2] == ("species", FOX)
+        and "Red fox" in east.text()
+        and east.place == "Denmark"
+    )
+    assert (
+        identify.answer(fitted, settings, x, mm=205, spot=places.find("Texas")).species[0][1]
+        > west.species[0][1]
+    )
+    with pytest.raises(ValueError, match="northern list"):
+        identify.answer(fitted, plain, x, spot=places.find("Texas"))
+
+
+def test_every_name_of_the_world_list_has_words_and_a_family():
+    from skullid.species import SPECIES, common, family, world
+
+    held = world()
+    assert set(SPECIES) <= set(held) and len({v[0] for v in held.values()}) == 772
+    assert all(species and english and kin for species, english, kin in held.values())
+    assert held["Microtus oeconomus"][0] == "Alexandromys oeconomus"
+    assert (
+        common("Procyon lotor") == "northern raccoon"
+        and family("Neogale vison", True) == "mustelids"
+    )
+
+
+def test_windows_along_a_skull_overlap_and_reach_both_ends():
+    from PIL import Image
+
+    from skullid.looks import windows
+
+    im = Image.fromarray(np.tile(np.arange(200, dtype=np.uint8), (50, 1))).convert("RGB")
+    found = [np.asarray(w)[0, :, 0] for w in windows(im)]
+    assert [len(w) for w in found] == [80] * 4
+    assert found[0][0] == 0 and found[-1][-1] == 199 and found[1][0] < found[0][-1]
+
+
+def test_a_map_tile_is_read_without_a_library(monkeypatch):
+    import sys
+
+    sys.path.insert(0, "experiments/E019-breadth")
+    pytest.importorskip("requests")
+    from maps import points
+
+    number = lambda v: bytes([v]) if v < 128 else bytes([v & 127 | 128]) + number(v >> 7)  # noqa: E731
+    field = lambda n, data: number(n << 3 | 2) + number(len(data)) + data  # noqa: E731
+    dot = field(2, number(0) + number(0)) + field(4, number(9) + number(20) + number(40))
+    layer = (
+        field(2, dot)
+        + field(3, b"total")
+        + field(4, number(4 << 3) + number(300))
+        + number(5 << 3)
+        + number(512)
+    )
+    assert list(points(field(3, layer))) == [(10, 20, 300)]

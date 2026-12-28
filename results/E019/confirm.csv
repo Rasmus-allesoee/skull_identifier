@@ -1,0 +1,661 @@
+set,photograph,truth,view,known,northern,land,without_place,refused,with_place,says,said,share,right,among_three
+finds,18-f0001s,Alces alces,side,1,1,Norway,Alces alces,0,Alces alces,species,Alces alces,0.999,1,1
+finds,18-f0002s,Alces alces,side,1,1,Norway,Alces alces,0,Alces alces,species,Alces alces,0.71,1,1
+finds,18-f0003s,Alces alces,side,1,1,Norway,Alces alces,0,Alces alces,species,Alces alces,0.996,1,1
+finds,18-f0004s,Alces alces,side,1,1,Norway,Bos taurus,0,Alces alces,unsure,,0.0,0,1
+finds,18-f0005b,Alces alces,below,1,1,Norway,Alces alces,0,Alces alces,species,Alces alces,0.611,1,1
+finds,18-f0006b,Alces alces,below,1,1,Poland,Alces alces,0,Alces alces,species,Alces alces,0.996,1,1
+finds,18-f0007s,Alces alces,side,1,1,Norway,Alces alces,0,Alces alces,species,Alces alces,0.999,1,1
+finds,18-f0008s,Alces alces,side,1,1,Norway,Alces alces,0,Alces alces,species,Alces alces,1.0,1,1
+finds,18-f0009b,Alces alces,below,1,1,Norway,Alces alces,0,Alces alces,species,Alces alces,0.9,1,1
+finds,18-f0009a,Alces alces,above,1,1,Norway,Bos taurus,0,Rangifer tarandus,family,deer,0.893,1,1
+finds,18-f0010s,Alces alces,side,1,1,Norway,Bos taurus,0,Bos taurus,species,Bos taurus,0.874,0,1
+finds,18-f0011b,Alces alces,below,1,1,Norway,Alces alces,0,Alces alces,species,Alces alces,0.938,1,1
+finds,18-f0011s,Alces alces,side,1,1,Norway,Alces alces,0,Alces alces,species,Alces alces,0.999,1,1
+finds,18-f0012b,Alces alces,below,1,1,Norway,Alces alces,0,Alces alces,species,Alces alces,0.987,1,1
+finds,18-f0012s,Alces alces,side,1,1,Norway,Alces alces,0,Alces alces,species,Alces alces,0.998,1,1
+finds,18-f0013s,Alces alces,side,1,1,Sweden,Alces alces,0,Alces alces,species,Alces alces,1.0,1,1
+finds,18-f0014s,Canis familiaris,side,1,1,Russian Federation,Canis familiaris,0,Canis familiaris,species,Canis familiaris,0.776,1,1
+finds,18-f0015b,Canis familiaris,below,1,1,Russian Federation,Nyctereutes procyonoides,0,Nyctereutes procyonoides,family,dogs,0.977,1,1
+finds,18-f0015s,Canis familiaris,side,1,1,Russian Federation,Canis familiaris,0,Canis familiaris,species,Canis familiaris,0.853,1,1
+finds,18-f0016s,Canis familiaris,side,1,1,Russian Federation,Canis familiaris,0,Canis familiaris,genus,Canis,0.938,1,1
+finds,18-f0017s,Capreolus capreolus,side,1,1,Germany,Capreolus capreolus,0,Capreolus capreolus,family,deer,0.998,1,1
+finds,18-f0018s,Capreolus capreolus,side,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.953,1,1
+finds,18-f0019a,Capreolus capreolus,above,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.961,1,1
+finds,18-f0019s,Capreolus capreolus,side,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,family,deer,0.999,1,1
+finds,18-f0020s,Capreolus capreolus,side,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.851,1,1
+finds,18-f0021s,Capreolus capreolus,side,1,1,Germany,Cervus elaphus,0,Cervus elaphus,species,Cervus elaphus,0.7,0,1
+finds,18-f0022a,Capreolus capreolus,above,1,1,Switzerland,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.947,1,1
+finds,18-f0023a,Capreolus capreolus,above,1,1,Norway,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.971,1,1
+finds,18-f0024b,Capreolus capreolus,below,1,1,Germany,Capreolus capreolus,1,Capreolus capreolus,species,Capreolus capreolus,0.626,1,1
+finds,18-f0025a,Capreolus capreolus,above,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.97,1,1
+finds,18-f0025s,Capreolus capreolus,side,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.952,1,1
+finds,18-f0026s,Capreolus capreolus,side,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.967,1,1
+finds,18-f0027a,Capreolus capreolus,above,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.992,1,1
+finds,18-f0027s,Capreolus capreolus,side,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.957,1,1
+finds,18-f0028b,Capreolus capreolus,below,1,1,Germany,Capreolus capreolus,0,Capreolus capreolus,family,deer,0.72,1,1
+finds,18-f0028s,Capreolus capreolus,side,1,1,Germany,Ovis aries,0,Ovis aries,species,Ovis aries,0.986,0,0
+finds,18-f0029s,Capreolus capreolus,side,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.971,1,1
+finds,18-f0030s,Capreolus capreolus,side,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.736,1,1
+finds,18-f0031a,Capreolus capreolus,above,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.623,1,1
+finds,18-f0032b,Capreolus capreolus,below,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.951,1,1
+finds,18-f0032a,Capreolus capreolus,above,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.997,1,1
+finds,18-f0032s,Capreolus capreolus,side,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.985,1,1
+finds,18-f0033s,Capreolus capreolus,side,1,1,Germany,Cervus elaphus,0,Cervus elaphus,family,deer,0.975,1,1
+finds,18-f0034b,Capreolus capreolus,below,1,1,Germany,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.737,1,1
+finds,18-f0035s,Capreolus capreolus,side,1,1,Denmark,Cervus elaphus,0,Cervus elaphus,family,deer,0.999,1,1
+finds,18-f0036b,Capreolus capreolus,below,1,1,Germany,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.975,1,1
+finds,18-f0036s,Capreolus capreolus,side,1,1,Germany,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.957,1,1
+finds,18-f0037s,Capreolus capreolus,side,1,1,Germany,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.811,1,1
+finds,18-f0038b,Capreolus capreolus,below,1,1,Germany,Cervus elaphus,0,Capreolus capreolus,family,deer,0.993,1,1
+finds,18-f0039s,Capreolus capreolus,side,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.799,1,1
+finds,18-f0040a,Capreolus capreolus,above,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.909,1,1
+finds,18-f0041s,Capreolus capreolus,side,1,1,Germany,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.89,1,1
+finds,18-f0042s,Capreolus capreolus,side,1,1,Russian Federation,Cervus elaphus,1,Alces alces,family,deer,0.727,1,0
+finds,18-f0043b,Capreolus capreolus,below,1,1,Russian Federation,Capreolus capreolus,0,Capreolus pygargus,family,deer,0.927,1,1
+finds,18-f0043s,Capreolus capreolus,side,1,1,Russian Federation,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.675,1,1
+finds,18-f0044s,Capreolus capreolus,side,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.658,1,1
+finds,18-f0045a,Capreolus capreolus,above,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.925,1,1
+finds,18-f0045s,Capreolus capreolus,side,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.959,1,1
+finds,18-f0046a,Capreolus capreolus,above,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.913,1,1
+finds,18-f0047a,Capreolus capreolus,above,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.874,1,1
+finds,18-f0047s,Capreolus capreolus,side,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.961,1,1
+finds,18-f0048a,Capreolus capreolus,above,1,1,Denmark,Cervus elaphus,1,Cervus elaphus,family,deer,0.683,1,1
+finds,18-f0049s,Capreolus capreolus,side,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,family,deer,0.981,1,1
+finds,18-f0050b,Capreolus capreolus,below,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.893,1,1
+finds,18-f0050s,Capreolus capreolus,side,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.885,1,1
+finds,18-f0051b,Capreolus capreolus,below,1,1,Russian Federation,Capreolus capreolus,0,Capreolus pygargus,genus,Capreolus,0.949,1,1
+finds,18-f0051a,Capreolus capreolus,above,1,1,Russian Federation,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.686,1,1
+finds,18-f0051s,Capreolus capreolus,side,1,1,Russian Federation,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.709,1,1
+finds,18-f0052s,Capreolus capreolus,side,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.851,1,1
+finds,18-f0053a,Capreolus capreolus,above,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.918,1,1
+finds,18-f0054a,Capreolus capreolus,above,1,1,Germany,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.992,1,1
+finds,18-f0055b,Capreolus capreolus,below,1,1,Germany,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.952,1,1
+finds,18-f0055a,Capreolus capreolus,above,1,1,Germany,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.998,1,1
+finds,18-f0055s,Capreolus capreolus,side,1,1,Germany,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.982,1,1
+finds,18-f0056b,Capreolus capreolus,below,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.764,1,1
+finds,18-f0056s,Capreolus capreolus,side,1,1,Denmark,Capreolus capreolus,0,Capreolus capreolus,species,Capreolus capreolus,0.941,1,1
+finds,18-f0057s,Capreolus capreolus,side,1,1,Germany,Cervus elaphus,1,Capreolus capreolus,family,deer,0.948,1,1
+finds,18-f0058b,Castor fiber,below,1,1,Russian Federation,Castor fiber,1,Castor fiber,genus,Castor,0.979,1,1
+finds,18-f0059s,Castor fiber,side,1,1,France,Castor fiber,1,Balaenoptera musculus,unsure,,0.0,0,0
+finds,18-f0060a,Castor fiber,above,1,1,Germany,Castor fiber,0,Castor fiber,species,Castor fiber,0.755,1,1
+finds,18-f0061s,Castor fiber,side,1,1,Russian Federation,Castor fiber,0,Castor fiber,species,Castor fiber,0.981,1,1
+finds,18-f0062s,Castor fiber,side,1,1,Norway,Castor fiber,0,Castor fiber,species,Castor fiber,0.934,1,1
+finds,18-f0063s,Castor fiber,side,1,1,Germany,Castor fiber,0,Castor fiber,species,Castor fiber,0.871,1,1
+finds,18-f0064b,Castor fiber,below,1,1,Germany,Castor fiber,0,Castor fiber,species,Castor fiber,0.895,1,1
+finds,18-f0065s,Cervus elaphus,side,1,1,Denmark,Cervus elaphus,0,Dama dama,family,deer,0.956,1,1
+finds,18-f0066s,Cervus elaphus,side,1,1,Norway,Ovis aries,0,Ovis aries,species,Ovis aries,0.776,0,0
+finds,18-f0067b,Cervus elaphus,below,1,1,Denmark,Cervus elaphus,0,Cervus elaphus,species,Cervus elaphus,0.66,1,1
+finds,18-f0068b,Erinaceus europaeus,below,1,1,Germany,Erinaceus europaeus,0,Erinaceus europaeus,species,Erinaceus europaeus,0.967,1,1
+finds,18-f0068s,Erinaceus europaeus,side,1,1,Germany,Erinaceus europaeus,0,Erinaceus europaeus,species,Erinaceus europaeus,0.772,1,1
+finds,18-f0069b,Erinaceus europaeus,below,1,1,Denmark,Erinaceus europaeus,0,Erinaceus europaeus,species,Erinaceus europaeus,0.887,1,1
+finds,18-f0070b,Erinaceus europaeus,below,1,1,Denmark,Erinaceus europaeus,0,Erinaceus europaeus,species,Erinaceus europaeus,0.891,1,1
+finds,18-f0070a,Erinaceus europaeus,above,1,1,Denmark,Erinaceus europaeus,0,Erinaceus europaeus,species,Erinaceus europaeus,0.679,1,1
+finds,18-f0071s,Felis catus,side,1,1,Germany,Felis catus,0,Felis catus,species,Felis catus,0.932,1,1
+finds,18-f0072s,Felis catus,side,1,1,Russian Federation,Felis catus,0,Felis catus,species,Felis catus,0.917,1,1
+finds,18-f0073a,Felis catus,above,1,1,Germany,Felis catus,0,Felis catus,species,Felis catus,0.91,1,1
+finds,18-f0073s,Felis catus,side,1,1,Germany,Felis catus,0,Felis catus,species,Felis catus,0.901,1,1
+finds,18-f0074s,Halichoerus grypus,side,1,1,Denmark,Phoca vitulina,0,Phoca vitulina,family,seals,0.626,1,1
+finds,18-f0075s,Halichoerus grypus,side,1,1,Ireland,Halichoerus grypus,0,Halichoerus grypus,species,Halichoerus grypus,0.887,1,1
+finds,18-f0076b,Lepus europaeus,below,1,1,Denmark,Oryctolagus cuniculus,0,Oryctolagus cuniculus,family,hares and rabbits,0.994,1,1
+finds,18-f0076a,Lepus europaeus,above,1,1,Denmark,Oryctolagus cuniculus,0,Lepus europaeus,family,hares and rabbits,0.995,1,1
+finds,18-f0076s,Lepus europaeus,side,1,1,Denmark,Oryctolagus cuniculus,0,Lepus europaeus,family,hares and rabbits,0.999,1,1
+finds,18-f0077b,Lepus europaeus,below,1,1,Denmark,Lepus europaeus,0,Lepus europaeus,species,Lepus europaeus,0.647,1,1
+finds,18-f0077a,Lepus europaeus,above,1,1,Denmark,Lepus europaeus,0,Lepus europaeus,family,hares and rabbits,0.845,1,1
+finds,18-f0077s,Lepus europaeus,side,1,1,Denmark,Lepus europaeus,0,Lepus europaeus,species,Lepus europaeus,0.778,1,1
+finds,18-f0078s,Lepus europaeus,side,1,1,Denmark,Lepus europaeus,0,Lepus europaeus,family,hares and rabbits,0.952,1,1
+finds,18-f0079b,Lepus europaeus,below,1,1,Denmark,Oryctolagus cuniculus,0,Lepus europaeus,family,hares and rabbits,0.998,1,1
+finds,18-f0080b,Lepus europaeus,below,1,1,Denmark,Oryctolagus cuniculus,0,Lepus europaeus,family,hares and rabbits,0.992,1,1
+finds,18-f0080s,Lepus europaeus,side,1,1,Denmark,Oryctolagus cuniculus,0,Oryctolagus cuniculus,family,hares and rabbits,0.999,1,1
+finds,18-f0081s,Lepus europaeus,side,1,1,Germany,Lepus europaeus,0,Lepus europaeus,family,hares and rabbits,0.999,1,1
+finds,18-f0082b,Lepus europaeus,below,1,1,Denmark,Lepus europaeus,0,Lepus europaeus,family,hares and rabbits,0.995,1,1
+finds,18-f0082s,Lepus europaeus,side,1,1,Denmark,Lepus europaeus,0,Lepus europaeus,family,hares and rabbits,0.796,1,1
+finds,18-f0083b,Lepus europaeus,below,1,1,Germany,Lepus europaeus,0,Lepus europaeus,family,hares and rabbits,0.999,1,1
+finds,18-f0083a,Lepus europaeus,above,1,1,Germany,Oryctolagus cuniculus,0,Oryctolagus cuniculus,family,hares and rabbits,0.999,1,1
+finds,18-f0084s,Lutra lutra,side,1,1,Norway,Nyctereutes procyonoides,1,Lutra lutra,unsure,,0.0,0,1
+finds,18-f0085a,Lutra lutra,above,1,1,Norway,Lutra lutra,0,Lutra lutra,species,Lutra lutra,0.891,1,1
+finds,18-f0086b,Lutra lutra,below,1,1,Denmark,Lutra lutra,0,Lutra lutra,species,Lutra lutra,0.785,1,1
+finds,18-f0086a,Lutra lutra,above,1,1,Denmark,Lutra lutra,0,Lutra lutra,species,Lutra lutra,0.732,1,1
+finds,18-f0086s,Lutra lutra,side,1,1,Denmark,Neogale vison,0,Lutra lutra,family,mustelids,0.987,1,1
+finds,18-f0087b,Lutra lutra,below,1,1,Norway,Neogale vison,0,Neogale vison,species,Neogale vison,0.649,0,1
+finds,18-f0087a,Lutra lutra,above,1,1,Norway,Lutra lutra,0,Lutra lutra,species,Lutra lutra,0.972,1,1
+finds,18-f0087s,Lutra lutra,side,1,1,Norway,Lutra lutra,0,Lutra lutra,family,mustelids,0.972,1,1
+finds,18-f0088b,Lutra lutra,below,1,1,Russian Federation,Lutra lutra,0,Lutra lutra,family,mustelids,0.976,1,1
+finds,18-f0088a,Lutra lutra,above,1,1,Russian Federation,Lutra lutra,0,Lutra lutra,family,mustelids,0.875,1,1
+finds,18-f0088s,Lutra lutra,side,1,1,Russian Federation,Lutra lutra,0,Lutra lutra,family,mustelids,0.929,1,1
+finds,18-f0089s,Lutra lutra,side,1,1,Germany,Vulpes vulpes,1,Vulpes vulpes,family,dogs,0.586,0,0
+finds,18-f0090b,Martes foina,below,1,1,Russian Federation,Martes foina,0,Martes martes,family,mustelids,0.922,1,1
+finds,18-f0090s,Martes foina,side,1,1,Russian Federation,Martes foina,0,Martes foina,family,mustelids,0.878,1,1
+finds,18-f0091s,Martes foina,side,1,1,Denmark,Neogale vison,0,Martes foina,family,mustelids,0.992,1,1
+finds,18-f0092b,Martes foina,below,1,1,Germany,Martes foina,0,Martes foina,species,Martes foina,0.737,1,1
+finds,18-f0092s,Martes foina,side,1,1,Germany,Martes foina,0,Martes foina,species,Martes foina,0.935,1,1
+finds,18-f0093b,Martes foina,below,1,1,Denmark,Martes foina,0,Martes foina,species,Martes foina,0.929,1,1
+finds,18-f0093a,Martes foina,above,1,1,Denmark,Martes foina,0,Martes foina,species,Martes foina,0.903,1,1
+finds,18-f0093s,Martes foina,side,1,1,Denmark,Martes foina,0,Martes foina,species,Martes foina,0.752,1,1
+finds,18-f0094b,Martes foina,below,1,1,Russian Federation,Martes foina,0,Martes martes,family,mustelids,0.964,1,1
+finds,18-f0094a,Martes foina,above,1,1,Russian Federation,Martes foina,0,Martes martes,family,mustelids,0.896,1,1
+finds,18-f0095b,Martes foina,below,1,1,Russian Federation,Martes foina,0,Martes martes,family,mustelids,0.972,1,1
+finds,18-f0095a,Martes foina,above,1,1,Russian Federation,Martes martes,1,Martes martes,family,mustelids,0.664,1,1
+finds,18-f0095s,Martes foina,side,1,1,Russian Federation,Martes martes,1,Martes martes,unsure,,0.0,0,0
+finds,18-f0096b,Martes martes,below,1,1,Denmark,Martes martes,0,Mustela putorius,family,mustelids,0.946,1,1
+finds,18-f0097b,Martes martes,below,1,1,Russian Federation,Martes foina,0,Martes foina,genus,Martes,0.972,1,1
+finds,18-f0098s,Martes martes,side,1,1,Norway,Lutra lutra,1,Gulo gulo,family,mustelids,0.632,1,0
+finds,18-f0099s,Martes martes,side,1,1,Russian Federation,Martes martes,0,Martes martes,species,Martes martes,0.687,1,1
+finds,18-f0100s,Martes martes,side,1,1,Germany,Martes foina,0,Martes foina,species,Martes foina,0.798,0,1
+finds,18-f0101b,Martes martes,below,1,1,Denmark,Martes foina,0,Martes foina,species,Martes foina,0.817,0,1
+finds,18-f0102s,Martes martes,side,1,1,Russian Federation,Phoca vitulina,1,Alces alces,unsure,,0.0,0,1
+finds,18-f0103s,Meles meles,side,1,1,Germany,Meles meles,0,Meles meles,species,Meles meles,0.969,1,1
+finds,18-f0104s,Meles meles,side,1,1,Denmark,Meles meles,0,Meles meles,species,Meles meles,0.845,1,1
+finds,18-f0105a,Meles meles,above,1,1,Russian Federation,Meles meles,0,Meles meles,family,mustelids,0.912,1,1
+finds,18-f0106a,Meles meles,above,1,1,Denmark,Martes martes,0,Meles meles,family,mustelids,0.785,1,1
+finds,18-f0106s,Meles meles,side,1,1,Denmark,Nyctereutes procyonoides,1,Meles meles,unsure,,0.0,0,1
+finds,18-f0107s,Meles meles,side,1,1,Denmark,Meles meles,0,Meles meles,species,Meles meles,0.991,1,1
+finds,18-f0108a,Meles meles,above,1,1,Norway,Meles meles,0,Meles meles,species,Meles meles,0.943,1,1
+finds,18-f0109s,Meles meles,side,1,1,Denmark,Meles meles,0,Meles meles,species,Meles meles,0.936,1,1
+finds,18-f0110s,Meles meles,side,1,1,Denmark,Meles meles,0,Meles meles,species,Meles meles,0.983,1,1
+finds,18-f0111s,Meles meles,side,1,1,Norway,Meles meles,0,Meles meles,species,Meles meles,0.895,1,1
+finds,18-f0112s,Meles meles,side,1,1,Russian Federation,Meles meles,0,Meles meles,species,Meles meles,0.884,1,1
+finds,18-f0113s,Meles meles,side,1,1,Norway,Meles meles,0,Meles meles,species,Meles meles,0.689,1,1
+finds,18-f0114s,Meles meles,side,1,1,Germany,Meles meles,0,Meles meles,species,Meles meles,0.98,1,1
+finds,18-f0115a,Meles meles,above,1,1,Norway,Martes martes,1,Martes martes,unsure,,0.0,0,0
+finds,18-f0115s,Meles meles,side,1,1,Norway,Meles meles,1,Meles meles,family,mustelids,0.705,1,1
+finds,18-f0116s,Meles meles,side,1,1,Denmark,Meles meles,0,Meles meles,species,Meles meles,0.989,1,1
+finds,18-f0117s,Meles meles,side,1,1,Denmark,Meles meles,0,Meles meles,species,Meles meles,0.935,1,1
+finds,18-f0118s,Meles meles,side,1,1,Germany,Meles meles,0,Meles meles,family,mustelids,0.628,1,1
+finds,18-f0119s,Meles meles,side,1,1,Germany,Lutra lutra,0,Meles meles,family,mustelids,0.834,1,1
+finds,18-f0120s,Meles meles,side,1,1,Germany,Meles meles,0,Meles meles,species,Meles meles,0.955,1,1
+finds,18-f0121s,Meles meles,side,1,1,Norway,Meles meles,0,Meles meles,species,Meles meles,0.984,1,1
+finds,18-f0122s,Meles meles,side,1,1,Denmark,Meles meles,1,Meles meles,unsure,,0.0,0,1
+finds,18-f0123a,Meles meles,above,1,1,Germany,Meles meles,0,Meles meles,species,Meles meles,0.942,1,1
+finds,18-f0124b,Meles meles,below,1,1,Germany,Meles meles,0,Meles meles,species,Meles meles,0.967,1,1
+finds,18-f0124a,Meles meles,above,1,1,Germany,Meles meles,0,Meles meles,species,Meles meles,0.931,1,1
+finds,18-f0125a,Meles meles,above,1,1,Norway,Meles meles,0,Meles meles,species,Meles meles,0.976,1,1
+finds,18-f0126s,Meles meles,side,1,1,Denmark,Meles meles,0,Meles meles,species,Meles meles,0.986,1,1
+finds,18-f0127s,Meles meles,side,1,1,Denmark,Meles meles,0,Meles meles,unsure,,0.0,0,1
+finds,18-f0128b,Meles meles,below,1,1,Denmark,Neogale vison,0,Neogale vison,family,mustelids,0.991,1,0
+finds,18-f0128a,Meles meles,above,1,1,Denmark,Neogale vison,0,Neogale vison,species,Neogale vison,0.736,0,0
+finds,18-f0129b,Mustela erminea,below,1,1,Russian Federation,Mustela erminea,0,Mustela erminea,family,mustelids,0.897,1,1
+finds,18-f0129a,Mustela erminea,above,1,1,Russian Federation,Mustela erminea,0,Mustela erminea,family,mustelids,0.971,1,1
+finds,18-f0130b,Mustela erminea,below,1,1,Russian Federation,Mustela nivalis,0,Mustela nivalis,family,mustelids,0.995,1,1
+finds,18-f0130a,Mustela erminea,above,1,1,Russian Federation,Mustela erminea,0,Mustela erminea,family,mustelids,0.991,1,1
+finds,18-f0130s,Mustela erminea,side,1,1,Russian Federation,Mustela nivalis,0,Mustela nivalis,species,Mustela nivalis,0.747,0,1
+finds,18-f0131a,Mustela nivalis,above,1,1,Russian Federation,Neogale vison,1,Neogale frenata,family,mustelids,0.864,1,0
+finds,18-f0132s,Mustela nivalis,side,1,1,Denmark,Mustela nivalis,0,Mustela nivalis,species,Mustela nivalis,0.819,1,1
+finds,18-f0133b,Mustela putorius,below,1,1,Denmark,Neogale vison,0,Mustela putorius,family,mustelids,0.953,1,1
+finds,18-f0134b,Mustela putorius,below,1,1,Denmark,Mustela putorius,0,Mustela putorius,species,Mustela putorius,0.696,1,1
+finds,18-f0134a,Mustela putorius,above,1,1,Denmark,Mustela putorius,0,Mustela putorius,family,mustelids,0.914,1,1
+finds,18-f0134s,Mustela putorius,side,1,1,Denmark,Mustela putorius,0,Mustela putorius,family,mustelids,0.994,1,1
+finds,18-f0135a,Neogale vison,above,1,1,Denmark,Mustela putorius,0,Mustela putorius,unsure,,0.0,0,0
+finds,18-f0136a,Neogale vison,above,1,1,Norway,Neogale vison,1,Neogale vison,unsure,,0.0,0,1
+finds,18-f0137s,Neogale vison,side,1,1,Norway,Martes martes,1,Vulpes vulpes,unsure,,0.0,0,0
+finds,18-f0138b,Neogale vison,below,1,1,Denmark,Neogale vison,0,Mustela putorius,family,mustelids,0.998,1,1
+finds,18-f0139b,Neogale vison,below,1,1,Norway,Neogale vison,0,Neogale vison,species,Neogale vison,0.695,1,1
+finds,18-f0139s,Neogale vison,side,1,1,Norway,Neogale vison,0,Neogale vison,species,Neogale vison,0.688,1,1
+finds,18-f0140b,Nyctereutes procyonoides,below,1,1,Russian Federation,Nyctereutes procyonoides,0,Nyctereutes procyonoides,family,dogs,0.986,1,1
+finds,18-f0140a,Nyctereutes procyonoides,above,1,1,Russian Federation,Nyctereutes procyonoides,0,Nyctereutes procyonoides,species,Nyctereutes procyonoides,0.883,1,1
+finds,18-f0140s,Nyctereutes procyonoides,side,1,1,Russian Federation,Nyctereutes procyonoides,0,Nyctereutes procyonoides,species,Nyctereutes procyonoides,0.763,1,1
+finds,18-f0141b,Nyctereutes procyonoides,below,1,1,Russian Federation,Nyctereutes procyonoides,0,Nyctereutes procyonoides,species,Nyctereutes procyonoides,0.821,1,1
+finds,18-f0141a,Nyctereutes procyonoides,above,1,1,Russian Federation,Nyctereutes procyonoides,0,Nyctereutes procyonoides,species,Nyctereutes procyonoides,0.969,1,1
+finds,18-f0141s,Nyctereutes procyonoides,side,1,1,Russian Federation,Nyctereutes procyonoides,0,Nyctereutes procyonoides,species,Nyctereutes procyonoides,0.852,1,1
+finds,18-f0142a,Nyctereutes procyonoides,above,1,1,Russian Federation,Nyctereutes procyonoides,0,Nyctereutes procyonoides,species,Nyctereutes procyonoides,0.972,1,1
+finds,18-f0143b,Ondatra zibethicus,below,1,1,Germany,Ondatra zibethicus,0,Ondatra zibethicus,species,Ondatra zibethicus,0.947,1,1
+finds,18-f0143a,Ondatra zibethicus,above,1,1,Germany,Ondatra zibethicus,0,Ondatra zibethicus,species,Ondatra zibethicus,0.889,1,1
+finds,18-f0143s,Ondatra zibethicus,side,1,1,Germany,Ondatra zibethicus,0,Ondatra zibethicus,species,Ondatra zibethicus,0.986,1,1
+finds,18-f0144b,Ondatra zibethicus,below,1,1,Germany,Ondatra zibethicus,0,Ondatra zibethicus,species,Ondatra zibethicus,0.991,1,1
+finds,18-f0144a,Ondatra zibethicus,above,1,1,Germany,Ondatra zibethicus,0,Ondatra zibethicus,species,Ondatra zibethicus,0.99,1,1
+finds,18-f0144s,Ondatra zibethicus,side,1,1,Germany,Ondatra zibethicus,0,Ondatra zibethicus,species,Ondatra zibethicus,0.994,1,1
+finds,18-f0145b,Ondatra zibethicus,below,1,1,Russian Federation,Ondatra zibethicus,0,Ondatra zibethicus,species,Ondatra zibethicus,0.994,1,1
+finds,18-f0145a,Ondatra zibethicus,above,1,1,Russian Federation,Ondatra zibethicus,0,Ondatra zibethicus,species,Ondatra zibethicus,0.997,1,1
+finds,18-f0146b,Oryctolagus cuniculus,below,1,1,Germany,Oryctolagus cuniculus,0,Oryctolagus cuniculus,species,Oryctolagus cuniculus,0.648,1,1
+finds,18-f0146a,Oryctolagus cuniculus,above,1,1,Germany,Oryctolagus cuniculus,0,Oryctolagus cuniculus,species,Oryctolagus cuniculus,0.678,1,1
+finds,18-f0147a,Oryctolagus cuniculus,above,1,1,Spain,Lepus europaeus,0,Oryctolagus cuniculus,species,Oryctolagus cuniculus,0.669,1,1
+finds,18-f0148s,Oryctolagus cuniculus,side,1,1,Germany,Lepus europaeus,0,Lepus europaeus,family,hares and rabbits,0.999,1,1
+finds,18-f0149s,Phoca vitulina,side,1,1,Denmark,Phoca vitulina,0,Phoca vitulina,species,Phoca vitulina,0.821,1,1
+finds,18-f0150s,Phoca vitulina,side,1,1,Denmark,Halichoerus grypus,0,Halichoerus grypus,family,seals,0.948,1,1
+finds,18-f0151a,Phoca vitulina,above,1,1,Norway,Halichoerus grypus,1,Odobenus rosmarus,species,Odobenus rosmarus,0.688,0,0
+finds,18-f0152b,Phoca vitulina,below,1,1,Denmark,Halichoerus grypus,0,Phoca vitulina,species,Phoca vitulina,0.605,1,1
+finds,18-f0152s,Phoca vitulina,side,1,1,Denmark,Halichoerus grypus,0,Halichoerus grypus,family,seals,0.906,1,1
+finds,18-f0153a,Phoca vitulina,above,1,1,Denmark,Phoca vitulina,0,Phoca vitulina,species,Phoca vitulina,0.922,1,1
+finds,18-f0154s,Rattus norvegicus,side,1,1,Germany,Rattus norvegicus,0,Rattus norvegicus,species,Rattus norvegicus,0.901,1,1
+finds,18-f0155s,Rattus norvegicus,side,1,1,Denmark,Rattus norvegicus,0,Rattus norvegicus,species,Rattus norvegicus,0.922,1,1
+finds,18-f0156a,Rattus norvegicus,above,1,1,Denmark,Rattus norvegicus,0,Rattus norvegicus,species,Rattus norvegicus,0.794,1,1
+finds,18-f0157s,Rattus norvegicus,side,1,1,Denmark,Sciurus vulgaris,0,Sciurus vulgaris,family,squirrels,0.83,0,1
+finds,18-f0158s,Sciurus vulgaris,side,1,1,Norway,Sciurus carolinensis,0,Sciurus vulgaris,unsure,,0.0,0,1
+finds,18-f0159s,Sciurus vulgaris,side,1,1,Denmark,Sciurus vulgaris,0,Sciurus vulgaris,family,squirrels,0.929,1,1
+finds,18-f0160s,Sus scrofa,side,1,1,Spain,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.992,1,1
+finds,18-f0161b,Sus scrofa,below,1,1,Germany,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.995,1,1
+finds,18-f0161s,Sus scrofa,side,1,1,Germany,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.993,1,1
+finds,18-f0162s,Sus scrofa,side,1,1,Germany,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.994,1,1
+finds,18-f0163b,Sus scrofa,below,1,1,Spain,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.996,1,1
+finds,18-f0164a,Sus scrofa,above,1,1,Montenegro,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.99,1,1
+finds,18-f0165s,Sus scrofa,side,1,1,Poland,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.993,1,1
+finds,18-f0166s,Sus scrofa,side,1,1,Russian Federation,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.985,1,1
+finds,18-f0167s,Sus scrofa,side,1,1,Spain,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.993,1,1
+finds,18-f0168b,Sus scrofa,below,1,1,Russian Federation,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.88,1,1
+finds,18-f0169a,Sus scrofa,above,1,1,Norway,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.917,1,1
+finds,18-f0169s,Sus scrofa,side,1,1,Norway,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.951,1,1
+finds,18-f0170a,Sus scrofa,above,1,1,Russian Federation,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.995,1,1
+finds,18-f0170s,Sus scrofa,side,1,1,Russian Federation,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.993,1,1
+finds,18-f0171s,Sus scrofa,side,1,1,Germany,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.948,1,1
+finds,18-f0172a,Sus scrofa,above,1,1,Germany,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.996,1,1
+finds,18-f0173a,Sus scrofa,above,1,1,Spain,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.994,1,1
+finds,18-f0174s,Sus scrofa,side,1,1,Germany,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.997,1,1
+finds,18-f0175s,Sus scrofa,side,1,1,Hungary,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.992,1,1
+finds,18-f0176b,Sus scrofa,below,1,1,Norway,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.976,1,1
+finds,18-f0176s,Sus scrofa,side,1,1,Norway,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.99,1,1
+finds,18-f0177s,Talpa europaea,side,1,1,Denmark,Erinaceus europaeus,1,Erinaceus europaeus,unsure,,0.0,0,1
+finds,18-f0178b,Talpa europaea,below,1,1,Germany,Phoca vitulina,1,Vulpes vulpes,unsure,,0.0,0,0
+finds,18-f0179b,Vulpes vulpes,below,1,1,Denmark,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.989,1,1
+finds,18-f0179a,Vulpes vulpes,above,1,1,Denmark,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.98,1,1
+finds,18-f0179s,Vulpes vulpes,side,1,1,Denmark,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.963,1,1
+finds,18-f0180s,Vulpes vulpes,side,1,1,Denmark,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.646,1,1
+finds,18-f0181b,Vulpes vulpes,below,1,1,Denmark,Meles meles,1,Meles meles,unsure,,0.0,0,1
+finds,18-f0182b,Vulpes vulpes,below,1,1,Denmark,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.9,1,1
+finds,18-f0182a,Vulpes vulpes,above,1,1,Denmark,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.981,1,1
+finds,18-f0183b,Vulpes vulpes,below,1,1,Germany,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.938,1,1
+finds,18-f0183s,Vulpes vulpes,side,1,1,Germany,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.978,1,1
+finds,18-f0184s,Vulpes vulpes,side,1,1,Denmark,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.935,1,1
+finds,18-f0185b,Vulpes vulpes,below,1,1,Norway,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.815,1,1
+finds,18-f0185a,Vulpes vulpes,above,1,1,Norway,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.716,1,1
+finds,18-f0185s,Vulpes vulpes,side,1,1,Norway,Vulpes vulpes,0,Vulpes vulpes,family,dogs,0.956,1,1
+finds,18-f0186a,Vulpes vulpes,above,1,1,Norway,Vulpes vulpes,0,Vulpes vulpes,family,dogs,0.995,1,1
+finds,18-f0186s,Vulpes vulpes,side,1,1,Norway,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.834,1,1
+finds,18-f0187s,Vulpes vulpes,side,1,1,Denmark,Nyctereutes procyonoides,0,Vulpes vulpes,species,Vulpes vulpes,0.74,1,1
+finds,18-f0188s,Vulpes vulpes,side,1,1,Norway,Canis familiaris,0,Canis familiaris,family,dogs,0.997,1,0
+finds,18-f0189s,Vulpes vulpes,side,1,1,Denmark,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.938,1,1
+finds,18-f0190b,Vulpes vulpes,below,1,1,Denmark,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.955,1,1
+finds,18-f0190a,Vulpes vulpes,above,1,1,Denmark,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.798,1,1
+finds,18-f0191b,Vulpes vulpes,below,1,1,Denmark,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.944,1,1
+finds,18-f0191a,Vulpes vulpes,above,1,1,Denmark,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.93,1,1
+finds,18-f0191s,Vulpes vulpes,side,1,1,Denmark,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.856,1,1
+finds,18-f0192a,Vulpes vulpes,above,1,1,Denmark,Martes martes,1,Bassariscus astutus,unsure,,0.0,0,1
+finds,18-f0192s,Vulpes vulpes,side,1,1,Denmark,Canis familiaris,1,Vulpes vulpes,family,dogs,0.868,1,1
+finds,18-f0193b,Vulpes vulpes,below,1,1,Denmark,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.916,1,1
+finds,18-f0194a,Vulpes vulpes,above,1,1,Denmark,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.977,1,1
+finds,18-f0194s,Vulpes vulpes,side,1,1,Denmark,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.841,1,1
+finds,18-f0195s,Vulpes vulpes,side,1,1,Norway,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.808,1,1
+strangers,18-s0001s,Alouatta palliata,side,1,0,"9.40, -79.87",Mustela erminea,1,Macaca cyclopis,family,Old World monkeys,0.733,0,1
+strangers,18-s0002b,Artibeus jamaicensis,below,0,0,Mexico,Talpa europaea,1,Platyrrhinus helleri,family,leaf-nosed bats,0.62,1,0
+strangers,18-s0003a,Artibeus lituratus,above,0,0,Mexico,Neogale vison,1,Tadarida brasiliensis,unsure,,0.0,0,0
+strangers,18-s0004a,Arvicola amphibius,above,1,0,"47.23, 15.24",Ondatra zibethicus,1,Microtus arvalis,family,"voles, lemmings and New World mice",0.846,1,0
+strangers,18-s0005s,Arvicola amphibius,side,1,0,"52.31, 0.29",Ondatra zibethicus,0,Arvicola amphibius,family,"voles, lemmings and New World mice",0.938,1,1
+strangers,18-s0006a,Arvicola destructor,above,1,0,Italy,Ondatra zibethicus,1,Microtus pennsylvanicus,family,"voles, lemmings and New World mice",0.961,1,0
+strangers,18-s0007a,Axis axis,above,1,0,United States,Cervus elaphus,1,Odocoileus virginianus,species,Odocoileus virginianus,0.611,0,0
+strangers,18-s0008s,Axis axis,side,1,0,United States,Bos taurus,1,Odocoileus virginianus,family,deer,0.668,1,0
+strangers,18-s0009s,Axis axis,side,1,0,"20.76, -156.45",Ovis aries,1,Ovis aries,unsure,,0.0,0,0
+strangers,18-s0010s,Axis axis,side,1,0,United States,Cervus elaphus,1,Odocoileus virginianus,family,deer,0.861,1,0
+strangers,18-s0011s,Axis axis,side,1,0,United States,Bos taurus,1,Odocoileus virginianus,family,deer,0.738,1,0
+strangers,18-s0012s,Axis axis,side,1,0,United States,Ovis aries,1,Odocoileus hemionus,family,deer,0.735,1,0
+strangers,18-s0013s,Axis axis,side,1,0,United States,Cervus elaphus,1,Odocoileus virginianus,unsure,,0.0,0,0
+strangers,18-s0014a,Boselaphus tragocamelus,above,0,0,United States,Bos taurus,1,Bos taurus,family,"cattle, antelopes, sheep and goats",0.76,1,0
+strangers,18-s0015a,Bubalus bubalis,above,1,0,Philippines,Bos taurus,1,Bubalus bubalis,family,"cattle, antelopes, sheep and goats",0.996,1,1
+strangers,18-s0016a,Capra hircus,above,1,0,Spain,Ovis aries,1,Capra hircus,species,Capra hircus,0.876,1,1
+strangers,18-s0016s,Capra hircus,side,1,0,Spain,Ovis aries,1,Capra hircus,species,Capra hircus,0.861,1,1
+strangers,18-s0017b,Capra hircus,below,1,0,,Ovis aries,0,,,,,,
+strangers,18-s0017s,Capra hircus,side,1,0,,Ovis aries,1,,,,,,
+strangers,18-s0018b,Capra hircus,below,1,0,,Ovis aries,0,,,,,,
+strangers,18-s0018a,Capra hircus,above,1,0,,Ovis aries,1,,,,,,
+strangers,18-s0018s,Capra hircus,side,1,0,,Capreolus capreolus,1,,,,,,
+strangers,18-s0019a,Capra hircus,above,1,0,New Zealand,Ovis aries,1,Capra hircus,species,Capra hircus,0.966,1,1
+strangers,18-s0019s,Capra hircus,side,1,0,New Zealand,Ovis aries,1,Capra hircus,species,Capra hircus,0.975,1,1
+strangers,18-s0020s,Capricornis crispus,side,1,0,Japan,Ovis aries,1,Capra hircus,family,"cattle, antelopes, sheep and goats",0.747,1,0
+strangers,18-s0021a,Capricornis crispus,above,1,0,"35.48, 139.20",Ovis aries,1,Sylvicapra grimmia,family,"cattle, antelopes, sheep and goats",0.924,1,0
+strangers,18-s0022b,Capricornis swinhoei,below,1,0,Taiwan,Alces alces,0,Cervus nippon,family,deer,0.901,0,0
+strangers,18-s0022a,Capricornis swinhoei,above,1,0,Taiwan,Ovis aries,1,Muntiacus reevesi,unsure,,0.0,0,1
+strangers,18-s0022s,Capricornis swinhoei,side,1,0,Taiwan,Capreolus capreolus,1,Muntiacus reevesi,species,Muntiacus reevesi,0.722,0,1
+strangers,18-s0023a,Capricornis swinhoei,above,1,0,Taiwan,Ovis aries,0,Ovis aries,unsure,,0.0,0,0
+strangers,18-s0024b,Cavia aperea,below,1,0,Argentina,Castor fiber,1,Cavia aperea,species,Cavia aperea,0.835,1,1
+strangers,18-s0024s,Cavia aperea,side,1,0,Argentina,Ondatra zibethicus,1,Myocastor coypus,unsure,,0.0,0,1
+strangers,18-s0025b,Cavia aperea,below,1,0,Argentina,Oryctolagus cuniculus,1,Cavia aperea,species,Cavia aperea,0.663,1,1
+strangers,18-s0026s,Cavia aperea,side,1,0,"4.52, -73.75",Ondatra zibethicus,1,Cavia aperea,species,Cavia aperea,0.688,1,1
+strangers,18-s0027s,Cavia aperea,side,1,0,Argentina,Rattus norvegicus,1,Myocastor coypus,species,Myocastor coypus,0.742,0,1
+strangers,18-s0028b,Cavia porcellus,below,1,0,"-33.83, 18.63",Ondatra zibethicus,1,Cavia porcellus,unsure,,0.0,0,1
+strangers,18-s0028s,Cavia porcellus,side,1,0,"-33.83, 18.63",Oryctolagus cuniculus,1,Cavia tschudii,family,cavies,0.687,1,1
+strangers,18-s0029s,Cavia porcellus,side,1,0,"40.90, -73.89",Ondatra zibethicus,1,Ondatra zibethicus,unsure,,0.0,0,0
+strangers,18-s0030b,Cavia porcellus,below,1,0,"40.37, -105.51",Castor fiber,1,Cavia porcellus,unsure,,0.0,0,1
+strangers,18-s0031b,Cerdocyon thous,below,1,0,Brazil,Nyctereutes procyonoides,1,Cerdocyon thous,species,Cerdocyon thous,0.81,1,1
+strangers,18-s0032s,Cerdocyon thous,side,1,0,"-18.47, -50.74",Canis familiaris,1,Canis lupaster,family,dogs,0.876,1,0
+strangers,18-s0033a,Cerdocyon thous,above,1,0,"-4.99, -37.98",Vulpes vulpes,0,Cerdocyon thous,family,dogs,0.973,1,1
+strangers,18-s0033s,Cerdocyon thous,side,1,0,"-4.99, -37.98",Vulpes vulpes,0,Canis familiaris,family,dogs,0.977,1,1
+strangers,18-s0034a,Cerdocyon thous,above,1,0,"-18.28, -43.63",Vulpes vulpes,0,Cerdocyon thous,family,dogs,0.902,1,1
+strangers,18-s0034s,Cerdocyon thous,side,1,0,"-18.28, -43.63",Nyctereutes procyonoides,0,Cerdocyon thous,species,Cerdocyon thous,0.659,1,1
+strangers,18-s0035a,Cerdocyon thous,above,1,0,"6.49, -75.52",Vulpes vulpes,0,Vulpes vulpes,family,dogs,0.907,1,0
+strangers,18-s0035s,Cerdocyon thous,side,1,0,"6.49, -75.52",Vulpes vulpes,0,Cerdocyon thous,family,dogs,0.766,1,1
+strangers,18-s0036s,Cerdocyon thous,side,1,0,"-6.71, -36.94",Nyctereutes procyonoides,1,Cerdocyon thous,species,Cerdocyon thous,0.638,1,1
+strangers,18-s0037s,Coendou bicolor,side,0,0,"-13.03, -71.48",Sciurus carolinensis,1,Erethizon dorsatum,family,New World porcupines,0.706,1,0
+strangers,18-s0038b,Coendou longicaudatus,below,1,0,Brazil,Castor fiber,1,Coendou spinosus,species,Coendou spinosus,0.753,0,0
+strangers,18-s0038a,Coendou longicaudatus,above,1,0,Brazil,Sciurus vulgaris,1,Nasua nasua,unsure,,0.0,0,0
+strangers,18-s0038s,Coendou longicaudatus,side,1,0,Brazil,Sciurus vulgaris,1,Coendou spinosus,unsure,,0.0,0,1
+strangers,18-s0039b,Coendou melanurus,below,0,0,Brazil,Sciurus carolinensis,1,Coendou spinosus,species,Coendou spinosus,0.934,0,0
+strangers,18-s0039s,Coendou melanurus,side,0,0,Brazil,Sciurus carolinensis,1,Coendou longicaudatus,family,New World porcupines,0.686,1,0
+strangers,18-s0040s,Coendou mexicanus,side,1,0,Belize,Sciurus carolinensis,1,Coendou mexicanus,species,Coendou mexicanus,0.663,1,1
+strangers,18-s0041s,Coendou mexicanus,side,1,0,Honduras,Sciurus carolinensis,1,Coendou mexicanus,unsure,,0.0,0,1
+strangers,18-s0042b,Coendou spinosus,below,1,0,Brazil,Sciurus vulgaris,1,Coendou spinosus,unsure,,0.0,0,1
+strangers,18-s0042a,Coendou spinosus,above,1,0,Brazil,Sciurus carolinensis,1,Erethizon dorsatum,unsure,,0.0,0,1
+strangers,18-s0043b,Coendou spinosus,below,1,0,"-22.86, -41.99",Sciurus carolinensis,1,Coendou spinosus,unsure,,0.0,0,1
+strangers,18-s0043a,Coendou spinosus,above,1,0,"-22.86, -41.99",Sciurus carolinensis,1,Coendou spinosus,unsure,,0.0,0,1
+strangers,18-s0044s,Coendou spinosus,side,1,0,"-22.66, -43.37",Rattus norvegicus,1,Coendou spinosus,species,Coendou spinosus,0.605,1,1
+strangers,18-s0045a,Condylura cristata,above,0,0,"44.50, -76.04",Talpa europaea,1,Tachyglossus aculeatus,unsure,,0.0,0,0
+strangers,18-s0046b,Conepatus chinga,below,1,0,Argentina,Neogale vison,0,Neogale vison,family,mustelids,0.741,0,0
+strangers,18-s0046a,Conepatus chinga,above,1,0,Argentina,Martes martes,0,Mephitis mephitis,unsure,,0.0,0,0
+strangers,18-s0046s,Conepatus chinga,side,1,0,Argentina,Martes foina,0,Conepatus chinga,family,skunks,0.659,1,1
+strangers,18-s0047b,Conepatus chinga,below,1,0,"-39.86, -71.92",Lutra lutra,1,Taxidea taxus,unsure,,0.0,0,0
+strangers,18-s0048b,Conepatus chinga,below,1,0,Uruguay,Martes foina,1,Conepatus chinga,family,skunks,0.905,1,1
+strangers,18-s0049a,Conepatus chinga,above,1,0,Uruguay,Neogale vison,1,Mephitis mephitis,family,skunks,0.802,1,1
+strangers,18-s0050a,Conepatus chinga,above,1,0,Uruguay,Neogale vison,1,Mephitis mephitis,family,skunks,0.741,1,1
+strangers,18-s0051s,Conepatus leuconotus,side,1,0,United States,Meles meles,1,Mephitis mephitis,family,skunks,0.758,1,1
+strangers,18-s0052s,Conepatus leuconotus,side,1,0,Mexico,Mustela nivalis,1,Conepatus leuconotus,family,skunks,0.678,1,1
+strangers,18-s0053b,Conepatus leuconotus,below,1,0,Mexico,Martes foina,1,Mephitis mephitis,family,skunks,0.984,1,1
+strangers,18-s0054a,Conepatus leuconotus,above,1,0,Mexico,Lutra lutra,1,Zalophus californianus,unsure,,0.0,0,0
+strangers,18-s0055s,Conepatus leuconotus,side,1,0,Mexico,Martes martes,1,Bassariscus astutus,unsure,,0.0,0,0
+strangers,18-s0056b,Conepatus leuconotus,below,1,0,United States,Martes martes,1,Mephitis mephitis,species,Mephitis mephitis,0.719,0,0
+strangers,18-s0057b,Conepatus leuconotus,below,1,0,"21.33, -100.35",Meles meles,1,Taxidea taxus,unsure,,0.0,0,1
+strangers,18-s0057a,Conepatus leuconotus,above,1,0,"21.33, -100.35",Meles meles,1,Conepatus leuconotus,species,Conepatus leuconotus,0.715,1,1
+strangers,18-s0058a,Conepatus leuconotus,above,1,0,"14.33, -89.55",Martes foina,1,Conepatus leuconotus,species,Conepatus leuconotus,0.763,1,1
+strangers,18-s0059b,Conepatus leuconotus,below,1,0,United States,Mustela putorius,1,Mephitis mephitis,unsure,,0.0,0,0
+strangers,18-s0060s,Conepatus leuconotus,side,1,0,"19.39, -102.34",Neogale vison,1,Mephitis macroura,family,skunks,0.94,1,1
+strangers,18-s0061s,Conepatus leuconotus,side,1,0,Mexico,Meles meles,1,Conepatus leuconotus,family,skunks,0.745,1,1
+strangers,18-s0062b,Conepatus leuconotus,below,1,0,"31.38, -101.31",Meles meles,1,Conepatus leuconotus,family,skunks,0.96,1,1
+strangers,18-s0062a,Conepatus leuconotus,above,1,0,"31.38, -101.31",Mustela putorius,1,Mephitis mephitis,family,skunks,0.866,1,1
+strangers,18-s0063s,Conepatus leuconotus,side,1,0,Mexico,Meles meles,1,Nasua narica,unsure,,0.0,0,1
+strangers,18-s0064s,Conepatus leuconotus,side,1,0,"33.58, -105.45",Meles meles,1,Taxidea taxus,species,Taxidea taxus,0.701,0,0
+strangers,18-s0065b,Conepatus leuconotus,below,1,0,United States,Martes foina,1,Mephitis mephitis,species,Mephitis mephitis,0.829,0,1
+strangers,18-s0065a,Conepatus leuconotus,above,1,0,United States,Martes martes,1,Mephitis mephitis,species,Mephitis mephitis,0.762,0,1
+strangers,18-s0065s,Conepatus leuconotus,side,1,0,United States,Martes martes,1,Mephitis mephitis,species,Mephitis mephitis,0.603,0,0
+strangers,18-s0066s,Crocuta crocuta,side,1,0,Uganda,Nyctereutes procyonoides,1,Nyctereutes procyonoides,unsure,,0.0,0,1
+strangers,18-s0067a,Ctenomys mendocinus,above,0,0,"-37.37, -64.60",Ondatra zibethicus,1,Myocastor coypus,unsure,,0.0,0,0
+strangers,18-s0068b,Ctenomys talarum,below,0,0,Argentina,Ondatra zibethicus,1,Ondatra zibethicus,unsure,,0.0,0,0
+strangers,18-s0069a,Dasyprocta fuliginosa,above,1,0,"-2.47, -78.16",Erinaceus europaeus,1,Dasyprocta fuliginosa,unsure,,0.0,0,1
+strangers,18-s0070a,Dasyprocta iacki,above,1,0,Brazil,Sciurus carolinensis,1,Kerodon rupestris,species,Kerodon rupestris,0.654,0,0
+strangers,18-s0070s,Dasyprocta iacki,side,1,0,Brazil,Sciurus carolinensis,0,Kerodon rupestris,unsure,,0.0,0,0
+strangers,18-s0071s,Dasyprocta leporina,side,0,0,"16.75, -62.22",Sciurus carolinensis,0,Sciurus carolinensis,unsure,,0.0,0,0
+strangers,18-s0072s,Dasyprocta punctata,side,0,0,Mexico,Rattus norvegicus,0,Rattus norvegicus,unsure,,0.0,0,0
+strangers,18-s0073s,Dasyprocta punctata,side,0,0,Honduras,Erinaceus europaeus,1,Dasypus mexicanus,unsure,,0.0,0,0
+strangers,18-s0074a,Delphinapterus leucas,above,1,0,Canada,Ovis aries,1,Delphinapterus leucas,unsure,,0.0,0,1
+strangers,18-s0075a,Delphinapterus leucas,above,1,0,"79.48, 13.86",Ovis aries,1,Lagenorhynchus albirostris,family,dolphins,0.649,0,0
+strangers,18-s0076s,Desmodus rotundus,side,0,0,"18.67, -99.55",Mustela nivalis,1,Lasiurus borealis,unsure,,0.0,0,0
+strangers,18-s0077s,Dicrostonyx groenlandicus,side,0,0,Greenland,Ondatra zibethicus,1,Microtus townsendii,family,"voles, lemmings and New World mice",0.933,1,0
+strangers,18-s0078s,Dicrostonyx groenlandicus,side,0,0,Greenland,Ondatra zibethicus,0,Microtus townsendii,family,"voles, lemmings and New World mice",0.926,1,0
+strangers,18-s0079s,Dicrostonyx hudsonius,side,0,0,"58.50, -70.03",Ondatra zibethicus,0,Ondatra zibethicus,species,Ondatra zibethicus,0.641,0,0
+strangers,18-s0080b,Dicrostonyx hudsonius,below,0,0,Canada,Ondatra zibethicus,0,Ondatra zibethicus,species,Ondatra zibethicus,0.982,0,0
+strangers,18-s0080s,Dicrostonyx hudsonius,side,0,0,Canada,Ondatra zibethicus,0,Ondatra zibethicus,species,Ondatra zibethicus,0.808,0,0
+strangers,18-s0081a,Dipodomys deserti,above,0,0,"33.25, -116.36",Phoca vitulina,1,Phoca vitulina,unsure,,0.0,0,0
+strangers,18-s0082a,Dipodomys ingens,above,0,0,United States,Phoca vitulina,0,Phoca vitulina,unsure,,0.0,0,0
+strangers,18-s0083b,Dipodomys ingens,below,0,0,"35.13, -119.64",Sciurus carolinensis,1,Megascapheus bottae,species,Megascapheus bottae,0.717,0,0
+strangers,18-s0083a,Dipodomys ingens,above,0,0,"35.13, -119.64",Phoca vitulina,1,Zalophus californianus,unsure,,0.0,0,0
+strangers,18-s0083s,Dipodomys ingens,side,0,0,"35.13, -119.64",Rattus norvegicus,1,Rattus rattus,unsure,,0.0,0,0
+strangers,18-s0084b,Dipodomys ordii,below,0,0,United States,Rattus norvegicus,1,Peromyscus leucopus,unsure,,0.0,0,0
+strangers,18-s0085s,Dipodomys phillipsii,side,0,0,Mexico,Halichoerus grypus,1,Cuniculus paca,unsure,,0.0,0,0
+strangers,18-s0086b,Dromiciops gliroides,below,0,0,Chile,Lutra lutra,1,Leopardus wiedii,unsure,,0.0,0,0
+strangers,18-s0087a,Eira barbara,above,0,0,Mexico,Martes martes,1,Taxidea taxus,family,mustelids,0.663,1,0
+strangers,18-s0087s,Eira barbara,side,0,0,Mexico,Martes martes,0,Taxidea taxus,family,mustelids,0.875,1,0
+strangers,18-s0088a,Eira barbara,above,0,0,Brazil,Neogale vison,0,Neogale frenata,family,mustelids,0.599,1,0
+strangers,18-s0089s,Eptesicus fuscus,side,1,0,United States,Pipistrellus pipistrellus,1,Nyctalus noctula,unsure,,0.0,0,0
+strangers,18-s0090a,Eptesicus fuscus,above,1,0,United States,Erinaceus europaeus,1,Didelphis virginiana,unsure,,0.0,0,0
+strangers,18-s0090s,Eptesicus fuscus,side,1,0,United States,Pipistrellus pipistrellus,0,Nyctalus noctula,family,evening bats,0.634,1,0
+strangers,18-s0091b,Erythrocebus patas,below,0,0,"4.04, 33.66",Sciurus vulgaris,1,Papio anubis,family,Old World monkeys,0.827,1,0
+strangers,18-s0091s,Erythrocebus patas,side,0,0,"4.04, 33.66",Nyctereutes procyonoides,1,Chlorocebus pygerythrus,unsure,,0.0,0,0
+strangers,18-s0092b,Galictis cuja,below,1,0,"-30.91, -63.85",Martes foina,0,Lontra canadensis,family,mustelids,0.588,1,0
+strangers,18-s0092a,Galictis cuja,above,1,0,"-30.91, -63.85",Mustela putorius,0,Mustela putorius,family,mustelids,0.862,1,0
+strangers,18-s0092s,Galictis cuja,side,1,0,"-30.91, -63.85",Meles meles,1,Arctonyx albogularis,family,mustelids,0.686,1,1
+strangers,18-s0093b,Galictis cuja,below,1,0,"-45.64, -67.75",Martes foina,1,Mephitis mephitis,family,skunks,0.894,0,0
+strangers,18-s0093a,Galictis cuja,above,1,0,"-45.64, -67.75",Martes martes,0,Martes martes,family,mustelids,0.769,1,0
+strangers,18-s0093s,Galictis cuja,side,1,0,"-45.64, -67.75",Martes foina,1,Conepatus chinga,species,Conepatus chinga,0.737,0,0
+strangers,18-s0094b,Galictis cuja,below,1,0,"-22.43, -43.26",Lutra lutra,0,Lontra canadensis,species,Lontra canadensis,0.695,0,0
+strangers,18-s0095a,Gazella gazella,above,0,0,"31.83, 34.89",Alces alces,0,Bos taurus,unsure,,0.0,0,0
+strangers,18-s0096b,Geomys breviceps,below,0,0,United States,Ondatra zibethicus,1,Megascapheus bottae,family,pocket gophers,0.659,1,0
+strangers,18-s0096s,Geomys breviceps,side,0,0,United States,Ondatra zibethicus,1,Megascapheus bottae,family,pocket gophers,0.973,1,0
+strangers,18-s0097s,Giraffa giraffa,side,1,0,Zimbabwe,Alces alces,0,Giraffa giraffa,unsure,,0.0,0,1
+strangers,18-s0098s,Giraffa giraffa,side,1,0,South Africa,Bos taurus,0,Bos taurus,species,Bos taurus,0.701,0,0
+strangers,18-s0099a,Giraffa giraffa,above,1,0,South Africa,Bos taurus,1,Sylvicapra grimmia,family,"cattle, antelopes, sheep and goats",0.73,0,0
+strangers,18-s0100a,Giraffa tippelskirchi,above,0,0,Kenya,Alces alces,0,Bos taurus,family,"cattle, antelopes, sheep and goats",0.909,0,0
+strangers,18-s0101a,Hydropotes inermis,above,0,0,"37.70, 126.91",Capreolus capreolus,1,Capreolus pygargus,family,deer,0.908,1,0
+strangers,18-s0102b,Hydropotes inermis,below,0,0,Republic of Korea,Erinaceus europaeus,1,Procavia capensis,unsure,,0.0,0,0
+strangers,18-s0102a,Hydropotes inermis,above,0,0,Republic of Korea,Cervus elaphus,0,Capreolus pygargus,family,deer,0.88,1,0
+strangers,18-s0102s,Hydropotes inermis,side,0,0,Republic of Korea,Cervus elaphus,0,Capreolus pygargus,family,deer,0.81,1,0
+strangers,18-s0103s,Hydropotes inermis,side,0,0,Republic of Korea,Cervus elaphus,1,Procavia capensis,unsure,,0.0,0,0
+strangers,18-s0104b,Ictonyx striatus,below,0,0,South Africa,Neogale vison,0,Mephitis mephitis,family,mustelids,0.586,1,0
+strangers,18-s0105s,Lagostomus maximus,side,1,0,Argentina,Ondatra zibethicus,0,Ondatra zibethicus,unsure,,0.0,0,0
+strangers,18-s0106b,Lagostomus maximus,below,1,0,Argentina,Castor fiber,1,Myocastor coypus,species,Myocastor coypus,0.943,0,0
+strangers,18-s0107b,Lagostomus maximus,below,1,0,Argentina,Ondatra zibethicus,1,Myocastor coypus,species,Myocastor coypus,0.851,0,1
+strangers,18-s0107s,Lagostomus maximus,side,1,0,Argentina,Ondatra zibethicus,1,Myocastor coypus,unsure,,0.0,0,0
+strangers,18-s0108b,Lagostomus maximus,below,1,0,Argentina,Castor fiber,1,Myocastor coypus,species,Myocastor coypus,0.779,0,0
+strangers,18-s0108a,Lagostomus maximus,above,1,0,Argentina,Lepus europaeus,1,Myocastor coypus,species,Myocastor coypus,0.666,0,0
+strangers,18-s0109a,Lagostomus maximus,above,1,0,Argentina,Sciurus carolinensis,1,Myocastor coypus,species,Myocastor coypus,0.795,0,1
+strangers,18-s0109s,Lagostomus maximus,side,1,0,Argentina,Ondatra zibethicus,1,Hydrochoerus hydrochaeris,unsure,,0.0,0,1
+strangers,18-s0110s,Lagostomus maximus,side,1,0,Argentina,Ondatra zibethicus,1,Myocastor coypus,unsure,,0.0,0,0
+strangers,18-s0111a,Lagostomus maximus,above,1,0,Argentina,Castor fiber,1,Myocastor coypus,species,Myocastor coypus,0.898,0,1
+strangers,18-s0111s,Lagostomus maximus,side,1,0,Argentina,Rattus norvegicus,1,Myocastor coypus,family,spiny rats and coypu,0.596,0,1
+strangers,18-s0112a,Leopardus geoffroyi,above,1,0,Argentina,Martes foina,1,Puma concolor,unsure,,0.0,0,0
+strangers,18-s0112s,Leopardus geoffroyi,side,1,0,Argentina,Felis catus,0,Felis catus,species,Felis catus,0.806,0,0
+strangers,18-s0113b,Leopardus geoffroyi,below,1,0,Argentina,Felis catus,0,Felis catus,species,Felis catus,0.893,0,0
+strangers,18-s0114b,Leopardus geoffroyi,below,1,0,Argentina,Felis catus,0,Felis catus,species,Felis catus,0.878,0,0
+strangers,18-s0114a,Leopardus geoffroyi,above,1,0,Argentina,Felis catus,0,Felis catus,species,Felis catus,0.715,0,0
+strangers,18-s0114s,Leopardus geoffroyi,side,1,0,Argentina,Felis catus,0,Felis catus,species,Felis catus,0.943,0,0
+strangers,18-s0115a,Leopardus pardalis,above,1,0,Ecuador,Felis catus,1,Puma concolor,unsure,,0.0,0,0
+strangers,18-s0116s,Leopardus pardalis,side,1,0,"-3.45, -78.41",Felis catus,1,Leopardus pardalis,family,cats,0.977,1,1
+strangers,18-s0117s,Lontra canadensis,side,1,0,United States,Neogale vison,0,Neogale vison,family,mustelids,0.642,1,0
+strangers,18-s0118s,Lontra canadensis,side,1,0,United States,Neogale vison,0,Neogale vison,family,mustelids,0.985,1,0
+strangers,18-s0119a,Lontra canadensis,above,1,0,Canada,Lutra lutra,0,Lontra canadensis,family,mustelids,0.987,1,1
+strangers,18-s0120a,Lontra canadensis,above,1,0,United States,Neogale vison,0,Lontra canadensis,family,mustelids,0.987,1,1
+strangers,18-s0121b,Lontra canadensis,below,1,0,Canada,Lutra lutra,0,Lontra canadensis,species,Lontra canadensis,0.923,1,1
+strangers,18-s0122a,Lontra canadensis,above,1,0,"42.68, -72.11",Lutra lutra,0,Lontra canadensis,family,mustelids,0.973,1,1
+strangers,18-s0123a,Lontra canadensis,above,1,0,Canada,Lutra lutra,0,Lontra canadensis,species,Lontra canadensis,0.841,1,1
+strangers,18-s0124s,Lontra canadensis,side,1,0,United States,Neogale vison,0,Neogale vison,species,Neogale vison,0.663,0,0
+strangers,18-s0125b,Lontra canadensis,below,1,0,"45.12, -122.19",Lutra lutra,1,Lontra canadensis,family,mustelids,0.79,1,1
+strangers,18-s0126b,Lontra canadensis,below,1,0,United States,Lutra lutra,1,Procyon lotor,species,Procyon lotor,0.826,0,1
+strangers,18-s0127b,Lontra canadensis,below,1,0,United States,Lutra lutra,1,Lontra canadensis,family,mustelids,0.9,1,1
+strangers,18-s0128s,Lontra canadensis,side,1,0,"47.81, -120.72",Lutra lutra,1,Taxidea taxus,family,mustelids,0.674,1,1
+strangers,18-s0129a,Lontra canadensis,above,1,0,"38.97, -123.71",Lutra lutra,1,Lontra canadensis,species,Lontra canadensis,0.725,1,1
+strangers,18-s0130s,Lontra canadensis,side,1,0,"47.59, -122.22",Neogale vison,0,Lontra canadensis,family,mustelids,0.941,1,1
+strangers,18-s0131b,Lontra canadensis,below,1,0,United States,Neogale vison,0,Neogale vison,family,mustelids,0.982,1,1
+strangers,18-s0132s,Lycalopex culpaeus,side,1,0,"-46.62, -67.67",Vulpes vulpes,1,Lycalopex gymnocerca,family,dogs,0.916,1,1
+strangers,18-s0133s,Lycalopex culpaeus,side,1,0,"-30.67, -71.65",Vulpes vulpes,1,Lycalopex grisea,family,dogs,0.818,1,1
+strangers,18-s0134s,Lycalopex grisea,side,1,0,Chile,Vulpes vulpes,0,Lycalopex culpaeus,family,dogs,0.972,1,1
+strangers,18-s0135s,Lycalopex grisea,side,1,0,"-45.15, -66.50",Vulpes vulpes,0,Vulpes zerda,family,dogs,0.96,1,0
+strangers,18-s0136s,Lycalopex gymnocerca,side,1,0,Argentina,Vulpes vulpes,0,Lycalopex gymnocerca,family,dogs,0.992,1,1
+strangers,18-s0137s,Lycalopex gymnocerca,side,1,0,"-31.78, -64.62",Martes foina,1,Felis catus,unsure,,0.0,0,0
+strangers,18-s0138a,Lycalopex gymnocerca,above,1,0,Uruguay,Vulpes vulpes,0,Canis latrans,family,dogs,0.99,1,0
+strangers,18-s0139s,Lycalopex gymnocerca,side,1,0,Argentina,Vulpes vulpes,0,Vulpes vulpes,family,dogs,0.957,1,0
+strangers,18-s0140s,Lycalopex gymnocerca,side,1,0,Argentina,Vulpes vulpes,0,Vulpes vulpes,family,dogs,0.988,1,1
+strangers,18-s0141a,Lycalopex gymnocerca,above,1,0,Argentina,Vulpes vulpes,0,Lycalopex culpaeus,family,dogs,0.943,1,1
+strangers,18-s0142s,Lycalopex gymnocerca,side,1,0,Argentina,Vulpes vulpes,0,Vulpes vulpes,family,dogs,0.984,1,1
+strangers,18-s0143s,Macaca fascicularis,side,1,0,"14.08, 99.15",Ovis aries,1,Macaca fascicularis,family,Old World monkeys,0.839,1,1
+strangers,18-s0144b,Macaca radiata,below,0,0,India,Ovis aries,1,Chlorocebus pygerythrus,family,Old World monkeys,0.912,1,0
+strangers,18-s0144s,Macaca radiata,side,0,0,India,Canis familiaris,1,Chlorocebus pygerythrus,family,Old World monkeys,0.637,1,0
+strangers,18-s0145b,Martes americana,below,1,0,,Martes martes,0,,,,,,
+strangers,18-s0145a,Martes americana,above,1,0,,Neogale vison,0,,,,,,
+strangers,18-s0145s,Martes americana,side,1,0,,Lutra lutra,0,,,,,,
+strangers,18-s0146b,Martes americana,below,1,0,,Martes martes,0,,,,,,
+strangers,18-s0146a,Martes americana,above,1,0,,Martes martes,0,,,,,,
+strangers,18-s0146s,Martes americana,side,1,0,,Martes martes,0,,,,,,
+strangers,18-s0147a,Mazama americana,above,1,0,Colombia,Capreolus capreolus,1,Andinocervus rufinus,family,deer,0.952,1,1
+strangers,18-s0147s,Mazama americana,side,1,0,Colombia,Capreolus capreolus,1,Bisbalus citus,family,deer,0.84,1,0
+strangers,18-s0148b,Mazama rufa,below,0,0,Brazil,Capreolus capreolus,1,Subulo gouazoubira,family,deer,0.667,1,0
+strangers,18-s0148s,Mazama rufa,side,0,0,Brazil,Cervus elaphus,0,Subulo gouazoubira,family,deer,0.959,1,0
+strangers,18-s0149a,Mazama temama,above,0,0,"20.78, -98.98",Capreolus capreolus,1,Subulo gouazoubira,family,deer,0.827,1,0
+strangers,18-s0150s,Mazama temama,side,0,0,Belize,Capreolus capreolus,1,Sylvicapra grimmia,unsure,,0.0,0,0
+strangers,18-s0151s,Melogale moschata,side,0,0,"28.11, 119.30",Meles meles,0,Paguma larvata,unsure,,0.0,0,0
+strangers,18-s0152s,Melogale orientalis,side,0,0,"-8.25, 115.10",Martes foina,1,Paguma larvata,unsure,,0.0,0,0
+strangers,18-s0153b,Melogale personata,below,1,0,Vietnam,Meles meles,1,Melogale subaurantiaca,unsure,,0.0,0,0
+strangers,18-s0154b,Melogale personata,below,1,0,"20.82, 107.04",Martes foina,1,Paguma larvata,unsure,,0.0,0,0
+strangers,18-s0155a,Melogale subaurantiaca,above,1,0,"22.04, 120.78",Martes martes,1,Paguma larvata,unsure,,0.0,0,0
+strangers,18-s0155s,Melogale subaurantiaca,side,1,0,"22.04, 120.78",Lutra lutra,0,Paguma larvata,unsure,,0.0,0,0
+strangers,18-s0156s,Melogale subaurantiaca,side,1,0,Taiwan,Martes martes,1,Urva urva,unsure,,0.0,0,0
+strangers,18-s0157s,Mirounga angustirostris,side,1,0,United States,Halichoerus grypus,1,Hyperoodon ampullatus,unsure,,0.0,0,1
+strangers,18-s0158s,Mirounga angustirostris,side,1,0,"37.14, -122.34",Halichoerus grypus,0,Zalophus californianus,unsure,,0.0,0,0
+strangers,18-s0159s,Mirounga angustirostris,side,1,0,"33.10, -117.32",Halichoerus grypus,1,Odobenus rosmarus,unsure,,0.0,0,0
+strangers,18-s0160a,Mirounga leonina,above,1,0,"-62.09, -57.95",Halichoerus grypus,0,Mirounga leonina,unsure,,0.0,0,1
+strangers,18-s0160s,Mirounga leonina,side,1,0,"-62.09, -57.95",Halichoerus grypus,0,Hydrurga leptonyx,family,seals,0.809,1,0
+strangers,18-s0161b,Mustela frenata,below,0,0,,Mustela erminea,0,,,,,,
+strangers,18-s0161a,Mustela frenata,above,0,0,,Mustela erminea,0,,,,,,
+strangers,18-s0161s,Mustela frenata,side,0,0,,Mustela nivalis,0,,,,,,
+strangers,18-s0162s,Mustela frenata,side,0,0,,Mustela putorius,0,,,,,,
+strangers,18-s0163b,Mustela lutreola,below,1,0,,Mustela putorius,0,,,,,,
+strangers,18-s0163s,Mustela lutreola,side,1,0,,Neogale vison,0,,,,,,
+strangers,18-s0164b,Mustela nigripes,below,1,0,,Mustela putorius,0,,,,,,
+strangers,18-s0164s,Mustela nigripes,side,1,0,,Mustela putorius,0,,,,,,
+strangers,18-s0165b,Myotis daubentonii,below,1,0,,Myotis mystacinus,1,,,,,,
+strangers,18-s0166b,Myotis lucifugus,below,1,0,United States,Myotis mystacinus,1,Myotis lucifugus,genus,Myotis,0.948,1,1
+strangers,18-s0166a,Myotis lucifugus,above,1,0,United States,Myotis mystacinus,1,Myotis lucifugus,genus,Myotis,0.942,1,1
+strangers,18-s0166s,Myotis lucifugus,side,1,0,United States,Plecotus auritus,1,Saccopteryx bilineata,species,Saccopteryx bilineata,0.844,0,0
+strangers,18-s0167s,Myotis myotis,side,1,0,,Pipistrellus pipistrellus,1,,,,,,
+strangers,18-s0168a,Myotis secundus,above,0,0,,Pipistrellus pipistrellus,1,,,,,,
+strangers,18-s0169b,Myotis sodalis,below,0,0,United States,Myotis mystacinus,1,Myotis septentrionalis,genus,Myotis,0.926,1,0
+strangers,18-s0169a,Myotis sodalis,above,0,0,United States,Pipistrellus pipistrellus,1,Myotis lucifugus,family,evening bats,0.849,1,0
+strangers,18-s0169s,Myotis sodalis,side,0,0,United States,Myotis mystacinus,1,Saccopteryx bilineata,species,Saccopteryx bilineata,0.618,0,0
+strangers,18-s0170a,Myrmecophaga tridactyla,above,0,0,Argentina,Talpa europaea,1,Pontoporia blainvillei,unsure,,0.0,0,0
+strangers,18-s0171b,Ochotona dauurica,below,0,0,Russian Federation,Oryctolagus cuniculus,1,Oryctolagus cuniculus,family,hares and rabbits,0.995,0,0
+strangers,18-s0171a,Ochotona dauurica,above,0,0,Russian Federation,Rattus norvegicus,1,Ondatra zibethicus,unsure,,0.0,0,0
+strangers,18-s0171s,Ochotona dauurica,side,0,0,Russian Federation,Ondatra zibethicus,1,Ondatra zibethicus,unsure,,0.0,0,0
+strangers,18-s0172a,Oreamnos americanus,above,1,0,United States,Ovis aries,1,Capra hircus,family,"cattle, antelopes, sheep and goats",0.951,1,1
+strangers,18-s0173a,Ornithorhynchus anatinus,above,0,0,Australia,Rattus norvegicus,1,Macropus giganteus,unsure,,0.0,0,0
+strangers,18-s0174a,Ornithorhynchus anatinus,above,0,0,"-37.30, 147.06",Sus scrofa,1,Tachyglossus aculeatus,unsure,,0.0,0,0
+strangers,18-s0175a,Ornithorhynchus anatinus,above,0,0,"-37.61, 145.21",Sus scrofa,1,Tachyglossus aculeatus,unsure,,0.0,0,0
+strangers,18-s0176s,Panthera leo,side,1,0,"-7.41, 34.94",Bos taurus,1,Panthera leo,unsure,,0.0,0,1
+strangers,18-s0177s,Panthera onca,side,1,0,Mexico,Nyctereutes procyonoides,1,Puma concolor,species,Puma concolor,0.762,0,1
+strangers,18-s0178s,Panthera onca,side,1,0,"-18.16, -63.48",Nyctereutes procyonoides,1,Panthera onca,species,Panthera onca,0.757,1,1
+strangers,18-s0179b,Parahyaena brunnea,below,0,0,Mozambique,Canis familiaris,0,Crocuta crocuta,species,Crocuta crocuta,0.734,0,0
+strangers,18-s0179a,Parahyaena brunnea,above,0,0,Mozambique,Canis familiaris,0,Canis familiaris,unsure,,0.0,0,0
+strangers,18-s0179s,Parahyaena brunnea,side,0,0,Mozambique,Canis familiaris,1,Ursus americanus,unsure,,0.0,0,0
+strangers,18-s0180b,Parahyaena brunnea,below,0,0,Namibia,Canis familiaris,0,Lupulella mesomelas,family,dogs,0.775,0,0
+strangers,18-s0181s,Dicotyles tajacu,side,1,0,Mexico,Sus scrofa,1,Dicotyles tajacu,species,Dicotyles tajacu,0.972,1,1
+strangers,18-s0182b,Dicotyles tajacu,below,1,0,"23.30, -99.04",Sus scrofa,1,Dicotyles tajacu,species,Dicotyles tajacu,0.983,1,1
+strangers,18-s0183s,Dicotyles tajacu,side,1,0,United States,Sus scrofa,1,Dicotyles tajacu,species,Dicotyles tajacu,0.924,1,1
+strangers,18-s0184a,Dicotyles tajacu,above,1,0,"28.74, -109.40",Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.79,0,1
+strangers,18-s0185b,Dicotyles tajacu,below,1,0,Mexico,Sus scrofa,1,Dicotyles tajacu,species,Dicotyles tajacu,0.888,1,1
+strangers,18-s0186a,Dicotyles tajacu,above,1,0,United States,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.911,0,1
+strangers,18-s0187b,Dicotyles tajacu,below,1,0,"25.97, -109.08",Sus scrofa,1,Dicotyles tajacu,species,Dicotyles tajacu,0.88,1,1
+strangers,18-s0188b,Dicotyles tajacu,below,1,0,Costa Rica,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.656,0,1
+strangers,18-s0189a,Dicotyles tajacu,above,1,0,"28.35, -99.34",Sus scrofa,1,Dicotyles tajacu,species,Dicotyles tajacu,0.64,1,1
+strangers,18-s0190a,Dicotyles tajacu,above,1,0,United States,Sus scrofa,1,Canis latrans,unsure,,0.0,0,0
+strangers,18-s0191b,Dicotyles tajacu,below,1,0,Brazil,Sus scrofa,0,Sus scrofa,species,Sus scrofa,0.967,0,0
+strangers,18-s0192s,Dicotyles tajacu,side,1,0,United States,Pipistrellus pipistrellus,1,Ursus americanus,family,bears,0.76,0,1
+strangers,18-s0193a,Dicotyles tajacu,above,1,0,United States,Sus scrofa,1,Hylochoerus meinertzhageni,unsure,,0.0,0,1
+strangers,18-s0194s,Dicotyles tajacu,side,1,0,United States,Sus scrofa,1,Dicotyles tajacu,unsure,,0.0,0,1
+strangers,18-s0195s,Dicotyles tajacu,side,1,0,United States,Sus scrofa,1,Sus scrofa,unsure,,0.0,0,0
+strangers,18-s0196b,Pekania pennanti,below,1,0,United States,Martes martes,0,Martes martes,family,mustelids,0.721,1,0
+strangers,18-s0196a,Pekania pennanti,above,1,0,United States,Martes foina,1,Mephitis mephitis,unsure,,0.0,0,0
+strangers,18-s0197b,Pekania pennanti,below,1,0,Canada,Neogale vison,0,Neogale vison,family,mustelids,0.922,1,0
+strangers,18-s0197s,Pekania pennanti,side,1,0,Canada,Lutra lutra,0,Vulpes vulpes,unsure,,0.0,0,0
+strangers,18-s0198s,Pekania pennanti,side,1,0,United States,Martes martes,0,Martes martes,family,mustelids,0.836,1,0
+strangers,18-s0199a,Pekania pennanti,above,1,0,United States,Lutra lutra,0,Lontra canadensis,family,mustelids,0.829,1,0
+strangers,18-s0199s,Pekania pennanti,side,1,0,United States,Lutra lutra,0,Lutra lutra,family,mustelids,0.928,1,0
+strangers,18-s0200a,Pekania pennanti,above,1,0,Canada,Nyctereutes procyonoides,1,Procyon lotor,unsure,,0.0,0,0
+strangers,18-s0201b,Pekania pennanti,below,1,0,United States,Martes martes,0,Martes martes,family,mustelids,0.638,1,0
+strangers,18-s0202b,Pekania pennanti,below,1,0,Canada,Martes martes,0,Lontra canadensis,family,mustelids,0.879,1,0
+strangers,18-s0202a,Pekania pennanti,above,1,0,Canada,Meles meles,1,Taxidea taxus,unsure,,0.0,0,0
+strangers,18-s0202s,Pekania pennanti,side,1,0,Canada,Lutra lutra,1,Lontra canadensis,unsure,,0.0,0,0
+strangers,18-s0203b,Pekania pennanti,below,1,0,Canada,Martes martes,0,Martes martes,family,mustelids,0.962,1,0
+strangers,18-s0203a,Pekania pennanti,above,1,0,Canada,Martes martes,0,Procyon lotor,family,raccoons and coatis,0.599,0,0
+strangers,18-s0203s,Pekania pennanti,side,1,0,Canada,Lutra lutra,0,Neogale vison,family,mustelids,0.659,1,0
+strangers,18-s0204a,Pekania pennanti,above,1,0,United States,Martes martes,0,Genetta felina,unsure,,0.0,0,0
+strangers,18-s0205s,Pekania pennanti,side,1,0,Canada,Martes martes,0,Martes martes,family,mustelids,0.698,1,0
+strangers,18-s0206a,Pekania pennanti,above,1,0,"44.27, -76.50",Nyctereutes procyonoides,1,Procyon lotor,family,raccoons and coatis,0.616,0,0
+strangers,18-s0206s,Pekania pennanti,side,1,0,"44.27, -76.50",Lutra lutra,1,Ursus americanus,unsure,,0.0,0,0
+strangers,18-s0207s,Pekania pennanti,side,1,0,"43.60, -74.48",Meles meles,0,Meles meles,family,mustelids,0.802,1,0
+strangers,18-s0208s,Perameles nasuta,side,1,0,"-35.25, 150.53",Erinaceus europaeus,1,Perameles nasuta,family,bandicoots,0.897,1,1
+strangers,18-s0209b,Perameles nasuta,below,1,0,"-26.09, 152.79",Erinaceus europaeus,1,Pseudocheirus peregrinus,unsure,,0.0,0,0
+strangers,18-s0210s,Perameles nasuta,side,1,0,"-36.16, 150.13",Talpa europaea,1,Antechinus mimetes,unsure,,0.0,0,0
+strangers,18-s0211b,Potorous longipes,below,0,0,"-37.81, 144.96",Erinaceus europaeus,1,Trichosurus vulpecula,unsure,,0.0,0,0
+strangers,18-s0211a,Potorous longipes,above,0,0,"-37.81, 144.96",Erinaceus europaeus,1,Trichosurus vulpecula,unsure,,0.0,0,0
+strangers,18-s0211s,Potorous longipes,side,0,0,"-37.81, 144.96",Nyctereutes procyonoides,1,Phascogale tapoatafa,unsure,,0.0,0,0
+strangers,18-s0212b,Potorous tridactylus,below,0,0,Australia,Erinaceus europaeus,1,Trichosurus vulpecula,species,Trichosurus vulpecula,0.858,0,0
+strangers,18-s0213a,Potorous tridactylus,above,0,0,"-43.44, 147.18",Erinaceus europaeus,1,Thylogale billardierii,family,kangaroos and wallabies,0.6,0,0
+strangers,18-s0214a,Potorous tridactylus,above,0,0,Australia,Ovis aries,1,Trichosurus vulpecula,unsure,,0.0,0,0
+strangers,18-s0214s,Potorous tridactylus,side,0,0,Australia,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.762,0,0
+strangers,18-s0215a,Procyon cancrivorus,above,0,0,Uruguay,Meles meles,0,Meles leucurus,unsure,,0.0,0,0
+strangers,18-s0216s,Procyon lotor,side,1,0,United States,Nyctereutes procyonoides,0,Procyon lotor,unsure,,0.0,0,1
+strangers,18-s0217s,Procyon lotor,side,1,0,"33.02, -95.56",Nyctereutes procyonoides,0,Nasua narica,unsure,,0.0,0,1
+strangers,18-s0218a,Procyon lotor,above,1,0,United States,Meles meles,1,Procyon lotor,family,raccoons and coatis,0.689,1,1
+strangers,18-s0219b,Procyon lotor,below,1,0,United States,Nyctereutes procyonoides,1,Procyon lotor,species,Procyon lotor,0.912,1,1
+strangers,18-s0220a,Procyon lotor,above,1,0,"45.86, -64.24",Nyctereutes procyonoides,0,Ursus americanus,unsure,,0.0,0,1
+strangers,18-s0221s,Procyon lotor,side,1,0,United States,Nyctereutes procyonoides,1,Procyon lotor,species,Procyon lotor,0.906,1,1
+strangers,18-s0222a,Procyon lotor,above,1,0,United States,Neogale vison,0,Neogale vison,family,mustelids,0.87,0,0
+strangers,18-s0223b,Procyon lotor,below,1,0,,Lutra lutra,1,,,,,,
+strangers,18-s0224b,Procyon lotor,below,1,0,United States,Nyctereutes procyonoides,1,Procyon lotor,species,Procyon lotor,0.769,1,1
+strangers,18-s0225a,Procyon lotor,above,1,0,United States,Martes martes,1,Bassariscus astutus,unsure,,0.0,0,1
+strangers,18-s0226b,Procyon lotor,below,1,0,"39.51, -105.50",Meles meles,1,Procyon lotor,species,Procyon lotor,0.986,1,1
+strangers,18-s0227b,Procyon lotor,below,1,0,United States,Meles meles,1,Procyon lotor,species,Procyon lotor,0.986,1,1
+strangers,18-s0228s,Procyon lotor,side,1,0,"36.95, -80.21",Martes foina,1,Procyon lotor,unsure,,0.0,0,1
+strangers,18-s0229s,Procyon lotor,side,1,0,Canada,Nyctereutes procyonoides,1,Procyon lotor,species,Procyon lotor,0.944,1,1
+strangers,18-s0230a,Pseudois nayaur,above,1,0,"37.38, 100.93",Ovis aries,1,Ovis ammon,family,"cattle, antelopes, sheep and goats",0.986,1,0
+strangers,18-s0231b,Pteropus alecto,below,0,0,"-25.32, 152.90",Lutra lutra,1,Scotonycteris zenkeri,unsure,,0.0,0,0
+strangers,18-s0231a,Pteropus alecto,above,0,0,"-25.32, 152.90",Lutra lutra,1,Pteropus mariannus,family,fruit bats,0.786,1,0
+strangers,18-s0232b,Pteropus poliocephalus,below,0,0,Australia,Erinaceus europaeus,1,Syconycteris australis,family,fruit bats,0.927,1,0
+strangers,18-s0232a,Pteropus poliocephalus,above,0,0,Australia,Vulpes vulpes,1,Genetta felina,unsure,,0.0,0,0
+strangers,18-s0232s,Pteropus poliocephalus,side,0,0,Australia,Vulpes vulpes,1,Eidolon helvum,family,fruit bats,0.759,1,0
+strangers,18-s0233b,Pteropus poliocephalus,below,0,0,"-37.74, 145.27",Vulpes vulpes,1,Epomophorus gambianus,family,fruit bats,0.657,1,0
+strangers,18-s0233a,Pteropus poliocephalus,above,0,0,"-37.74, 145.27",Martes martes,1,Pteropus mariannus,family,fruit bats,0.79,1,0
+strangers,18-s0233s,Pteropus poliocephalus,side,0,0,"-37.74, 145.27",Talpa europaea,1,Eidolon helvum,unsure,,0.0,0,0
+strangers,18-s0234b,Pteropus poliocephalus,below,0,0,"-34.91, 138.61",Canis familiaris,1,Vulpes vulpes,unsure,,0.0,0,0
+strangers,18-s0234s,Pteropus poliocephalus,side,0,0,"-34.91, 138.61",Martes foina,1,Bassariscus astutus,unsure,,0.0,0,0
+strangers,18-s0235b,Pteropus poliocephalus,below,0,0,Australia,Phoca vitulina,1,Nasua narica,unsure,,0.0,0,0
+strangers,18-s0235a,Pteropus poliocephalus,above,0,0,Australia,Martes martes,1,Pteropus mariannus,family,fruit bats,0.921,1,0
+strangers,18-s0235s,Pteropus poliocephalus,side,0,0,Australia,Martes martes,1,Pteropus mariannus,species,Pteropus mariannus,0.853,0,0
+strangers,18-s0236s,Pteropus scapulatus,side,0,0,"-37.00, 144.26",Nyctereutes procyonoides,1,Syconycteris australis,unsure,,0.0,0,0
+strangers,18-s0237a,Raphicerus campestris,above,0,0,"-34.03, 18.64",Ovis aries,1,Sylvicapra grimmia,species,Sylvicapra grimmia,0.611,0,0
+strangers,18-s0238b,Raphicerus campestris,below,0,0,"-30.58, 23.42",Ovis aries,1,Ovis aries,family,"cattle, antelopes, sheep and goats",0.632,1,0
+strangers,18-s0239s,Raphicerus campestris,side,0,0,"-31.45, 26.39",Ovis aries,0,Ovis aries,species,Ovis aries,0.801,0,0
+strangers,18-s0240b,Raphicerus melanotis,below,0,0,"-34.19, 22.14",Ovis aries,1,Procavia capensis,unsure,,0.0,0,0
+strangers,18-s0240a,Raphicerus melanotis,above,0,0,"-34.19, 22.14",Capreolus capreolus,0,Odocoileus hemionus,family,deer,0.637,0,0
+strangers,18-s0241s,Raphicerus melanotis,side,0,0,"-34.32, 18.96",Ovis aries,1,Sylvicapra grimmia,family,"cattle, antelopes, sheep and goats",0.903,1,0
+strangers,18-s0242a,Raphicerus melanotis,above,0,0,"-34.08, 18.51",Capreolus capreolus,1,Sylvicapra grimmia,family,"cattle, antelopes, sheep and goats",0.797,1,0
+strangers,18-s0243s,Raphicerus melanotis,side,0,0,"-34.14, 18.34",Capreolus capreolus,0,Dama dama,family,deer,0.829,0,0
+strangers,18-s0244s,Raphicerus melanotis,side,0,0,South Africa,Capreolus capreolus,1,Procavia capensis,unsure,,0.0,0,0
+strangers,18-s0245b,Raphicerus melanotis,below,0,0,"-34.33, 18.97",Ovis aries,0,Sylvicapra grimmia,family,"cattle, antelopes, sheep and goats",0.802,1,0
+strangers,18-s0246b,Raphicerus melanotis,below,0,0,"-34.19, 22.14",Capreolus capreolus,0,Capreolus capreolus,family,deer,0.855,0,0
+strangers,18-s0246s,Raphicerus melanotis,side,0,0,"-34.19, 22.14",Ovis aries,0,Ovis aries,family,"cattle, antelopes, sheep and goats",0.771,1,0
+strangers,18-s0247s,Rousettus aegyptiacus,side,0,0,Saudi Arabia,Plecotus auritus,1,Paguma larvata,unsure,,0.0,0,0
+strangers,18-s0248s,Rusa marianna,side,0,0,Northern Mariana Islands,Capreolus capreolus,0,Capreolus capreolus,family,deer,0.992,1,0
+strangers,18-s0249s,Rusa unicolor,side,1,0,Australia,Cervus elaphus,1,Dama dama,family,deer,0.812,1,1
+strangers,18-s0250b,Rusa unicolor,below,1,0,Australia,Cervus elaphus,0,Dama dama,family,deer,0.996,1,1
+strangers,18-s0250a,Rusa unicolor,above,1,0,Australia,Cervus elaphus,0,Dama dama,species,Dama dama,0.721,0,0
+strangers,18-s0251a,Rusa unicolor,above,1,0,"-37.12, 145.58",Cervus elaphus,0,Rusa unicolor,family,deer,0.994,1,1
+strangers,18-s0252s,Rusa unicolor,side,1,0,Taiwan,Capreolus capreolus,1,Cervus nippon,family,deer,0.976,1,0
+strangers,18-s0253b,Rusa unicolor,below,1,0,"-37.63, 145.33",Capreolus capreolus,1,Dama dama,family,deer,0.991,1,1
+strangers,18-s0254s,Rusa unicolor,side,1,0,"-37.40, 144.66",Cervus elaphus,0,Cervus elaphus,family,deer,0.994,1,0
+strangers,18-s0255a,Rusa unicolor,above,1,0,"24.16, 121.16",Cervus elaphus,0,Cervus nippon,family,deer,0.867,1,0
+strangers,18-s0256a,Rusa unicolor,above,1,0,Bangladesh,Cervus elaphus,1,Rusa unicolor,family,deer,0.877,1,1
+strangers,18-s0257a,Rusa unicolor,above,1,0,Australia,Cervus elaphus,0,Dama dama,family,deer,0.986,1,1
+strangers,18-s0258b,Rusa unicolor,below,1,0,"-37.86, 145.61",Ovis aries,1,Ovis aries,family,"cattle, antelopes, sheep and goats",0.764,0,0
+strangers,18-s0259b,Rusa unicolor,below,1,0,Taiwan,Capreolus capreolus,0,Muntiacus reevesi,family,deer,0.978,1,0
+strangers,18-s0259s,Rusa unicolor,side,1,0,Taiwan,Cervus elaphus,1,Muntiacus reevesi,species,Muntiacus reevesi,0.838,0,0
+strangers,18-s0260b,Spilogale gracilis,below,1,0,United States,Martes foina,0,Neogale frenata,family,mustelids,0.617,0,0
+strangers,18-s0260s,Spilogale gracilis,side,1,0,United States,Neogale vison,0,Mephitis mephitis,family,skunks,0.607,1,0
+strangers,18-s0261s,Spilogale gracilis,side,1,0,United States,Neogale vison,1,Mephitis mephitis,unsure,,0.0,0,0
+strangers,18-s0262b,Spilogale leucoparia,below,1,0,United States,Neogale vison,1,Mephitis mephitis,family,skunks,0.899,1,1
+strangers,18-s0262a,Spilogale leucoparia,above,1,0,United States,Neogale vison,0,Neogale vison,unsure,,0.0,0,0
+strangers,18-s0262s,Spilogale leucoparia,side,1,0,United States,Martes foina,0,Mephitis mephitis,species,Mephitis mephitis,0.749,0,0
+strangers,18-s0263s,Tamiasciurus hudsonicus,side,1,0,"46.74, -87.69",Sciurus carolinensis,1,Sciurus carolinensis,family,squirrels,0.751,1,1
+strangers,18-s0264s,Tapirus bairdii,side,1,0,Mexico,Castor fiber,1,Phascolarctos cinereus,unsure,,0.0,0,0
+strangers,18-s0265s,Tapirus bairdii,side,1,0,Guatemala,Bos taurus,1,Tapirus bairdii,species,Tapirus bairdii,0.69,1,1
+strangers,18-s0266s,Tapirus bairdii,side,1,0,Guatemala,Plecotus auritus,1,Tapirus bairdii,species,Tapirus bairdii,0.652,1,1
+strangers,18-s0267b,Tapirus terrestris,below,1,0,"-12.60, -68.88",Bos taurus,1,Vombatus ursinus,unsure,,0.0,0,1
+strangers,18-s0267a,Tapirus terrestris,above,1,0,"-12.60, -68.88",Bos taurus,1,Tapirus terrestris,unsure,,0.0,0,1
+strangers,18-s0268s,Tapirus terrestris,side,1,0,"-12.14, -69.43",Sus scrofa,1,Tapirus terrestris,species,Tapirus terrestris,0.788,1,1
+strangers,18-s0269s,Tapirus terrestris,side,1,0,Brazil,Ovis aries,1,Tapirus terrestris,family,Tapiridae,0.654,1,1
+strangers,18-s0270s,Tapirus terrestris,side,1,0,Colombia,Equus caballus,1,Tapirus terrestris,species,Tapirus terrestris,0.606,1,1
+strangers,18-s0271s,Tapirus terrestris,side,1,0,Colombia,Sus scrofa,1,Tapirus terrestris,family,Tapiridae,0.686,1,1
+strangers,18-s0272b,Thrichomys laurentius,below,0,0,Brazil,Rattus norvegicus,1,Rattus rattus,family,rats and mice,0.603,0,0
+strangers,18-s0272s,Thrichomys laurentius,side,0,0,Brazil,Rattus norvegicus,1,Rattus rattus,unsure,,0.0,0,0
+strangers,18-s0273s,Urocitellus columbianus,side,0,0,"44.89, -116.67",Sciurus carolinensis,0,Sciurus niger,family,squirrels,0.988,1,0
+strangers,18-s0274a,Urocitellus richardsonii,above,1,0,Canada,Sciurus carolinensis,1,Cynomys ludovicianus,family,squirrels,0.923,1,0
+strangers,18-s0274s,Urocitellus richardsonii,side,1,0,Canada,Sciurus vulgaris,0,Sciurus carolinensis,family,squirrels,0.978,1,0
+strangers,18-s0275s,Urocitellus richardsonii,side,1,0,Canada,Sciurus carolinensis,1,Sciurus carolinensis,unsure,,0.0,0,0
+strangers,18-s0276a,Urocitellus richardsonii,above,1,0,Canada,Sciurus carolinensis,1,Marmota monax,family,squirrels,0.976,1,0
+strangers,18-s0277b,Urocyon cinereoargenteus,below,1,0,"30.67, -97.72",Vulpes vulpes,1,Urocyon cinereoargenteus,species,Urocyon cinereoargenteus,0.874,1,1
+strangers,18-s0278a,Urocyon cinereoargenteus,above,1,0,"36.00, -78.51",Vulpes vulpes,1,Urocyon cinereoargenteus,species,Urocyon cinereoargenteus,0.961,1,1
+strangers,18-s0279a,Urocyon cinereoargenteus,above,1,0,United States,Nyctereutes procyonoides,1,Urocyon cinereoargenteus,family,dogs,0.754,1,1
+strangers,18-s0280a,Urocyon cinereoargenteus,above,1,0,United States,Canis familiaris,1,Canis familiaris,family,dogs,0.766,1,0
+strangers,18-s0281s,Urocyon cinereoargenteus,side,1,0,United States,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.69,0,1
+strangers,18-s0282b,Urocyon cinereoargenteus,below,1,0,United States,Vulpes vulpes,0,Vulpes vulpes,species,Vulpes vulpes,0.781,0,1
+strangers,18-s0283a,Urocyon cinereoargenteus,above,1,0,Mexico,Nyctereutes procyonoides,1,Urocyon cinereoargenteus,unsure,,0.0,0,1
+strangers,18-s0284s,Urocyon cinereoargenteus,side,1,0,"37.80, -122.14",Vulpes vulpes,0,Urocyon cinereoargenteus,family,dogs,0.987,1,1
+strangers,18-s0285s,Urocyon cinereoargenteus,side,1,0,United States,Vulpes vulpes,1,Vulpes macrotis,genus,Vulpes,0.923,0,0
+strangers,18-s0286b,Urocyon cinereoargenteus,below,1,0,United States,Vulpes vulpes,0,Urocyon cinereoargenteus,family,dogs,0.955,1,1
+strangers,18-s0287b,Urocyon cinereoargenteus,below,1,0,United States,Vulpes vulpes,0,Urocyon cinereoargenteus,species,Urocyon cinereoargenteus,0.64,1,1
+strangers,18-s0288s,Urocyon cinereoargenteus,side,1,0,United States,Nyctereutes procyonoides,0,Urocyon cinereoargenteus,family,dogs,0.847,1,1
+strangers,18-s0289s,Urocyon cinereoargenteus,side,1,0,United States,Nyctereutes procyonoides,0,Urocyon cinereoargenteus,family,dogs,0.986,1,1
+strangers,18-s0290b,Urocyon littoralis,below,0,0,United States,Vulpes vulpes,0,Urocyon cinereoargenteus,species,Urocyon cinereoargenteus,0.68,0,0
+strangers,18-s0291a,Urocyon littoralis,above,0,0,"33.35, -118.45",Vulpes vulpes,1,Bassariscus astutus,family,raccoons and coatis,0.603,0,0

@@ -22,12 +22,20 @@ NAMES = {
     "bioclip2": "hf-hub:imageomics/bioclip-2",
     "bioclip25": "hf-hub:imageomics/bioclip-2.5-vith14",
 }
+# Untrained encoders of the timm library, described by the first token and the mean of the picture side by side.
+PLAIN = {
+    "dinov2-large": "vit_large_patch14_reg4_dinov2.lvd142m",
+    "dinov3-large": "vit_large_patch16_dinov3.lvd1689m",
+    "dinov3-huge": "vit_huge_plus_patch16_dinov3.lvd1689m",
+}
 
 
 def visual(name, size=224):
     """The image half of an encoder in full precision, with positions stretched to the size."""
     if name == "toy":
         return toy()
+    if name in PLAIN:
+        return plain(PLAIN[name], size)
     if name.startswith("dinov2"):
         import timm
 
@@ -44,8 +52,28 @@ def visual(name, size=224):
     return model.visual.float()
 
 
+def plain(name, size, pretrained=True):
+    """A timm encoder that gives its first token and the mean over the picture, each at length one."""
+    import timm
+    import torch
+
+    class Both(torch.nn.Module):
+        def __init__(self):
+            super().__init__()
+            self.inner = timm.create_model(
+                name, pretrained=pretrained, img_size=size, num_classes=0
+            )
+
+        def forward(self, x):
+            tokens = self.inner.forward_features(x).float()
+            parts = tokens[:, 0], tokens[:, self.inner.num_prefix_tokens :].mean(1)
+            return torch.cat([torch.nn.functional.normalize(v, dim=-1) for v in parts], 1)
+
+    return Both()
+
+
 def stats(name):
-    return IMAGENET if name.startswith("dinov2") else CLIP
+    return IMAGENET if name.startswith("dino") else CLIP
 
 
 def square(im, size):

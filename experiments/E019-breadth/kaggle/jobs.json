@@ -1,0 +1,273 @@
+{
+ "eyes": {
+  "machine": "gpu",
+  "hours": 3,
+  "script": "eyes.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1",
+   "grey",
+   "free-a"
+  ],
+  "settings": {
+   "stop": 8000,
+   "shares": [
+    0.5,
+    1.0
+   ],
+   "eyes": [
+    {
+     "tag": "dinov3-large",
+     "encoder": "dinov3-large",
+     "size": 256,
+     "batch": 64,
+     "shrinkage": [
+      0.3,
+      0.6,
+      0.9
+     ]
+    },
+    {
+     "tag": "dinov3-huge",
+     "encoder": "dinov3-huge",
+     "size": 256,
+     "batch": 32,
+     "shrinkage": [
+      0.3,
+      0.6,
+      0.9
+     ]
+    },
+    {
+     "tag": "teeth-grey",
+     "encoder": "bioclip25",
+     "size": 224,
+     "batch": 48,
+     "run": "grey",
+     "grey": true
+    },
+    {
+     "tag": "teeth-colour",
+     "encoder": "bioclip25",
+     "size": 224,
+     "batch": 48,
+     "run": "free-a",
+     "grey": false
+    },
+    {
+     "tag": "dinov2-large",
+     "encoder": "dinov2-large",
+     "size": 224,
+     "batch": 64,
+     "shrinkage": [
+      0.3,
+      0.6,
+      0.9
+     ]
+    },
+    {
+     "tag": "dinov3-large-448",
+     "encoder": "dinov3-large",
+     "size": 448,
+     "batch": 24,
+     "shrinkage": [
+      0.3,
+      0.6,
+      0.9
+     ],
+     "whole": true
+    }
+   ]
+  }
+ },
+ "eyes-try": {
+  "machine": "gpu",
+  "hours": 0.5,
+  "script": "eyes.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1",
+   "grey",
+   "free-a"
+  ],
+  "settings": {
+   "most": 1500,
+   "stop": 1200,
+   "shares": [
+    0.5
+   ],
+   "eyes": [
+    {
+     "tag": "dinov3-large",
+     "encoder": "dinov3-large",
+     "size": 256,
+     "batch": 64,
+     "shrinkage": [
+      0.3,
+      0.6,
+      0.9
+     ]
+    },
+    {
+     "tag": "dinov3-huge",
+     "encoder": "dinov3-huge",
+     "size": 256,
+     "batch": 32,
+     "shrinkage": [
+      0.3,
+      0.6,
+      0.9
+     ]
+    },
+    {
+     "tag": "teeth-grey",
+     "encoder": "bioclip25",
+     "size": 224,
+     "batch": 48,
+     "run": "grey",
+     "grey": true
+    },
+    {
+     "tag": "teeth-colour",
+     "encoder": "bioclip25",
+     "size": 224,
+     "batch": 48,
+     "run": "free-a",
+     "grey": false
+    },
+    {
+     "tag": "dinov2-large",
+     "encoder": "dinov2-large",
+     "size": 224,
+     "batch": 64,
+     "shrinkage": [
+      0.3,
+      0.6,
+      0.9
+     ]
+    },
+    {
+     "tag": "dinov3-large-448",
+     "encoder": "dinov3-large",
+     "size": 448,
+     "batch": 24,
+     "shrinkage": [
+      0.3,
+      0.6,
+      0.9
+     ],
+     "whole": true
+    }
+   ]
+  }
+ },
+ "more-finds": {
+  "machine": "gpu",
+  "hours": 2.5,
+  "script": "more.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final"
+  ],
+  "settings": {
+   "rows": "more.csv",
+   "runs": {
+    "colour-final": false,
+    "grey-final": true,
+    "free-a": false,
+    "grey": true
+   }
+  }
+ },
+ "thumbs-extra": {
+  "machine": "cpu",
+  "hours": 4,
+  "script": "../../E017-tuning/kaggle/thumbs.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py"
+  ],
+  "datasets": [
+   "e19-extra"
+  ],
+  "settings": {
+   "part": 0,
+   "parts": 1,
+   "most": 1000000
+  }
+ }
+}

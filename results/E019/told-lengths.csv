@@ -1,0 +1,176 @@
+i,record,species,mm,how,broken,typical,source,off
+3,333470024,Felis catus,102.0,rough,0,92.0,E018,0.103
+6,339298663,Canis lupus,178.0,rough,0,234.8,literature,-0.277
+7,340448246,Cervus elaphus,325.0,rough,0,360.0,E018,-0.102
+8,340121739,Ovis canadensis,152.0,exact,0,291.2,literature,-0.65
+11,345379638,Urocyon cinereoargenteus,105.0,exact,0,,,
+12,344711803,Myotis myotis,22.5,rough,1,27.0,body mass,-0.182
+14,342087599,Sciurus carolinensis,52.0,rough,1,54.8,E018,-0.052
+16,346648962,Urocyon cinereoargenteus,102.0,rough,0,,,
+17,351509428,Alces alces,457.0,rough,0,560.0,E018,-0.203
+19,351550986,Procyon lotor,114.0,rough,0,,,
+22,347887930,Canis lupus,250.0,rough,1,234.8,literature,0.063
+23,348163541,Didelphis virginiana,152.0,rough,0,102.7,literature,0.392
+24,356550677,Odocoileus virginianus,152.0,rough,1,251.8,literature,-0.505
+30,367595335,Marmota monax,98.0,rough,1,97.8,literature,0.002
+32,369649767,Sus scrofa,300.0,rough,0,340.0,E018,-0.125
+35,374970143,Bos taurus,375.0,rough,1,480.0,E018,-0.247
+36,368057196,Thomomys talpoides,30.0,rough,0,37.5,body mass,-0.223
+41,395674958,Procyon lotor,175.0,rough,0,,,
+44,397433177,Vulpes vulpes,140.0,exact,1,140.8,E018,-0.006
+45,395148778,Meles meles,110.0,rough,0,130.0,E018,-0.167
+48,399392185,Mephitis mephitis,72.0,exact,0,73.3,literature,-0.018
+49,418012836,Oryctolagus cuniculus,30.0,rough,1,77.0,E018,-0.943
+51,398850545,Ursus americanus,280.0,rough,0,263.4,literature,0.061
+58,412214031,Halichoerus grypus,230.0,rough,0,240.0,E018,-0.043
+61,416694477,Vulpes vulpes,140.0,exact,0,140.8,E018,-0.006
+63,419671560,Sus scrofa,126.0,rough,0,340.0,E018,-0.993
+70,260644262,Felis catus,70.0,rough,0,92.0,E018,-0.273
+71,267148243,Vulpes macrotis,152.0,rough,0,109.6,literature,0.327
+73,264082456,Sus scrofa,300.0,exact,0,340.0,E018,-0.125
+74,265710736,Canis latrans,165.0,rough,0,170.2,literature,-0.031
+75,264265385,Vulpes vulpes,110.0,rough,1,140.8,E018,-0.247
+76,267365401,Sus scrofa,210.0,exact,0,340.0,E018,-0.482
+77,264839668,Sciurus carolinensis,64.0,rough,0,54.8,E018,0.155
+78,263691658,Genetta genetta,55.0,rough,1,87.2,literature,-0.461
+80,266571934,Sus scrofa,350.0,rough,0,340.0,E018,0.029
+83,269176173,Ondatra zibethicus,51.0,rough,0,65.0,E018,-0.243
+85,276081860,Procyon lotor,95.0,exact,0,,,
+86,272780030,Procyon lotor,80.0,exact,1,,,
+95,287483088,Cricetus cricetus,48.0,rough,1,55.5,body mass,-0.145
+103,319077404,Odocoileus virginianus,275.0,rough,0,251.8,literature,0.088
+104,305906558,Wallabia bicolor,180.0,rough,0,118.5,literature,0.418
+105,330719877,Vulpes vulpes,150.0,rough,0,140.8,E018,0.063
+106,310205771,Didelphis virginiana,125.0,rough,0,102.7,literature,0.197
+109,304376955,Trichosurus vulpecula,80.0,rough,1,86.8,literature,-0.082
+110,319773530,Procyon lotor,115.0,rough,0,,,
+114,319038104,Macropus eugenii,150.0,rough,0,,,
+115,326096860,Sylvilagus floridanus,89.0,rough,0,74.1,literature,0.183
+116,319088222,Canis lupus,255.0,rough,0,234.8,literature,0.083
+117,323921872,Mephitis mephitis,81.0,exact,0,73.3,literature,0.1
+119,328233371,Felis catus,102.0,rough,0,92.0,E018,0.103
+123,328979128,Ningaui yvonneae,20.0,rough,0,21.0,body mass,-0.049
+127,332730651,Rattus rattus,45.0,rough,0,40.8,body mass,0.098
+132,197846994,Talpa europaea,35.0,rough,0,36.5,E018,-0.042
+144,201626983,Procyon lotor,127.0,exact,0,,,
+148,200933258,Blarina brevicauda,19.0,rough,0,22.1,literature,-0.151
+149,203366382,Didelphis virginiana,89.0,rough,0,102.7,literature,-0.143
+153,209621279,Oryctolagus cuniculus,75.0,rough,0,77.0,E018,-0.026
+154,209398330,Marmota monax,80.0,rough,0,97.8,literature,-0.201
+155,205117405,Procyon lotor,89.0,rough,1,,,
+157,208391980,Procyon lotor,165.0,rough,1,,,
+158,208663574,Procyon lotor,113.0,rough,0,,,
+159,212368023,Tamias striatus,37.5,rough,0,41.6,literature,-0.104
+162,218033735,Canis latrans,152.0,rough,0,170.2,literature,-0.113
+164,228401511,Trichosurus vulpecula,100.0,rough,0,86.8,literature,0.142
+166,227393083,Canis latrans,190.0,exact,0,170.2,literature,0.11
+167,232545208,Lagenorhynchus albirostris,406.0,rough,0,321.5,body mass,0.233
+168,228543554,Procyon lotor,102.0,rough,0,,,
+170,237639882,Martes americana,76.0,rough,0,76.4,literature,-0.005
+171,235491065,Erethizon dorsatus,140.0,rough,0,,,
+173,244378208,Sciurus carolinensis,51.0,rough,0,54.8,E018,-0.072
+175,241938908,Blarina brevicauda,18.5,rough,1,22.1,literature,-0.178
+181,250372066,Cervus elaphus,425.0,rough,0,360.0,E018,0.166
+184,256638288,Canis lupus,190.0,rough,0,234.8,literature,-0.212
+188,254524884,Sylvilagus floridanus,51.0,exact,0,74.1,literature,-0.374
+190,256031429,Sigmodon hispidus,25.0,rough,1,34.8,literature,-0.331
+194,147639778,Delphinus delphis,300.0,rough,0,253.3,body mass,0.169
+195,147639336,Otospermophilus beecheyi,76.0,rough,1,,,
+197,148525884,Neotoma fuscipes,50.0,rough,0,45.7,body mass,0.09
+202,149746328,Ondatra zibethicus,38.0,rough,1,65.0,E018,-0.537
+204,149593643,Marmota monax,83.0,exact,0,97.8,literature,-0.164
+207,152667641,Sciurus carolinensis,40.0,rough,1,54.8,E018,-0.315
+211,152357321,Vulpes vulpes,150.0,rough,0,140.8,E018,0.063
+212,263815787,Marmota monax,91.0,rough,0,97.8,literature,-0.072
+219,153846544,Lutra lutra,110.0,exact,0,112.0,E018,-0.018
+221,176286813,Rattus norvegicus,50.0,exact,0,45.0,E018,0.105
+222,164920130,Vulpes vulpes,150.0,exact,0,140.8,E018,0.063
+228,176234838,Phascolarctos cinereus,150.0,exact,0,140.7,literature,0.064
+229,181933366,Sus scrofa,76.0,rough,1,340.0,E018,-1.498
+230,165637655,Mephitis mephitis,66.0,rough,0,73.3,literature,-0.105
+234,173146953,Trichosurus vulpecula,85.0,rough,0,86.8,literature,-0.021
+235,175117054,Vulpes vulpes,152.0,rough,0,140.8,E018,0.077
+236,183195926,Marmota monax,72.0,exact,0,97.8,literature,-0.306
+240,175923973,Reithrodontomys megalotis,14.0,exact,0,21.0,literature,-0.405
+245,181214495,Canis lupus,200.0,exact,0,234.8,literature,-0.16
+248,183335055,Phoca vitulina,200.0,rough,0,195.0,E018,0.025
+256,194358188,Ursus americanus,230.0,rough,0,263.4,literature,-0.136
+257,193636536,Sus scrofa,90.0,rough,1,340.0,E018,-1.329
+266,106589636,Procyon lotor,102.0,exact,0,,,
+270,108541728,Canis latrans,178.0,rough,0,170.2,literature,0.045
+271,108131318,Sylvilagus bachmani,76.0,rough,0,62.3,body mass,0.199
+275,110686025,Lepus californicus,89.0,rough,0,93.4,literature,-0.048
+277,112855743,Meles meles,250.0,rough,0,130.0,E018,0.654
+279,120434470,Canis lupus,250.0,exact,0,234.8,literature,0.063
+280,112855807,Sciurus carolinensis,51.0,rough,0,54.8,E018,-0.072
+283,110618885,Martes caurina,127.0,rough,0,83.3,body mass,0.422
+285,111053888,Scalopus aquaticus,25.0,rough,1,37.6,body mass,-0.408
+286,118917091,Vulpes vulpes,125.0,exact,0,140.8,E018,-0.119
+287,121863483,Trichosurus vulpecula,81.0,exact,0,86.8,literature,-0.069
+289,118590783,Sciurus carolinensis,89.0,rough,0,54.8,E018,0.485
+291,121569442,Aonyx capensis,130.0,rough,0,,,
+292,121907808,Rattus norvegicus,45.0,exact,0,45.0,E018,0.0
+293,121708460,Wallabia bicolor,178.0,rough,0,118.5,literature,0.407
+299,125525279,Ondatra zibethicus,70.0,rough,0,65.0,E018,0.074
+306,138782589,Ondatra zibethicus,64.0,exact,0,65.0,E018,-0.016
+308,149319388,Leopoldamys edwardsi,60.0,exact,0,50.6,body mass,0.17
+311,142715249,Sciurus carolinensis,56.0,exact,1,54.8,E018,0.022
+318,68090533,Lynx rufus,123.0,rough,0,113.0,literature,0.085
+319,69525416,Lynx rufus,104.7,exact,0,113.0,literature,-0.076
+322,69820381,Capreolus capreolus,155.0,rough,1,195.0,E018,-0.23
+324,72057610,Mephitis mephitis,64.0,rough,0,73.3,literature,-0.136
+325,70530707,Scalopus aquaticus,44.0,rough,1,37.6,body mass,0.157
+326,70799395,Sus scrofa,330.0,exact,0,340.0,E018,-0.03
+333,78751356,Vulpes vulpes,140.0,exact,0,140.8,E018,-0.006
+334,80811003,Lynx canadensis,133.0,exact,0,127.2,literature,0.045
+335,191111237,Pekania pennanti,98.0,exact,0,,,
+338,90071470,Ursus americanus,254.0,rough,0,263.4,literature,-0.036
+339,91751891,Canis latrans,190.0,rough,0,170.2,literature,0.11
+340,93520561,Felis catus,89.0,exact,0,92.0,E018,-0.033
+342,94734936,Felis catus,90.0,rough,0,92.0,E018,-0.022
+348,102211586,Mustela erminea,35.0,exact,1,41.9,E018,-0.18
+351,102826973,Dipodomys deserti,44.5,exact,1,,,
+352,103429189,Sciurus carolinensis,40.0,rough,0,54.8,E018,-0.315
+353,39781967,Arctocephalus forsteri,125.0,rough,1,264.4,body mass,-0.749
+356,40770154,Castor canadensis,152.0,rough,0,128.6,literature,0.167
+360,44349492,Canis lupus,145.0,exact,0,234.8,literature,-0.482
+361,41321626,Ondatra zibethicus,64.0,rough,0,65.0,E018,-0.016
+364,51322423,Didelphis virginiana,175.0,rough,0,102.7,literature,0.533
+371,55740919,Procyon lotor,152.0,rough,0,,,
+372,55824955,Urocyon cinereoargenteus,127.0,exact,0,,,
+373,55829120,Mephitis mephitis,76.0,exact,0,73.3,literature,0.036
+381,58820632,Nyctereutes procyonoides,110.0,rough,0,120.0,E018,-0.087
+383,61271772,Otospermophilus beecheyi,50.0,rough,0,,,
+384,61475803,Scalopus aquaticus,50.0,exact,0,37.6,body mass,0.285
+389,68695378,Arctocephalus pusillus,300.0,rough,0,309.7,body mass,-0.032
+395,21008759,Blarina brevicauda,19.0,rough,0,22.1,literature,-0.151
+399,25972177,Odocoileus virginianus,229.0,exact,0,251.8,literature,-0.095
+400,27613264,Canis lupus,200.0,exact,0,234.8,literature,-0.16
+401,49386139,Odocoileus hemionus,114.0,rough,1,270.1,literature,-0.863
+402,29230903,Pseudocheirus peregrinus,55.0,rough,0,59.3,literature,-0.075
+406,160356508,Procyon lotor,114.0,rough,0,,,
+407,30272769,Procyon lotor,110.0,exact,0,,,
+412,34320780,Myocastor coypus,125.0,exact,0,117.6,body mass,0.061
+418,9885675,Zalophus californianus,180.0,rough,1,287.8,body mass,-0.469
+419,10287753,Mops condylurus,20.6,exact,0,27.3,body mass,-0.282
+422,10961251,Sciurus carolinensis,57.0,rough,0,54.8,E018,0.039
+424,12224715,Philantomba monticola,70.0,rough,1,134.5,body mass,-0.653
+426,14146064,Procyon lotor,127.0,exact,0,,,
+433,19213214,Marmota monax,102.0,rough,0,97.8,literature,0.042
+436,5099425,Urocyon cinereoargenteus,127.0,rough,0,,,
+438,5451322,Lynx rufus,115.0,exact,0,113.0,literature,0.018
+440,49235061,Sus scrofa,305.0,rough,0,340.0,E018,-0.109
+450,9464044,Rattus rattus,50.0,rough,0,40.8,body mass,0.203
+456,4004324,Sciurus griseus,64.0,rough,0,63.7,body mass,0.005
+458,4231801,Procyon lotor,152.0,rough,0,,,
+460,35286469,Nycteris macrotis,21.4,exact,0,23.0,body mass,-0.072
+461,1302084,Mephitis mephitis,64.0,rough,0,73.3,literature,-0.136
+462,1738586,Sus scrofa,254.0,rough,0,340.0,E018,-0.292
+468,404765,Ursus americanus,310.0,exact,0,263.4,literature,0.163
+473,330966038,Vulpes vulpes,140.0,rough,0,140.8,E018,-0.006
+474,164550159,Globicephala melas,1000.0,rough,0,482.2,body mass,0.729
+475,44602008,Enhydra lutris,100.0,rough,0,135.8,literature,-0.306
+476,6969470,Felis catus,100.0,exact,0,92.0,E018,0.083
+484,264078591,Martes martes,76.7,exact,0,82.2,E018,-0.069
+487,370676886,Apodemus sylvaticus,22.8,rough,0,24.2,body mass,-0.06
+489,263990391,Nyctereutes procyonoides,127.0,exact,0,120.0,E018,0.057

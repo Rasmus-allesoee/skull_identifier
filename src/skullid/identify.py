@@ -1,5 +1,8 @@
 """Name one skull from photographs taken from below, from above or from the side.
 
+Told where the skull was found, the model names 772 mammals of the world, and only a genus or a family when it is not sure. Without
+a place it keeps to the northern list it was confirmed on.
+
 The model file holds the fitted recipe: centre, matrix, directions, how sharply similarities
 differ, and how well the best name must fit to count as listed. A species may have one
 direction per side, whose shares add up, so nobody has to say which side a photograph shows. The
@@ -20,11 +23,11 @@ from PIL import Image, ImageOps
 from skullid import worlds
 from skullid.crop import Masker, closeups, propose
 from skullid.encoders import SPECS, Encoder
-from skullid.evidence import OTHER, guarded, length_terms, posterior, telling, together
+from skullid.evidence import OTHER, guarded, length_terms, level, posterior, telling, together
 from skullid.looks import Look, outline, usable
-from skullid.species import common, family
+from skullid.species import common, family, world
 
-MODEL = Path("runs/models/north-33-pair.npz")
+MODEL = Path("runs/models/world-pair.npz")
 WEIGHTS = Path("runs/weights")  # one file per encoder, named after it
 ENCODER = "bioclip2"
 ARRAYS = ("centre", "matrix", "names", "directions")
@@ -92,10 +95,20 @@ class Answer:
     other: float = 0.0  # share of all known species off the list together
     sides: tuple = ()  # the side each photograph seems to show, when the file knows sides
     ruler: tuple = None  # two likely species of different size, when no length was given
+    place: str = ""  # where the skull was found, when that was told
+    sure_of: tuple = ()  # (rank, name, share), the lowest rank that is sure enough, when the place was told
 
     def text(self, top=3):
         lines = []
-        if self.other > self.species[0][1]:
+        if self.sure_of:
+            rank, name, share = self.sure_of
+            if rank == "species":
+                lines.append(f"{common(name).capitalize()} ({name}), {share:.0%} sure.")
+            elif rank == "unsure":
+                lines.append("Not sure, not even of the family. The closest are:")
+            else:
+                lines.append(f"Only sure of the {rank}: {name}, {share:.0%}. The closest are:")
+        elif self.other > self.species[0][1]:
             lines.append(
                 f"{self.other:4.0%}  {OTHER} that is not on the list. The closest are:"
             )
@@ -116,8 +129,11 @@ def fit_of(scores, settings):
     return float(top[-1] - top[-2] if settings.get("refusal") == "gap" else top[-1])
 
 
-def by_name(fitted, settings, vector):
-    """One similarity per listed name and one for all others, and the side that seems to be shown."""
+def by_name(fitted, settings, vector, wide=False):
+    """One similarity per listed name and one for all others, and the side that seems to be shown.
+
+    wide lets every mammal of the world list answer under its name of today, and nothing else.
+    """
     scores = worlds.scores(fitted, np.asarray(vector)[None])[0]
     blend, outside = (
         float(fitted.get("blend", settings["sharpness"])),
@@ -128,46 +144,55 @@ def by_name(fitted, settings, vector):
     for k, side, v in zip(
         map(str, fitted["names"]), map(str, sides), map(float, scores), strict=True
     ):
-        names.setdefault(OTHER if k in outside else k, []).append(v)
+        if not wide:
+            names.setdefault(OTHER if k in outside else k, []).append(v)
+        elif k in world():
+            names.setdefault(world()[k][0], []).append(v)
         seen.setdefault(side, []).append(v)
     side = max(seen, key=lambda k: together(seen[k], blend))
     return {k: together(v, blend) for k, v in names.items()}, side
 
 
-def seen(fitted, settings, vector):
+def seen(fitted, settings, vector, wide=False):
     """by_name, for one model or for two that answer together. Then vector holds one row per member."""
     if "members" not in fitted:
-        return by_name(fitted, settings, vector)
+        return by_name(fitted, settings, vector, wide)
     (first, _), (second, side) = (
-        by_name(f, s, v)
+        by_name(f, s, v, wide)
         for f, s, v in zip(fitted["members"], settings["members"], vector, strict=True)
     )
-    return guarded(first, second, set(settings["few"])), side
+    few = settings["world"]["few"] if wide else settings["few"]
+    return guarded(first, second, set(few)), side
 
 
-def answer(fitted, settings, vectors, mm=None, how="exact"):
+def answer(fitted, settings, vectors, mm=None, how="exact", spot=None):
     """Turn the image vectors of one skull, and a length if there is one, into ranked names.
 
     vectors is one vector or a list with one per photograph. Several are averaged as similarities.
     Together they are more certain than one, though less than independent photographs would be.
     With two members every photograph has two vectors.
+
+    spot is a skullid.place.Spot. With it all mammals the model knows may answer, weighed by how likely each is there.
     """
+    wide = spot is not None
+    if wide and "world" not in settings:
+        raise ValueError("This model only knows its northern list and has no use for a place")
     x = np.asarray(vectors, float)
     x = x.reshape(-1, *([len(fitted["members"])] if "members" in fitted else []), x.shape[-1])
-    found = [seen(fitted, settings, v) for v in x]
+    found = [seen(fitted, settings, v, wide) for v in x]
     named = {k: float(np.mean([one[k] for one, _ in found])) for k in found[0][0]}
     best = fit_of(np.array([s for k, s in named.items() if k != OTHER]), settings)
     if OTHER in named:
         named[OTHER] += settings.get("margin", 0.0)
-    lengths = settings.get("lengths")
+    lengths = settings["world"]["lengths"] if wide else settings.get("lengths")
     terms = length_terms(lengths, mm, how) if lengths and mm is not None else None
     sharp = settings["sharpness"] * len(found) ** settings.get("agreement", 0.0)
-    share = posterior(named, sharp, terms)
+    share = posterior(named, sharp, terms, spot.likely if wide else None)
     other = share.pop(OTHER, 0.0)
     ranked = sorted(share.items(), key=lambda item: (-item[1], item[0]))
     kin = {}
     for k, part in ranked:
-        kin[family(k)] = kin.get(family(k), 0) + part
+        kin[family(k, wide)] = kin.get(family(k, wide), 0) + part
     return Answer(
         species=ranked,
         families=sorted(kin.items(), key=lambda item: (-item[1], item[0])),
@@ -177,6 +202,10 @@ def answer(fitted, settings, vectors, mm=None, how="exact"):
         other=other,
         sides=tuple(side for _, side in found if side),
         ruler=telling(lengths, ranked) if lengths and terms is None else None,
+        place=spot.text if wide else "",
+        sure_of=level(ranked, settings["world"]["limits"], lambda k: family(k, True))
+        if wide
+        else (),
     )
 
 
@@ -248,7 +277,7 @@ class Identifier:
         ]
         return np.stack(rows) if "members" in self.settings else rows[0]
 
-    def __call__(self, paths, box=None, mm=None, how="exact"):
+    def __call__(self, paths, box=None, mm=None, how="exact", spot=None):
         """Name the one skull shown in one or more photographs. Returns the answer and the boxes."""
         paths = [paths] if isinstance(paths, (str, Path)) else list(paths)
         if box is not None and len(paths) > 1:
@@ -259,4 +288,4 @@ class Identifier:
                 crop, used = self.crop(im, box)
             vectors.append(self.vector(crop))
             boxes.append(used)
-        return answer(self.fitted, self.settings, vectors, mm, how), boxes
+        return answer(self.fitted, self.settings, vectors, mm, how, spot), boxes

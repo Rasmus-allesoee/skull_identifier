@@ -35,20 +35,26 @@ def length_terms(model, mm, how="exact"):
     """Likelihood of a stated length for each species. None when there is no length.
 
     An optional regional spread covers species whose size differs between populations.
-    An optional own spread replaces the shared one for species known only roughly.
+    An optional own spread replaces the shared one for species known only roughly. An optional mix says how often
+    a stated length is plain wrong, how often the skull is broken or young, how much shorter it then is and how loosely.
     """
     if mm is None:
         return None
     if not SPAN[0] <= mm <= SPAN[1]:
         raise ValueError("Length out of range")
     x, own = math.log(mm), model.get("own", {})
-    flat = OUTLIER / math.log(SPAN[1] / SPAN[0])
+    odd, broken, short, loose = model.get("mix", (OUTLIER, 0.0, 0.0, 0.0))
+    flat = odd / math.log(SPAN[1] / SPAN[0])
+    bell = lambda gap, wide: (
+        math.exp(-((gap / wide) ** 2) / 2) / (wide * math.sqrt(2 * math.pi))
+    )  # noqa: E731
     terms = {}
     for k, c in model["centres"].items():
         spread = own.get(k, model["spread"])
         wide = math.hypot(spread, model.get("regional", 0), ERROR[how])
-        scale = (1 - OUTLIER) / (wide * math.sqrt(2 * math.pi))
-        terms[k] = flat + scale * math.exp(-(((x - c) / wide) ** 2) / 2)
+        terms[k] = flat + (1 - odd - broken) * bell(x - c, wide)
+        if broken:
+            terms[k] += broken * bell(x - c + short, math.hypot(wide, loose))
     return terms
 
 
@@ -68,6 +74,26 @@ def telling(model, ranked, least=0.1):
         ):
             return tuple((k, math.exp(centres[k])) for k in (first, name))
     return None
+
+
+def level(ranked, limits, family):
+    """The lowest rank that is sure enough, as (rank, name, share). ("unsure", None, 0) when not even the family is.
+
+    ranked holds (species, share), and limits the least share for a species, a genus and a family.
+    """
+    for rank, least, group in zip(
+        ("species", "genus", "family"),
+        limits,
+        (str, lambda k: k.split()[0], family),
+        strict=True,
+    ):
+        shares = {}
+        for k, share in ranked:
+            shares[group(k)] = shares.get(group(k), 0) + share
+        name = max(shares, key=shares.get)
+        if shares[name] >= least:
+            return rank, name, shares[name]
+    return "unsure", None, 0.0
 
 
 def posterior(scores, sharpness, *terms):

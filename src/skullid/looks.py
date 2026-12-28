@@ -92,6 +92,22 @@ def views(im, alpha, colour=(128, 128, 128)):
     return out
 
 
+def windows(im, alpha=None, share=0.4, many=4, colour=(128, 128, 128)):
+    """Squares along the long side of the skull, close enough to show single teeth. Of the skull alone when its outline is known."""
+    im = im if alpha is None else alone(im, alpha, colour)
+    side, long = min(max(int(share * max(im.size)), min(im.size)), max(im.size)), max(im.size)
+    out = []
+    for i in range(many):
+        at = round(i * (long - side) / (many - 1))
+        box = (
+            (at, 0, at + side, im.height)
+            if im.width >= im.height
+            else (0, at, im.width, at + side)
+        )
+        out.append(im.crop(box))
+    return out
+
+
 class Look:
     """One way of looking. Gives the whole skull and both ends.
 

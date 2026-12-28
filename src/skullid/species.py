@@ -1,5 +1,10 @@
 """Names and families of the species the identifier can answer with, and close outsiders."""
 
+import csv
+from pathlib import Path
+
+_world = None
+
 # Scientific name, English name, family in plain words.
 SPECIES = {
     "Alces alces": ("moose", "deer"),
@@ -38,12 +43,25 @@ SPECIES = {
 }
 
 
+def world():
+    """{name in a model file: (species, English name, family)} for every mammal the encoders learned, 772 species."""
+    global _world
+    if _world is None:
+        with open(Path(__file__).with_name("world.csv"), newline="", encoding="utf8") as f:
+            _world = {
+                r["name"]: (r["species"], r["english"], r["family"]) for r in csv.DictReader(f)
+            }
+        _world |= {v[0]: v for v in _world.values()}
+    return _world
+
+
 def common(name):
-    return SPECIES[name][0]
+    return SPECIES[name][0] if name in SPECIES else world()[name][1]
 
 
-def family(name):
-    return SPECIES[name][1]
+def family(name, wide=False):
+    """Family in plain words. The wide list has families that the northern one joins or shortens."""
+    return world()[name][2] if wide or name not in SPECIES else SPECIES[name][1]
 
 
 # Typical adult skull length in mm, rounded from general knowledge and not from a cited

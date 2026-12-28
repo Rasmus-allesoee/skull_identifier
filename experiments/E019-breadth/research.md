@@ -77,7 +77,7 @@ The rival apps publish no score, and the one that names its engine sends the pho
 - **Not worth it.** Records marked dead without the bone mark show a skull on 1 of 288 first photographs.
 - **No ready set to download.** The register of research data has 466 entries for skull pictures and no large named set among them. Small ones are 538 Asian squirrels, 356 files of shrews and moles, and scans of apes, monkeys and lemurs from the Smithsonian.
 - **AnimalClue adds no pictures.** We list 3,042 of its 4,568 bone records, and most of the other mammals are the raccoons, deer and opossums counted above. About 513 skull records of its own test part are among our finds.
-- **Lengths for new names.** MammalBase and a table of 2022 hold skull lengths of many species. Until then body weight gives a length to about 15%.
+- **Lengths for new names.** A table of 2022 with 404 species was found in the open archive of PubMed Central, which also holds the attachments of papers. Where it has no length, body weight gives one to about 12% within an order.
 
 ## The ideas, ranked
 
@@ -100,7 +100,7 @@ A stand-in for idea 4 was tried on stored answers. An untuned encoder that is ri
 | 1 | Counts from GBIF per region with a floor, chosen on half of the finders and tried on the other half and on regions left out | old names gain less than 1 point on the short list or new names less than 3 on the long one |
 | 2 | Measure at least 60 finds with a ruler, coin or hand in the picture | less than half of the gain of the made-up lengths is left |
 | 3 | Hide the finds of fox, coyote, skunk, bobcat, black bear and mink, teach with renderings | less than a quarter of the lost finds come back beyond museum photographs |
-| 4 | Mix the weights before and after tuning, 1 hour. Then a close look at the teeth, 1 to 2 hours. Then DINO untuned as a third eye, 1 to 2 hours. Tune one only if it wins | less than half a point for mixed weights, less than one point for the others |
+| 4 | Mixed weights are out, E017 had tried them. A close look at the teeth, 1 to 2 hours. Then DINO untuned as a third eye, 1 to 2 hours. Tune one only if it wins | less than half a point for mixed weights, less than one point for the others |
 | 5 | A small network taught by the pair on 40,000 finds, beside the same one taught plainly | more than 3 points behind the pair |
 
 **A sixth joined on the same day.** A general AI is the rival in every later test, with the same place and length as ours, and a partner to try. In a broader study joining a second encoder was usually better, and the one language model that won cost 300 times as much. It would also send the photograph to a paid service, so it can never be the only way to an answer.
