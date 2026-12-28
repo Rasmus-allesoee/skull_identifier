@@ -12,6 +12,8 @@ suggestions and a calibrated higher-taxon fallback.
   [protocol](experiments/E019-breadth/protocol.md).
 - **Confirmed on people whom no model ever saw.** On world-finds-v1, 435 finds of 143 species, the first name is right for 275 with only the country and 312 at the exact place, where the version before had 218 and 239. When it speaks it is right 89 and 92% of the time. The gain came from 7,663 finds that had been left out, taught to the naming step alone.
 - **Depth decides.** Names with 100 teaching finds or more are right for 76% of unseen finds with only a country, with ten to 29 for half, with one or two for hardly any.
+- **Two opinions on where the skull is.** A small and a large model each draw a box, and where they differ both places are looked at. On 1,731 whole photographs of finds 1,035 are right instead of 993, chosen on half of the finders and gaining 2.4 points on the other half.
+- **Renderings of 3D skulls look promising.** They bring back 23 or 24 of the 188 hidden foxes, Blair's photographs 9. The renderings had not been cut out properly, so the repeat (blair-cut, blair-gap-cut) decides. With the pair, which knows finds of foxes, the photographs cost 7 of 283 and stay out of the naming step.
 - **Real measurements keep most of the gain.** 175 lengths that people wrote beside their record lie within 12% of the typical one when measured, 17% when guessed. A ruler still gives 3.9 of the 4.7 points that made-up lengths promised.
 - [E018](experiments/E018-scarce/README.md) · On 396 photographs from new collections the pair names 86% of species on average, E017 77%. On 275 new finds it is level, 215 against 218 right. D019.
 - **The background hardly matters any more.** On another finder's ground 243 of 304 finds are right and 256 on their own. E017 gets 169 and 252.
@@ -27,18 +29,18 @@ suggestions and a calibrated higher-taxon fallback.
   [protocol](experiments/E018-scarce/protocol.md).
 
 - **iNaturalist could not name the owner's skulls.** The owner tried it by hand on 28 December. It suggested fungi, insects and wrong mammals. No counts were kept.
-- **Speed.** Loading takes 38 seconds on this Mac, the outline 8 to 20 per photograph and the two encoders with six looks each 27.
+- **Speed.** Loading takes 38 seconds on this Mac, two outlines 8 to 20 each per photograph and the two encoders with six looks each 27.
 
 ## Setup and data
 
-- No spend. Kaggle has 6.9 of 30 GPU hours and 20 TPU hours until 2 January 2027 01:00. About 9 GiB free on the Mac.
+- No spend. Kaggle has about 2 of 30 GPU hours and 17.6 TPU hours until 2 January 2027 01:00. About 13 GiB free on the Mac.
 - `python -m skullid PHOTO [PHOTO...] [--place Denmark] [--length MM] [--rough] [--box L,T,R,B]` names one skull, about two minutes for two photographs with loading. `--place photo` reads the place from a phone picture. The default is
   runs/models/world-pair.npz and the table runs/models/places.npz with bioclip25-colour.onnx and bioclip25-grey.onnx in runs/weights, 1.3 GB each. `--model runs/models/north-33-tuned.npz` runs E017 in 23 seconds.
 - Run it with .local/torch and PYTHONPATH=src, since the outline needs torch. Use .venv for make check and .local/museum for scoring stored vectors.
 - src/skullid/ has the recipe, the command and the pinned encoders. src/skullbench/ has locked sets, scoring (wide.py), museum crops without
   cards (cards.py), new grounds (ground.py), sheets for judging crops (look.py), the owner's test (own.py), words for a table (tell.py) and Kaggle (cloud.py).
 - `.local/cloud18 run|status|log|get|quota` controls the jobs in experiments/E018-scarce/kaggle, `.local/push18 JOB...` starts them in turn and `.local/wait18 JOB N` waits and fetches. Run heavy work there.
-- **Jobs of E019** use `.local/cloud19`, `.local/push19` and `.local/wait19` and lie in experiments/E019-breadth/kaggle. Running or queued since 28 December: eyes-try and more-finds on graphics cards, sort-0 to sort-2 and blair-look on processors, sort-3 not started. arms-2 was cut off on the TPU after one of seven arms.
+- **Jobs of E019** use `.local/cloud19`, `.local/push19` and `.local/wait19` and lie in experiments/E019-breadth/kaggle. Running or queued on 28 December, 21:10: blair-cut (graphics card), then blair-gap-cut, blair-cut-free-a and blair-cut-grey, and sort-3.
 - The private Kaggle datasets hold every crop, outline, empty ground and teaching table. Keep them, storage is free.
 - Cards with confounds: [references](datasets/naturalis-palatal.md) ·
   [panel](datasets/independent-palatal.md) · [confirmation](datasets/confirm-fox-squirrel.md) ·
@@ -47,7 +49,7 @@ suggestions and a calibrated higher-taxon fallback.
 - The owner approved all collected photographs for local use and for private training copies. Never publish the photographs.
 - The owner's own skull photographs are a private test in agent_context/, runs/E014/own and runs/E016/own. Never use
   them as references and never upload them.
-- **Reserve.** There is no unseen test left. world-finds-v1 was opened on 28 December and may teach, like every other locked set. Lock a new one before the next training. 6,274 likely skulls from the sources reserved for the test of E018 were never judged and may teach once they are.
+- **Reserve.** world-finds-v2 is locked and unopened, 761 finds of 200 species from 761 people who may never teach. runs/E019/upload/away/away.json names them, and **the copy on Kaggle (skull-e19-away) must be renewed before the January training**. The shipped pair has learned from many of them, so it is no rival there. Compare it on the development finds. All older sets are spent and may teach. 6,274 likely skulls from the sources reserved for the test of E018 were never judged and may teach once they are.
 - iNaturalist, Observation.org, Artportalen's site, Paris, Berkeley, Chicago, London, MorphoSource and Naturalis's own server refuse automated access. Naturalis photographs come from Wikimedia
   Commons, with the project link as contact address, two at a time.
 - **No Google Cloud.** Ask before using any future credit. The new Mac arrives on 5 January 2027 and is not planned for before. D017.
@@ -60,19 +62,17 @@ Make the identifier broad as well as accurate, see D020. The encoders already kn
 Place, length and careful answers are done and shipped, see the [protocol](experiments/E019-breadth/protocol.md). What they lack is depth for thin names. The next steps, in this order.
 
 1. The left-out finds have taught the naming step and the pair with 834 mammals is the default. The version before is kept as runs/models/world-pair-e18.npz.
-2. The job eyes is running on a graphics card. DINOv3, DINOv2 and a close look at the teeth, each worth keeping if it gains a point when joined with the pair.
-3. sort-0 to sort-3 pick the skulls among 36,165 new photographs, nearly all white-tailed deer, raccoon, opossum and mule deer. Then `more.py picked`, the jobs crops-new and new-finds, a look at 96 and the naming step again.
-4. blair-see describes the photographs and renderings of Blair and others, and blair-gap tells whether renderings bring back hidden foxes. Both get an arm of their own in the next training in any case. Sketchfab has 907 more usable models of 304 species, see [models3d.csv](results/E019/models3d.csv).
+2. A better eye is settled. DINOv3 as a third voice gains 0.7 points and close windows on teeth nothing, so neither joins. DINOv3-L is the first choice for the small fast model.
+3. sort-0 to sort-3 pick the skulls among 36,165 new photographs, nearly all white-tailed deer, raccoon, opossum and mule deer. 9,417 of three quarters are cropped and passed a look at 96, for the January training. sort-3 is the last quarter. Then `more.py picked` and crops-new again.
+4. blair-gap-cut tells whether clean renderings bring back hidden foxes (`gap.py`), and blair-cut-free-a and blair-cut-grey what they do for the pair (`gap.py pair found photos-found`). Photographs and renderings get an arm of their own in the next training in any case. Sketchfab has 907 more usable models of 304 species, see [models3d.csv](results/E019/models3d.csv).
 
-**Before 2 January 01:00, while 6.9 free GPU hours last,** two cheap tests of a better eye, both in the job eyes. Mixed weights are out, E017 had tried them.
-The owner has accepted the licence of DINOv3, and timm/vit_large_patch16_dinov3.lvd1689m needs no form. Tune a third encoder only if the untuned one gains a point.
+The owner has accepted the licence of DINOv3, and timm/vit_large_patch16_dinov3.lvd1689m needs no form.
 
 Then 3D skulls, for as many species as there are. Search for them exhaustively first, as [audit.md](experiments/E019-breadth/audit.md) describes. Put all 16 species of [Blair and others](https://doi.org/10.1371/journal.pone.0329482) on Kaggle and add what the search finds. Downloads from Sketchfab need the owner's token. Render them on the grounds of finds under
 varied light and angles. Before they teach everything, hide the finds of fox, coyote, skunk, bobcat, black bear and mink and see how much the renders bring back beyond museum photographs. Fox alone stands at 98 of 188. Render close relatives the same way, or none.
 Never let the owner's own models teach, since they show skulls of the private test. They may serve as a further test from all angles.
 
-Then one training round on the free Kaggle hours after 2 January. Judge the 6,274 unjudged likely skulls by eye, and take in the marked deer, raccoon and opossum we left out and the paper figures for names without photographs. Let them and all spent sets teach, and set 600 finds of whole finders aside before anything is trained,
-old and new names both. Check their names by eye, since about 16 of the 284 mistakes were faults of the test. Take the skulls of AnimalClue's test part first, about 513 records of 151 species with the file list open, so that the result can be set beside the only published benchmark. Those finds have taught E017 and E018, so train the recipe of E018 again without them as the baseline. Try once whether one encoder that sees half of its pictures in grey can do the work of both,
+Then one training round on the free Kaggle hours after 2 January. Judge the 6,274 unjudged likely skulls by eye, and take in the marked deer, raccoon and opossum we left out and the paper figures for names without photographs. Let them and all spent sets teach, but nobody of world-finds-v2. Take the skulls of AnimalClue's test part first, about 513 records of 151 species with the file list open, so that the result can be set beside the only published benchmark. Those finds have taught E017 and E018, so train the recipe of E018 again without them as the baseline. Try once whether one encoder that sees half of its pictures in grey can do the work of both,
 whether small added weights do better than tuning 12 blocks, and whether a small network taught by the pair comes within 3 points, since the pair is slow.
 
-Freeze one setting, open the 600 finds once and report every species and view, old and new names apart, two photographs, strangers and my own skulls against E018 and against a general AI that names them blind, with and without place and length.
+Freeze one setting, open world-finds-v2 once and report every species and view, old and new names apart, two photographs, strangers and my own skulls against E018 and against a general AI that names them blind, with and without place and length.

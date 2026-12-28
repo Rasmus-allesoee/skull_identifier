@@ -24,6 +24,7 @@ FINAL = Path("runs/E018/colour-final/final/names.json")
 LIMITS = (0.603, 0.911, 0.58)  # set by careful.py on the first half of the finders
 FEW = 60
 
+SECOND = 0.65  # overlap of two boxes below which both places are looked at, see boxes.py
 
 def pack(folder=None, arm=None, limits=None, least=FEW, margin=None):
     today = {k: v[0] for k, v in world().items()}
@@ -51,7 +52,7 @@ def pack(folder=None, arm=None, limits=None, least=FEW, margin=None):
     )
     with np.load(OLD, allow_pickle=False) as z:
         held = {k: z[k] for k in z}
-    settings = json.loads(str(held.pop("settings"))) | dict(world=more)
+    settings = json.loads(str(held.pop("settings"))) | dict(world=more, second_box=SECOND)
     for i, run in enumerate(("colour-final", "grey-final")) if folder else ():
         with np.load(Path(folder) / f"{arm}-{run}.npz", allow_pickle=False) as z:
             if {f"{i}.{k}" for k in z} != {k for k in held if k.startswith(f"{i}.")}:

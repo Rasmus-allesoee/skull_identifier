@@ -186,3 +186,42 @@ def test_a_map_tile_is_read_without_a_library(monkeypatch):
         + number(512)
     )
     assert list(points(field(3, layer))) == [(10, 20, 300)]
+
+
+def test_two_places_of_one_photograph_count_as_one():
+    from PIL import Image
+
+    from skullid import identify
+
+    im, marks = Image.new("RGB", (200, 100)), {}
+    it = identify.Identifier.__new__(identify.Identifier)
+    it.settings, it.masker = dict(second_box=0.65), object()
+    it.cut = lambda _: marks["alpha"]
+    alpha = np.zeros((100, 200), np.uint8)
+    alpha[20:80, 20:100] = 255
+    marks["alpha"] = Image.fromarray(alpha)
+
+    def first(box):
+        with pytest.MonkeyPatch.context() as m:
+            m.setattr(identify, "propose", lambda *_: box)
+            return it.places(im)
+
+    assert first([15, 15, 105, 85]) == [[15, 15, 105, 85]]  # they agree, so one look is enough
+    ruler = [0, 85, 200, 100]
+    assert first(ruler) == [
+        [15, 15, 104, 84],
+        ruler,
+    ]  # the model that is right more often first
+    it.settings = {}
+    assert first(ruler) == [ruler]  # an older file asks for no second opinion
+
+    rng = np.random.default_rng(2)
+    fitted = dict(names=np.array(["Meles meles", "Vulpes vulpes"]), directions=np.eye(2), centre=np.zeros(2), matrix=np.eye(2))  # fmt: skip
+    settings = dict(sharpness=5.0, agreement=0.5, threshold=0.0)
+    a, b = rng.normal(size=(2, 2))
+    twice = identify.answer(fitted, settings, [a, b], photo=[0, 0])
+    apart = identify.answer(fitted, settings, [a, b])
+    assert twice.species[0][0] == apart.species[0][0]
+    assert twice.species[0][1] < apart.species[0][1]  # no surer than one photograph
+    mixed = identify.answer(fitted, settings, [a, a, b], photo=[0, 0, 1])
+    assert mixed.species == apart.species

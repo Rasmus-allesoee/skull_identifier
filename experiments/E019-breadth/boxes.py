@@ -15,6 +15,7 @@ from pathlib import Path
 import numpy as np
 
 from skullbench.ground import usable
+from skullid.crop import overlap
 from skullid.species import SPECIES
 from skullid.worlds import added
 
@@ -31,14 +32,6 @@ def layer(run, x):
     s = unit((unit(x) - z["centre"]) @ z["matrix"]) @ z["directions"].T + z["offsets"]
     listed = np.unique(names)
     return listed, np.stack([added(s[:, names == k], sharp) for k in listed], 1)
-
-
-def overlap(a, b):
-    w = min(a[2], b[2]) - max(a[0], b[0])
-    h = min(a[3], b[3]) - max(a[1], b[1])
-    both = max(w, 0) * max(h, 0)
-    size = lambda v: (v[2] - v[0]) * (v[3] - v[1])  # noqa: E731
-    return both / max(size(a) + size(b) - both, 1)
 
 
 def told():
@@ -75,12 +68,16 @@ def score():
     ways = {"u2": old, "cut": new, "cut if outlined": np.where(outlined, new, old)}
     for least in (0.2, 0.35, 0.5, 0.65, 0.8):
         ways[f"cut below {least}"] = np.where(outlined & (same < least), new, old)
+    ways = {k: (s[i], int((i != old).sum())) for k, i in ways.items()}
+    for least in (0.35, 0.5, 0.65, 0.8, 1.01):  # a look at both places where they differ
+        apart = same < least
+        ways[f"both below {least}"] = (np.where(apart[:, None], (s[old] + s[new]) / 2, s[old]), int(apart.sum()))  # fmt: skip
     short = np.isin(names, list(SPECIES))
     out = []
-    for way, i in ways.items():
-        hit = names[s[i].argmax(1)] == truth
-        near = names[short][s[i][:, short].argmax(1)] == truth
-        row = dict(way=way, changed=int((i != old).sum()))
+    for way, (found, changed) in ways.items():
+        hit = names[found.argmax(1)] == truth
+        near = names[short][found[:, short].argmax(1)] == truth
+        row = dict(way=way, changed=changed)
         for part, some in dict(first=first, second=~first).items():
             row |= {
                 part: int(hit[some & known].sum()), f"{part}_of": int((some & known).sum()),

@@ -109,13 +109,13 @@ def main(argv=None):
     if len(args.photos) == 1 and found.sides:
         print("A second photograph from another side makes the answer safer.")
     if args.box is None:
-        places = " and ".join(",".join(map(str, b)) for b in boxes)
+        places = " and ".join(" or ".join(",".join(map(str, b)) for b in two) for two in boxes)
         print(f"Skull found at {places}. Use --box if that is wrong.")
     if args.save_crop:
         from PIL import Image
 
         with Image.open(args.photos[0]) as im:
-            identifier.crop(im, boxes[0])[0].save(args.save_crop)
+            identifier.crop(im, boxes[0][0])[0].save(args.save_crop)
 
 
 if __name__ == "__main__":

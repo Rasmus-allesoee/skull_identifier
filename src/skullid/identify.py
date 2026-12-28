@@ -11,6 +11,8 @@ Length is optional and only used when the file carries skull lengths.
 
 A file may hold two members, each with an encoder of its own. They look at the same photograph in their own way
 and answer together, but the first has no say about the few names that hardly any finder photographed.
+
+A file may ask for a second opinion on where the skull is. If the two places differ, both are looked at and count as half a photograph each.
 """
 
 import json
@@ -21,7 +23,7 @@ import numpy as np
 from PIL import Image, ImageOps
 
 from skullid import worlds
-from skullid.crop import Masker, closeups, propose
+from skullid.crop import Masker, around, closeups, overlap, propose
 from skullid.encoders import SPECS, Encoder
 from skullid.evidence import OTHER, guarded, length_terms, level, posterior, telling, together
 from skullid.looks import Look, outline, usable
@@ -165,12 +167,13 @@ def seen(fitted, settings, vector, wide=False):
     return guarded(first, second, set(few)), side
 
 
-def answer(fitted, settings, vectors, mm=None, how="exact", spot=None):
+def answer(fitted, settings, vectors, mm=None, how="exact", spot=None, photo=None):
     """Turn the image vectors of one skull, and a length if there is one, into ranked names.
 
     vectors is one vector or a list with one per photograph. Several are averaged as similarities.
     Together they are more certain than one, though less than independent photographs would be.
     With two members every photograph has two vectors.
+    photo says which photograph each vector is of, when some were looked at in two places.
 
     spot is a skullid.place.Spot. With it all mammals the model knows may answer, weighed by how likely each is there.
     """
@@ -180,13 +183,18 @@ def answer(fitted, settings, vectors, mm=None, how="exact", spot=None):
     x = np.asarray(vectors, float)
     x = x.reshape(-1, *([len(fitted["members"])] if "members" in fitted else []), x.shape[-1])
     found = [seen(fitted, settings, v, wide) for v in x]
-    named = {k: float(np.mean([one[k] for one, _ in found])) for k in found[0][0]}
+    photo = np.arange(len(found)) if photo is None else np.asarray(photo)
+    photos = [np.flatnonzero(photo == p) for p in np.unique(photo)]
+    named = {
+        k: float(np.mean([np.mean([found[i][0][k] for i in some]) for some in photos]))
+        for k in found[0][0]
+    }
     best = fit_of(np.array([s for k, s in named.items() if k != OTHER]), settings)
     if OTHER in named:
         named[OTHER] += settings.get("margin", 0.0)
     lengths = settings["world"]["lengths"] if wide else settings.get("lengths")
     terms = length_terms(lengths, mm, how) if lengths and mm is not None else None
-    sharp = settings["sharpness"] * len(found) ** settings.get("agreement", 0.0)
+    sharp = settings["sharpness"] * len(photos) ** settings.get("agreement", 0.0)
     share = posterior(named, sharp, terms, spot.likely if wide else None)
     other = share.pop(OTHER, 0.0)
     ranked = sorted(share.items(), key=lambda item: (-item[1], item[0]))
@@ -200,7 +208,7 @@ def answer(fitted, settings, vectors, mm=None, how="exact", spot=None):
         fit=best,
         used_length=terms is not None,
         other=other,
-        sides=tuple(side for _, side in found if side),
+        sides=tuple(found[some[0]][1] for some in photos if found[some[0]][1]),
         ruler=telling(lengths, ranked) if lengths and terms is None else None,
         place=spot.text if wide else "",
         sure_of=level(ranked, settings["world"]["limits"], lambda k: family(k, True))
@@ -240,19 +248,29 @@ class Identifier:
         ]
         self.masker = self.cutter = None
 
+    def places(self, im):
+        """Where the skull may be. One box, or two when the model file asks for a second opinion and it differs.
+
+        The second model is wrong less often, so its box comes first then.
+        """
+        self.masker = self.masker or Masker()
+        box, least = propose(im, self.masker), self.settings.get("second_box")
+        if not least:
+            return [box]
+        other = around(self.cut(im), im.size)
+        return [box] if other is None or overlap(box, other) >= least else [other, box]
+
     def crop(self, im, box=None):
-        """The stated box, or the object that stands out most."""
+        """The stated box, or the likeliest place of the skull."""
         im = ImageOps.exif_transpose(im).convert("RGB")
-        if box is None:
-            self.masker = self.masker or Masker()
-            box = propose(im, self.masker)
+        box = self.places(im)[0] if box is None else box
         x0, y0, x1, y1 = box
         if not (0 <= x0 < x1 <= im.width and 0 <= y0 < y1 <= im.height):
             raise ValueError("The box lies outside the photograph")
         return im.crop(box), list(box)
 
-    def outline(self, crop):
-        """Outline of the skull at no more than 640 pixels, as the teachers have it, or None when it cannot be trusted."""
+    def cut(self, crop):
+        """Outline of the main object at no more than 640 pixels, as the teachers have it."""
         if self.cutter is None:
             from skullid.outline import Outliner
 
@@ -261,7 +279,11 @@ class Identifier:
         small.thumbnail((1024, 1024))
         alpha = self.cutter(small)
         small.thumbnail((640, 640))
-        alpha = alpha.resize(small.size, Image.Resampling.BOX)
+        return alpha.resize(small.size, Image.Resampling.BOX)
+
+    def outline(self, crop):
+        """The skull's outline, or None when it cannot be trusted."""
+        alpha = self.cut(crop)
         return alpha if usable(outline(alpha)) else None
 
     def vector(self, crop):
@@ -278,14 +300,16 @@ class Identifier:
         return np.stack(rows) if "members" in self.settings else rows[0]
 
     def __call__(self, paths, box=None, mm=None, how="exact", spot=None):
-        """Name the one skull shown in one or more photographs. Returns the answer and the boxes."""
+        """Name the one skull shown in one or more photographs. Returns the answer and the boxes looked at in each photograph."""
         paths = [paths] if isinstance(paths, (str, Path)) else list(paths)
         if box is not None and len(paths) > 1:
             raise ValueError("A box needs a single photograph")
-        vectors, boxes = [], []
-        for path in paths:
+        vectors, boxes, photo = [], [], []
+        for n, path in enumerate(paths):
             with Image.open(path) as im:
-                crop, used = self.crop(im, box)
-            vectors.append(self.vector(crop))
-            boxes.append(used)
-        return answer(self.fitted, self.settings, vectors, mm, how, spot), boxes
+                im = ImageOps.exif_transpose(im).convert("RGB")
+            boxes.append([list(box)] if box is not None else self.places(im))
+            for place in boxes[-1]:
+                vectors.append(self.vector(self.crop(im, place)[0]))
+                photo.append(n)
+        return answer(self.fitted, self.settings, vectors, mm, how, spot, photo), boxes

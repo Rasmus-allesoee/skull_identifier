@@ -220,3 +220,19 @@ The encoders of January start from their public weights and never meet these peo
 
 - **The photographs do not join the naming step.** They had to win 6 of the 283 and lose 7, all of them foxes. Museum pictures help a species that has no finds and cost one that has them.
 - Only 283 finds and ten of the sixteen species can be measured here, and two thirds of these finds are foxes. The renderings are tested in the same way once they are cut out.
+
+**A second opinion on where the skull is, scored 28 December, 21:00.** 1,800 whole photographs, 1,731 of them of species that the development layers know. [Every way](../../results/E019/boxes.csv)
+
+| Right first name, no place | First half of the finders, of 829 | Second half, of 902 | Northern among the 33, of 962 |
+| --- | ---: | ---: | ---: |
+| Today's box from the small model | 471 | 522 | 814 |
+| Box around the outline of the large model | 476 | 539 | 819 |
+| The large model's box where the two overlap by less than 0.65 | 482 | 536 | 821 |
+| **Both looked at where they overlap by less than 0.65** | **491** | **544** | **833** |
+
+- By the rule as written, the best of its ways on the first half is the large model's box where the two overlap by less than 0.8. It gains 13 of 902 on the second, 1.4 points where one was asked for.
+- **By eye the large model is wrong far less often.** Of 96 photographs where the boxes overlap by less than half, today's box misses the skull or most of it in about 27, on an eye socket, a row of teeth, a hand or a ruler. The large one is wrong in about seven, five of them a ruler or scale card.
+- Looking at both was not in the rule. It came up because the faults of the two are different. It is chosen on the first half too, and gains 22 of 902 on the second, 2.4 points. Any overlap from 0.5 to 1 and six ways of adding the two up give the same within three finds, so nothing hangs on the setting.
+- What it says when it is sure stays as right as before, 92.2% against 91.7%, for slightly more finds.
+- **It is in the tool.** The model file asks for it with *second_box*, and older files look once as before. The two places of one photograph count as half a photograph each, so they make nobody surer. It costs one more outline per photograph, about nine seconds on the Mac, and twelve more looks for one photograph in five.
+- The peccary whose eye socket was cropped is now named first, with 42%. The bad crop still counts as half, so the tool calls itself unsure there.

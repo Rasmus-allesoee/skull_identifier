@@ -2,6 +2,9 @@
 
 U²-NetP marks what stands out and the crop follows it. The encoder sees 224 pixels, so a
 close-up of each end brings back teeth and sutures that the whole skull loses.
+
+That small model may take an eye socket, a hand or a ruler for the skull. The model that cuts skulls out makes such mistakes
+less often and other ones, so where the two disagree both places are looked at.
 """
 
 import hashlib
@@ -89,6 +92,14 @@ def around(alpha, size):
     pad = MARGIN * max(x1 - x0, y1 - y0)
     box = max(x0 - pad, 0), max(y0 - pad, 0), min(x1 + pad, size[0]), min(y1 + pad, size[1])
     return [int(v) for v in box]
+
+
+def overlap(a, b):
+    """Shared area of two boxes over the area they cover together."""
+    wide = max(min(a[2], b[2]) - max(a[0], b[0]), 0)
+    high = max(min(a[3], b[3]) - max(a[1], b[1]), 0)
+    area = lambda v: (v[2] - v[0]) * (v[3] - v[1])  # noqa: E731
+    return wide * high / max(area(a) + area(b) - wide * high, 1)
 
 
 def closeups(im):

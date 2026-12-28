@@ -20,7 +20,7 @@ Photograph the skull from below, from above or from the side. Two sides are clea
 PYTHONPATH=src .local/torch/bin/python -m skullid below.jpg side.jpg --place Denmark --length 82
 ```
 
-It finds the skull in each photograph, works out the view by itself, ignores what you leave out, and prints the best species with its family. The place may be a country, a state, a town, coordinates or `photo` for the one stored in a phone picture. With it the tool chooses among 834 mammals of the world and says only a genus or a family when it is not sure. Without it it keeps to 33 northern ones. A length that is badly wrong does more harm than none. This needs the encoder and the fitted model, which stay local because they build on photographs we may not share. See [E018](experiments/E018-scarce/README.md) for how to rebuild them.
+It finds the skull in each photograph, and looks at two places when its two ways of finding it disagree. It works out the view by itself, ignores what you leave out, and prints the best species with its family. The place may be a country, a state, a town, coordinates or `photo` for the one stored in a phone picture. With it the tool chooses among 834 mammals of the world and says only a genus or a family when it is not sure. Without it it keeps to 33 northern ones. A length that is badly wrong does more harm than none. This needs the encoder and the fitted model, which stay local because they build on photographs we may not share. See [E018](experiments/E018-scarce/README.md) for how to rebuild them.
 
 ## Get started
 
