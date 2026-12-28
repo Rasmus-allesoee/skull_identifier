@@ -1184,5 +1184,29 @@
     }
    }
   }
+ },
+ "looks-aside": {
+  "machine": "cpu",
+  "hours": 1,
+  "script": "looks.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py"
+  ],
+  "datasets": [
+   "e19-aside"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "crops-new"
+  ],
+  "settings": {
+   "rows": "aside.csv",
+   "long": 672
+  }
  }
 }

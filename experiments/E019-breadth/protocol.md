@@ -191,3 +191,19 @@ What is best on the first half of the finders is taken if it names at least 1 po
 
 **A fault of mine in the renderings, found 28 December, 20:12.** Blair's renderings lie on a flat dark grey, and I took them to be see-through. So the outline was the whole picture. Nothing was cut out, "on the grounds of finds" was only a tinted grey square, and the look at the skull alone was missing for all 2,850. The log said that no outline was usable, and the sheet shows it at once, but the next job had started by itself.
 The arms with renderings of blair-gap are therefore void. The arm with photographs is not touched. The renderings are now cut out by their flat colour, which was right for all 48 I looked at with thin cheekbones whole, and the job stops when fewer than nine in ten outlines can be used. The rule stays as it was written.
+
+**The hidden foxes, first run, 28 December, 20:26.** gap-grey with nothing new names 98 of 188, as in E018. [Every arm](../../results/E019/gap.csv)
+
+| Teachers added for all sixteen species | Fox, of 188 | Badger, of 122 | Other finds right |
+| --- | ---: | ---: | ---: |
+| None | 98 | 99 | 1,450 |
+| Blair's photographs | 107 | 94 | 1,450 |
+| Renderings, never cut out | 121 to 122 | 95 to 96 | 1,441 to 1,444 |
+| Both | 114 | 93 | 1,447 |
+
+- The photographs bring back 9 foxes. The renderings bring back 23 or 24 although they were small on a grey square, which would meet the rule. I called these arms void above, so the repeat with clean outlines decides and not this table.
+- Foxes are won from raccoon dog and dog. Rabbit, badger and dog lose three to five each.
+- Photographs and renderings together do less than renderings alone. The cap of 200 teachers is not the reason. There are twice as many photographs, so they may simply pull the average their way. The 75 fox renderings show only five skulls.
+
+**The next unseen test is drawn, 28 December, 20:25, before anything of the January training exists.** Nobody is left whom no model learned from, apart from the raccoons and deer of the last search. So people with at most three photographs stop teaching, 1,424 photographs in all. aside.py drew 779 finds of 201 species from as many people, with northern species from Europe first. 18 were left out by eye, such as lower jaws, teeth alone, a coin and a finger.
+The encoders of January start from their public weights and never meet these people. The shipped pair has met them, so on this set it cannot be the rival. It is compared on the development finds.
