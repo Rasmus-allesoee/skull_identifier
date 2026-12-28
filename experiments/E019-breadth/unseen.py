@@ -62,7 +62,7 @@ def named(model, records, x, lands, places):
             truth=truth,
             view=r["view"],
             northern=int(r["label"] in SPECIES),
-            country=lands[r["key"]],
+            land=lands[r["key"]],
         )
         found = answer(fitted, settings, v)
         row["none"] = found.species[0][0]
