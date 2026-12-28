@@ -142,4 +142,8 @@ Keep only findings that change how we work. Revise when stronger evidence arrive
 - **A gain on part of the finds can vanish on all.** Sharper pictures gained on 972 finds and gave five more on 2,133. [E018](../experiments/E018-scarce/README.md)
 - **A test of 275 cannot see a gain of one point.** Say before opening it how large a gain it can show, and keep collections apart from finds. [E018](../experiments/E018-scarce/README.md)
 - **Read the rules of the site that holds the pictures before asking anyone to sign up.** The records of Artportalen are open to programs, its pictures are not. [E018](../experiments/E018-scarce/README.md)
+- **Compare the wrong answers with right ones before naming a cause.** Half of the mistakes show a broken skull, which sounded like the reason until 40% of the right answers did too. [E019](../experiments/E019-breadth/research.md)
+- **Count what a cause holds before paying for a cure.** Two thirds of the mistakes are between animals of clearly different size, which no encoder has to solve. [E019](../experiments/E019-breadth/research.md)
+- **Read the project's own notes before searching outside.** The closest published test was named on our source register since E001 and three rounds of searching missed it. [E019](../experiments/E019-breadth/research.md)
+- **Judge a sample before a big download.** Records marked dead looked like 160,000 leads and held 1 skull in 288. [E019](../experiments/E019-breadth/research.md)
 - **Give a slow job twice the time you think it needs.** One was cut off at two thirds after six hours. [E018](../experiments/E018-scarce/README.md)

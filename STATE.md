@@ -1,11 +1,13 @@
-# State · 27 December 2026
+# State · 28 December 2026
 
-**E018 is done and confirmed once. The default is now a pair of models.**
+**E018 is done and its pair of models is the default. E019 is running on exp/E019-breadth, and its research audit is done.**
 The goal is reliable identification of unfamiliar skulls in user photographs, ranked species
 suggestions and a calibrated higher-taxon fallback.
 
 ## Current evidence
 
+- [E019 audit](experiments/E019-breadth/research.md) · 72 sources and all 284 wrong answers. The right name was second or third in 231, and in 191 the two animals differ in size by a quarter or more. Broken skulls explain little.
+- **Place and a ruler together would carry a list of 97 names,** 87% on old names against 75% from the photograph alone. The lengths were made up and the place is one rough rule, so this is a guide and not a result.
 - [E018](experiments/E018-scarce/README.md) · On 396 photographs from new collections the pair names 86% of species on average, E017 77%. On 275 new finds it is level, 215 against 218 right. D019.
 - **The background hardly matters any more.** On another finder's ground 243 of 304 finds are right and 256 on their own. E017 gets 169 and 252.
 - Scarce species rise from 93 to 107 of 144 photographs. Stoat 13 of 24, polecat 14 of 22, pine marten 13 of 19, weasel 4 of 9.
@@ -47,28 +49,24 @@ suggestions and a calibrated higher-taxon fallback.
 
 ## Next prompt
 
-Start E019. Make the identifier broad as well as accurate, see D020. The encoders already know 680 species and the tool names 33. A rough probe on development photographs, not tuned and with one rule for the place, scripts in scratch/E019:
+Continue E019 on the branch exp/E019-breadth. The audit is done, see [research.md](experiments/E019-breadth/research.md) for the ranked ideas, the cheapest test of each and the result that ends it.
+Make the identifier broad as well as accurate, see D020. The encoders already know 680 species and the tool names 33.
 
-| Names allowed | Old 33, right | with the place | among three | New names, right | with the place | among three |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 33 | 87% | 89% | 98% | | | |
-| 101, 30 or more photographs | 75% | 82% | 96% | 65% | 71% | 93% |
-| 279, 10 or more | 72% | 80% | 95% | 56% | 64% | 91% |
+First the place. The finds have coordinates in runs/E017/leads.jsonl. Turn open GBIF counts per region into a mild prior with a floor, so that an imported skull can still win. Choose the floor on half of the finders, and test on the other half and
+on regions left out, Europe apart from the rest. Find the longest list whose gain for new names is worth what the old ones lose. Name a species when it is sure, and genus or family otherwise. A rough rule gave 82% of old names on 101 names where the photograph alone gives 75%,
+and family is right for 95%. mistakes.py in the experiment holds that baseline.
 
-Work on the branch exp/E019-breadth. First audit the research as experiments/E019-breadth/audit.md there describes, before anything is trained. Start with our own mistakes, since an idea can only win what its cause holds.
-Rank the ideas by expected gain for all species, cost and what speaks against them in E011 to E018, and name the cheapest test for each.
+Then length. Measure at least 60 finds with a ruler, coin or hand in the picture by eye and see whether half of the simulated gain holds. Ask for a length only when it can change the answer. Typical lengths of new names come from MammalBase or, until then, from body mass to about 15%.
 
-Then breadth with the place. The finds have coordinates in runs/E017/leads.jsonl. Turn open GBIF counts per region into a mild prior with a floor, so that an imported skull can still win. Find the longest list whose
-gain for new names is worth what the old ones lose, and answer with genus or family where species cannot be told. Test with whole finders and regions left out, Europe apart from the rest. The strangers of all spent sets may teach now.
+**Before 2 January 01:00, while 6.9 free GPU hours last,** three cheap tests of a better eye. Mix the weights from before and after tuning, 1 hour. Take a close look at the teeth, 1 to 2 hours. Add DINOv2 untuned as a third eye, 1 to 2 hours.
+DINOv3 needs the owner to accept its licence. Tune a third encoder only if the untuned one gains a point.
 
-Then length. Measure at least 60 finds with a ruler, coin or hand in the picture by eye and see whether the gain of the simulation holds. Ask for a length only when it can change the answer. New names need typical lengths as well.
-
-Then 3D skulls, for as many species as there are. Search for them exhaustively first, as the same file describes. Put all 16 species of [Blair and others](https://doi.org/10.1371/journal.pone.0329482) on Kaggle and add what the search finds. Downloads from Sketchfab need the owner's token. Render them on the grounds of finds under
+Then 3D skulls, for as many species as there are. Search for them exhaustively first, as [audit.md](experiments/E019-breadth/audit.md) describes. Put all 16 species of [Blair and others](https://doi.org/10.1371/journal.pone.0329482) on Kaggle and add what the search finds. Downloads from Sketchfab need the owner's token. Render them on the grounds of finds under
 varied light and angles. Before they teach everything, hide the finds of fox, coyote, skunk, bobcat, black bear and mink and see how much the renders bring back beyond museum photographs. Fox alone stands at 98 of 188. Render close relatives the same way, or none.
 Never let the owner's own models teach, since they show skulls of the private test. They may serve as a further test from all angles.
 
-Then one training round on the free Kaggle hours after 2 January. Judge the 6,274 unjudged likely skulls by eye, let them and all spent sets teach, and set 600 finds of whole finders aside before anything is trained, old and new names both. Those
-have taught E017 and E018, so train the recipe of E018 again without them as the baseline. Try once whether one encoder that sees half of its pictures in grey can do the work of both,
-and whether a small one taught by the pair comes close, since the pair is slow.
+Then one training round on the free Kaggle hours after 2 January. Judge the 6,274 unjudged likely skulls by eye, and take in the marked deer, raccoon and opossum we left out and the paper figures for names without photographs. Let them and all spent sets teach, and set 600 finds of whole finders aside before anything is trained,
+old and new names both. Check their names by eye, since about 16 of the 284 mistakes were faults of the test. Those finds have taught E017 and E018, so train the recipe of E018 again without them as the baseline. Try once whether one encoder that sees half of its pictures in grey can do the work of both,
+whether small added weights do better than tuning 12 blocks, and whether a small network taught by the pair comes within 3 points, since the pair is slow.
 
 Freeze one setting, open the 600 finds once and report every species and view, old and new names apart, two photographs, strangers and my own skulls against E018, with and without place and length.

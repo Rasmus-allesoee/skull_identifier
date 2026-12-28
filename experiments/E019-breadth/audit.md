@@ -1,6 +1,6 @@
 # E019 · What the two audits cover
 
-Written on 28 December 2026, before E019 starts. The research audit comes first and decides what is worth a training. The search for 3D skulls follows when E019 reaches that step.
+Written on 28 December 2026, before E019 starts. The research audit came first, and [its result](research.md) decides what is worth a training. The search for 3D skulls follows when E019 reaches that step.
 
 ## The research audit
 
