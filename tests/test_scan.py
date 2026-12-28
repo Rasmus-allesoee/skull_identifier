@@ -37,3 +37,19 @@ def test_light_never_burns_out_white_bone():
     for a in (scan.light(rng) for _ in range(200)):
         assert a["world"] + a["lamp"] / np.pi <= 1.06
         assert a["world"] > 0 and a["lamp"] > 0
+
+
+def test_all_pictures_of_a_skull_together_tell_which_way_is_up():
+    rng = np.random.default_rng(8)
+    up = np.array([0.3, -0.8, 0.52])
+    up /= np.linalg.norm(up)
+    towards = scan.around(48, rng)
+    high = towards @ up
+    truth = np.where(high > scan.STEEP, 0, np.where(high < -scan.STEEP, 1, 2))
+    chance = rng.dirichlet((1, 1, 1), 48) * 0.7  # a weak and noisy view of each on its own
+    chance[np.arange(48), truth] += 0.3
+    assert (chance.argmax(1) == truth).mean() < 0.9
+    found, sides, sure = scan.upright(towards, chance)
+    assert found @ up > np.cos(np.radians(20))
+    assert np.mean([scan.SIDES[k] == s for k, s in zip(truth, sides, strict=True)]) > 0.85
+    assert sure > 0.1

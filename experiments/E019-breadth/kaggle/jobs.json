@@ -1720,5 +1720,24 @@
    "parts": 1,
    "part": 0
   }
+ },
+ "cut-unseen": {
+  "machine": "cpu",
+  "hours": 3,
+  "script": "cut.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-unseen",
+   "tools"
+  ],
+  "after": [],
+  "settings": {
+   "list": "unseen.csv",
+   "kind": "unseen",
+   "second": 0.65
+  }
  }
 }

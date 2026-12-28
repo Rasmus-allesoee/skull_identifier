@@ -315,3 +315,13 @@ their makers writes anything wider in words. 88 more models pass the word filter
 1. *Known names hidden.* Species with a good scan and at least three development finds lose every photograph they have among the teachers, a quarter of these species at a time, and are taught by their scans alone. Without the scans none of their finds can be right. They are worth it if at least a third of the finds come back that the pair names today,
    and if the other finds lose at most half a point. The encoders have seen these species as finds, so the share is an upper limit.
 2. *Truly new names.* The 71 records are sorted, cropped and looked at. The scans join the shipped tool for names without any teacher if the first test holds and at least a fifth of these skulls is named rightly with the country, with the northern and the other finds losing at most half a point on the development finds.
+
+**The last crops passed, 29 December, 00:05.** 93 of 96 random ones show a skull. One is a red glove and two are little more than a lower jaw. So all 12,178 may teach in January.
+
+**The unseen finds of new names are locked, 29 December, 00:09,** before any scan was described. Of the 70 records 33 show a skull well enough, 49 photographs of 23 species, among them gorilla, giant anteater, forest elephant, lynx, striped hyena and three macaques or langurs. The others are ribs, jaws, whole carcasses, living animals and landscapes.
+Fingerprint in datasets/unseen-names-v1.sha256. 33 records are few, so a share of a fifth means seven right and can be off by a wide margin.
+
+**Which side a picture of a scan shows** is found in two steps. A plain fit on the teachers looks at each picture, and then all pictures of a skull vote on which way is up, since the direction of every camera is known. On Blair's renderings, whose side is in the file name, single pictures are right for 88% and one skull of 190 ends up more than 45 degrees off.
+
+**The hidden names, laid out before anything was described.** 88 species have a good scan and at least three development finds, 2,609 in all. A quarter of them at a time loses its photographs in five ways: nothing teaches it, scans on the grounds of finds, the same counted as finds, its museum photographs alone, and museum photographs with scans.
+Cost to the others is measured against the arm where nothing teaches the hidden quarter.

@@ -3,6 +3,8 @@
 For the development pair every arm is scored at home from what is stored here, one score per name for each development find. For the pair that is shipped only the chosen arm is
 learned, and its layer is kept. Nobody from the locked test teaches, with any photograph.
 An arm may name which kinds of a job teach, such as {"kinds": {"blair-see": ["photos"]}}, as which world they count, and how much each job is trusted.
+An arm may also hide species, "finds" or "all" of their photographs, so that only the pictures of 3D scans in SETTINGS["scans"] can teach them. "only" says which names the scans teach.
+Pictures of scans come without a side. All pictures of a skull vote on which way is up.
 """
 
 import csv
@@ -16,7 +18,7 @@ from collections import Counter
 subprocess.run("pip install -q scipy 2>&1 | tail -1", shell=True)
 import numpy as np  # noqa: E402
 
-from skullbench import wide  # noqa: E402
+from skullbench import scan, wide  # noqa: E402
 
 SETTINGS = json.loads(os.environ["JOB"])
 start = time.time()
@@ -48,6 +50,66 @@ def held(run):
         for i in keep
     ]
     return rows, x[keep]
+
+
+def sided(run, rows, x):
+    """The side that every picture of a scan shows. A plain fit on the teachers looks at each, and then all pictures of a skull vote."""
+    known, y = held(run)
+    keep = [i for i, r in enumerate(known) if r["role"] == "teach" and r["view"] in scan.SIDES]
+    side = np.array([scan.SIDES.index(known[i]["view"]) for i in keep])
+    a = np.c_[y[keep], np.ones(len(keep))]
+    much = (len(side) / 3 / np.bincount(side))[side][:, None]
+    fit = np.linalg.solve(
+        (a * much).T @ a + 3 * np.eye(a.shape[1]), (a * much).T @ np.eye(3)[side]
+    )
+    chance = np.exp(6 * np.c_[x, np.ones(len(x))] @ fit)
+    chance /= chance.sum(1, keepdims=True)
+    skulls, out, sure = {}, [None] * len(rows), []
+    for i, r in enumerate(rows):
+        skulls.setdefault(r["uid"], []).append(i)
+    for some in skulls.values():
+        towards = [[float(v) for v in rows[i]["towards"].split()] for i in some]
+        _, sides, won = scan.upright(towards, chance[some])
+        sure.append(won)
+        for i, s in zip(some, sides, strict=True):
+            out[i] = s
+    say(
+        len(skulls),
+        "skulls turned upright, alone right about",
+        round(
+            float(
+                np.mean(
+                    [scan.SIDES[k] == s for k, s in zip(chance.argmax(1), out, strict=True)]
+                )
+            ),
+            3,
+        ),
+        "sure",
+        np.quantile(sure, (0.05, 0.5)).round(2),
+    )
+    return out
+
+
+sides_of = {}  # the sides of the scans for every encoder, found once
+
+
+def scanned(run, arm):
+    """The pictures of 3D scans, as many for a skull as the arm allows."""
+    job = SETTINGS["scans"]
+    folder = os.path.dirname(next(p for p in find("names.json") if f"/skull-{job}/all/" in p))
+    names = json.load(open(f"{folder}/names.json"))
+    keep = [i for i, n in enumerate(names) if about[n]["kind"] == "scans"]
+    rows, x = [about[names[i]] for i in keep], both(folder, f"{run}-")[keep]
+    if run not in sides_of:
+        sides_of[run] = sided(run, rows, x)
+    only = arm["scans"].get("only")
+    some = [i for i, r in enumerate(rows) if only is None or r["label"] in only]
+    trust = arm["scans"].get("trust", 1.0)
+    return [
+        dict(rows[i], view=sides_of[run][i], role="teach", reviewed="0", world=arm["scans"].get("world", "museums"),
+             trust=float(rows[i]["trust"]) * trust)
+        for i in some
+    ], x[some]  # fmt: skip
 
 
 def more(run, arm):
@@ -91,6 +153,18 @@ def learned(run, arm):
             rows + [new[i] for i in keep],
             np.concatenate([x, y[keep]]),
         )
+    hide, what = set(arm.get("hide", [])), arm.get("what", "all")
+    keep = [
+        i
+        for i, r in enumerate(rows)
+        if r["role"] != "teach"
+        or r["label"] not in hide
+        or (what == "finds" and r["world"] != "finds")
+    ]
+    rows, x = [rows[i] for i in keep], x[keep]
+    if "scans" in arm:
+        new, y = scanned(run, arm)
+        rows, x = rows + new, np.concatenate([x, y])
     some = wide.share(rows, arm.get("most", 200))
     rows, x = [r for r, k in zip(rows, some, strict=True) if k], x[some]
     label, view, world, role = (

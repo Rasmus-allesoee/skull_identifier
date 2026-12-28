@@ -54,6 +54,25 @@ def framed(points, place, turned, long, margin=0.03):
     return lens, (low + high) / 2 * lens / 36, size
 
 
+SIDES = ("above", "below", "side")
+STEEP = math.sin(math.radians(40))  # a skull seen from higher than this shows its top
+
+
+def upright(towards, chance, candidates=3000):
+    """Which way is up for a skull, voted by all its pictures, and the side that each of them shows.
+
+    towards holds the direction of every camera, chance how much every picture looks like SIDES on its own.
+    Also gives how much better the choice explains the pictures than an average one, per picture.
+    """
+    towards, chance = np.asarray(towards, float), np.log(np.asarray(chance, float).clip(1e-3))
+    ups = around(candidates, np.random.default_rng(0))
+    high = towards @ ups.T
+    which = np.where(high > STEEP, 0, np.where(high < -STEEP, 1, 2))
+    votes = np.take_along_axis(chance, which, 1).mean(0)
+    best = int(votes.argmax())
+    return ups[best], [SIDES[k] for k in which[:, best]], float(votes[best] - votes.mean())
+
+
 def light(rng):
     """Even light from all around, a lamp and where it stands beside the camera. Together they never burn out white bone."""
     whole, even = rng.uniform(0.7, 1.05), rng.uniform(0.15, 0.65)
