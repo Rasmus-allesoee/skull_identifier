@@ -44,7 +44,7 @@ SPECIES = {
 
 
 def world():
-    """{name in a model file: (species, English name, family)} for every mammal the encoders learned, 772 species."""
+    """{name in a model file: (species, English name, family)} for every mammal the model learned."""
     global _world
     if _world is None:
         with open(Path(__file__).with_name("world.csv"), newline="", encoding="utf8") as f:

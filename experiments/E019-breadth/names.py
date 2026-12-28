@@ -1,13 +1,17 @@
 """Write src/skullid/world.csv, the names the tool can give when it knows the place. One line per name the models learned.
 
 name is what the model file says, species the name of today in the Mammal Diversity Database, so that two old names of one animal add up. Fossils stay out.
-Run with PYTHONPATH=src .venv/bin/python experiments/E019-breadth/names.py
+Run with PYTHONPATH=src .local/museum/bin/python experiments/E019-breadth/names.py [NAMING_STEP.npz], and only names that this file knows are kept.
 """
 
 import csv
 import json
+import re
+import sys
 from collections import Counter
 from pathlib import Path
+
+import numpy as np
 
 from skullid.species import SPECIES
 
@@ -24,6 +28,7 @@ TODAY = {
     "Pipistrellus ceylonicus": ("Pipistrellus ceylonicus", "Kelaart's pipistrelle"),
     "Pipistrellus stenopterus": ("Pipistrellus stenopterus", "narrow-winged pipistrelle"),
     "Tadarida aegyptiaca": ("Tadarida aegyptiaca", "Egyptian free-tailed bat"),
+    "Rattus lutreolus": ("Rattus lutreola", ""),
 }
 PLAIN = {
     "Antilocapridae": "pronghorns", "Balaenidae": "right whales", "Bovidae": "cattle, antelopes, sheep and goats", "Camelidae": "camels and llamas",
@@ -42,8 +47,8 @@ PLAIN = {
 PROPER = set(
     """Aardvark African Alaska Amazonian American Andean Angolan Antarctic Antillean Apennine Aquitanian Arabian Asian Australian Aztec Bactrian Baturité Benito Biak Bokhara Brazilian
     California Californian Canadian Cape Caspian Caucasian Central Chacma Chacoan Chilean Chinese Corsican Cuban Damara East Ecuadorian Egyptian England Ethiopian Etruscan Eurasian European Fijian
-    Formosan Galapagos Gambian Guadalupe Guayaquil Guianan Guinea Himalayan Iberian Indian Indo Indochinese Ipanema Italian Japanese Javan Joaquin Karoo Madagascan Madura Malayan Manchurian
-    Marianas Mauritian Mediterranean Mexican Mongolian Natal Nepal Nepalese New Nigerian North Pacific Panamanian Papuan Paraguayan Persian Philippine San Siberian Somali Steller Sulawesi
+    Formosan Galapagos Gambian Guadalupe Guayaquil Guianan Guinea Himalayan Iberian Indian Indo Indochinese Ipanema Italian Jamaican Japanese Amur Choco Columbian Dinaric Dulzura Lusitanian Maule Neotropical Perla Queensland Wyoming Yuma Javan Joaquin Karoo Madagascan Madura Malayan Manchurian
+    Marianas Mauritian Mediterranean Mexican Mongolian Natal Nepal Nepalese New Nigerian North Pacific Panamanian Papuan Paraguayan Persian Philippine San Sao São Lourenço Sechuran Siberian Somali Steller Sulawesi
     Sumatran Sunda Sunda Suni Taiwanese Tasmanian Timor Toltec Trinidad Trinidadian Vancouver Virginia Yucatan Zealand Zhejiang""".split()
 ) - {"Aardvark", "Central", "Suni", "North"}
 
@@ -57,10 +62,19 @@ def worded(english):
             for x in word.split("-")
         ]
         words.append("-".join(parts))
-    return " ".join(words)
+    said = " ".join(words)
+    for half in (
+        "south",
+        "north",
+        "west",
+        "east",
+        "central",
+    ):  # the south of a continent, not a southern animal
+        said = re.sub(rf"\b{half} (?=African|American|Asian)", half.capitalize() + " ", said)
+    return said.replace("rocky mountain", "Rocky Mountain")
 
 
-def main():
+def main(model=None):
     known = {
         r["sciName"].replace("_", " "): r
         for r in csv.DictReader(open("scratch/E019/data/mdd.csv"))
@@ -69,8 +83,15 @@ def main():
     for k, r in known.items():
         endings.setdefault((r["family"].capitalize(), k.split()[1][:-2]), []).append(k)
     gbif = json.loads(Path("runs/E019/place/names.json").read_text())
-    out = []
+    out, learned = [], None
+    if model:
+        with np.load(model, allow_pickle=False) as z:
+            learned = {str(k) for k in z["names"]}
+        print("learned, but without a map", sorted(learned - set(gbif) - FOSSIL))
     for name in sorted(gbif):
+        if learned is not None and name not in learned:
+            print("not learned", name)
+            continue
         if name in FOSSIL or known.get(name, {}).get("extinct") == "1":
             print("left out", name)
             continue
@@ -112,4 +133,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main(*sys.argv[1:])

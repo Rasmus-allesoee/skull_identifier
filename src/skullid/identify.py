@@ -1,6 +1,6 @@
 """Name one skull from photographs taken from below, from above or from the side.
 
-Told where the skull was found, the model names 772 mammals of the world, and only a genus or a family when it is not sure. Without
+Told where the skull was found, the model names more than 700 mammals of the world, and only a genus or a family when it is not sure. Without
 a place it keeps to the northern list it was confirmed on.
 
 The model file holds the fitted recipe: centre, matrix, directions, how sharply similarities

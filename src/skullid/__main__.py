@@ -6,6 +6,7 @@ from pathlib import Path
 
 from skullid.identify import MODEL, Identifier, load, weights_of
 from skullid.place import TABLE, Places, of_photograph
+from skullid.species import world
 
 
 def arguments(argv=None):
@@ -100,7 +101,8 @@ def main(argv=None):
         )
         if "world" in identifier.settings:
             print(
-                "Say where it was found with --place, such as Denmark, to choose among 772 mammals."
+                "Say where it was found with --place, such as Denmark, to choose among "
+                f"{len({v[0] for v in world().values()})} mammals."
             )
     if args.length is not None and not found.used_length:
         print("Length was not used. This model works from the photograph alone.")
