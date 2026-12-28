@@ -1,6 +1,6 @@
 """Fetch the photographs and renderings of Blair and others (2025, CC BY 4.0) and show what is in them.
 
-Keeps one list of all pictures, sheets to look at and, when the settings name a pattern for species and skull, small copies of some pictures per skull.
+Keeps one list of all pictures and sheets to look at. With "keep" every picture is also stored smaller with its species, skull and side, so that the slow server is never asked again.
 """
 
 import csv
@@ -10,17 +10,65 @@ import os
 import random
 import re
 import subprocess
+import threading
 import time
 import zipfile
 from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor
+from functools import partial
 
 from PIL import Image, ImageDraw
+
+from skullbench.photos import Shards
 
 SETTINGS = json.loads(os.environ["JOB"])
 start, held = time.time(), "/kaggle/temp"
 say = lambda *a: print(round(time.time() - start), "s", *a, flush=True)  # noqa: E731
 os.makedirs(held, exist_ok=True)
 rng = random.Random(3)
+NAMES = {"Martes-pennanti": "Pekania pennanti", "Neovison-vison": "Neogale vison"}
+# Every skull was turned in 18 steps at each height, and the renderings follow the same order.
+STEPS = [
+    *(("D", 0, a) for a in range(0, 360, 20)),
+    *(("D", 30, a) for a in range(10, 360, 20)),
+    *(("D", 60, a) for a in range(0, 360, 20)),
+    ("D", 90, 0),
+    *(("V", 30, a) for a in range(10, 360, 20)),
+    *(("V", 60, a) for a in range(0, 360, 20)),
+    ("V", 90, 0),
+]
+
+
+def about(path):
+    """Species, skull and direction of view, read from the file name."""
+    folder, name = path.split("/")[-2:]
+    label = NAMES.get(folder, folder.replace("-", " "))
+    if m := re.search(r"_([^_]+)_(\d+)_([DV])_(\d{3})[^_]*$", name):
+        skull, turned, height, turn = m[1], m[3], int(m[2]), int(m[4])
+    else:
+        skull, n = re.fullmatch(r"(.+)-(\d{4})\.png", name).groups()
+        skull, (turned, height, turn) = skull.removeprefix(folder + "-"), STEPS[int(n) - 1]
+    lateral = 45 <= turn % 180 <= 135
+    side = height == 0 or (height == 30 and lateral)
+    view = "side" if side else "above" if turned == "D" else "below"
+    return dict(label=label, skull=skull, turned=turned, height=height, turn=turn, view=view)
+
+
+mine = threading.local()  # a zip file may only be read by one thread at a time
+
+
+def smaller(archive, path):
+    """The picture at a size that is enough for every encoder. Renderings keep their clear ground."""
+    if getattr(mine, "archive", None) != archive:
+        mine.archive, mine.z = archive, zipfile.ZipFile(archive)
+    im = Image.open(io.BytesIO(mine.z.read(path)))
+    clear, held = im.mode == "RGBA", io.BytesIO()
+    im = im if clear else im.convert("RGB")
+    im.thumbnail((SETTINGS["long"],) * 2, Image.Resampling.LANCZOS)
+    im.save(held, "WEBP" if clear else "JPEG", quality=90)
+    return held.getvalue()
+
+
 for name in SETTINGS["files"]:
     path = f"{held}/{name}"
     url = f"https://zenodo.org/records/15038538/files/{name}?download=1"
@@ -73,6 +121,23 @@ for name in SETTINGS["files"]:
         page.paste(im, (n % 12 * 170, n // 12 * 190 + 18))
         pen.text((n % 12 * 170, n // 12 * 190 + 2), p[-28:], fill="red")
     page.save(f"/kaggle/working/{name}.jpg", quality=85)
-    if not SETTINGS.get("keep"):
-        os.remove(path)
+    if SETTINGS.get("keep"):
+        kind = name.split(".")[0].split("_")[0]
+        rows, shards = [], Shards(f"/kaggle/working/{kind}")
+        with ThreadPoolExecutor(4) as pool:
+            for p, data in zip(
+                pictures, pool.map(partial(smaller, path), pictures), strict=True
+            ):
+                own = f"{kind}/{os.path.basename(p)}"
+                shards.add(own, data)
+                rows.append(dict(name=own, kind=kind, **about(p)))
+                if len(rows) % 2000 == 0:
+                    say(len(rows), "kept")
+        shards.close()
+        with open(f"/kaggle/working/{kind}.csv", "w") as f:
+            out = csv.DictWriter(f, list(rows[0]), lineterminator="\n")
+            out.writeheader()
+            out.writerows(rows)
+        say(kind, len(rows), Counter(r["view"] for r in rows))
+    os.remove(path)
 say("done")

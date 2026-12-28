@@ -1,0 +1,561 @@
+skull,truth,on_the_list,views,place,length,guess,hit,says,said
+SPEC-0003,Felis catus,1,below,none,none,Felis catus,1,,
+SPEC-0003,Felis catus,1,below,none,yes,Felis catus,1,,
+SPEC-0003,Felis catus,1,below,Denmark,none,Felis catus,1,species,Felis catus
+SPEC-0003,Felis catus,1,below,Denmark,yes,Felis catus,1,species,Felis catus
+SPEC-0003,Felis catus,1,above,none,none,Felis catus,1,,
+SPEC-0003,Felis catus,1,above,none,yes,Felis catus,1,,
+SPEC-0003,Felis catus,1,above,Denmark,none,Felis catus,1,species,Felis catus
+SPEC-0003,Felis catus,1,above,Denmark,yes,Felis catus,1,species,Felis catus
+SPEC-0003,Felis catus,1,side,none,none,Felis catus,1,,
+SPEC-0003,Felis catus,1,side,none,yes,Felis catus,1,,
+SPEC-0003,Felis catus,1,side,Denmark,none,Felis catus,1,species,Felis catus
+SPEC-0003,Felis catus,1,side,Denmark,yes,Felis catus,1,species,Felis catus
+SPEC-0003,Felis catus,1,below + above,none,none,Felis catus,1,,
+SPEC-0003,Felis catus,1,below + above,none,yes,Felis catus,1,,
+SPEC-0003,Felis catus,1,below + above,Denmark,none,Felis catus,1,species,Felis catus
+SPEC-0003,Felis catus,1,below + above,Denmark,yes,Felis catus,1,species,Felis catus
+SPEC-0003,Felis catus,1,below + side,none,none,Felis catus,1,,
+SPEC-0003,Felis catus,1,below + side,none,yes,Felis catus,1,,
+SPEC-0003,Felis catus,1,below + side,Denmark,none,Felis catus,1,species,Felis catus
+SPEC-0003,Felis catus,1,below + side,Denmark,yes,Felis catus,1,species,Felis catus
+SPEC-0003,Felis catus,1,above + side,none,none,Felis catus,1,,
+SPEC-0003,Felis catus,1,above + side,none,yes,Felis catus,1,,
+SPEC-0003,Felis catus,1,above + side,Denmark,none,Felis catus,1,species,Felis catus
+SPEC-0003,Felis catus,1,above + side,Denmark,yes,Felis catus,1,species,Felis catus
+SPEC-0003,Felis catus,1,below + above + side,none,none,Felis catus,1,,
+SPEC-0003,Felis catus,1,below + above + side,none,yes,Felis catus,1,,
+SPEC-0003,Felis catus,1,below + above + side,Denmark,none,Felis catus,1,species,Felis catus
+SPEC-0003,Felis catus,1,below + above + side,Denmark,yes,Felis catus,1,species,Felis catus
+SPEC-0007,Lepus europaeus,1,below,none,none,Oryctolagus cuniculus,0,,
+SPEC-0007,Lepus europaeus,1,below,none,yes,Lepus europaeus,1,,
+SPEC-0007,Lepus europaeus,1,below,Denmark,none,Lepus europaeus,1,family,hares and rabbits
+SPEC-0007,Lepus europaeus,1,below,Denmark,yes,Lepus europaeus,1,family,hares and rabbits
+SPEC-0007,Lepus europaeus,1,above,none,none,Lepus europaeus,1,,
+SPEC-0007,Lepus europaeus,1,above,none,yes,Lepus europaeus,1,,
+SPEC-0007,Lepus europaeus,1,above,Denmark,none,Lepus europaeus,1,species,Lepus europaeus
+SPEC-0007,Lepus europaeus,1,above,Denmark,yes,Lepus europaeus,1,species,Lepus europaeus
+SPEC-0007,Lepus europaeus,1,side,none,none,Lepus europaeus,1,,
+SPEC-0007,Lepus europaeus,1,side,none,yes,Lepus europaeus,1,,
+SPEC-0007,Lepus europaeus,1,side,Denmark,none,Lepus europaeus,1,family,hares and rabbits
+SPEC-0007,Lepus europaeus,1,side,Denmark,yes,Lepus europaeus,1,species,Lepus europaeus
+SPEC-0007,Lepus europaeus,1,below + above,none,none,Lepus europaeus,1,,
+SPEC-0007,Lepus europaeus,1,below + above,none,yes,Lepus europaeus,1,,
+SPEC-0007,Lepus europaeus,1,below + above,Denmark,none,Lepus europaeus,1,species,Lepus europaeus
+SPEC-0007,Lepus europaeus,1,below + above,Denmark,yes,Lepus europaeus,1,species,Lepus europaeus
+SPEC-0007,Lepus europaeus,1,below + side,none,none,Oryctolagus cuniculus,0,,
+SPEC-0007,Lepus europaeus,1,below + side,none,yes,Lepus europaeus,1,,
+SPEC-0007,Lepus europaeus,1,below + side,Denmark,none,Lepus europaeus,1,family,hares and rabbits
+SPEC-0007,Lepus europaeus,1,below + side,Denmark,yes,Lepus europaeus,1,species,Lepus europaeus
+SPEC-0007,Lepus europaeus,1,above + side,none,none,Lepus europaeus,1,,
+SPEC-0007,Lepus europaeus,1,above + side,none,yes,Lepus europaeus,1,,
+SPEC-0007,Lepus europaeus,1,above + side,Denmark,none,Lepus europaeus,1,species,Lepus europaeus
+SPEC-0007,Lepus europaeus,1,above + side,Denmark,yes,Lepus europaeus,1,species,Lepus europaeus
+SPEC-0007,Lepus europaeus,1,below + above + side,none,none,Lepus europaeus,1,,
+SPEC-0007,Lepus europaeus,1,below + above + side,none,yes,Lepus europaeus,1,,
+SPEC-0007,Lepus europaeus,1,below + above + side,Denmark,none,Lepus europaeus,1,species,Lepus europaeus
+SPEC-0007,Lepus europaeus,1,below + above + side,Denmark,yes,Lepus europaeus,1,species,Lepus europaeus
+SPEC-0008,Martes foina,1,below,none,none,Martes foina,1,,
+SPEC-0008,Martes foina,1,below,none,yes,Martes foina,1,,
+SPEC-0008,Martes foina,1,below,Denmark,none,Martes foina,1,species,Martes foina
+SPEC-0008,Martes foina,1,below,Denmark,yes,Martes foina,1,species,Martes foina
+SPEC-0008,Martes foina,1,above,none,none,Martes martes,0,,
+SPEC-0008,Martes foina,1,above,none,yes,Martes martes,0,,
+SPEC-0008,Martes foina,1,above,Denmark,none,Martes martes,0,family,mustelids
+SPEC-0008,Martes foina,1,above,Denmark,yes,Martes martes,0,genus,Martes
+SPEC-0008,Martes foina,1,side,none,none,Martes martes,0,,
+SPEC-0008,Martes foina,1,side,none,yes,Martes martes,0,,
+SPEC-0008,Martes foina,1,side,Denmark,none,Martes foina,1,species,Martes foina
+SPEC-0008,Martes foina,1,side,Denmark,yes,Martes foina,1,species,Martes foina
+SPEC-0008,Martes foina,1,below + above,none,none,Martes martes,0,,
+SPEC-0008,Martes foina,1,below + above,none,yes,Martes martes,0,,
+SPEC-0008,Martes foina,1,below + above,Denmark,none,Martes foina,1,family,mustelids
+SPEC-0008,Martes foina,1,below + above,Denmark,yes,Martes foina,1,genus,Martes
+SPEC-0008,Martes foina,1,below + side,none,none,Martes foina,1,,
+SPEC-0008,Martes foina,1,below + side,none,yes,Martes foina,1,,
+SPEC-0008,Martes foina,1,below + side,Denmark,none,Martes foina,1,species,Martes foina
+SPEC-0008,Martes foina,1,below + side,Denmark,yes,Martes foina,1,species,Martes foina
+SPEC-0008,Martes foina,1,above + side,none,none,Martes martes,0,,
+SPEC-0008,Martes foina,1,above + side,none,yes,Martes martes,0,,
+SPEC-0008,Martes foina,1,above + side,Denmark,none,Martes martes,0,genus,Martes
+SPEC-0008,Martes foina,1,above + side,Denmark,yes,Martes martes,0,species,Martes martes
+SPEC-0008,Martes foina,1,below + above + side,none,none,Martes martes,0,,
+SPEC-0008,Martes foina,1,below + above + side,none,yes,Martes martes,0,,
+SPEC-0008,Martes foina,1,below + above + side,Denmark,none,Martes foina,1,genus,Martes
+SPEC-0008,Martes foina,1,below + above + side,Denmark,yes,Martes foina,1,genus,Martes
+SPEC-0009,Meles meles,1,below,none,none,Meles meles,1,,
+SPEC-0009,Meles meles,1,below,none,yes,Meles meles,1,,
+SPEC-0009,Meles meles,1,below,Denmark,none,Meles meles,1,species,Meles meles
+SPEC-0009,Meles meles,1,below,Denmark,yes,Meles meles,1,species,Meles meles
+SPEC-0009,Meles meles,1,above,none,none,Meles meles,1,,
+SPEC-0009,Meles meles,1,above,none,yes,Meles meles,1,,
+SPEC-0009,Meles meles,1,above,Denmark,none,Meles meles,1,species,Meles meles
+SPEC-0009,Meles meles,1,above,Denmark,yes,Meles meles,1,species,Meles meles
+SPEC-0009,Meles meles,1,side,none,none,Meles meles,1,,
+SPEC-0009,Meles meles,1,side,none,yes,Meles meles,1,,
+SPEC-0009,Meles meles,1,side,Denmark,none,Meles meles,1,species,Meles meles
+SPEC-0009,Meles meles,1,side,Denmark,yes,Meles meles,1,species,Meles meles
+SPEC-0009,Meles meles,1,below + above,none,none,Meles meles,1,,
+SPEC-0009,Meles meles,1,below + above,none,yes,Meles meles,1,,
+SPEC-0009,Meles meles,1,below + above,Denmark,none,Meles meles,1,species,Meles meles
+SPEC-0009,Meles meles,1,below + above,Denmark,yes,Meles meles,1,species,Meles meles
+SPEC-0009,Meles meles,1,below + side,none,none,Meles meles,1,,
+SPEC-0009,Meles meles,1,below + side,none,yes,Meles meles,1,,
+SPEC-0009,Meles meles,1,below + side,Denmark,none,Meles meles,1,species,Meles meles
+SPEC-0009,Meles meles,1,below + side,Denmark,yes,Meles meles,1,species,Meles meles
+SPEC-0009,Meles meles,1,above + side,none,none,Meles meles,1,,
+SPEC-0009,Meles meles,1,above + side,none,yes,Meles meles,1,,
+SPEC-0009,Meles meles,1,above + side,Denmark,none,Meles meles,1,species,Meles meles
+SPEC-0009,Meles meles,1,above + side,Denmark,yes,Meles meles,1,species,Meles meles
+SPEC-0009,Meles meles,1,below + above + side,none,none,Meles meles,1,,
+SPEC-0009,Meles meles,1,below + above + side,none,yes,Meles meles,1,,
+SPEC-0009,Meles meles,1,below + above + side,Denmark,none,Meles meles,1,species,Meles meles
+SPEC-0009,Meles meles,1,below + above + side,Denmark,yes,Meles meles,1,species,Meles meles
+SPEC-0010,Meles meles,1,below,none,none,Meles meles,1,,
+SPEC-0010,Meles meles,1,below,none,yes,Meles meles,1,,
+SPEC-0010,Meles meles,1,below,Denmark,none,Meles meles,1,species,Meles meles
+SPEC-0010,Meles meles,1,below,Denmark,yes,Meles meles,1,species,Meles meles
+SPEC-0010,Meles meles,1,above,none,none,Meles meles,1,,
+SPEC-0010,Meles meles,1,above,none,yes,Meles meles,1,,
+SPEC-0010,Meles meles,1,above,Denmark,none,Meles meles,1,species,Meles meles
+SPEC-0010,Meles meles,1,above,Denmark,yes,Meles meles,1,species,Meles meles
+SPEC-0010,Meles meles,1,side,none,none,Meles meles,1,,
+SPEC-0010,Meles meles,1,side,none,yes,Meles meles,1,,
+SPEC-0010,Meles meles,1,side,Denmark,none,Meles meles,1,species,Meles meles
+SPEC-0010,Meles meles,1,side,Denmark,yes,Meles meles,1,species,Meles meles
+SPEC-0010,Meles meles,1,below + above,none,none,Meles meles,1,,
+SPEC-0010,Meles meles,1,below + above,none,yes,Meles meles,1,,
+SPEC-0010,Meles meles,1,below + above,Denmark,none,Meles meles,1,species,Meles meles
+SPEC-0010,Meles meles,1,below + above,Denmark,yes,Meles meles,1,species,Meles meles
+SPEC-0010,Meles meles,1,below + side,none,none,Meles meles,1,,
+SPEC-0010,Meles meles,1,below + side,none,yes,Meles meles,1,,
+SPEC-0010,Meles meles,1,below + side,Denmark,none,Meles meles,1,species,Meles meles
+SPEC-0010,Meles meles,1,below + side,Denmark,yes,Meles meles,1,species,Meles meles
+SPEC-0010,Meles meles,1,above + side,none,none,Meles meles,1,,
+SPEC-0010,Meles meles,1,above + side,none,yes,Meles meles,1,,
+SPEC-0010,Meles meles,1,above + side,Denmark,none,Meles meles,1,species,Meles meles
+SPEC-0010,Meles meles,1,above + side,Denmark,yes,Meles meles,1,species,Meles meles
+SPEC-0010,Meles meles,1,below + above + side,none,none,Meles meles,1,,
+SPEC-0010,Meles meles,1,below + above + side,none,yes,Meles meles,1,,
+SPEC-0010,Meles meles,1,below + above + side,Denmark,none,Meles meles,1,species,Meles meles
+SPEC-0010,Meles meles,1,below + above + side,Denmark,yes,Meles meles,1,species,Meles meles
+SPEC-0012,Mustela nivalis,1,below,none,none,Mustela erminea,0,,
+SPEC-0012,Mustela nivalis,1,below,none,yes,Mustela erminea,0,,
+SPEC-0012,Mustela nivalis,1,below,Denmark,none,Mustela nivalis,1,family,mustelids
+SPEC-0012,Mustela nivalis,1,below,Denmark,yes,Mustela nivalis,1,genus,Mustela
+SPEC-0012,Mustela nivalis,1,above,none,none,Neogale vison,0,,
+SPEC-0012,Mustela nivalis,1,above,none,yes,Mustela erminea,0,,
+SPEC-0012,Mustela nivalis,1,above,Denmark,none,Mustela putorius,0,family,mustelids
+SPEC-0012,Mustela nivalis,1,above,Denmark,yes,Neogale frenata,0,family,mustelids
+SPEC-0012,Mustela nivalis,1,side,none,none,Neogale vison,0,,
+SPEC-0012,Mustela nivalis,1,side,none,yes,Mustela nivalis,1,,
+SPEC-0012,Mustela nivalis,1,side,Denmark,none,Mustela putorius,0,family,mustelids
+SPEC-0012,Mustela nivalis,1,side,Denmark,yes,Mustela nivalis,1,species,Mustela nivalis
+SPEC-0012,Mustela nivalis,1,below + above,none,none,Neogale vison,0,,
+SPEC-0012,Mustela nivalis,1,below + above,none,yes,Mustela erminea,0,,
+SPEC-0012,Mustela nivalis,1,below + above,Denmark,none,Neogale frenata,0,family,mustelids
+SPEC-0012,Mustela nivalis,1,below + above,Denmark,yes,Mustela nivalis,1,family,mustelids
+SPEC-0012,Mustela nivalis,1,below + side,none,none,Mustela nivalis,1,,
+SPEC-0012,Mustela nivalis,1,below + side,none,yes,Mustela nivalis,1,,
+SPEC-0012,Mustela nivalis,1,below + side,Denmark,none,Mustela nivalis,1,family,mustelids
+SPEC-0012,Mustela nivalis,1,below + side,Denmark,yes,Mustela nivalis,1,species,Mustela nivalis
+SPEC-0012,Mustela nivalis,1,above + side,none,none,Neogale vison,0,,
+SPEC-0012,Mustela nivalis,1,above + side,none,yes,Mustela nivalis,1,,
+SPEC-0012,Mustela nivalis,1,above + side,Denmark,none,Mustela putorius,0,family,mustelids
+SPEC-0012,Mustela nivalis,1,above + side,Denmark,yes,Mustela nivalis,1,family,mustelids
+SPEC-0012,Mustela nivalis,1,below + above + side,none,none,Neogale vison,0,,
+SPEC-0012,Mustela nivalis,1,below + above + side,none,yes,Mustela nivalis,1,,
+SPEC-0012,Mustela nivalis,1,below + above + side,Denmark,none,Neogale frenata,0,family,mustelids
+SPEC-0012,Mustela nivalis,1,below + above + side,Denmark,yes,Mustela nivalis,1,family,mustelids
+SPEC-0013,Phoca vitulina,1,below,none,none,Phoca vitulina,1,,
+SPEC-0013,Phoca vitulina,1,below,none,yes,Phoca vitulina,1,,
+SPEC-0013,Phoca vitulina,1,below,Denmark,none,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0013,Phoca vitulina,1,below,Denmark,yes,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0013,Phoca vitulina,1,above,none,none,Phoca vitulina,1,,
+SPEC-0013,Phoca vitulina,1,above,none,yes,Phoca vitulina,1,,
+SPEC-0013,Phoca vitulina,1,above,Denmark,none,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0013,Phoca vitulina,1,above,Denmark,yes,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0013,Phoca vitulina,1,side,none,none,Phoca vitulina,1,,
+SPEC-0013,Phoca vitulina,1,side,none,yes,Phoca vitulina,1,,
+SPEC-0013,Phoca vitulina,1,side,Denmark,none,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0013,Phoca vitulina,1,side,Denmark,yes,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0013,Phoca vitulina,1,below + above,none,none,Phoca vitulina,1,,
+SPEC-0013,Phoca vitulina,1,below + above,none,yes,Phoca vitulina,1,,
+SPEC-0013,Phoca vitulina,1,below + above,Denmark,none,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0013,Phoca vitulina,1,below + above,Denmark,yes,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0013,Phoca vitulina,1,below + side,none,none,Phoca vitulina,1,,
+SPEC-0013,Phoca vitulina,1,below + side,none,yes,Phoca vitulina,1,,
+SPEC-0013,Phoca vitulina,1,below + side,Denmark,none,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0013,Phoca vitulina,1,below + side,Denmark,yes,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0013,Phoca vitulina,1,above + side,none,none,Phoca vitulina,1,,
+SPEC-0013,Phoca vitulina,1,above + side,none,yes,Phoca vitulina,1,,
+SPEC-0013,Phoca vitulina,1,above + side,Denmark,none,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0013,Phoca vitulina,1,above + side,Denmark,yes,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0013,Phoca vitulina,1,below + above + side,none,none,Phoca vitulina,1,,
+SPEC-0013,Phoca vitulina,1,below + above + side,none,yes,Phoca vitulina,1,,
+SPEC-0013,Phoca vitulina,1,below + above + side,Denmark,none,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0013,Phoca vitulina,1,below + above + side,Denmark,yes,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0014,Phoca vitulina,1,below,none,none,Phoca vitulina,1,,
+SPEC-0014,Phoca vitulina,1,below,none,yes,Phoca vitulina,1,,
+SPEC-0014,Phoca vitulina,1,below,Denmark,none,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0014,Phoca vitulina,1,below,Denmark,yes,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0014,Phoca vitulina,1,above,none,none,Phoca vitulina,1,,
+SPEC-0014,Phoca vitulina,1,above,none,yes,Phoca vitulina,1,,
+SPEC-0014,Phoca vitulina,1,above,Denmark,none,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0014,Phoca vitulina,1,above,Denmark,yes,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0014,Phoca vitulina,1,side,none,none,Phoca vitulina,1,,
+SPEC-0014,Phoca vitulina,1,side,none,yes,Phoca vitulina,1,,
+SPEC-0014,Phoca vitulina,1,side,Denmark,none,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0014,Phoca vitulina,1,side,Denmark,yes,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0014,Phoca vitulina,1,below + above,none,none,Phoca vitulina,1,,
+SPEC-0014,Phoca vitulina,1,below + above,none,yes,Phoca vitulina,1,,
+SPEC-0014,Phoca vitulina,1,below + above,Denmark,none,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0014,Phoca vitulina,1,below + above,Denmark,yes,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0014,Phoca vitulina,1,below + side,none,none,Phoca vitulina,1,,
+SPEC-0014,Phoca vitulina,1,below + side,none,yes,Phoca vitulina,1,,
+SPEC-0014,Phoca vitulina,1,below + side,Denmark,none,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0014,Phoca vitulina,1,below + side,Denmark,yes,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0014,Phoca vitulina,1,above + side,none,none,Phoca vitulina,1,,
+SPEC-0014,Phoca vitulina,1,above + side,none,yes,Phoca vitulina,1,,
+SPEC-0014,Phoca vitulina,1,above + side,Denmark,none,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0014,Phoca vitulina,1,above + side,Denmark,yes,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0014,Phoca vitulina,1,below + above + side,none,none,Phoca vitulina,1,,
+SPEC-0014,Phoca vitulina,1,below + above + side,none,yes,Phoca vitulina,1,,
+SPEC-0014,Phoca vitulina,1,below + above + side,Denmark,none,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0014,Phoca vitulina,1,below + above + side,Denmark,yes,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0015,Phoca vitulina,1,below,none,none,Phoca vitulina,1,,
+SPEC-0015,Phoca vitulina,1,below,none,yes,Phoca vitulina,1,,
+SPEC-0015,Phoca vitulina,1,below,Denmark,none,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0015,Phoca vitulina,1,below,Denmark,yes,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0015,Phoca vitulina,1,above,none,none,Phoca vitulina,1,,
+SPEC-0015,Phoca vitulina,1,above,none,yes,Phoca vitulina,1,,
+SPEC-0015,Phoca vitulina,1,above,Denmark,none,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0015,Phoca vitulina,1,above,Denmark,yes,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0015,Phoca vitulina,1,side,none,none,Phoca vitulina,1,,
+SPEC-0015,Phoca vitulina,1,side,none,yes,Phoca vitulina,1,,
+SPEC-0015,Phoca vitulina,1,side,Denmark,none,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0015,Phoca vitulina,1,side,Denmark,yes,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0015,Phoca vitulina,1,below + above,none,none,Phoca vitulina,1,,
+SPEC-0015,Phoca vitulina,1,below + above,none,yes,Phoca vitulina,1,,
+SPEC-0015,Phoca vitulina,1,below + above,Denmark,none,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0015,Phoca vitulina,1,below + above,Denmark,yes,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0015,Phoca vitulina,1,below + side,none,none,Phoca vitulina,1,,
+SPEC-0015,Phoca vitulina,1,below + side,none,yes,Phoca vitulina,1,,
+SPEC-0015,Phoca vitulina,1,below + side,Denmark,none,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0015,Phoca vitulina,1,below + side,Denmark,yes,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0015,Phoca vitulina,1,above + side,none,none,Phoca vitulina,1,,
+SPEC-0015,Phoca vitulina,1,above + side,none,yes,Phoca vitulina,1,,
+SPEC-0015,Phoca vitulina,1,above + side,Denmark,none,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0015,Phoca vitulina,1,above + side,Denmark,yes,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0015,Phoca vitulina,1,below + above + side,none,none,Phoca vitulina,1,,
+SPEC-0015,Phoca vitulina,1,below + above + side,none,yes,Phoca vitulina,1,,
+SPEC-0015,Phoca vitulina,1,below + above + side,Denmark,none,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0015,Phoca vitulina,1,below + above + side,Denmark,yes,Phoca vitulina,1,species,Phoca vitulina
+SPEC-0016,Talpa europaea,1,below,none,none,Talpa europaea,1,,
+SPEC-0016,Talpa europaea,1,below,none,yes,Talpa europaea,1,,
+SPEC-0016,Talpa europaea,1,below,Denmark,none,Talpa europaea,1,species,Talpa europaea
+SPEC-0016,Talpa europaea,1,below,Denmark,yes,Talpa europaea,1,species,Talpa europaea
+SPEC-0016,Talpa europaea,1,above,none,none,Talpa europaea,1,,
+SPEC-0016,Talpa europaea,1,above,none,yes,Talpa europaea,1,,
+SPEC-0016,Talpa europaea,1,above,Denmark,none,Talpa europaea,1,species,Talpa europaea
+SPEC-0016,Talpa europaea,1,above,Denmark,yes,Talpa europaea,1,species,Talpa europaea
+SPEC-0016,Talpa europaea,1,side,none,none,Talpa europaea,1,,
+SPEC-0016,Talpa europaea,1,side,none,yes,Talpa europaea,1,,
+SPEC-0016,Talpa europaea,1,side,Denmark,none,Talpa europaea,1,species,Talpa europaea
+SPEC-0016,Talpa europaea,1,side,Denmark,yes,Talpa europaea,1,species,Talpa europaea
+SPEC-0016,Talpa europaea,1,below + above,none,none,Talpa europaea,1,,
+SPEC-0016,Talpa europaea,1,below + above,none,yes,Talpa europaea,1,,
+SPEC-0016,Talpa europaea,1,below + above,Denmark,none,Talpa europaea,1,species,Talpa europaea
+SPEC-0016,Talpa europaea,1,below + above,Denmark,yes,Talpa europaea,1,species,Talpa europaea
+SPEC-0016,Talpa europaea,1,below + side,none,none,Talpa europaea,1,,
+SPEC-0016,Talpa europaea,1,below + side,none,yes,Talpa europaea,1,,
+SPEC-0016,Talpa europaea,1,below + side,Denmark,none,Talpa europaea,1,species,Talpa europaea
+SPEC-0016,Talpa europaea,1,below + side,Denmark,yes,Talpa europaea,1,species,Talpa europaea
+SPEC-0016,Talpa europaea,1,above + side,none,none,Talpa europaea,1,,
+SPEC-0016,Talpa europaea,1,above + side,none,yes,Talpa europaea,1,,
+SPEC-0016,Talpa europaea,1,above + side,Denmark,none,Talpa europaea,1,species,Talpa europaea
+SPEC-0016,Talpa europaea,1,above + side,Denmark,yes,Talpa europaea,1,species,Talpa europaea
+SPEC-0016,Talpa europaea,1,below + above + side,none,none,Talpa europaea,1,,
+SPEC-0016,Talpa europaea,1,below + above + side,none,yes,Talpa europaea,1,,
+SPEC-0016,Talpa europaea,1,below + above + side,Denmark,none,Talpa europaea,1,species,Talpa europaea
+SPEC-0016,Talpa europaea,1,below + above + side,Denmark,yes,Talpa europaea,1,species,Talpa europaea
+SPEC-0018,Vulpes vulpes,1,below,none,none,Vulpes vulpes,1,,
+SPEC-0018,Vulpes vulpes,1,below,none,yes,Vulpes vulpes,1,,
+SPEC-0018,Vulpes vulpes,1,below,Denmark,none,Vulpes vulpes,1,species,Vulpes vulpes
+SPEC-0018,Vulpes vulpes,1,below,Denmark,yes,Vulpes vulpes,1,species,Vulpes vulpes
+SPEC-0018,Vulpes vulpes,1,above,none,none,Vulpes vulpes,1,,
+SPEC-0018,Vulpes vulpes,1,above,none,yes,Vulpes vulpes,1,,
+SPEC-0018,Vulpes vulpes,1,above,Denmark,none,Vulpes vulpes,1,species,Vulpes vulpes
+SPEC-0018,Vulpes vulpes,1,above,Denmark,yes,Vulpes vulpes,1,species,Vulpes vulpes
+SPEC-0018,Vulpes vulpes,1,side,none,none,Vulpes vulpes,1,,
+SPEC-0018,Vulpes vulpes,1,side,none,yes,Vulpes vulpes,1,,
+SPEC-0018,Vulpes vulpes,1,side,Denmark,none,Vulpes vulpes,1,species,Vulpes vulpes
+SPEC-0018,Vulpes vulpes,1,side,Denmark,yes,Vulpes vulpes,1,species,Vulpes vulpes
+SPEC-0018,Vulpes vulpes,1,below + above,none,none,Vulpes vulpes,1,,
+SPEC-0018,Vulpes vulpes,1,below + above,none,yes,Vulpes vulpes,1,,
+SPEC-0018,Vulpes vulpes,1,below + above,Denmark,none,Vulpes vulpes,1,species,Vulpes vulpes
+SPEC-0018,Vulpes vulpes,1,below + above,Denmark,yes,Vulpes vulpes,1,species,Vulpes vulpes
+SPEC-0018,Vulpes vulpes,1,below + side,none,none,Vulpes vulpes,1,,
+SPEC-0018,Vulpes vulpes,1,below + side,none,yes,Vulpes vulpes,1,,
+SPEC-0018,Vulpes vulpes,1,below + side,Denmark,none,Vulpes vulpes,1,species,Vulpes vulpes
+SPEC-0018,Vulpes vulpes,1,below + side,Denmark,yes,Vulpes vulpes,1,species,Vulpes vulpes
+SPEC-0018,Vulpes vulpes,1,above + side,none,none,Vulpes vulpes,1,,
+SPEC-0018,Vulpes vulpes,1,above + side,none,yes,Vulpes vulpes,1,,
+SPEC-0018,Vulpes vulpes,1,above + side,Denmark,none,Vulpes vulpes,1,species,Vulpes vulpes
+SPEC-0018,Vulpes vulpes,1,above + side,Denmark,yes,Vulpes vulpes,1,species,Vulpes vulpes
+SPEC-0018,Vulpes vulpes,1,below + above + side,none,none,Vulpes vulpes,1,,
+SPEC-0018,Vulpes vulpes,1,below + above + side,none,yes,Vulpes vulpes,1,,
+SPEC-0018,Vulpes vulpes,1,below + above + side,Denmark,none,Vulpes vulpes,1,species,Vulpes vulpes
+SPEC-0018,Vulpes vulpes,1,below + above + side,Denmark,yes,Vulpes vulpes,1,species,Vulpes vulpes
+SPEC-0001,Nyctereutes procyonoides,1,below,none,none,Vulpes vulpes,0,,
+SPEC-0001,Nyctereutes procyonoides,1,below,none,yes,Vulpes vulpes,0,,
+SPEC-0001,Nyctereutes procyonoides,1,below,Denmark,none,Vulpes vulpes,0,species,Vulpes vulpes
+SPEC-0001,Nyctereutes procyonoides,1,below,Denmark,yes,Vulpes vulpes,0,family,dogs
+SPEC-0001,Nyctereutes procyonoides,1,above,none,none,Nyctereutes procyonoides,1,,
+SPEC-0001,Nyctereutes procyonoides,1,above,none,yes,Nyctereutes procyonoides,1,,
+SPEC-0001,Nyctereutes procyonoides,1,above,Denmark,none,Nyctereutes procyonoides,1,species,Nyctereutes procyonoides
+SPEC-0001,Nyctereutes procyonoides,1,above,Denmark,yes,Nyctereutes procyonoides,1,species,Nyctereutes procyonoides
+SPEC-0001,Nyctereutes procyonoides,1,side,none,none,Nyctereutes procyonoides,1,,
+SPEC-0001,Nyctereutes procyonoides,1,side,none,yes,Nyctereutes procyonoides,1,,
+SPEC-0001,Nyctereutes procyonoides,1,side,Denmark,none,Nyctereutes procyonoides,1,species,Nyctereutes procyonoides
+SPEC-0001,Nyctereutes procyonoides,1,side,Denmark,yes,Nyctereutes procyonoides,1,species,Nyctereutes procyonoides
+SPEC-0001,Nyctereutes procyonoides,1,below + above,none,none,Nyctereutes procyonoides,1,,
+SPEC-0001,Nyctereutes procyonoides,1,below + above,none,yes,Nyctereutes procyonoides,1,,
+SPEC-0001,Nyctereutes procyonoides,1,below + above,Denmark,none,Nyctereutes procyonoides,1,family,dogs
+SPEC-0001,Nyctereutes procyonoides,1,below + above,Denmark,yes,Nyctereutes procyonoides,1,family,dogs
+SPEC-0001,Nyctereutes procyonoides,1,below + side,none,none,Nyctereutes procyonoides,1,,
+SPEC-0001,Nyctereutes procyonoides,1,below + side,none,yes,Nyctereutes procyonoides,1,,
+SPEC-0001,Nyctereutes procyonoides,1,below + side,Denmark,none,Nyctereutes procyonoides,1,family,dogs
+SPEC-0001,Nyctereutes procyonoides,1,below + side,Denmark,yes,Nyctereutes procyonoides,1,species,Nyctereutes procyonoides
+SPEC-0001,Nyctereutes procyonoides,1,above + side,none,none,Nyctereutes procyonoides,1,,
+SPEC-0001,Nyctereutes procyonoides,1,above + side,none,yes,Nyctereutes procyonoides,1,,
+SPEC-0001,Nyctereutes procyonoides,1,above + side,Denmark,none,Nyctereutes procyonoides,1,species,Nyctereutes procyonoides
+SPEC-0001,Nyctereutes procyonoides,1,above + side,Denmark,yes,Nyctereutes procyonoides,1,species,Nyctereutes procyonoides
+SPEC-0001,Nyctereutes procyonoides,1,below + above + side,none,none,Nyctereutes procyonoides,1,,
+SPEC-0001,Nyctereutes procyonoides,1,below + above + side,none,yes,Nyctereutes procyonoides,1,,
+SPEC-0001,Nyctereutes procyonoides,1,below + above + side,Denmark,none,Nyctereutes procyonoides,1,species,Nyctereutes procyonoides
+SPEC-0001,Nyctereutes procyonoides,1,below + above + side,Denmark,yes,Nyctereutes procyonoides,1,species,Nyctereutes procyonoides
+SPEC-0020,Nyctereutes procyonoides,1,below,none,none,Nyctereutes procyonoides,1,,
+SPEC-0020,Nyctereutes procyonoides,1,below,none,yes,Nyctereutes procyonoides,1,,
+SPEC-0020,Nyctereutes procyonoides,1,below,Denmark,none,Vulpes vulpes,0,family,dogs
+SPEC-0020,Nyctereutes procyonoides,1,below,Denmark,yes,Nyctereutes procyonoides,1,family,dogs
+SPEC-0020,Nyctereutes procyonoides,1,above,none,none,Nyctereutes procyonoides,1,,
+SPEC-0020,Nyctereutes procyonoides,1,above,none,yes,Nyctereutes procyonoides,1,,
+SPEC-0020,Nyctereutes procyonoides,1,above,Denmark,none,Nyctereutes procyonoides,1,species,Nyctereutes procyonoides
+SPEC-0020,Nyctereutes procyonoides,1,above,Denmark,yes,Nyctereutes procyonoides,1,species,Nyctereutes procyonoides
+SPEC-0020,Nyctereutes procyonoides,1,side,none,none,Nyctereutes procyonoides,1,,
+SPEC-0020,Nyctereutes procyonoides,1,side,none,yes,Nyctereutes procyonoides,1,,
+SPEC-0020,Nyctereutes procyonoides,1,side,Denmark,none,Nyctereutes procyonoides,1,species,Nyctereutes procyonoides
+SPEC-0020,Nyctereutes procyonoides,1,side,Denmark,yes,Nyctereutes procyonoides,1,species,Nyctereutes procyonoides
+SPEC-0020,Nyctereutes procyonoides,1,below + above,none,none,Nyctereutes procyonoides,1,,
+SPEC-0020,Nyctereutes procyonoides,1,below + above,none,yes,Nyctereutes procyonoides,1,,
+SPEC-0020,Nyctereutes procyonoides,1,below + above,Denmark,none,Nyctereutes procyonoides,1,species,Nyctereutes procyonoides
+SPEC-0020,Nyctereutes procyonoides,1,below + above,Denmark,yes,Nyctereutes procyonoides,1,species,Nyctereutes procyonoides
+SPEC-0020,Nyctereutes procyonoides,1,below + side,none,none,Nyctereutes procyonoides,1,,
+SPEC-0020,Nyctereutes procyonoides,1,below + side,none,yes,Nyctereutes procyonoides,1,,
+SPEC-0020,Nyctereutes procyonoides,1,below + side,Denmark,none,Nyctereutes procyonoides,1,species,Nyctereutes procyonoides
+SPEC-0020,Nyctereutes procyonoides,1,below + side,Denmark,yes,Nyctereutes procyonoides,1,species,Nyctereutes procyonoides
+SPEC-0020,Nyctereutes procyonoides,1,above + side,none,none,Nyctereutes procyonoides,1,,
+SPEC-0020,Nyctereutes procyonoides,1,above + side,none,yes,Nyctereutes procyonoides,1,,
+SPEC-0020,Nyctereutes procyonoides,1,above + side,Denmark,none,Nyctereutes procyonoides,1,species,Nyctereutes procyonoides
+SPEC-0020,Nyctereutes procyonoides,1,above + side,Denmark,yes,Nyctereutes procyonoides,1,species,Nyctereutes procyonoides
+SPEC-0020,Nyctereutes procyonoides,1,below + above + side,none,none,Nyctereutes procyonoides,1,,
+SPEC-0020,Nyctereutes procyonoides,1,below + above + side,none,yes,Nyctereutes procyonoides,1,,
+SPEC-0020,Nyctereutes procyonoides,1,below + above + side,Denmark,none,Nyctereutes procyonoides,1,species,Nyctereutes procyonoides
+SPEC-0020,Nyctereutes procyonoides,1,below + above + side,Denmark,yes,Nyctereutes procyonoides,1,species,Nyctereutes procyonoides
+SPEC-0019,Phocoena phocoena,1,below,none,none,Alces alces,0,,
+SPEC-0019,Phocoena phocoena,1,below,none,yes,Ovis aries,0,,
+SPEC-0019,Phocoena phocoena,1,below,Denmark,none,Phocoena phocoena,1,species,Phocoena phocoena
+SPEC-0019,Phocoena phocoena,1,below,Denmark,yes,Phocoena phocoena,1,species,Phocoena phocoena
+SPEC-0019,Phocoena phocoena,1,above,none,none,Ovis aries,0,,
+SPEC-0019,Phocoena phocoena,1,above,none,yes,Ovis aries,0,,
+SPEC-0019,Phocoena phocoena,1,above,Denmark,none,Phocoena phocoena,1,species,Phocoena phocoena
+SPEC-0019,Phocoena phocoena,1,above,Denmark,yes,Phocoena phocoena,1,species,Phocoena phocoena
+SPEC-0019,Phocoena phocoena,1,side,none,none,Alces alces,0,,
+SPEC-0019,Phocoena phocoena,1,side,none,yes,Halichoerus grypus,0,,
+SPEC-0019,Phocoena phocoena,1,side,Denmark,none,Phocoena phocoena,1,family,dolphins
+SPEC-0019,Phocoena phocoena,1,side,Denmark,yes,Phocoena phocoena,1,unsure,
+SPEC-0019,Phocoena phocoena,1,below + above,none,none,Ovis aries,0,,
+SPEC-0019,Phocoena phocoena,1,below + above,none,yes,Ovis aries,0,,
+SPEC-0019,Phocoena phocoena,1,below + above,Denmark,none,Phocoena phocoena,1,species,Phocoena phocoena
+SPEC-0019,Phocoena phocoena,1,below + above,Denmark,yes,Phocoena phocoena,1,species,Phocoena phocoena
+SPEC-0019,Phocoena phocoena,1,below + side,none,none,Alces alces,0,,
+SPEC-0019,Phocoena phocoena,1,below + side,none,yes,Ovis aries,0,,
+SPEC-0019,Phocoena phocoena,1,below + side,Denmark,none,Phocoena phocoena,1,species,Phocoena phocoena
+SPEC-0019,Phocoena phocoena,1,below + side,Denmark,yes,Phocoena phocoena,1,species,Phocoena phocoena
+SPEC-0019,Phocoena phocoena,1,above + side,none,none,Alces alces,0,,
+SPEC-0019,Phocoena phocoena,1,above + side,none,yes,Ovis aries,0,,
+SPEC-0019,Phocoena phocoena,1,above + side,Denmark,none,Phocoena phocoena,1,species,Phocoena phocoena
+SPEC-0019,Phocoena phocoena,1,above + side,Denmark,yes,Phocoena phocoena,1,species,Phocoena phocoena
+SPEC-0019,Phocoena phocoena,1,below + above + side,none,none,Alces alces,0,,
+SPEC-0019,Phocoena phocoena,1,below + above + side,none,yes,Ovis aries,0,,
+SPEC-0019,Phocoena phocoena,1,below + above + side,Denmark,none,Phocoena phocoena,1,species,Phocoena phocoena
+SPEC-0019,Phocoena phocoena,1,below + above + side,Denmark,yes,Phocoena phocoena,1,species,Phocoena phocoena
+SPEC-0002,Alca torda,0,below,none,none,Alces alces,0,,
+SPEC-0002,Alca torda,0,below,none,yes,Martes martes,0,,
+SPEC-0002,Alca torda,0,below,Denmark,none,Pontoporia blainvillei,0,unsure,
+SPEC-0002,Alca torda,0,below,Denmark,yes,Lepus europaeus,0,unsure,
+SPEC-0002,Alca torda,0,above,none,none,Alces alces,0,,
+SPEC-0002,Alca torda,0,above,none,yes,Oryctolagus cuniculus,0,,
+SPEC-0002,Alca torda,0,above,Denmark,none,Alces alces,0,unsure,
+SPEC-0002,Alca torda,0,above,Denmark,yes,Lepus europaeus,0,unsure,
+SPEC-0002,Alca torda,0,side,none,none,Erinaceus europaeus,0,,
+SPEC-0002,Alca torda,0,side,none,yes,Oryctolagus cuniculus,0,,
+SPEC-0002,Alca torda,0,side,Denmark,none,Phoca vitulina,0,unsure,
+SPEC-0002,Alca torda,0,side,Denmark,yes,Lepus europaeus,0,unsure,
+SPEC-0002,Alca torda,0,below + above,none,none,Alces alces,0,,
+SPEC-0002,Alca torda,0,below + above,none,yes,Lepus europaeus,0,,
+SPEC-0002,Alca torda,0,below + above,Denmark,none,Pontoporia blainvillei,0,unsure,
+SPEC-0002,Alca torda,0,below + above,Denmark,yes,Lepus europaeus,0,unsure,
+SPEC-0002,Alca torda,0,below + side,none,none,Alces alces,0,,
+SPEC-0002,Alca torda,0,below + side,none,yes,Lepus europaeus,0,,
+SPEC-0002,Alca torda,0,below + side,Denmark,none,Pontoporia blainvillei,0,unsure,
+SPEC-0002,Alca torda,0,below + side,Denmark,yes,Lepus europaeus,0,unsure,
+SPEC-0002,Alca torda,0,above + side,none,none,Alces alces,0,,
+SPEC-0002,Alca torda,0,above + side,none,yes,Oryctolagus cuniculus,0,,
+SPEC-0002,Alca torda,0,above + side,Denmark,none,Tachyglossus aculeatus,0,unsure,
+SPEC-0002,Alca torda,0,above + side,Denmark,yes,Lepus europaeus,0,unsure,
+SPEC-0002,Alca torda,0,below + above + side,none,none,Alces alces,0,,
+SPEC-0002,Alca torda,0,below + above + side,none,yes,Lepus europaeus,0,,
+SPEC-0002,Alca torda,0,below + above + side,Denmark,none,Pontoporia blainvillei,0,unsure,
+SPEC-0002,Alca torda,0,below + above + side,Denmark,yes,Tachyglossus aculeatus,0,unsure,
+SPEC-0004,Gavia sp.,0,below,none,none,Alces alces,0,,
+SPEC-0004,Gavia sp.,0,below,none,yes,Lutra lutra,0,,
+SPEC-0004,Gavia sp.,0,below,Denmark,none,Pontoporia blainvillei,0,unsure,
+SPEC-0004,Gavia sp.,0,below,Denmark,yes,Pontoporia blainvillei,0,unsure,
+SPEC-0004,Gavia sp.,0,above,none,none,Alces alces,0,,
+SPEC-0004,Gavia sp.,0,above,none,yes,Lutra lutra,0,,
+SPEC-0004,Gavia sp.,0,above,Denmark,none,Pontoporia blainvillei,0,unsure,
+SPEC-0004,Gavia sp.,0,above,Denmark,yes,Pontoporia blainvillei,0,unsure,
+SPEC-0004,Gavia sp.,0,side,none,none,Pipistrellus pipistrellus,0,,
+SPEC-0004,Gavia sp.,0,side,none,yes,Lutra lutra,0,,
+SPEC-0004,Gavia sp.,0,side,Denmark,none,Delphinus delphis,0,unsure,
+SPEC-0004,Gavia sp.,0,side,Denmark,yes,Pontoporia blainvillei,0,unsure,
+SPEC-0004,Gavia sp.,0,below + above,none,none,Alces alces,0,,
+SPEC-0004,Gavia sp.,0,below + above,none,yes,Lutra lutra,0,,
+SPEC-0004,Gavia sp.,0,below + above,Denmark,none,Pontoporia blainvillei,0,species,Pontoporia blainvillei
+SPEC-0004,Gavia sp.,0,below + above,Denmark,yes,Pontoporia blainvillei,0,species,Pontoporia blainvillei
+SPEC-0004,Gavia sp.,0,below + side,none,none,Alces alces,0,,
+SPEC-0004,Gavia sp.,0,below + side,none,yes,Lutra lutra,0,,
+SPEC-0004,Gavia sp.,0,below + side,Denmark,none,Pontoporia blainvillei,0,unsure,
+SPEC-0004,Gavia sp.,0,below + side,Denmark,yes,Pontoporia blainvillei,0,species,Pontoporia blainvillei
+SPEC-0004,Gavia sp.,0,above + side,none,none,Alces alces,0,,
+SPEC-0004,Gavia sp.,0,above + side,none,yes,Lutra lutra,0,,
+SPEC-0004,Gavia sp.,0,above + side,Denmark,none,Pontoporia blainvillei,0,unsure,
+SPEC-0004,Gavia sp.,0,above + side,Denmark,yes,Pontoporia blainvillei,0,family,Pontoporiidae
+SPEC-0004,Gavia sp.,0,below + above + side,none,none,Alces alces,0,,
+SPEC-0004,Gavia sp.,0,below + above + side,none,yes,Lutra lutra,0,,
+SPEC-0004,Gavia sp.,0,below + above + side,Denmark,none,Pontoporia blainvillei,0,species,Pontoporia blainvillei
+SPEC-0004,Gavia sp.,0,below + above + side,Denmark,yes,Pontoporia blainvillei,0,species,Pontoporia blainvillei
+SPEC-0005,Haematopus ostralegus,0,below,none,none,Pipistrellus pipistrellus,0,,
+SPEC-0005,Haematopus ostralegus,0,below,none,yes,Lepus europaeus,0,,
+SPEC-0005,Haematopus ostralegus,0,below,Denmark,none,Pontoporia blainvillei,0,unsure,
+SPEC-0005,Haematopus ostralegus,0,below,Denmark,yes,Pontoporia blainvillei,0,unsure,
+SPEC-0005,Haematopus ostralegus,0,above,none,none,Alces alces,0,,
+SPEC-0005,Haematopus ostralegus,0,above,none,yes,Lepus europaeus,0,,
+SPEC-0005,Haematopus ostralegus,0,above,Denmark,none,Pontoporia blainvillei,0,unsure,
+SPEC-0005,Haematopus ostralegus,0,above,Denmark,yes,Pontoporia blainvillei,0,unsure,
+SPEC-0005,Haematopus ostralegus,0,side,none,none,Alces alces,0,,
+SPEC-0005,Haematopus ostralegus,0,side,none,yes,Lutra lutra,0,,
+SPEC-0005,Haematopus ostralegus,0,side,Denmark,none,Sousa chinensis,0,family,dolphins
+SPEC-0005,Haematopus ostralegus,0,side,Denmark,yes,Pontoporia blainvillei,0,unsure,
+SPEC-0005,Haematopus ostralegus,0,below + above,none,none,Pipistrellus pipistrellus,0,,
+SPEC-0005,Haematopus ostralegus,0,below + above,none,yes,Lepus europaeus,0,,
+SPEC-0005,Haematopus ostralegus,0,below + above,Denmark,none,Pontoporia blainvillei,0,species,Pontoporia blainvillei
+SPEC-0005,Haematopus ostralegus,0,below + above,Denmark,yes,Pontoporia blainvillei,0,species,Pontoporia blainvillei
+SPEC-0005,Haematopus ostralegus,0,below + side,none,none,Pipistrellus pipistrellus,0,,
+SPEC-0005,Haematopus ostralegus,0,below + side,none,yes,Lepus europaeus,0,,
+SPEC-0005,Haematopus ostralegus,0,below + side,Denmark,none,Pontoporia blainvillei,0,unsure,
+SPEC-0005,Haematopus ostralegus,0,below + side,Denmark,yes,Pontoporia blainvillei,0,species,Pontoporia blainvillei
+SPEC-0005,Haematopus ostralegus,0,above + side,none,none,Alces alces,0,,
+SPEC-0005,Haematopus ostralegus,0,above + side,none,yes,Lepus europaeus,0,,
+SPEC-0005,Haematopus ostralegus,0,above + side,Denmark,none,Pontoporia blainvillei,0,unsure,
+SPEC-0005,Haematopus ostralegus,0,above + side,Denmark,yes,Pontoporia blainvillei,0,species,Pontoporia blainvillei
+SPEC-0005,Haematopus ostralegus,0,below + above + side,none,none,Alces alces,0,,
+SPEC-0005,Haematopus ostralegus,0,below + above + side,none,yes,Lepus europaeus,0,,
+SPEC-0005,Haematopus ostralegus,0,below + above + side,Denmark,none,Pontoporia blainvillei,0,species,Pontoporia blainvillei
+SPEC-0005,Haematopus ostralegus,0,below + above + side,Denmark,yes,Pontoporia blainvillei,0,species,Pontoporia blainvillei
+SPEC-0006,Larus sp.,0,below,none,none,Alces alces,0,,
+SPEC-0006,Larus sp.,0,below,none,yes,Lepus europaeus,0,,
+SPEC-0006,Larus sp.,0,below,Denmark,none,Pontoporia blainvillei,0,unsure,
+SPEC-0006,Larus sp.,0,below,Denmark,yes,Pontoporia blainvillei,0,unsure,
+SPEC-0006,Larus sp.,0,above,none,none,Alces alces,0,,
+SPEC-0006,Larus sp.,0,above,none,yes,Lepus europaeus,0,,
+SPEC-0006,Larus sp.,0,above,Denmark,none,Delphinus delphis,0,unsure,
+SPEC-0006,Larus sp.,0,above,Denmark,yes,Tachyglossus aculeatus,0,unsure,
+SPEC-0006,Larus sp.,0,side,none,none,Alces alces,0,,
+SPEC-0006,Larus sp.,0,side,none,yes,Lepus europaeus,0,,
+SPEC-0006,Larus sp.,0,side,Denmark,none,Sousa chinensis,0,unsure,
+SPEC-0006,Larus sp.,0,side,Denmark,yes,Lepus europaeus,0,unsure,
+SPEC-0006,Larus sp.,0,below + above,none,none,Alces alces,0,,
+SPEC-0006,Larus sp.,0,below + above,none,yes,Lepus europaeus,0,,
+SPEC-0006,Larus sp.,0,below + above,Denmark,none,Pontoporia blainvillei,0,unsure,
+SPEC-0006,Larus sp.,0,below + above,Denmark,yes,Pontoporia blainvillei,0,unsure,
+SPEC-0006,Larus sp.,0,below + side,none,none,Alces alces,0,,
+SPEC-0006,Larus sp.,0,below + side,none,yes,Lepus europaeus,0,,
+SPEC-0006,Larus sp.,0,below + side,Denmark,none,Sousa chinensis,0,unsure,
+SPEC-0006,Larus sp.,0,below + side,Denmark,yes,Pontoporia blainvillei,0,unsure,
+SPEC-0006,Larus sp.,0,above + side,none,none,Alces alces,0,,
+SPEC-0006,Larus sp.,0,above + side,none,yes,Lepus europaeus,0,,
+SPEC-0006,Larus sp.,0,above + side,Denmark,none,Sousa chinensis,0,unsure,
+SPEC-0006,Larus sp.,0,above + side,Denmark,yes,Tachyglossus aculeatus,0,unsure,
+SPEC-0006,Larus sp.,0,below + above + side,none,none,Alces alces,0,,
+SPEC-0006,Larus sp.,0,below + above + side,none,yes,Lepus europaeus,0,,
+SPEC-0006,Larus sp.,0,below + above + side,Denmark,none,Pontoporia blainvillei,0,family,dolphins
+SPEC-0006,Larus sp.,0,below + above + side,Denmark,yes,Pontoporia blainvillei,0,unsure,
+SPEC-0011,Morus bassanus,0,below,none,none,Alces alces,0,,
+SPEC-0011,Morus bassanus,0,below,none,yes,Capreolus capreolus,0,,
+SPEC-0011,Morus bassanus,0,below,Denmark,none,Pontoporia blainvillei,0,unsure,
+SPEC-0011,Morus bassanus,0,below,Denmark,yes,Pontoporia blainvillei,0,species,Pontoporia blainvillei
+SPEC-0011,Morus bassanus,0,above,none,none,Pipistrellus pipistrellus,0,,
+SPEC-0011,Morus bassanus,0,above,none,yes,Castor fiber,0,,
+SPEC-0011,Morus bassanus,0,above,Denmark,none,Pontoporia blainvillei,0,unsure,
+SPEC-0011,Morus bassanus,0,above,Denmark,yes,Pontoporia blainvillei,0,species,Pontoporia blainvillei
+SPEC-0011,Morus bassanus,0,side,none,none,Erinaceus europaeus,0,,
+SPEC-0011,Morus bassanus,0,side,none,yes,Capreolus capreolus,0,,
+SPEC-0011,Morus bassanus,0,side,Denmark,none,Delphinus delphis,0,family,dolphins
+SPEC-0011,Morus bassanus,0,side,Denmark,yes,Delphinus delphis,0,family,dolphins
+SPEC-0011,Morus bassanus,0,below + above,none,none,Alces alces,0,,
+SPEC-0011,Morus bassanus,0,below + above,none,yes,Castor fiber,0,,
+SPEC-0011,Morus bassanus,0,below + above,Denmark,none,Pontoporia blainvillei,0,species,Pontoporia blainvillei
+SPEC-0011,Morus bassanus,0,below + above,Denmark,yes,Pontoporia blainvillei,0,species,Pontoporia blainvillei
+SPEC-0011,Morus bassanus,0,below + side,none,none,Alces alces,0,,
+SPEC-0011,Morus bassanus,0,below + side,none,yes,Capreolus capreolus,0,,
+SPEC-0011,Morus bassanus,0,below + side,Denmark,none,Delphinus delphis,0,family,dolphins
+SPEC-0011,Morus bassanus,0,below + side,Denmark,yes,Pontoporia blainvillei,0,species,Pontoporia blainvillei
+SPEC-0011,Morus bassanus,0,above + side,none,none,Pipistrellus pipistrellus,0,,
+SPEC-0011,Morus bassanus,0,above + side,none,yes,Capreolus capreolus,0,,
+SPEC-0011,Morus bassanus,0,above + side,Denmark,none,Delphinus delphis,0,family,dolphins
+SPEC-0011,Morus bassanus,0,above + side,Denmark,yes,Pontoporia blainvillei,0,unsure,
+SPEC-0011,Morus bassanus,0,below + above + side,none,none,Alces alces,0,,
+SPEC-0011,Morus bassanus,0,below + above + side,none,yes,Capreolus capreolus,0,,
+SPEC-0011,Morus bassanus,0,below + above + side,Denmark,none,Pontoporia blainvillei,0,unsure,
+SPEC-0011,Morus bassanus,0,below + above + side,Denmark,yes,Pontoporia blainvillei,0,species,Pontoporia blainvillei
+SPEC-0017,Uria aalge,0,below,none,none,Alces alces,0,,
+SPEC-0017,Uria aalge,0,below,none,yes,Lutra lutra,0,,
+SPEC-0017,Uria aalge,0,below,Denmark,none,Pontoporia blainvillei,0,unsure,
+SPEC-0017,Uria aalge,0,below,Denmark,yes,Pontoporia blainvillei,0,unsure,
+SPEC-0017,Uria aalge,0,above,none,none,Alces alces,0,,
+SPEC-0017,Uria aalge,0,above,none,yes,Lepus europaeus,0,,
+SPEC-0017,Uria aalge,0,above,Denmark,none,Alces alces,0,unsure,
+SPEC-0017,Uria aalge,0,above,Denmark,yes,Tachyglossus aculeatus,0,unsure,
+SPEC-0017,Uria aalge,0,side,none,none,Erinaceus europaeus,0,,
+SPEC-0017,Uria aalge,0,side,none,yes,Lutra lutra,0,,
+SPEC-0017,Uria aalge,0,side,Denmark,none,Delphinus delphis,0,unsure,
+SPEC-0017,Uria aalge,0,side,Denmark,yes,Tachyglossus aculeatus,0,unsure,
+SPEC-0017,Uria aalge,0,below + above,none,none,Alces alces,0,,
+SPEC-0017,Uria aalge,0,below + above,none,yes,Lepus europaeus,0,,
+SPEC-0017,Uria aalge,0,below + above,Denmark,none,Pontoporia blainvillei,0,species,Pontoporia blainvillei
+SPEC-0017,Uria aalge,0,below + above,Denmark,yes,Pontoporia blainvillei,0,unsure,
+SPEC-0017,Uria aalge,0,below + side,none,none,Alces alces,0,,
+SPEC-0017,Uria aalge,0,below + side,none,yes,Lutra lutra,0,,
+SPEC-0017,Uria aalge,0,below + side,Denmark,none,Pontoporia blainvillei,0,unsure,
+SPEC-0017,Uria aalge,0,below + side,Denmark,yes,Pontoporia blainvillei,0,unsure,
+SPEC-0017,Uria aalge,0,above + side,none,none,Alces alces,0,,
+SPEC-0017,Uria aalge,0,above + side,none,yes,Lepus europaeus,0,,
+SPEC-0017,Uria aalge,0,above + side,Denmark,none,Pontoporia blainvillei,0,unsure,
+SPEC-0017,Uria aalge,0,above + side,Denmark,yes,Tachyglossus aculeatus,0,species,Tachyglossus aculeatus
+SPEC-0017,Uria aalge,0,below + above + side,none,none,Alces alces,0,,
+SPEC-0017,Uria aalge,0,below + above + side,none,yes,Lutra lutra,0,,
+SPEC-0017,Uria aalge,0,below + above + side,Denmark,none,Pontoporia blainvillei,0,species,Pontoporia blainvillei
+SPEC-0017,Uria aalge,0,below + above + side,Denmark,yes,Pontoporia blainvillei,0,unsure,

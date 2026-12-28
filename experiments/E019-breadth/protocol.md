@@ -97,3 +97,24 @@ Four species make up a third, North American otter, collared peccary, grey fox a
 E017 had left them out for that reason. They do not teach while progress is measured, and join only in the version that is shipped. So development sees 2,868 new finds and the shipped version more than twice as many, and the gain on development is a lower bound.
 
 **Practice run of the eyes, 28 December, 14:51.** 1,500 photographs, 129 tested finds, only to see that everything works. DINOv3 gave nothing but broken numbers in half precision and now runs in full. Its huge version and the sharper pictures are dropped to save hours. The scores of so few finds decide nothing.
+
+**The owner's skulls, 28 December, 16:02.** 14 mammal skulls in 42 single photographs, all from Denmark, with the shipped code. The place and the length do what development said. [Every answer](../../results/E019/own.csv)
+
+| Right first name | One photograph, of 42 | Two or three together, of 56 |
+| --- | ---: | ---: |
+| Photograph alone, 33 names | 32 | 45 |
+| With the length | 34 | 48 |
+| With Denmark, 772 names | 37 | 52 |
+| With both | 39 | 55 |
+
+- With both it says a species for 35 of the 42 and is right each time. For six it stops at genus or family, which are right too, and once it says nothing. With several photographs it is right for 49 of 50 species. The stone marten from above and the side is still called pine marten.
+- **Birds are not refused well enough.** Six bird skulls were tried although the tool only knows mammals. A single photograph is mostly answered with "unsure", 15 of 18. Several together are taken for a dolphin with a long beak or an echidna in 11 of 24. Adding photographs up makes a wrong answer sure of itself too.
+- No setting was changed after this. The skulls stay a private test.
+
+**Blair's pictures, looked at 28 December, 16:04.** 14,467 photographs of 160 skulls and 8,740 renderings of 95 other skulls, 16 species of carnivores each. All 96 random photographs show one whole skull on a dark turntable with a name that fits, and so do all 96 renderings.
+Ground and light are the same for all sixteen, so they say nothing about the species among these, but everything against species that are not there. They were taken at three heights and in 18 directions, so the side is known from the file name.
+
+**Rule for them, written before any was described.** Only the naming step learns, so graphics cards are needed for minutes. Two questions.
+
+1. *Do scans replace finds?* gap-grey never saw a find of a fox. Its naming step gets the photographs, the renderings on even ground or the renderings on the grounds of finds, of all sixteen species at once. Renderings are worth a large search if they bring at least 20 more of the 188 fox finds back, and more than the photographs do.
+2. *Do they help thin names?* With the development pair and after the left-out finds were added. They teach if the finds of the sixteen species gain at least 2 points together and no other rule above is broken.

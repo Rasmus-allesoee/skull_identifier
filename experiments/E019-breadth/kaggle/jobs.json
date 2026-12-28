@@ -487,5 +487,23 @@
     }
    }
   }
+ },
+ "blair-keep": {
+  "machine": "cpu",
+  "hours": 4,
+  "script": "blair.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py"
+  ],
+  "datasets": [],
+  "settings": {
+   "files": [
+    "photos.zip",
+    "renders_split2.zip"
+   ],
+   "keep": true,
+   "long": 800
+  }
  }
 }
