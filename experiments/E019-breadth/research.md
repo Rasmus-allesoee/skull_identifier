@@ -5,7 +5,7 @@ was made up by the computer, so real ones come next. For the picture itself the 
 
 [Every source](../../results/E019/sources.csv) · [Mistakes](../../results/E019/mistakes.csv) · [Place and length](../../results/E019/evidence.csv) · [Stopping at genus](../../results/E019/ranks.csv) · [Script](mistakes.py) · [Scope](audit.md)
 
-Written on 28 December 2026. 72 sources, 40 of them from 2026. For 37 we worked from the full text and for 22 from the abstract. The rest are pages, registers, search summaries or our own counts. The column `read` says which.
+Written on 28 December 2026. 81 sources, 47 of them from 2026. For 40 we worked from the full text and for about 20 from the abstract. The rest are pages, registers, search summaries or our own counts. The column `read` says which.
 
 ## Why we are wrong today
 
@@ -60,6 +60,8 @@ SpeciesNet by Google names one for 83% and is right on 94.5%.
 - **Skulls in scientific papers.** 1,062 open figures name 928 living mammals, and 767 of those are new to our models. Experts named them, and 420 captions give a scale or a length. They are museum pictures, and most species have only one or two.
 - **Unmarked records.** 92,381 American records were sorted as dead animals by another team and never seen by us. 26 of 430 random ones show a skull, so about 3,800 to 8,000 in all. Most are raccoon, deer and opossum, so they add little breadth.
 - **Not worth it.** Records marked dead without the bone mark show a skull on 1 of 288 first photographs.
+- **No ready set to download.** The register of research data has 466 entries for skull pictures and no large named set among them. Small ones are 538 Asian squirrels, 356 files of shrews and moles, and scans of apes, monkeys and lemurs from the Smithsonian.
+- **AnimalClue adds no pictures.** We list 3,042 of its 4,568 bone records, and most of the other mammals are the raccoons, deer and opossums counted above. About 513 skull records of its own test part are among our finds.
 - **Lengths for new names.** MammalBase and a table of 2022 hold skull lengths of many species. Until then body weight gives a length to about 15%.
 
 ## The ideas, ranked
@@ -69,7 +71,7 @@ The most an idea can win is counted on the mistakes above. What we expect and th
 | | Idea | At most, 33 names | At most, 101 names | We expect | Hours | What speaks against it |
 | --- | --- | ---: | ---: | --- | ---: | --- |
 | 1 | Place, and genus or family when unsure | 68 of 284 | 265 of 648 | 2 points on 33 names, 5 to 7 on 101 | 0 | Imported skulls and pets. Needs a place from the user |
-| 2 | Length from a ruler or coin | 191 of 284, 234 with small differences | 318 of 648, 471 | 2 to 5 points | 0 | Young animals, dogs and broken snouts. Few people measure |
+| 2 | Length from a ruler or coin | 191 of 284, 234 with small differences | 318 of 648, 471 | 2 to 5 points | 0 | Young animals, dogs and broken snouts. Few people measure. With insects the strongest network gained almost nothing from size |
 | 3 | Rendered 3D skulls | names with under 60 finds, 35 of 284 | 68 of 648 | large for names without finds, none for common ones | 6 to 8 | Pasted museum skulls failed in E018. Only shown inside one studio |
 | 4 | A better eye: teeth, a DINO encoder, mixed weights | 231 of 284 | 435 of 648 | 1 to 2 points | 1 to 6 | Sharper pictures gave 5 of 2,133 in E018. A third encoder is slower |
 | 5 | One small model taught by the large ones | none, it is for speed | none | under a second for the encoder on this Mac, 1 to 3 points lost | 6 to 10 | Rare names may suffer most when a model shrinks |
@@ -89,7 +91,7 @@ A stand-in for idea 4 was tried on stored answers. An untuned encoder that is ri
 **These wait, with the reason.**
 
 - **A language model as judge between the first three.** It gained 6 points for a weak model. In a broader study joining a second encoder was usually better, and the one language model that won cost 300 times as much. Try it if idea 4 fails.
-- **More schooling on unnamed bone pictures.** It gained up to 10 points in new places with 340,000 pictures. We have about 110,000, and it would probably take a week of free hours.
+- **More schooling on unnamed bone pictures.** It gained up to 10 points in new places with 340,000 pictures, on six of the largest graphics cards. We have about 110,000 pictures and one free card.
 - **Small added weights instead of tuning 12 blocks.** Three studies favour them for rare names and new places. It becomes an arm of the next training, not a test of its own.
 - **A border around every species against strangers.** First see how many strangers the longer list turns into names.
 - **Pictures made by AI.** Bones would be drawn wrong and nobody would notice.
@@ -104,6 +106,6 @@ A stand-in for idea 4 was tried on stored answers. An untuned encoder that is ri
 **For the owner.** These papers would help most and could not be read by a program or are paid.
 
 - [Moths with BioCLIP 2.5](https://doi.org/10.1038/s41598-026-75760-1), free to read in a browser. It uses our encoder on our problem. Which way of tuning and which picture changes helped most?
-- [DINOv2 from pressed plants to the field](https://doi.org/10.1007/s00521-025-11499-6) and [more schooling without names](https://doi.org/10.1016/j.compag.2026.112572), both paid.
-- [Insect size matters](https://doi.org/10.1016/j.ecoinf.2026.103664). How is the size joined with the picture?
-- DINOv3 needs a person to accept [its licence](https://ai.meta.com/resources/models-and-libraries/dinov3-license). DINOv2 does not, so the test can start with that.
+- [DINOv2 from pressed plants to the field](https://doi.org/10.1007/s00521-025-11499-6), paid.
+
+The owner brought two others the same day, on insect size and on schooling without names, and accepted the licence of DINOv3. The timm library offers it without a form.

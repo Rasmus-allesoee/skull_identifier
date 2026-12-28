@@ -6,7 +6,7 @@ suggestions and a calibrated higher-taxon fallback.
 
 ## Current evidence
 
-- [E019 audit](experiments/E019-breadth/research.md) · 72 sources and all 284 wrong answers. The right name was second or third in 231, and in 191 the two animals differ in size by a quarter or more. Broken skulls explain little.
+- [E019 audit](experiments/E019-breadth/research.md) · 81 sources and all 284 wrong answers. The right name was second or third in 231, and in 191 the two animals differ in size by a quarter or more. Broken skulls explain little.
 - **Place and a ruler together would carry a list of 97 names,** 87% on old names against 75% from the photograph alone. The lengths were made up and the place is one rough rule, so this is a guide and not a result.
 - [E018](experiments/E018-scarce/README.md) · On 396 photographs from new collections the pair names 86% of species on average, E017 77%. On 275 new finds it is level, 215 against 218 right. D019.
 - **The background hardly matters any more.** On another finder's ground 243 of 304 finds are right and 256 on their own. E017 gets 169 and 252.
@@ -58,15 +58,15 @@ and family is right for 95%. mistakes.py in the experiment holds that baseline.
 
 Then length. Measure at least 60 finds with a ruler, coin or hand in the picture by eye and see whether half of the simulated gain holds. Ask for a length only when it can change the answer. Typical lengths of new names come from MammalBase or, until then, from body mass to about 15%.
 
-**Before 2 January 01:00, while 6.9 free GPU hours last,** three cheap tests of a better eye. Mix the weights from before and after tuning, 1 hour. Take a close look at the teeth, 1 to 2 hours. Add DINOv2 untuned as a third eye, 1 to 2 hours.
-DINOv3 needs the owner to accept its licence. Tune a third encoder only if the untuned one gains a point.
+**Before 2 January 01:00, while 6.9 free GPU hours last,** three cheap tests of a better eye. Mix the weights from before and after tuning, 1 hour. Take a close look at the teeth, 1 to 2 hours. Add DINOv2 and DINOv3 untuned as a third eye, 1 to 2 hours.
+The owner has accepted the licence of DINOv3, and timm/vit_large_patch16_dinov3.lvd1689m needs no form. Tune a third encoder only if the untuned one gains a point.
 
 Then 3D skulls, for as many species as there are. Search for them exhaustively first, as [audit.md](experiments/E019-breadth/audit.md) describes. Put all 16 species of [Blair and others](https://doi.org/10.1371/journal.pone.0329482) on Kaggle and add what the search finds. Downloads from Sketchfab need the owner's token. Render them on the grounds of finds under
 varied light and angles. Before they teach everything, hide the finds of fox, coyote, skunk, bobcat, black bear and mink and see how much the renders bring back beyond museum photographs. Fox alone stands at 98 of 188. Render close relatives the same way, or none.
 Never let the owner's own models teach, since they show skulls of the private test. They may serve as a further test from all angles.
 
 Then one training round on the free Kaggle hours after 2 January. Judge the 6,274 unjudged likely skulls by eye, and take in the marked deer, raccoon and opossum we left out and the paper figures for names without photographs. Let them and all spent sets teach, and set 600 finds of whole finders aside before anything is trained,
-old and new names both. Check their names by eye, since about 16 of the 284 mistakes were faults of the test. Those finds have taught E017 and E018, so train the recipe of E018 again without them as the baseline. Try once whether one encoder that sees half of its pictures in grey can do the work of both,
+old and new names both. Check their names by eye, since about 16 of the 284 mistakes were faults of the test. Take the skulls of AnimalClue's test part first, about 513 records of 151 species with the file list open, so that the result can be set beside the only published benchmark. Those finds have taught E017 and E018, so train the recipe of E018 again without them as the baseline. Try once whether one encoder that sees half of its pictures in grey can do the work of both,
 whether small added weights do better than tuning 12 blocks, and whether a small network taught by the pair comes within 3 points, since the pair is slow.
 
 Freeze one setting, open the 600 finds once and report every species and view, old and new names apart, two photographs, strangers and my own skulls against E018, with and without place and length.
