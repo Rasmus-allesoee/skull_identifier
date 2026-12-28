@@ -146,4 +146,4 @@ them for that. Revisit when finds of small mustelids exist, or when one model ca
 
 **D020 · Breadth counts as much as accuracy** — asked for by the owner on 28 December 2026. The list of 33 northern names came from E014 and was never meant to stay. The encoders of E018 already learned 680 species and
 the tool keeps quiet about 647 of them. A species joins the list when enough teachers from different people exist and unseen photographs show what it costs its relatives, not because it lives in Denmark. Hard species
-such as stoat, weasel and polecat get their share of the work and no more. Report accuracy on the old list, on the new names and over all of them, so that neither goal hides the other. Mammals come first and birds after them.
+such as stoat, weasel and polecat get their share of the work and no more. Report accuracy on the old list, on the new names and over all of them, so that neither goal hides the other. Mammals come first. Birds and other classes follow once the owner is satisfied with them.

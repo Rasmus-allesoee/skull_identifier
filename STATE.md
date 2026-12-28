@@ -55,15 +55,15 @@ Start E019. Make the identifier broad as well as accurate, see D020. The encoder
 | 101, 30 or more photographs | 75% | 82% | 96% | 65% | 71% | 93% |
 | 279, 10 or more | 72% | 80% | 95% | 56% | 64% | 91% |
 
-First audit the research, before anything is trained. Few examples per species, long lists with close relatives, museum pictures carried over to photographs by the public, rendered 3D skulls, answers that stop at genus or
-family when the species is unsure, and one small model taught by two large ones. Rank the ideas by expected gain for all species, cost and what speaks against them in E011 to E018, and name the cheapest test for each.
+Work on the branch exp/E019-breadth. First audit the research as experiments/E019-breadth/audit.md there describes, before anything is trained. Start with our own mistakes, since an idea can only win what its cause holds.
+Rank the ideas by expected gain for all species, cost and what speaks against them in E011 to E018, and name the cheapest test for each.
 
 Then breadth with the place. The finds have coordinates in runs/E017/leads.jsonl. Turn open GBIF counts per region into a mild prior with a floor, so that an imported skull can still win. Find the longest list whose
 gain for new names is worth what the old ones lose, and answer with genus or family where species cannot be told. Test with whole finders and regions left out, Europe apart from the rest. The strangers of all spent sets may teach now.
 
 Then length. Measure at least 60 finds with a ruler, coin or hand in the picture by eye and see whether the gain of the simulation holds. Ask for a length only when it can change the answer. New names need typical lengths as well.
 
-Then 3D skulls, for as many species as there are. Put all 16 species of [Blair and others](https://doi.org/10.1371/journal.pone.0329482) on Kaggle and collect the models on Sketchfab, whose downloads need the owner's token. Render them on the grounds of finds under
+Then 3D skulls, for as many species as there are. Search for them exhaustively first, as the same file describes. Put all 16 species of [Blair and others](https://doi.org/10.1371/journal.pone.0329482) on Kaggle and add what the search finds. Downloads from Sketchfab need the owner's token. Render them on the grounds of finds under
 varied light and angles. Before they teach everything, hide the finds of fox, coyote, skunk, bobcat, black bear and mink and see how much the renders bring back beyond museum photographs. Fox alone stands at 98 of 188. Render close relatives the same way, or none.
 Never let the owner's own models teach, since they show skulls of the private test. They may serve as a further test from all angles.
 

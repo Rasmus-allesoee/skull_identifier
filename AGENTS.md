@@ -24,7 +24,7 @@ including the current plan. A default is a starting point, never a veto on ideas
   Record the question, evidence, limitations and decision once. Link the small
   outputs in results/E###/. Negative results count. For costly work, first say
   what evidence would change the decision and what budget stops the run.
-- Try distant ideas in experiments/E###-slug/ or a short branch when useful.
+- Try distant ideas in experiments/E###-slug/.
   Run connected experiments together when efficient, without waiting for another
   prompt. Isolate causes when it affects the decision.
   Reuse one evaluator and frozen splits for comparisons. Promote useful code,
@@ -74,7 +74,9 @@ including the current plan. A default is a starting point, never a veto on ideas
 - Commit coherent verified work locally with a short prefixed subject such as
   feat:, fix:, exp:, docs: or ops:. Follow the binner body format with lowercase
   headings `what changed` and `why` in that order, separated by a blank line.
-  Give each heading unwrapped bullets, one per line. Keep main usable. Use an exp/E###-slug branch
-  when disruptive work needs isolation. Push verified code, docs and compact results
-  to public origin/main by default after reviewing the outgoing changes. Keep raw
+  Give each heading unwrapped bullets, one per line.
+- Give every experiment its own branch exp/E###-slug from main and push it as you go. When it is closed, open a
+  pull request that says what was asked, found and decided, and merge it with a merge commit once CI passes. A failed idea
+  merges its report and results without the code nobody needs. main always works and holds the best model so far. Small
+  fixes to docs and rules may go straight to main. Review what goes out, the repository is public. Keep raw
   assets private. Never change visibility or contact third parties without authorization.
