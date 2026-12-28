@@ -31,6 +31,11 @@ def fit_lengths(lengths, labels):
     return dict(centres=centres, spread=spread)
 
 
+def bell(gap, wide):
+    """Height of a normal curve this far from its middle."""
+    return math.exp(-((gap / wide) ** 2) / 2) / (wide * math.sqrt(2 * math.pi))
+
+
 def length_terms(model, mm, how="exact"):
     """Likelihood of a stated length for each species. None when there is no length.
 
@@ -45,9 +50,6 @@ def length_terms(model, mm, how="exact"):
     x, own = math.log(mm), model.get("own", {})
     odd, broken, short, loose = model.get("mix", (OUTLIER, 0.0, 0.0, 0.0))
     flat = odd / math.log(SPAN[1] / SPAN[0])
-    bell = lambda gap, wide: (
-        math.exp(-((gap / wide) ** 2) / 2) / (wide * math.sqrt(2 * math.pi))
-    )  # noqa: E731
     terms = {}
     for k, c in model["centres"].items():
         spread = own.get(k, model["spread"])
