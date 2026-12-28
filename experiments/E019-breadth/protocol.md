@@ -305,3 +305,13 @@ their makers writes anything wider in words. 88 more models pass the word filter
 - The good ones show 293 species, 66 of them with three skulls or more. 88 species are new to the tool, and with the Smithsonian's it is 139.
 - Two pygmy sperm whales had been filed as sperm whales, and a puma as a lion. One "ocelot" was a gecko that is named after the cat.
 - At most eight of a species are fetched, 626 in all. Bare shapes with millions of triangles are thinned to 400,000, which keeps 99% of the surface within 0.12 millimetres on the one bat that was measured and loses only loose dust of the scanner. That makes 60 MB into 9.
+
+**The last quarter is sorted, 28 December, 23:43.** Of all 36,156 new thumbnails 12,178 show a skull of a person who may teach, from 6,506 records. 3,048 of them still had to be cropped (job crops-rest). 287 crops made before now belong to people of world-finds-v2 and stay out.
+
+**Four of the 139 new names are spelling twins,** 23:45. The tool writes *Mustela eversmanni*, *Lophostoma silvicolum* and *Lagothrix lagothricha*, and counts domestic pigs as *Sus scrofa*. That leaves 135. For 35 of them GBIF holds 71 bone records from ordinary people, which nothing has learned from.
+
+**How the scans are tested, written 28 December, 23:46, before any of them was described.** Only the naming step learns, and the development pair is used.
+
+1. *Known names hidden.* Species with a good scan and at least three development finds lose every photograph they have among the teachers, a quarter of these species at a time, and are taught by their scans alone. Without the scans none of their finds can be right. They are worth it if at least a third of the finds come back that the pair names today,
+   and if the other finds lose at most half a point. The encoders have seen these species as finds, so the share is an upper limit.
+2. *Truly new names.* The 71 records are sorted, cropped and looked at. The scans join the shipped tool for names without any teacher if the first test holds and at least a fifth of these skulls is named rightly with the country, with the northern and the other finds losing at most half a point on the development finds.

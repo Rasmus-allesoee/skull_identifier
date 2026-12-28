@@ -1366,5 +1366,359 @@
    "parts": 3,
    "part": 2
   }
+ },
+ "crops-rest": {
+  "machine": "cpu",
+  "hours": 4,
+  "script": "../../E017-tuning/kaggle/crops.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/common.py",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-new",
+   "tools"
+  ],
+  "settings": {
+   "picks": "new-rest.csv",
+   "part": 0,
+   "parts": 1,
+   "most": 1000000,
+   "threads": 24,
+   "long": 672
+  }
+ },
+ "lay-smith": {
+  "machine": "cpu",
+  "hours": 3,
+  "script": "lay.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [],
+  "after": [
+   "shoot-smith-0",
+   "shoot-smith-1",
+   "shoot-smith-2",
+   "free-gap",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1"
+  ],
+  "settings": {
+   "trust": 0.3
+  }
+ },
+ "shoot-sketch-0": {
+  "machine": "cpu",
+  "hours": 10,
+  "script": "shoot.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/scan.py"
+  ],
+  "datasets": [
+   "e19-scans",
+   "e19-models-0"
+  ],
+  "after": [],
+  "settings": {
+   "blender": "5.2.6",
+   "skulls": 8,
+   "pictures": 96,
+   "views": [
+    12,
+    48
+   ],
+   "patience": 1200,
+   "long": 512,
+   "samples": 12,
+   "source": "Sketchfab",
+   "parts": 1,
+   "part": 0
+  }
+ },
+ "shoot-sketch-1": {
+  "machine": "cpu",
+  "hours": 10,
+  "script": "shoot.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/scan.py"
+  ],
+  "datasets": [
+   "e19-scans",
+   "e19-models-1"
+  ],
+  "after": [],
+  "settings": {
+   "blender": "5.2.6",
+   "skulls": 8,
+   "pictures": 96,
+   "views": [
+    12,
+    48
+   ],
+   "patience": 1200,
+   "long": 512,
+   "samples": 12,
+   "source": "Sketchfab",
+   "parts": 1,
+   "part": 0
+  }
+ },
+ "shoot-sketch-2": {
+  "machine": "cpu",
+  "hours": 10,
+  "script": "shoot.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/scan.py"
+  ],
+  "datasets": [
+   "e19-scans",
+   "e19-models-2"
+  ],
+  "after": [],
+  "settings": {
+   "blender": "5.2.6",
+   "skulls": 8,
+   "pictures": 96,
+   "views": [
+    12,
+    48
+   ],
+   "patience": 1200,
+   "long": 512,
+   "samples": 12,
+   "source": "Sketchfab",
+   "parts": 1,
+   "part": 0
+  }
+ },
+ "shoot-sketch-3": {
+  "machine": "cpu",
+  "hours": 10,
+  "script": "shoot.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/scan.py"
+  ],
+  "datasets": [
+   "e19-scans",
+   "e19-models-3"
+  ],
+  "after": [],
+  "settings": {
+   "blender": "5.2.6",
+   "skulls": 8,
+   "pictures": 96,
+   "views": [
+    12,
+    48
+   ],
+   "patience": 1200,
+   "long": 512,
+   "samples": 12,
+   "source": "Sketchfab",
+   "parts": 1,
+   "part": 0
+  }
+ },
+ "shoot-sketch-4": {
+  "machine": "cpu",
+  "hours": 10,
+  "script": "shoot.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/scan.py"
+  ],
+  "datasets": [
+   "e19-scans",
+   "e19-models-4"
+  ],
+  "after": [],
+  "settings": {
+   "blender": "5.2.6",
+   "skulls": 8,
+   "pictures": 96,
+   "views": [
+    12,
+    48
+   ],
+   "patience": 1200,
+   "long": 512,
+   "samples": 12,
+   "source": "Sketchfab",
+   "parts": 1,
+   "part": 0
+  }
+ },
+ "shoot-sketch-5": {
+  "machine": "cpu",
+  "hours": 10,
+  "script": "shoot.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/scan.py"
+  ],
+  "datasets": [
+   "e19-scans",
+   "e19-models-5"
+  ],
+  "after": [],
+  "settings": {
+   "blender": "5.2.6",
+   "skulls": 8,
+   "pictures": 96,
+   "views": [
+    12,
+    48
+   ],
+   "patience": 1200,
+   "long": 512,
+   "samples": 12,
+   "source": "Sketchfab",
+   "parts": 1,
+   "part": 0
+  }
+ },
+ "shoot-sketch-6": {
+  "machine": "cpu",
+  "hours": 10,
+  "script": "shoot.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/scan.py"
+  ],
+  "datasets": [
+   "e19-scans",
+   "e19-models-6"
+  ],
+  "after": [],
+  "settings": {
+   "blender": "5.2.6",
+   "skulls": 8,
+   "pictures": 96,
+   "views": [
+    12,
+    48
+   ],
+   "patience": 1200,
+   "long": 512,
+   "samples": 12,
+   "source": "Sketchfab",
+   "parts": 1,
+   "part": 0
+  }
+ },
+ "shoot-sketch-7": {
+  "machine": "cpu",
+  "hours": 10,
+  "script": "shoot.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/scan.py"
+  ],
+  "datasets": [
+   "e19-scans",
+   "e19-models-7"
+  ],
+  "after": [],
+  "settings": {
+   "blender": "5.2.6",
+   "skulls": 8,
+   "pictures": 96,
+   "views": [
+    12,
+    48
+   ],
+   "patience": 1200,
+   "long": 512,
+   "samples": 12,
+   "source": "Sketchfab",
+   "parts": 1,
+   "part": 0
+  }
+ },
+ "shoot-sketch-8": {
+  "machine": "cpu",
+  "hours": 10,
+  "script": "shoot.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/scan.py"
+  ],
+  "datasets": [
+   "e19-scans",
+   "e19-models-8"
+  ],
+  "after": [],
+  "settings": {
+   "blender": "5.2.6",
+   "skulls": 8,
+   "pictures": 96,
+   "views": [
+    12,
+    48
+   ],
+   "patience": 1200,
+   "long": 512,
+   "samples": 12,
+   "source": "Sketchfab",
+   "parts": 1,
+   "part": 0
+  }
+ },
+ "shoot-sketch-9": {
+  "machine": "cpu",
+  "hours": 10,
+  "script": "shoot.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/scan.py"
+  ],
+  "datasets": [
+   "e19-scans",
+   "e19-models-9"
+  ],
+  "after": [],
+  "settings": {
+   "blender": "5.2.6",
+   "skulls": 8,
+   "pictures": 96,
+   "views": [
+    12,
+    48
+   ],
+   "patience": 1200,
+   "long": 512,
+   "samples": 12,
+   "source": "Sketchfab",
+   "parts": 1,
+   "part": 0
+  }
  }
 }

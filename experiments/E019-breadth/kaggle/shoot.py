@@ -47,12 +47,17 @@ if SETTINGS.get("only"):
     rows = [r for r in rows if r["uid"] in SETTINGS["only"]]
 models = {p.name: p for p in Path("/kaggle/input").rglob("*.glb")}
 by = defaultdict(list)
+# How many skulls of a species will come in the end, since a list may still be growing
+planned = {}
+for p in Path("/kaggle/input").rglob("planned.csv"):
+    planned |= {r["species"]: int(r["skulls"]) for r in csv.DictReader(open(p))}
 for i in np.random.default_rng(23).permutation(len(rows)):
     by[rows[i]["species"]].append(rows[i])
 jobs = []
 for species in sorted(by):
     some = by[species][: SETTINGS["skulls"]]
-    views = int(np.clip(round(SETTINGS["pictures"] / len(some)), *SETTINGS["views"]))
+    many = max(len(some), min(planned.get(species, 0), SETTINGS["skulls"]))
+    views = int(np.clip(round(SETTINGS["pictures"] / many), *SETTINGS["views"]))
     jobs += [(r, views) for r in some]
 # Sketchfab's models arrive in portions, and only those of the attached ones can be photographed.
 jobs = [(r, v) for r, v in jobs if r["url"].startswith("http") or r["url"] in models]
