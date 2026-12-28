@@ -864,5 +864,100 @@
     }
    }
   }
+ },
+ "boxes": {
+  "machine": "gpu",
+  "hours": 1,
+  "script": "boxes.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-boxes",
+   "tools"
+  ],
+  "after": [
+   "free-a",
+   "grey"
+  ],
+  "settings": {
+   "runs": {
+    "free-a": false,
+    "grey": true
+   }
+  }
+ },
+ "layer-free-a": {
+  "machine": "cpu",
+  "hours": 6,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv"
+   ],
+   "more": [
+    "more-finds"
+   ],
+   "runs": [
+    "free-a"
+   ],
+   "arms": {
+    "half": {
+     "trust": 0.5
+    }
+   }
+  }
+ },
+ "layer-grey": {
+  "machine": "cpu",
+  "hours": 6,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv"
+   ],
+   "more": [
+    "more-finds"
+   ],
+   "runs": [
+    "grey"
+   ],
+   "arms": {
+    "half": {
+     "trust": 0.5
+    }
+   }
+  }
  }
 }

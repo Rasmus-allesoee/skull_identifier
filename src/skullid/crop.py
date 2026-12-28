@@ -73,6 +73,24 @@ def propose(im, masker):
     return [int(v) for v in box]
 
 
+def around(alpha, size):
+    """Box around the biggest thing in an outline of the whole photograph, with the same margin. None when there is nothing."""
+    import numpy as np
+
+    from skullid.looks import largest
+
+    solid = np.asarray(alpha) > 128
+    if solid.sum() < FEWEST:
+        return None
+    ys, xs = np.nonzero(largest(solid))
+    across, down = size[0] / alpha.width, size[1] / alpha.height
+    x0, x1 = xs.min() * across, (xs.max() + 1) * across
+    y0, y1 = ys.min() * down, (ys.max() + 1) * down
+    pad = MARGIN * max(x1 - x0, y1 - y0)
+    box = max(x0 - pad, 0), max(y0 - pad, 0), min(x1 + pad, size[0]), min(y1 + pad, size[1])
+    return [int(v) for v in box]
+
+
 def closeups(im):
     """The two ends of a crop along its long side."""
     small = im.copy()

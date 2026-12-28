@@ -146,6 +146,17 @@ def test_every_name_of_the_world_list_has_words_and_a_family():
     )
 
 
+def test_the_box_around_an_outline_holds_the_biggest_piece():
+    from PIL import Image
+
+    from skullid.crop import around
+
+    a = np.zeros((100, 200), np.uint8)
+    a[20:60, 50:150], a[90:95, 0:5] = 255, 255  # a skull and a leaf
+    assert around(Image.fromarray(a), (400, 200)) == [88, 28, 312, 132]
+    assert around(Image.fromarray(a * 0), (400, 200)) is None
+
+
 def test_windows_along_a_skull_overlap_and_reach_both_ends():
     from PIL import Image
 

@@ -168,3 +168,8 @@ On the spent test of E018, where nothing was chosen, the northern list without a
 - Three of five blue sheep are called argali, and bobcats twice a cat. What is wrong when the tool is sure is mostly a close relative.
 
 The new pair is the default. world-finds-v1 is spent and may teach. **There is no unseen test left,** so the next training needs a new one before it starts.
+
+**A close-up is cropped wrongly, found 28 December, 18:04.** The finished command was tried on a crop of a peccary that fills its picture. The small model that finds the skull took the eye socket alone, and the tool was not even sure of the family. With the full picture it says collared peccary. Every test so far used crops that this model had made from whole photographs and that a person or the sorting model had passed, so such faults hardly showed.
+
+**Rule for another way of finding the skull, written at 18:08 before it ran.** 1,800 whole photographs of left-out finds, 288 species, one per record, from people whose finds measure progress. Nobody filtered their crops and no development encoder saw them. The box of today is compared with the box around the outline that the large model draws of the whole photograph, and with keeping today's box unless the two disagree strongly.
+What is best on the first half of the finders is taken if it names at least 1 point more of the second half, or if it is level within half a point and has fewer wrong boxes among 96 disagreements looked at by eye. The naming step is that of the arm *half*, with the colour half speaking from 20 finds.
