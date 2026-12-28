@@ -148,12 +148,14 @@ def main(folder, *arms):
         if k not in listed
     }
     today = lambda k: listed[k]["species"] if k in listed else k  # noqa: E731
+
     def groups(ks):
         return [
             np.array([today(k) for k in ks]),
             np.array([today(k).split()[0] for k in ks]),
             np.array([kin.get(k) or k for k in ks]),
         ]  # noqa: E731
+
     share = lambda m: round(100 * float(m.mean()), 1) if m.size else ""  # noqa: E731
     out = []
     for arm in arms or ("old", "all", "all400", "half"):

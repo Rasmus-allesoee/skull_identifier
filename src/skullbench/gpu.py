@@ -145,7 +145,8 @@ def embed(name, model, places, size=224, make=whole, batch=64, workers=4, say=20
     from torch.utils.data import DataLoader
 
     cards = [torch.device("cuda", i) for i in range(torch.cuda.device_count())]
-    kind = torch.float16 if cards else torch.float32  # processors are slow in half precision
+    # Processors are slow in half precision, and DINOv3 overflows in it and gives nothing but NaN.
+    kind = torch.float16 if cards and not name.startswith("dinov3") else torch.float32
     cards = cards or [torch.device("cpu")]
     model = model.to(kind).eval()
     copies = [copy.deepcopy(model).to(c) for c in cards]

@@ -40,12 +40,28 @@
    "free-a"
   ],
   "settings": {
-   "stop": 8000,
+   "stop": 8200,
    "shares": [
     0.5,
     1.0
    ],
    "eyes": [
+    {
+     "tag": "teeth-colour",
+     "encoder": "bioclip25",
+     "size": 224,
+     "batch": 48,
+     "run": "free-a",
+     "grey": false
+    },
+    {
+     "tag": "teeth-grey",
+     "encoder": "bioclip25",
+     "size": 224,
+     "batch": 48,
+     "run": "grey",
+     "grey": true
+    },
     {
      "tag": "dinov3-large",
      "encoder": "dinov3-large",
@@ -58,33 +74,6 @@
      ]
     },
     {
-     "tag": "dinov3-huge",
-     "encoder": "dinov3-huge",
-     "size": 256,
-     "batch": 32,
-     "shrinkage": [
-      0.3,
-      0.6,
-      0.9
-     ]
-    },
-    {
-     "tag": "teeth-grey",
-     "encoder": "bioclip25",
-     "size": 224,
-     "batch": 48,
-     "run": "grey",
-     "grey": true
-    },
-    {
-     "tag": "teeth-colour",
-     "encoder": "bioclip25",
-     "size": 224,
-     "batch": 48,
-     "run": "free-a",
-     "grey": false
-    },
-    {
      "tag": "dinov2-large",
      "encoder": "dinov2-large",
      "size": 224,
@@ -94,18 +83,6 @@
       0.6,
       0.9
      ]
-    },
-    {
-     "tag": "dinov3-large-448",
-     "encoder": "dinov3-large",
-     "size": 448,
-     "batch": 24,
-     "shrinkage": [
-      0.3,
-      0.6,
-      0.9
-     ],
-     "whole": true
     }
    ]
   }

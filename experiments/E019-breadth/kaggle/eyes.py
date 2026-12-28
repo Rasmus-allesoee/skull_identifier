@@ -72,7 +72,10 @@ class Close:
 def described(name, model, make, size, alone, batch):
     places = [(where[n], masks.get(n) if alone else None) for n in names]
     x = gpu.embed(name, model, places, size, make, batch, say=40).astype(np.float32)
-    say("vectors", x.shape, "broken", int((~np.isfinite(x)).any((1, 2)).sum()))
+    broken = int((~np.isfinite(x)).any((1, 2)).sum())
+    say("vectors", x.shape, "broken", broken)
+    if broken > 0.01 * len(x):
+        raise ValueError(f"{name} gives broken numbers")
     x = unit(np.nan_to_num(x))
     return x
 
@@ -113,27 +116,35 @@ json.dump(
     dict(names=[n for n, c in zip(names, check, strict=True) if c]),
     open("/kaggle/working/checked.json", "w"),
 )
+def looked(eye):
+    """One vector per photograph from one eye, whole skull and close-ups together."""
+    model = gpu.visual(eye["encoder"], eye["size"])
+    if eye.get("run"):  # one half of the pair with four windows
+        model = tuned(model, of_run("tuned.pt", eye["run"]), 1.0)
+        return unit(described(eye["encoder"], model, Close(eye["grey"]), eye["size"], True, eye["batch"]).sum(1))
+    first, names[:] = list(names), names[:64]  # a few photographs first, so that a fault costs seconds
+    try:
+        described(eye["encoder"], model, Look(), eye["size"], False, eye["batch"])
+    finally:
+        names[:] = first
+    x = 0
+    for alone in (False, True):
+        make = (Whole if eye.get("whole") else Look)(alone=alone)
+        y = described(eye["encoder"], model, make, eye["size"], alone, eye["batch"])
+        x = x + unit(y[:, 0] + 0.5 * y[:, 1:].sum(1))
+    return unit(x)
+
+
 seen = {}
 for eye in SETTINGS["eyes"]:
     if time.time() - start > SETTINGS["stop"]:
         say("no time left for", eye["tag"])
         continue
-    model = gpu.visual(eye["encoder"], eye["size"])
-    x = []
-    if eye.get("run"):  # one half of the pair with four windows
-        model = tuned(model, of_run("tuned.pt", eye["run"]), 1.0)
-        x = unit(
-            described(
-                eye["encoder"], model, Close(eye["grey"]), eye["size"], True, eye["batch"]
-            ).sum(1)
-        )
-    else:
-        for alone in (False, True):
-            make = (Whole if eye.get("whole") else Look)(alone=alone)
-            y = described(eye["encoder"], model, make, eye["size"], alone, eye["batch"])
-            x.append(unit(y[:, 0] + 0.5 * y[:, 1:].sum(1)))
-        x = unit(x[0] + x[1])
-    del model
+    try:
+        x = looked(eye)
+    except (ValueError, RuntimeError) as e:  # the other eyes go on
+        say("FAILED", eye["tag"], repr(e)[:300])
+        continue
     torch.cuda.empty_cache()
     seen[eye["tag"]] = x
     np.save(f"/kaggle/working/seen-{eye['tag']}.npy", x.astype(np.float16))
