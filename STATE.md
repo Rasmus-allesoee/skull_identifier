@@ -40,7 +40,7 @@ suggestions and a calibrated higher-taxon fallback.
 - src/skullid/ has the recipe, the command and the pinned encoders. src/skullbench/ has locked sets, scoring (wide.py), museum crops without
   cards (cards.py), new grounds (ground.py), sheets for judging crops (look.py), the owner's test (own.py), words for a table (tell.py) and Kaggle (cloud.py).
 - `.local/cloud18 run|status|log|get|quota` controls the jobs in experiments/E018-scarce/kaggle, `.local/push18 JOB...` starts them in turn and `.local/wait18 JOB N` waits and fetches. Run heavy work there.
-- **Jobs of E019** use `.local/cloud19`, `.local/push19` and `.local/wait19` and lie in experiments/E019-breadth/kaggle. Running on 28 December, 22:40: sort-3, until about midnight.
+- **Jobs of E019** use `.local/cloud19`, `.local/push19` and `.local/wait19` and lie in experiments/E019-breadth/kaggle. Running on 28 December, 22:28: sort-3, until about midnight.
 - The private Kaggle datasets hold every crop, outline, empty ground and teaching table. Keep them, storage is free.
 - Cards with confounds: [references](datasets/naturalis-palatal.md) ·
   [panel](datasets/independent-palatal.md) · [confirmation](datasets/confirm-fox-squirrel.md) ·
@@ -64,7 +64,7 @@ Place, length and careful answers are done and shipped, see the [protocol](exper
 1. The left-out finds have taught the naming step and the pair with 834 mammals is the default. The version before is kept as runs/models/world-pair-e18.npz.
 2. A better eye is settled. DINOv3 as a third voice gains 0.7 points and close windows on teeth nothing, so neither joins. DINOv3-L is the first choice for the small fast model.
 3. sort-0 to sort-3 pick the skulls among 36,165 new photographs, nearly all white-tailed deer, raccoon, opossum and mule deer. 9,417 of three quarters are cropped and passed a look at 96, for the January training. sort-3 is the last quarter. Then `more.py picked` and crops-new again.
-4. Blair's pictures are scored, see above. They get an arm of their own in the next training in any case. **Sketchfab is next**, 907 usable models of 304 species, see [models3d.csv](results/E019/models3d.csv). It waits for the owner's token in ~/.skull/sketchfab, which is never printed. Thin and new names first, close relatives rendered alike, every model looked at before it teaches.
+4. Blair's pictures are scored, see above. They get an arm of their own in the next training in any case. **Sketchfab is next**, 907 usable models of 304 species, see [models3d.csv](results/E019/models3d.csv). It waits for the owner's token in ~/.skull/sketchfab, which is never printed. Thin and new names first, close relatives rendered alike, every model looked at before it teaches. Until then 423 free scans of the Smithsonian, 67 species and nearly all primates, are photographed by our own renderer (scan.py, shoot.py, job shoot-try).
 
 The owner has accepted the licence of DINOv3, and timm/vit_large_patch16_dinov3.lvd1689m needs no form.
 

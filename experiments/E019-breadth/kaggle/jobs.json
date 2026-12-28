@@ -1208,5 +1208,39 @@
    "rows": "aside.csv",
    "long": 672
   }
+ },
+ "shoot-try": {
+  "machine": "cpu",
+  "hours": 1,
+  "script": "shoot.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/scan.py"
+  ],
+  "datasets": [
+   "e19-scans"
+  ],
+  "after": [],
+  "settings": {
+   "blender": "5.2.6",
+   "skulls": 8,
+   "pictures": 12,
+   "views": [
+    12,
+    12
+   ],
+   "patience": 1200,
+   "only": [
+    "e88b07a2-18f4-4b71-b03b-aa8d85d2b313",
+    "3026935b-e59e-4991-8c14-78260b52b2aa",
+    "9f5a9c83-8f4f-4164-8755-274428eec667",
+    "fcc69841-d8be-4103-be0f-143e374c9ce6",
+    "a8ab02ba-bcae-470a-9df4-db1265b25905",
+    "4c98b509-ad2c-40d3-ab3c-05b389eb1155",
+    "e8fd15e8-533b-479d-84c1-7c9cc9b5e404",
+    "0ba8aae6-f365-4e9f-92fb-7a4cdd622a5c"
+   ]
+  }
  }
 }
