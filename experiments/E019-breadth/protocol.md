@@ -1,6 +1,6 @@
 # E019 · Rules and log
 
-Started on 28 December 2026 at 13:10, after the [audit](research.md) and before any map, measured length or new vector was scored. The baseline is the pair of E018 on its development finds, as stored in
+Started on 28 December 2026 at 12:59, after the [audit](research.md) and before any map, measured length or new vector was scored. The baseline is the pair of E018 on its development finds, as stored in
 [evidence.csv](../../results/E019/evidence.csv). These finds have already chosen settings of E018, so every gain here is a development result until new finds confirm it.
 
 ## Place
@@ -46,7 +46,7 @@ How much it counts is chosen on the first half of the finders. It goes into the 
 
 ## Log
 
-**Place, 28 December, 13:10 to 14:00.** The first run chose a floor of one in 2,000, which breaks the rule about imported skulls. It was stopped and kept only as a log. All forms were then given floors of 0.01 and more.
+**Place, 28 December, 13:05 to 13:20.** The first run chose a floor of one in 2,000, which breaks the rule about imported skulls. It was stopped and kept only as a log. All forms were then given floors of 0.01 and more.
 
 - All four forms beat the rough rule on the half that chose nothing. The winner joins the two kinds of evidence. Bone finds within some 75 km count one by one, and the sighting maps stand for ten more. [Every form](../../results/E019/place.csv)
 - On 33 names the old ones rise from 87.6 to 91.6%. On 101 names the old rise from 76.1 to 87.1 and the new from 67.7 to 82.0. Chosen without any find from Europe it works there too, 85.1 to 89.1%.
@@ -66,10 +66,10 @@ on 9. [Table](../../results/E019/careful.csv)
 - Whole skulls lie within 12% of the typical length when people measured and 17% when they guessed. One in ten is off by 40% or more. Broken skulls, 27 of 148, read a quarter too short. The likelihood now knows broken skulls.
 - **It passes.** On 33 names a ruler gives 3.9 of the 4.7 points that made-up lengths promised, and a guess 2.1 of 3.3. With the place, on all names, it is 3.5 of 4.1. [Lengths](../../results/E019/told-lengths.csv) · [Gains](../../results/E019/length.csv)
 
-**Confirmation, written at 14:05 before it was opened.** The 275 finds and 385 strangers that E018 locked are used once more. They come from other portals or from finders the models never saw, and nothing above was chosen on them. The final pair names them with the shipped code, the world list and only the country, so that no
+**Confirmation, written at 13:31 before it was opened.** The 275 finds and 385 strangers that E018 locked are used once more. They come from other portals or from finders the models never saw, and nothing above was chosen on them. The final pair names them with the shipped code, the world list and only the country, so that no
 record can vouch for itself. The change is confirmed if at least 210 of the 275 finds get the right first name, where the northern list without a place got 215, and if at least 85% of what the tool says about finds and strangers together is right.
 
-**Confirmation, opened once at 14:15.** [Every answer](../../results/E019/confirm.csv)
+**Confirmation, opened once at 13:33.** [Every answer](../../results/E019/confirm.csv)
 
 | | Photographs with a country | First name right | Speaks | Right when it speaks |
 | --- | ---: | ---: | ---: | ---: |
@@ -85,10 +85,10 @@ record can vouch for itself. The change is confirmed if at least 210 of the 275 
 **Finds that were never used.** The crops of E017 on Kaggle hold 7,820 more skulls with a clear view and an undisputed name, among them 784 raccoons, 544 grey foxes and 264 peccaries. 1,538 come from finders whom no model ever saw. And GBIF now lists 14,811 bone records that we never listed, nearly all white-tailed deer, raccoon,
 opossum and mule deer.
 
-**Rule for teaching them, written at 14:35 before any was described.** The encoders stay as they are, only the naming step learns. It is chosen on the development finds with the development encoders and may cost the northern names at most half a point on the list of 33 and on the world list with a place. The other names must gain at least 3 points.
+**Rule for teaching them, written at 13:41 before any was described.** The encoders stay as they are, only the naming step learns. It is chosen on the development finds with the development encoders and may cost the northern names at most half a point on the list of 33 and on the world list with a place. The other names must gain at least 3 points.
 Finds of finders whom no model ever saw are set aside first as the new locked test, are looked at by eye, and are opened once.
 
-**The new test, locked at 14:55 before any of it was described.** world-finds-v1 holds 437 finds of 143 species, one per finder and species and at most forty per species, all from people whom no model ever saw. 499 were drawn by lot and looked at one by one. 62 showed a hand, a leaf, a pen, a pelvis, a lower jaw or a single tooth and fell out.
+**The new test, locked at 13:50 before any of it was described.** world-finds-v1 holds 437 finds of 143 species, one per finder and species and at most forty per species, all from people whom no model ever saw. 499 were drawn by lot and looked at one by one. 62 showed a hand, a leaf, a pen, a pelvis, a lower jaw or a single tooth and fell out.
 Four species make up a third, North American otter, collared peccary, grey fox and raccoon. Nobody in it may teach with any photograph.
 
 **The left-out finds may teach.** Of 96 random crops 93 show a skull with a name that fits. The others are two pictures of leaves and one eye socket.
