@@ -1240,7 +1240,131 @@
     "4c98b509-ad2c-40d3-ab3c-05b389eb1155",
     "e8fd15e8-533b-479d-84c1-7c9cc9b5e404",
     "0ba8aae6-f365-4e9f-92fb-7a4cdd622a5c"
-   ]
+   ],
+   "long": 640,
+   "samples": 32
+  }
+ },
+ "shoot-fast": {
+  "machine": "cpu",
+  "hours": 1,
+  "script": "shoot.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/scan.py"
+  ],
+  "datasets": [
+   "e19-scans"
+  ],
+  "after": [],
+  "settings": {
+   "blender": "5.2.6",
+   "skulls": 8,
+   "pictures": 12,
+   "views": [
+    12,
+    12
+   ],
+   "patience": 1200,
+   "only": [
+    "e88b07a2-18f4-4b71-b03b-aa8d85d2b313",
+    "3026935b-e59e-4991-8c14-78260b52b2aa",
+    "9f5a9c83-8f4f-4164-8755-274428eec667",
+    "a8ab02ba-bcae-470a-9df4-db1265b25905",
+    "4c98b509-ad2c-40d3-ab3c-05b389eb1155",
+    "e8fd15e8-533b-479d-84c1-7c9cc9b5e404",
+    "0ba8aae6-f365-4e9f-92fb-7a4cdd622a5c"
+   ],
+   "long": 512,
+   "samples": 12
+  }
+ },
+ "shoot-smith-0": {
+  "machine": "cpu",
+  "hours": 8,
+  "script": "shoot.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/scan.py"
+  ],
+  "datasets": [
+   "e19-scans"
+  ],
+  "after": [],
+  "settings": {
+   "blender": "5.2.6",
+   "skulls": 8,
+   "pictures": 96,
+   "views": [
+    12,
+    48
+   ],
+   "patience": 1200,
+   "long": 512,
+   "samples": 12,
+   "source": "Smithsonian",
+   "parts": 3,
+   "part": 0
+  }
+ },
+ "shoot-smith-1": {
+  "machine": "cpu",
+  "hours": 8,
+  "script": "shoot.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/scan.py"
+  ],
+  "datasets": [
+   "e19-scans"
+  ],
+  "after": [],
+  "settings": {
+   "blender": "5.2.6",
+   "skulls": 8,
+   "pictures": 96,
+   "views": [
+    12,
+    48
+   ],
+   "patience": 1200,
+   "long": 512,
+   "samples": 12,
+   "source": "Smithsonian",
+   "parts": 3,
+   "part": 1
+  }
+ },
+ "shoot-smith-2": {
+  "machine": "cpu",
+  "hours": 8,
+  "script": "shoot.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/scan.py"
+  ],
+  "datasets": [
+   "e19-scans"
+  ],
+  "after": [],
+  "settings": {
+   "blender": "5.2.6",
+   "skulls": 8,
+   "pictures": 96,
+   "views": [
+    12,
+    48
+   ],
+   "patience": 1200,
+   "long": 512,
+   "samples": 12,
+   "source": "Smithsonian",
+   "parts": 3,
+   "part": 2
   }
  }
 }

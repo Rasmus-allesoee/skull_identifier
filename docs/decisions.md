@@ -155,3 +155,7 @@ use until a locked test shows it.
 **D022 · A place opens the world list** — [E019](../experiments/E019-breadth/protocol.md). Told where a skull was found, the tool chooses among 834 mammals, weighs each by sightings and bone finds nearby and says species, genus or family as far as it is sure. Without a place it keeps to the northern 33 names, since the long list alone costs the
 old ones 15 points. A country is enough. An impossible species still counts 3% of the likeliest one, because skulls are bought and carried home. The table ships with the model and nothing is sent anywhere. Lengths expect the errors people make, broken skulls among them. Species with fewer than ten teaching photographs are often wrong, so depth for
 those comes before more names.
+
+**D023 · 3D skulls teach names that lack finds, and the tag NoAI does not keep them out** — [E019](../experiments/E019-breadth/protocol.md). Renderings of five scanned foxes brought back 25 of 90 lost fox finds, and did slight harm once real finds had taught. So scans go to thin and new names first, with close relatives
+photographed alike, and whether they help rich names is asked once in a training of the encoders. The owner decided on 28 December 2026 that Sketchfab's models marked NoAI may teach. The site's terms define the mark as a ban on programs that generate new content, and ours only names skulls. A maker who turns down machine learning in
+their own words is still left alone, no model is passed on or published, and the owner's own scans stay a private test.

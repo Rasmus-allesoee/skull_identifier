@@ -131,7 +131,7 @@ They stay in the shipped model if that arm is at least as good on the developmen
 
 - 907 are named after one species and look by their words like a natural skull, 304 species in all without our own. 203 of these are on our list and 101 are new to it, 70 have three models or more. They weigh 50 GB. A further 1,088 name no species, such as "deer skull", and would have to be looked at one by one.
 - Of 96 random ones 81 show a skull of the species that the words say. The others were an axe, a chandelier, three lower jaws, two whole skeletons, a sketch, an x-ray and the like. Filters now catch ten of these. Every model has to be looked at before it teaches.
-- **256 are marked by their makers as not to be used for AI and stay out.** That is a direct no, unlike a licence that is silent about it. Our owner's six stay out as well, since they are the private test.
+- **256 are marked by their makers as not to be used for AI and stay out.** That is a direct no, unlike a licence that is silent about it. (Taken back at 22:55 the same day, see below.) Our owner's six stay out as well, since they are the private test.
 - Common animals have the most models, dog 62, cat 43 and wolf 29. Scans of the Mammal Research Institute of Poland and of museums in Wyoming, Rhode Island and La Rochelle hold most of the rare ones. Many Polish scans are grey, which only the colour half of the pair would notice.
 - Downloading needs a token of the owner. That waits until the test with Blair's renderings says how to use them.
 
@@ -273,3 +273,35 @@ The encoders of January start from their public weights and never meet these peo
 - Every scan has its true size, so it also gives lengths for the length step.
 - **A renderer of our own.** scan.py photographs a 3D model from all sides with Blender 5.2 (GPL, from PyPI) on free processors, tightly framed on a clear ground, so nothing has to be cut out afterwards. Distance, roll, light and gloss change from picture to picture. shoot.py runs it for a whole list, and Sketchfab's models can go the same way. Blender's own server turns agents like ours away and is left alone.
 - Eight skulls with twelve views each are tried first and looked at.
+
+**Our own renderer tried, 28 December, 22:58.** Eight skulls with twelve views each, all 96 pictures looked at. Edges, teeth and shadows are clean and every direction is there. The white-tailed deer turned out to be only a lower jaw and left the list, so 422 skulls of 66 species remain. The Smithsonian's scans carry no colour, so
+they get the colour of bone with a little unevenness.
+
+**Smaller and quicker pictures lose nothing, 23:14.** The owner asked whether they would teach less. The same 84 views were made twice, 640 pixels with 32 rays for each pixel and 512 with 12.
+
+| | Fine | Quick |
+| --- | ---: | ---: |
+| Seconds for a picture on one core | 50 | 18 |
+| Mean difference at the 224 pixels the encoder sees, of 255 | | 0.6 |
+| Likeness for the colour encoder, same view (21 pairs) | | 0.99, never below 0.98 |
+
+Another view of the same skull is 0.40 alike and another species 0.26. The time saved goes into more directions.
+
+**NoAI, 22:55.** The owner objected that the mark is meant against generated content. The terms of Sketchfab say so, section 15 forbids use in "Generative AI Programs", which they define as made to generate new content. Ours names skulls, so the marked models are let in and I was wrong to call the mark a direct no. None of
+their makers writes anything wider in words. 88 more models pass the word filters, with reindeer, platypus, Asian elephant, sand cat and margay as new species. The same search found 83 models that were made by a program and never belonged to an animal, and these are out.
+
+**Every preview looked at, 28 December, 23:03.** 987 models that claim one species, human skulls left aside. [Every verdict](../../results/E019/models3d-look.csv)
+
+| Verdict | Models |
+| --- | ---: |
+| **Good** | **771** |
+| Made up, painted or a sculpture | 68 |
+| On a stand, a cloth or the ground | 43 |
+| A part or a broken piece | 36 |
+| Another animal, extinct or not told | 31 |
+| A whole animal, a skeleton or several things | 21 |
+| The same skull again, or no picture | 17 |
+
+- The good ones show 293 species, 66 of them with three skulls or more. 88 species are new to the tool, and with the Smithsonian's it is 139.
+- Two pygmy sperm whales had been filed as sperm whales, and a puma as a lion. One "ocelot" was a gecko that is named after the cat.
+- At most eight of a species are fetched, 626 in all. Bare shapes with millions of triangles are thinned to 400,000, which keeps 99% of the surface within 0.12 millimetres on the one bat that was measured and loses only loose dust of the scanner. That makes 60 MB into 9.

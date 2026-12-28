@@ -1,6 +1,6 @@
 """Photograph a 3D scan of a skull from many sides on an empty ground. Needs Blender as a Python package (pip install bpy).
 
-python scan.py MODEL.glb FOLDER VIEWS SEED [LONG]
+python scan.py MODEL.glb FOLDER VIEWS SEED [LONG] [SAMPLES]
 
 Writes FOLDER/00.png and so on, tightly framed with a clear ground, and FOLDER/views.json with the direction of every view in the frame of the model and the size of the model in its own unit.
 Directions cover the whole sphere evenly. Distance, roll, light and gloss change from picture to picture as they do between people with a phone.
@@ -10,6 +10,7 @@ The arithmetic is kept apart from Blender so that it can be tested without it.
 import json
 import math
 import sys
+import time
 from pathlib import Path
 
 import numpy as np
@@ -112,7 +113,7 @@ def painted(old, bone, rough, mesh):
     return new, "picture" if colour else "corners" if mesh.color_attributes else "none"
 
 
-def main(model, folder, views, seed, long=640):
+def main(model, folder, views, seed, long=640, samples=32):
     import bpy
     from mathutils import Matrix
 
@@ -159,7 +160,7 @@ def main(model, folder, views, seed, long=640):
     r.threads_mode, r.threads = "FIXED", 1
     r.image_settings.file_format, r.image_settings.color_mode = "PNG", "RGBA"
     r.resolution_percentage = 100
-    scene.cycles.samples, scene.cycles.max_bounces = 32, 3
+    scene.cycles.samples, scene.cycles.max_bounces = int(samples), 3
     scene.cycles.use_denoising = True
     scene.view_settings.view_transform = "Standard"
     out = []
@@ -192,12 +193,14 @@ def main(model, folder, views, seed, long=640):
             a["world"],
         )
         r.filepath = str(folder / f"{n:02d}.png")
+        began = time.time()
         bpy.ops.render.render(write_still=True)
         out.append(
             dict(
                 towards=towards.round(4).tolist(),
                 up=turned[:, 1].round(4).tolist(),
                 distance=round(distance, 2),
+                seconds=round(time.time() - began, 1),
             )
         )
     about = dict(

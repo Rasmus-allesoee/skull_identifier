@@ -112,6 +112,16 @@ SKULL = re.compile(
     r"skull|crani|crâne|schädel|schedel|cráneo|craneo|czaszka|teschio|kranie|kallo|череп|caveira|crânio",
     re.I,
 )
+# The tag NoAI forbids programs that generate new content, by the terms of Sketchfab, and ours only names skulls. A maker who turns down learning machines in words is left alone.
+UNWILLING = re.compile(
+    r"(not?|never|without|forbid\w*|prohibit\w*)\b[^.]{0,60}(machine.?learning|deep.?learning|neural net|ai.?training|training (an? |of )?ai)",
+    re.I,
+)
+# Skulls that no animal ever had.
+MADE = re.compile(
+    r"created.?with.?ai|ai.?generated|generated (with|by|using)[^.]{0,30}\bai\b|created with ai|meshy|\bai toolkit|tripo ?(3d|ai)|hyper3d|mesha ai|\brodin\b|ai mesh generation",
+    re.I,
+)
 # What people call animals when they mean the common one.
 PLAIN = {
     "cat": "Felis catus", "dog": "Canis familiaris", "horse": "Equus caballus", "cow": "Bos taurus", "bull": "Bos taurus", "pig": "Sus domesticus", "sheep": "Ovis aries", "ram": "Ovis aries", "goat": "Capra hircus",
@@ -176,7 +186,8 @@ def count():
     for m in map(json.loads, (OUT / "sketchfab.jsonl").open()):
         title, words = m["name"], " ".join([m["name"], m["description"] or "", *m["tags"]])
         why = (
-            "the maker forbids learning" if any(re.sub(r"[^a-z]", "", t.lower()) in ("noai", "noaitraining") for t in m["tags"])
+            "the maker forbids learning" if UNWILLING.search(words)
+            else "made by a program" if MADE.search(words)
             else "the owner's private test" if m["user"] == "rasmus_allesoee"
             else "not a natural skull" if NOT.search(title)
             else "a part" if PART.search(title) and not SKULL.search(title)

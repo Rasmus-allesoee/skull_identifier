@@ -6,7 +6,6 @@ Keeps shots.csv with one line per picture, and a sheet to look at before anythin
 """
 
 import csv
-import glob
 import io
 import json
 import os
@@ -21,13 +20,18 @@ SETTINGS = json.loads(os.environ["JOB"])
 start, work, held = time.time(), Path("/kaggle/working"), Path("/kaggle/temp/shots")
 say = lambda *a: print(round(time.time() - start), "s", *a, flush=True)  # noqa: E731
 AGENT = "skull-identifier-research/0.1 (open-source hobby research)"
+BLENDER = "/tmp/blender"
 needs = "libxi6 libxkbcommon0 libsm6 libxrender1 libgl1 libegl1 libxfixes3 libxxf86vm1"
 for c in (
     f"apt-get update -qq; apt-get install -y -qq {needs}",
-    f"{sys.executable} -m venv /tmp/blender && /tmp/blender/bin/pip install -q bpy=={SETTINGS['blender']}",
+    f"{sys.executable} -m pip install -q --target {BLENDER} bpy=={SETTINGS['blender']}",
+    f"PYTHONPATH={BLENDER} {sys.executable} -c 'import bpy; print(bpy.app.version_string)'",
 ):
     done = subprocess.run(c, shell=True, capture_output=True, text=True)
-    say(c[:60], done.returncode, (done.stdout + done.stderr)[-300:].strip())
+    said = (done.stdout + done.stderr).strip()
+    say(c[:70], done.returncode, said[-300:])
+if done.returncode:
+    raise SystemExit(said[-2000:])
 
 import numpy as np  # noqa: E402
 from PIL import Image, ImageDraw  # noqa: E402
@@ -35,9 +39,13 @@ from PIL import Image, ImageDraw  # noqa: E402
 from skullbench import scan  # noqa: E402
 from skullbench.photos import Shards  # noqa: E402
 
-rows = list(csv.DictReader(open(glob.glob("/kaggle/input/**/scans.csv", recursive=True)[0])))
+lists = [p for n in ("scans.csv", "fetched.csv") for p in Path("/kaggle/input").rglob(n)]
+rows = [r for p in lists for r in csv.DictReader(open(p)) if r["url"]]
+if SETTINGS.get("source"):
+    rows = [r for r in rows if r["source"] == SETTINGS["source"]]
 if SETTINGS.get("only"):
     rows = [r for r in rows if r["uid"] in SETTINGS["only"]]
+models = {p.name: p for p in Path("/kaggle/input").rglob("*.glb")}
 by = defaultdict(list)
 for i in np.random.default_rng(23).permutation(len(rows)):
     by[rows[i]["species"]].append(rows[i])
@@ -46,6 +54,8 @@ for species in sorted(by):
     some = by[species][: SETTINGS["skulls"]]
     views = int(np.clip(round(SETTINGS["pictures"] / len(some)), *SETTINGS["views"]))
     jobs += [(r, views) for r in some]
+# Sketchfab's models arrive in portions, and only those of the attached ones can be photographed.
+jobs = [(r, v) for r, v in jobs if r["url"].startswith("http") or r["url"] in models]
 part, parts = SETTINGS.get("part", 0), SETTINGS.get("parts", 1)
 jobs = jobs[part::parts]
 say(
@@ -65,13 +75,23 @@ def shot(job):
     began, folder = time.time(), held / r["uid"]
     folder.mkdir(parents=True, exist_ok=True)
     model = folder / "model.glb"
-    subprocess.run(
-        ["curl", "-sSfL", "--retry", "4", "-A", AGENT, "-o", model, r["url"]], check=True
-    )
+    if r["url"].startswith("http"):
+        curl = ["curl", "-sSfL", "--retry", "4", "-A", AGENT, "-o", model, r["url"]]
+        subprocess.run(curl, check=True)
+    else:
+        model = models[r["url"]]
     seed = int.from_bytes(r["uid"].encode()[:6], "big")
-    command = ["/tmp/blender/bin/python", scan.__file__, model, folder, str(views), str(seed)]
-    done = subprocess.run(command, capture_output=True, text=True, timeout=SETTINGS["patience"])
-    model.unlink()
+    command = [sys.executable, scan.__file__, model, folder, str(views), str(seed)]
+    command += [str(SETTINGS["long"]), str(SETTINGS["samples"])]
+    done = subprocess.run(
+        command,
+        capture_output=True,
+        text=True,
+        timeout=SETTINGS["patience"],
+        env=os.environ | dict(PYTHONPATH=BLENDER),
+    )
+    if model.parent == folder:
+        model.unlink()
     if not (folder / "views.json").exists():
         raise RuntimeError((done.stdout + done.stderr)[-1500:])
     about, out = json.loads((folder / "views.json").read_text()), []
@@ -85,7 +105,7 @@ def shot(job):
         line = dict(
             name=f"scans/{r['uid']}-{n:02d}.webp", label=r["species"], who=r["who"], uid=r["uid"], width=im.width, height=im.height,
             share=round(float(solid.mean()), 3), light=round(float(light)), colour=" ".join(about["colour"]), faces=about["faces"],
-            towards=" ".join(map(str, view["towards"])), up=" ".join(map(str, view["up"])), distance=view["distance"],
+            towards=" ".join(map(str, view["towards"])), up=" ".join(map(str, view["up"])), distance=view["distance"], seconds=view["seconds"],
         )  # fmt: skip
         out.append((line, data.getvalue()))
     return out, time.time() - began, model.name
@@ -120,6 +140,8 @@ with ThreadPoolExecutor(SETTINGS.get("at_once", 4)) as pool:
                 "min left",
             )
 shards.close()
+if not lines:
+    raise SystemExit("No skull could be photographed")
 with open(work / "shots.csv", "w") as f:
     out = csv.DictWriter(f, list(lines[0]), lineterminator="\n")
     out.writeheader()

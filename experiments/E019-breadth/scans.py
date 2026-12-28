@@ -46,6 +46,9 @@ def smithsonian(path):
             continue
         if "cranium" not in title and "skull" not in title:
             continue
+        file = x["mesh_url"].split("/")[-1].lower()
+        if "mandible" in file and "cranium" not in file:  # a deer that is only its lower jaw
+            continue
         said = (
             ast.literal_eval(x["scientific_name"])
             if isinstance(x["scientific_name"], str)
