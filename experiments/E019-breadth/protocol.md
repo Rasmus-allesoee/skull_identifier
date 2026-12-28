@@ -173,3 +173,16 @@ The new pair is the default. world-finds-v1 is spent and may teach. **There is n
 
 **Rule for another way of finding the skull, written at 18:08 before it ran.** 1,800 whole photographs of left-out finds, 288 species, one per record, from people whose finds measure progress. Nobody filtered their crops and no development encoder saw them. The box of today is compared with the box around the outline that the large model draws of the whole photograph, and with keeping today's box unless the two disagree strongly.
 What is best on the first half of the finders is taken if it names at least 1 point more of the second half, or if it is level within half a point and has fewer wrong boxes among 96 disagreements looked at by eye. The naming step is that of the arm *half*, with the colour half speaking from 20 finds.
+
+**The better eye, scored 28 December, 19:05.** Three ways of seeing were described and learned in 2.4 hours on two cards. DINOv2 did not fit in the time. [Every arrangement](../../results/E019/eyes.csv)
+
+| Second half of the finders, right first name | Northern 33 | About 100 names, place | World list, place |
+| --- | ---: | ---: | ---: |
+| The pair | 88.6% | 86.1% | 84.1% |
+| With untuned DINOv3 as a third voice at half weight, the least surprise on the first half | 88.3% | 86.7% | 84.4% |
+| With DINOv3 inside the grey half and as a third voice | 88.5% | 86.7% | 84.4% |
+| With four close windows on teeth and sutures, colour, best weight | 88.4% | 85.8% | 83.6% |
+
+- **None gains the point that was asked for, so none goes into the pair.** DINOv3 comes to 0.7 at most and would cost a third more time and 1.2 GB. Close windows add nothing, in colour or grey. The two close-ups of each end already show what they show.
+- **Untuned DINOv3 is no weaker than BioCLIP was before tuning.** Alone it names 1,632 of the 2,135 northern finds, untuned BioCLIP 2.5 had 1,664 in E018, and it has less than half as many weights, 303 against 632 million. Tuning brought BioCLIP some 170 finds. The two numbers come from slightly different teachers and looks, so they only say that both start at about the same height.
+- So the third encoder is not tuned to join the pair. **It is the first choice for the small fast model** of the next training, tuned on the same photographs and taught by the pair.
