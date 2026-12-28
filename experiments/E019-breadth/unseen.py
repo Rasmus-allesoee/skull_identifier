@@ -32,6 +32,8 @@ def countries(records):
         if str(r["record"]) in known:
             out[r["key"]] = known[str(r["record"])]
             continue
+        if not r["place"]:  # its finder keeps the place hidden
+            continue
         a, o = np.radians(r["place"])
         near = np.sin(a) * np.sin(at[:, 0]) + np.cos(a) * np.cos(at[:, 0]) * np.cos(
             at[:, 1] - o
@@ -56,13 +58,17 @@ def named(model, records, x, lands, places):
     (fitted, settings), rows = load(model), []
     for r, v in zip(records, x, strict=True):
         truth = world()[r["label"]][0] if r["label"] in world() else r["label"]
-        spots = dict(country=places.find(lands[r["key"]]), exact=places.at(*r["place"]))
+        land = lands.get(r["key"])
+        spots = dict(
+            country=places.find(land) if land else None,
+            exact=places.at(*r["place"]) if r["place"] else None,
+        )
         row = dict(
             photograph=r["key"],
             truth=truth,
             view=r["view"],
             northern=int(r["label"] in SPECIES),
-            land=lands[r["key"]],
+            land=land or "",
         )
         found = answer(fitted, settings, v)
         row["none"] = found.species[0][0]

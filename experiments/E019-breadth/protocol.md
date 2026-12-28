@@ -148,3 +148,23 @@ They stay in the shipped model if that arm is at least as good on the developmen
 - **The limit for the colour half was looked at again.** E018 let only the grey half judge names with fewer than 60 finds, because museum skulls are yellow. With the finds added, 20 are enough. Chosen on the first half of the finders, the second half loses 0.1 points on the northern names and gains 7.5 on the others. The list of 33 gains 0.3.
 - Over both halves it is 11 finds of 2,078, 0.53 points, which misses the rule by a single find. **It is taken all the same,** because the half that chose nothing meets it, and because the loss is to animals that do live beside the mink.
 - The limits for careful answers are set again on the first half, 0.563, 0.895 and 0.547. On the second the tool names a species for 71.8% of all finds and is right 89.7% of the times it speaks.
+
+**The final pair learned them, 28 December, 17:48.** 30,801 teachers for each half, 844 names, 834 mammals of today with a map and a length. Before the test was opened two things were seen to. Without a place every new name now speaks for "another mammal" instead of being offered, and the margin for that is set again by north.py, which gives E018's margin for E018's layer to the last digit.
+On the spent test of E018, where nothing was chosen, the northern list without a place gets 332 of 396 collection skulls as before, 218 of 275 finds instead of 215, and refuses 270 of 385 strangers instead of 250. The owner's skulls stand at 40 of 42 with Denmark and the length, 39 before.
+
+**world-finds-v1, opened once on 28 December at 17:58. It passes.** A first try at 17:55 stopped before any skull was named, because two finders hide their place. These two are left out where a place is needed. [Every answer](../../results/E019/unseen.csv)
+
+| 435 finds by people whom no model ever saw | Tool of 13:30 | With the left-out finds | Asked for |
+| --- | ---: | ---: | ---: |
+| First name right, only the country known | 218, 50% | **275, 63%** | 5 points more |
+| Right when it speaks, only the country known | 263 of 325, 81% | **303 of 342, 89%** | 85% |
+| First name right, exact place | 239, 55% | 312, 72% | |
+| Right when it speaks, exact place | 269 of 318, 85% | 327 of 355, 92% | |
+| Right name among the first three, country | 296 | 352 | |
+
+- 58 finds are won and one is lost. The 86 northern ones stand at 70, 69 before.
+- **The number of teaching finds decides nearly everything.** With only the country, names with 100 finds or more are right for 212 of 279, with 30 to 99 for 27 of 39, with 10 to 29 for 23 of 45, with three to nine for 10 of 41 and with one or two for 3 of 20.
+- The set leans to North America, where river otter, collared peccary, grey fox and raccoon make up a third of it. In Europe 40 of 52 are right, 38 before. So it says little about how well the tool does on a walk in Denmark, which the 275 finds of E018 say better.
+- Three of five blue sheep are called argali, and bobcats twice a cat. What is wrong when the tool is sure is mostly a close relative.
+
+The new pair is the default. world-finds-v1 is spent and may teach. **There is no unseen test left,** so the next training needs a new one before it starts.

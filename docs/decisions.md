@@ -152,6 +152,6 @@ such as stoat, weasel and polecat get their share of the work and no more. Repor
 asks a general AI, blind, on the same photographs and with the same place and length. The owner said on 28 December 2026 that the tool keeps its value even when it is beaten, since it is free, private and runs on the finder's own computer, where a language model is costly and heavy. Do not claim to be better than what people can already
 use until a locked test shows it.
 
-**D022 · A place opens the world list** — [E019](../experiments/E019-breadth/protocol.md). Told where a skull was found, the tool chooses among 772 mammals, weighs each by sightings and bone finds nearby and says species, genus or family as far as it is sure. Without a place it keeps to the northern 33 names, since the long list alone costs the
+**D022 · A place opens the world list** — [E019](../experiments/E019-breadth/protocol.md). Told where a skull was found, the tool chooses among 834 mammals, weighs each by sightings and bone finds nearby and says species, genus or family as far as it is sure. Without a place it keeps to the northern 33 names, since the long list alone costs the
 old ones 15 points. A country is enough. An impossible species still counts 3% of the likeliest one, because skulls are bought and carried home. The table ships with the model and nothing is sent anywhere. Lengths expect the errors people make, broken skulls among them. Species with fewer than ten teaching photographs are often wrong, so depth for
 those comes before more names.

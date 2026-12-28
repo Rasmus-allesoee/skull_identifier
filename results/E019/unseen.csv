@@ -1,0 +1,875 @@
+model,photograph,truth,view,northern,land,none,country,country_three,country_says,country_said,country_right,country_share,exact,exact_three,exact_says,exact_said,exact_right,exact_share
+world-pair-e18,19-w0001a,Lontra canadensis,above,0,CA,Lutra lutra,Lontra canadensis,1,species,Lontra canadensis,1,0.842,Lontra canadensis,1,species,Lontra canadensis,1,0.913
+world-pair-e18,19-w0002a,Lontra canadensis,above,0,CA,Lutra lutra,Enhydra lutris,1,family,mustelids,1,0.85,Lontra canadensis,1,family,mustelids,1,0.827
+world-pair-e18,19-w0003s,Lontra canadensis,side,0,CA,Lutra lutra,Lutra lutra,0,family,mustelids,1,0.72,Lutra lutra,1,family,mustelids,1,0.732
+world-pair-e18,19-w0004s,Lontra canadensis,side,0,US,Lutra lutra,Lontra canadensis,1,unsure,,0,0.0,Lutra lutra,1,unsure,,0,0.0
+world-pair-e18,19-w0005b,Lontra canadensis,below,0,CA,Lutra lutra,Lontra canadensis,1,family,mustelids,1,0.866,Lontra canadensis,1,species,Lontra canadensis,1,0.61
+world-pair-e18,19-w0006s,Lontra canadensis,side,0,CA,Neogale vison,Neogale vison,1,family,mustelids,1,0.907,Neogale vison,1,species,Neogale vison,0,0.646
+world-pair-e18,19-w0007b,Lontra canadensis,below,0,US,Lutra lutra,Enhydra lutris,1,family,mustelids,1,0.766,Enhydra lutris,1,family,mustelids,1,0.851
+world-pair-e18,19-w0008s,Lontra canadensis,side,0,US,Lutra lutra,Lutra lutra,0,species,Lutra lutra,0,0.667,Lutra lutra,1,species,Lutra lutra,0,0.723
+world-pair-e18,19-w0009a,Lontra canadensis,above,0,US,Neogale vison,Neogale frenata,0,family,mustelids,1,0.981,Neogale frenata,0,family,mustelids,1,0.979
+world-pair-e18,19-w0010a,Lontra canadensis,above,0,US,Lutra lutra,Lontra canadensis,1,species,Lontra canadensis,1,0.875,Lontra canadensis,1,species,Lontra canadensis,1,0.934
+world-pair-e18,19-w0011s,Lontra canadensis,side,0,CA,Sciurus carolinensis,Erethizon dorsatum,0,unsure,,0,0.0,Ursus americanus,0,unsure,,0,0.0
+world-pair-e18,19-w0012a,Lontra canadensis,above,0,US,Lutra lutra,Lontra canadensis,1,species,Lontra canadensis,1,0.9,Lontra canadensis,1,species,Lontra canadensis,1,0.96
+world-pair-e18,19-w0013s,Lontra canadensis,side,0,US,Neogale vison,Neogale vison,0,family,mustelids,1,0.929,Neogale vison,0,family,mustelids,1,0.915
+world-pair-e18,19-w0014s,Lontra canadensis,side,0,CA,Lutra lutra,Enhydra lutris,0,family,mustelids,1,0.907,Neogale vison,1,family,mustelids,1,0.894
+world-pair-e18,19-w0015a,Lontra canadensis,above,0,CA,Lutra lutra,Neogale vison,1,family,mustelids,1,0.984,Neogale vison,1,family,mustelids,1,0.988
+world-pair-e18,19-w0016s,Lontra canadensis,side,0,CA,Lutra lutra,Lontra canadensis,1,family,mustelids,1,0.914,Lontra canadensis,1,family,mustelids,1,0.917
+world-pair-e18,19-w0017a,Lontra canadensis,above,0,US,Lutra lutra,Lontra canadensis,1,species,Lontra canadensis,1,0.645,Lontra canadensis,1,species,Lontra canadensis,1,0.78
+world-pair-e18,19-w0018b,Lontra canadensis,below,0,US,Neogale vison,Lontra canadensis,1,family,mustelids,1,0.963,Lontra canadensis,1,species,Lontra canadensis,1,0.676
+world-pair-e18,19-w0019s,Lontra canadensis,side,0,CA,Nyctereutes procyonoides,Procyon lotor,0,unsure,,0,0.0,Procyon lotor,0,unsure,,0,0.0
+world-pair-e18,19-w0020a,Lontra canadensis,above,0,US,Alces alces,Odocoileus hemionus,0,family,deer,0,0.598,Odocoileus hemionus,0,unsure,,0,0.0
+world-pair-e18,19-w0021s,Lontra canadensis,side,0,US,Martes martes,Bassariscus astutus,0,unsure,,0,0.0,Bassariscus astutus,1,unsure,,0,0.0
+world-pair-e18,19-w0022s,Lontra canadensis,side,0,US,Lutra lutra,Taxidea taxus,0,family,mustelids,1,0.626,Lutra lutra,0,unsure,,0,0.0
+world-pair-e18,19-w0023s,Lontra canadensis,side,0,US,Neogale vison,Neogale vison,0,unsure,,0,0.0,Neogale vison,0,family,mustelids,1,0.595
+world-pair-e18,19-w0024b,Lontra canadensis,below,0,CA,Lutra lutra,Lontra canadensis,1,species,Lontra canadensis,1,0.838,Lontra canadensis,1,species,Lontra canadensis,1,0.913
+world-pair-e18,19-w0025s,Lontra canadensis,side,0,US,Lutra lutra,Mephitis mephitis,0,unsure,,0,0.0,Mephitis mephitis,0,unsure,,0,0.0
+world-pair-e18,19-w0026a,Lontra canadensis,above,0,,Lutra lutra,,,,,,,,,,,,
+world-pair-e18,19-w0027a,Lontra canadensis,above,0,CA,Lutra lutra,Lontra canadensis,1,species,Lontra canadensis,1,0.742,Lontra canadensis,1,species,Lontra canadensis,1,0.791
+world-pair-e18,19-w0028b,Lontra canadensis,below,0,CA,Neogale vison,Neogale vison,0,unsure,,0,0.0,Blarina brevicauda,0,unsure,,0,0.0
+world-pair-e18,19-w0029s,Lontra canadensis,side,0,US,Lutra lutra,Taxidea taxus,0,family,mustelids,1,0.925,Lutra lutra,0,family,mustelids,1,0.898
+world-pair-e18,19-w0030s,Lontra canadensis,side,0,US,Mustela putorius,Taxidea taxus,1,family,mustelids,1,0.928,Taxidea taxus,1,family,mustelids,1,0.89
+world-pair-e18,19-w0031s,Lontra canadensis,side,0,CA,Neogale vison,Neogale vison,0,species,Neogale vison,0,0.732,Neogale vison,0,species,Neogale vison,0,0.76
+world-pair-e18,19-w0032b,Lontra canadensis,below,0,US,Meles meles,Taxidea taxus,0,species,Taxidea taxus,0,0.659,Taxidea taxus,0,family,mustelids,1,0.776
+world-pair-e18,19-w0033b,Lontra canadensis,below,0,CA,Neogale vison,Lontra canadensis,1,family,mustelids,1,0.916,Lontra canadensis,1,species,Lontra canadensis,1,0.757
+world-pair-e18,19-w0034s,Lontra canadensis,side,0,US,Lutra lutra,Taxidea taxus,1,family,mustelids,1,0.722,Lontra canadensis,1,family,mustelids,1,0.689
+world-pair-e18,19-w0035s,Lontra canadensis,side,0,US,Neogale vison,Neogale vison,0,family,mustelids,1,0.941,Neogale vison,0,family,mustelids,1,0.928
+world-pair-e18,19-w0036s,Lontra canadensis,side,0,US,Lutra lutra,Lutra lutra,1,family,mustelids,1,0.818,Lontra canadensis,1,family,mustelids,1,0.803
+world-pair-e18,19-w0037s,Lontra canadensis,side,0,US,Neogale vison,Mephitis mephitis,0,unsure,,0,0.0,Mephitis mephitis,0,unsure,,0,0.0
+world-pair-e18,19-w0038a,Lontra canadensis,above,0,US,Lutra lutra,Enhydra lutris,0,unsure,,0,0.0,Lutra lutra,1,unsure,,0,0.0
+world-pair-e18,19-w0039s,Lontra canadensis,side,0,US,Lutra lutra,Taxidea taxus,0,family,mustelids,1,0.656,Taxidea taxus,0,unsure,,0,0.0
+world-pair-e18,19-w0040s,Dicotyles tajacu,side,0,US,Sus scrofa,Sus scrofa,1,family,pigs,0,0.618,Sus scrofa,1,unsure,,0,0.0
+world-pair-e18,19-w0041s,Dicotyles tajacu,side,0,MX,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.956,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.958
+world-pair-e18,19-w0042s,Dicotyles tajacu,side,0,MX,Equus caballus,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.613,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.615
+world-pair-e18,19-w0043s,Dicotyles tajacu,side,0,US,Ondatra zibethicus,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.749,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.951
+world-pair-e18,19-w0044a,Dicotyles tajacu,above,0,EC,Sus scrofa,Tayassu pecari,1,family,peccaries,1,0.717,Tayassu pecari,1,species,Tayassu pecari,0,0.642
+world-pair-e18,19-w0045s,Dicotyles tajacu,side,0,BR,Sus scrofa,Tayassu pecari,1,family,peccaries,1,0.993,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.725
+world-pair-e18,19-w0046s,Dicotyles tajacu,side,0,US,Sus scrofa,Dicotyles tajacu,1,family,peccaries,1,0.63,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.901
+world-pair-e18,19-w0047s,Dicotyles tajacu,side,0,MX,Sus scrofa,Dicotyles tajacu,1,unsure,,0,0.0,Dicotyles tajacu,1,unsure,,0,0.0
+world-pair-e18,19-w0048s,Dicotyles tajacu,side,0,MX,Equus caballus,Equus caballus,0,family,horses,0,0.72,Equus caballus,0,family,horses,0,0.638
+world-pair-e18,19-w0049b,Dicotyles tajacu,below,0,US,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.664,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.941
+world-pair-e18,19-w0050s,Dicotyles tajacu,side,0,MX,Sus scrofa,Sus scrofa,1,family,pigs,0,0.595,Dicotyles tajacu,1,unsure,,0,0.0
+world-pair-e18,19-w0051s,Dicotyles tajacu,side,0,US,Sus scrofa,Dicotyles tajacu,1,unsure,,0,0.0,Dicotyles tajacu,1,unsure,,0,0.0
+world-pair-e18,19-w0052s,Dicotyles tajacu,side,0,MX,Sus scrofa,Sus scrofa,1,species,Sus scrofa,0,0.922,Sus scrofa,1,species,Sus scrofa,0,0.873
+world-pair-e18,19-w0053s,Dicotyles tajacu,side,0,MX,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.974,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.985
+world-pair-e18,19-w0054s,Dicotyles tajacu,side,0,MX,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.927,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.926
+world-pair-e18,19-w0055s,Dicotyles tajacu,side,0,US,Halichoerus grypus,Ursus americanus,0,unsure,,0,0.0,Ursus americanus,1,unsure,,0,0.0
+world-pair-e18,19-w0056b,Dicotyles tajacu,below,0,US,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.84,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.972
+world-pair-e18,19-w0057s,Dicotyles tajacu,side,0,US,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.711,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.945
+world-pair-e18,19-w0058s,Dicotyles tajacu,side,0,MX,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.95,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.967
+world-pair-e18,19-w0059s,Dicotyles tajacu,side,0,US,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.605,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.856
+world-pair-e18,19-w0060s,Dicotyles tajacu,side,0,US,Equus caballus,Dicotyles tajacu,1,family,peccaries,1,0.631,Dicotyles tajacu,1,family,peccaries,1,0.623
+world-pair-e18,19-w0061s,Dicotyles tajacu,side,0,MX,Sciurus vulgaris,Dicotyles tajacu,1,unsure,,0,0.0,Dicotyles tajacu,1,unsure,,0,0.0
+world-pair-e18,19-w0062s,Dicotyles tajacu,side,0,CR,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.981,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.981
+world-pair-e18,19-w0063s,Dicotyles tajacu,side,0,US,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.889,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.981
+world-pair-e18,19-w0064s,Dicotyles tajacu,side,0,AR,Sus scrofa,Tayassu pecari,1,family,peccaries,1,0.772,Dicotyles tajacu,1,family,peccaries,1,0.653
+world-pair-e18,19-w0065s,Dicotyles tajacu,side,0,US,Sus scrofa,Sus scrofa,1,species,Sus scrofa,0,0.612,Sus scrofa,1,unsure,,0,0.0
+world-pair-e18,19-w0066s,Dicotyles tajacu,side,0,US,Sus scrofa,Sus scrofa,0,unsure,,0,0.0,Ursus americanus,1,unsure,,0,0.0
+world-pair-e18,19-w0067s,Dicotyles tajacu,side,0,US,Sus scrofa,Sus scrofa,1,species,Sus scrofa,0,0.876,Sus scrofa,1,species,Sus scrofa,0,0.642
+world-pair-e18,19-w0068a,Dicotyles tajacu,above,0,MX,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.731,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.605
+world-pair-e18,19-w0069s,Dicotyles tajacu,side,0,US,Sus scrofa,Dicotyles tajacu,1,unsure,,0,0.0,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.887
+world-pair-e18,19-w0070a,Dicotyles tajacu,above,0,US,Sus scrofa,Sus scrofa,1,species,Sus scrofa,0,0.893,Sus scrofa,1,species,Sus scrofa,0,0.719
+world-pair-e18,19-w0071s,Dicotyles tajacu,side,0,MX,Sus scrofa,Dicotyles tajacu,1,family,peccaries,1,0.606,Dicotyles tajacu,1,unsure,,0,0.0
+world-pair-e18,19-w0072s,Dicotyles tajacu,side,0,US,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.906,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.984
+world-pair-e18,19-w0073s,Dicotyles tajacu,side,0,BR,Sus scrofa,Dicotyles tajacu,1,family,peccaries,1,0.634,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.654
+world-pair-e18,19-w0074s,Dicotyles tajacu,side,0,US,Halichoerus grypus,Ursus americanus,0,unsure,,0,0.0,Ursus americanus,1,unsure,,0,0.0
+world-pair-e18,19-w0075s,Dicotyles tajacu,side,0,MX,Equus caballus,Dicotyles tajacu,1,unsure,,0,0.0,Nasua narica,1,unsure,,0,0.0
+world-pair-e18,19-w0076s,Dicotyles tajacu,side,0,MX,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.8,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.823
+world-pair-e18,19-w0077s,Dicotyles tajacu,side,0,US,Sus scrofa,Sus scrofa,0,unsure,,0,0.0,Bos taurus,0,unsure,,0,0.0
+world-pair-e18,19-w0078s,Procyon lotor,side,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.929,Procyon lotor,1,species,Procyon lotor,1,0.939
+world-pair-e18,19-w0079s,Procyon lotor,side,0,US,Meles meles,Procyon lotor,1,unsure,,0,0.0,Procyon lotor,1,unsure,,0,0.0
+world-pair-e18,19-w0080a,Procyon lotor,above,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,0,family,dogs,0,0.654,Vulpes vulpes,0,family,dogs,0,0.66
+world-pair-e18,19-w0081a,Procyon lotor,above,0,US,Nyctereutes procyonoides,Procyon lotor,1,family,raccoons and coatis,1,0.639,Procyon lotor,1,family,raccoons and coatis,1,0.659
+world-pair-e18,19-w0082a,Procyon lotor,above,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.876,Procyon lotor,1,species,Procyon lotor,1,0.852
+world-pair-e18,19-w0083s,Procyon lotor,side,0,US,Martes martes,Bassariscus astutus,0,unsure,,0,0.0,Martes martes,0,unsure,,0,0.0
+world-pair-e18,19-w0084a,Procyon lotor,above,0,US,Meles meles,Procyon lotor,1,family,raccoons and coatis,1,0.59,Procyon lotor,1,species,Procyon lotor,1,0.694
+world-pair-e18,19-w0085s,Procyon lotor,side,0,US,Nyctereutes procyonoides,Bassariscus astutus,1,family,raccoons and coatis,1,0.594,Procyon lotor,1,unsure,,0,0.0
+world-pair-e18,19-w0086s,Procyon lotor,side,0,US,Nyctereutes procyonoides,Nyctereutes procyonoides,1,unsure,,0,0.0,Nyctereutes procyonoides,1,unsure,,0,0.0
+world-pair-e18,19-w0087b,Procyon lotor,below,0,US,Nyctereutes procyonoides,Procyon lotor,1,unsure,,0,0.0,Procyon lotor,1,unsure,,0,0.0
+world-pair-e18,19-w0088s,Procyon lotor,side,0,US,Nyctereutes procyonoides,Procyon lotor,1,family,raccoons and coatis,1,0.712,Procyon lotor,1,family,raccoons and coatis,1,0.669
+world-pair-e18,19-w0089b,Procyon lotor,below,0,US,Lutra lutra,Enhydra lutris,0,family,mustelids,0,0.66,Lontra canadensis,0,unsure,,0,0.0
+world-pair-e18,19-w0090s,Procyon lotor,side,0,US,Erinaceus europaeus,Erinaceus europaeus,1,unsure,,0,0.0,Erinaceus europaeus,1,unsure,,0,0.0
+world-pair-e18,19-w0091a,Procyon lotor,above,0,US,Vulpes vulpes,Vulpes macrotis,1,unsure,,0,0.0,Procyon lotor,1,unsure,,0,0.0
+world-pair-e18,19-w0092a,Procyon lotor,above,0,CA,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.899,Procyon lotor,1,species,Procyon lotor,1,0.933
+world-pair-e18,19-w0093a,Procyon lotor,above,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.994,Procyon lotor,1,species,Procyon lotor,1,0.997
+world-pair-e18,19-w0094a,Procyon lotor,above,0,US,Erinaceus europaeus,Erinaceus europaeus,0,family,hedgehogs,0,0.646,Erinaceus europaeus,0,family,hedgehogs,0,0.686
+world-pair-e18,19-w0095a,Procyon lotor,above,0,US,Meles meles,Procyon lotor,1,species,Procyon lotor,1,0.853,Procyon lotor,1,species,Procyon lotor,1,0.923
+world-pair-e18,19-w0096b,Procyon lotor,below,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.975,Procyon lotor,1,species,Procyon lotor,1,0.986
+world-pair-e18,19-w0097s,Procyon lotor,side,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.781,Procyon lotor,1,species,Procyon lotor,1,0.806
+world-pair-e18,19-w0098s,Procyon lotor,side,0,US,Nyctereutes procyonoides,Procyon lotor,1,unsure,,0,0.0,Procyon lotor,1,unsure,,0,0.0
+world-pair-e18,19-w0099a,Procyon lotor,above,0,MX,Nyctereutes procyonoides,Procyon lotor,1,family,raccoons and coatis,1,0.786,Procyon lotor,1,species,Procyon lotor,1,0.615
+world-pair-e18,19-w0100s,Procyon lotor,side,0,US,Meles meles,Procyon lotor,1,family,raccoons and coatis,1,0.608,Procyon lotor,1,species,Procyon lotor,1,0.615
+world-pair-e18,19-w0101s,Procyon lotor,side,0,CA,Meles meles,Procyon lotor,1,species,Procyon lotor,1,0.77,Procyon lotor,1,unsure,,0,0.0
+world-pair-e18,19-w0102s,Procyon lotor,side,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.751,Procyon lotor,1,species,Procyon lotor,1,0.787
+world-pair-e18,19-w0103a,Procyon lotor,above,0,US,Nyctereutes procyonoides,Procyon lotor,1,unsure,,0,0.0,Urocyon cinereoargenteus,1,unsure,,0,0.0
+world-pair-e18,19-w0104a,Procyon lotor,above,0,US,Nyctereutes procyonoides,Procyon lotor,1,unsure,,0,0.0,Procyon lotor,1,unsure,,0,0.0
+world-pair-e18,19-w0105a,Procyon lotor,above,0,US,Mustela nivalis,Paguma larvata,0,unsure,,0,0.0,Paguma larvata,0,unsure,,0,0.0
+world-pair-e18,19-w0106a,Procyon lotor,above,0,US,Nyctereutes procyonoides,Procyon lotor,1,unsure,,0,0.0,Procyon lotor,1,unsure,,0,0.0
+world-pair-e18,19-w0107b,Procyon lotor,below,0,US,Meles meles,Procyon lotor,1,species,Procyon lotor,1,0.981,Procyon lotor,1,species,Procyon lotor,1,0.991
+world-pair-e18,19-w0108b,Procyon lotor,below,0,US,Meles meles,Procyon lotor,1,family,raccoons and coatis,1,0.596,Procyon lotor,1,species,Procyon lotor,1,0.702
+world-pair-e18,19-w0109a,Procyon lotor,above,0,US,Martes martes,Procyon lotor,1,unsure,,0,0.0,Procyon lotor,1,unsure,,0,0.0
+world-pair-e18,19-w0110s,Procyon lotor,side,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,unsure,,0,0.0,Procyon lotor,1,unsure,,0,0.0
+world-pair-e18,19-w0111s,Procyon lotor,side,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.913,Procyon lotor,1,species,Procyon lotor,1,0.921
+world-pair-e18,19-w0112s,Procyon lotor,side,0,US,Nyctereutes procyonoides,Bassariscus astutus,1,unsure,,0,0.0,Bassariscus astutus,1,unsure,,0,0.0
+world-pair-e18,19-w0113s,Procyon lotor,side,0,US,Erinaceus europaeus,Procyon lotor,1,unsure,,0,0.0,Procyon lotor,1,unsure,,0,0.0
+world-pair-e18,19-w0114a,Procyon lotor,above,0,US,Martes foina,Mephitis mephitis,1,unsure,,0,0.0,Mephitis mephitis,1,unsure,,0,0.0
+world-pair-e18,19-w0115s,Urocyon cinereoargenteus,side,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,family,dogs,1,0.587,Urocyon cinereoargenteus,1,family,dogs,1,0.635
+world-pair-e18,19-w0116a,Urocyon cinereoargenteus,above,0,US,Vulpes vulpes,Urocyon cinereoargenteus,1,family,dogs,1,0.952,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.628
+world-pair-e18,19-w0117s,Urocyon cinereoargenteus,side,0,US,Vulpes vulpes,Bassariscus astutus,0,unsure,,0,0.0,Bassariscus astutus,1,unsure,,0,0.0
+world-pair-e18,19-w0118s,Urocyon cinereoargenteus,side,0,MX,Vulpes vulpes,Urocyon cinereoargenteus,1,family,dogs,1,0.936,Urocyon cinereoargenteus,1,family,dogs,1,0.936
+world-pair-e18,19-w0119b,Urocyon cinereoargenteus,below,0,US,Vulpes vulpes,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.618,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.819
+world-pair-e18,19-w0120a,Urocyon cinereoargenteus,above,0,US,Nyctereutes procyonoides,Odocoileus virginianus,0,unsure,,0,0.0,Odocoileus virginianus,0,unsure,,0,0.0
+world-pair-e18,19-w0121s,Urocyon cinereoargenteus,side,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,family,dogs,1,0.672,Urocyon cinereoargenteus,1,family,dogs,1,0.697
+world-pair-e18,19-w0122s,Urocyon cinereoargenteus,side,0,US,Nyctereutes procyonoides,Procyon lotor,1,unsure,,0,0.0,Urocyon cinereoargenteus,1,unsure,,0,0.0
+world-pair-e18,19-w0123s,Urocyon cinereoargenteus,side,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.717,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.789
+world-pair-e18,19-w0124b,Urocyon cinereoargenteus,below,0,US,Vulpes vulpes,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.721,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.839
+world-pair-e18,19-w0125a,Urocyon cinereoargenteus,above,0,US,Vulpes vulpes,Urocyon cinereoargenteus,1,family,dogs,1,0.694,Urocyon cinereoargenteus,1,family,dogs,1,0.724
+world-pair-e18,19-w0126b,Urocyon cinereoargenteus,below,0,US,Nyctereutes procyonoides,Didelphis virginiana,1,unsure,,0,0.0,Didelphis virginiana,1,unsure,,0,0.0
+world-pair-e18,19-w0127s,Urocyon cinereoargenteus,side,0,US,Vulpes vulpes,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.651,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.795
+world-pair-e18,19-w0128a,Urocyon cinereoargenteus,above,0,MX,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.938,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.886
+world-pair-e18,19-w0129s,Urocyon cinereoargenteus,side,0,US,Vulpes vulpes,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.634,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.768
+world-pair-e18,19-w0130a,Urocyon cinereoargenteus,above,0,US,Vulpes vulpes,Urocyon cinereoargenteus,1,family,dogs,1,0.956,Vulpes vulpes,1,family,dogs,1,0.958
+world-pair-e18,19-w0131a,Urocyon cinereoargenteus,above,0,US,Rattus norvegicus,Sigmodon hispidus,0,unsure,,0,0.0,Neotoma fuscipes,0,unsure,,0,0.0
+world-pair-e18,19-w0132s,Urocyon cinereoargenteus,side,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,family,dogs,1,0.736,Urocyon cinereoargenteus,1,family,dogs,1,0.765
+world-pair-e18,19-w0133b,Urocyon cinereoargenteus,below,0,US,Vulpes vulpes,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.624,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.809
+world-pair-e18,19-w0134b,Urocyon cinereoargenteus,below,0,MX,Felis catus,Nasua narica,0,unsure,,0,0.0,Bassariscus astutus,0,unsure,,0,0.0
+world-pair-e18,19-w0135s,Urocyon cinereoargenteus,side,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,family,dogs,1,0.96,Urocyon cinereoargenteus,1,family,dogs,1,0.952
+world-pair-e18,19-w0136a,Urocyon cinereoargenteus,above,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,family,dogs,1,0.657,Urocyon cinereoargenteus,1,family,dogs,1,0.666
+world-pair-e18,19-w0137a,Urocyon cinereoargenteus,above,0,US,Phoca vitulina,Zalophus californianus,0,unsure,,0,0.0,Urocyon cinereoargenteus,1,unsure,,0,0.0
+world-pair-e18,19-w0138a,Urocyon cinereoargenteus,above,0,US,Nyctereutes procyonoides,Vulpes vulpes,1,unsure,,0,0.0,Vulpes vulpes,1,unsure,,0,0.0
+world-pair-e18,19-w0139b,Urocyon cinereoargenteus,below,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.791,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.625
+world-pair-e18,19-w0140s,Urocyon cinereoargenteus,side,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,unsure,,0,0.0,Bassariscus astutus,1,unsure,,0,0.0
+world-pair-e18,19-w0141s,Urocyon cinereoargenteus,side,0,US,Vulpes vulpes,Vulpes vulpes,0,species,Vulpes vulpes,0,0.878,Vulpes vulpes,1,species,Vulpes vulpes,0,0.77
+world-pair-e18,19-w0142b,Urocyon cinereoargenteus,below,0,US,Nyctereutes procyonoides,Vulpes vulpes,1,family,dogs,1,0.953,Vulpes vulpes,1,family,dogs,1,0.949
+world-pair-e18,19-w0143s,Urocyon cinereoargenteus,side,0,US,Vulpes vulpes,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.713,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.856
+world-pair-e18,19-w0144s,Urocyon cinereoargenteus,side,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,family,dogs,1,0.752,Urocyon cinereoargenteus,1,family,dogs,1,0.784
+world-pair-e18,19-w0145a,Urocyon cinereoargenteus,above,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.784,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.646
+world-pair-e18,19-w0146b,Urocyon cinereoargenteus,below,0,US,Vulpes vulpes,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.706,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.829
+world-pair-e18,19-w0147s,Urocyon cinereoargenteus,side,0,US,Nyctereutes procyonoides,Nyctereutes procyonoides,1,family,dogs,1,0.589,Nyctereutes procyonoides,1,family,dogs,1,0.65
+world-pair-e18,19-w0148a,Urocyon cinereoargenteus,above,0,US,Vulpes vulpes,Vulpes vulpes,0,family,dogs,1,0.921,Vulpes macrotis,0,family,dogs,1,0.918
+world-pair-e18,19-w0149s,Urocyon cinereoargenteus,side,0,MX,Nyctereutes procyonoides,Nasua narica,0,unsure,,0,0.0,Canis familiaris,0,unsure,,0,0.0
+world-pair-e18,19-w0150b,Urocyon cinereoargenteus,below,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,unsure,,0,0.0,Urocyon cinereoargenteus,1,unsure,,0,0.0
+world-pair-e18,19-w0151s,Urocyon cinereoargenteus,side,0,MX,Talpa europaea,Bassariscus astutus,0,unsure,,0,0.0,Bassariscus astutus,1,unsure,,0,0.0
+world-pair-e18,19-w0152s,Urocyon cinereoargenteus,side,0,US,Vulpes vulpes,Vulpes vulpes,0,species,Vulpes vulpes,0,0.681,Vulpes macrotis,1,family,dogs,1,0.985
+world-pair-e18,19-w0153a,Ovis aries,above,1,GB,Ovis aries,Ovis aries,1,species,Ovis aries,1,0.703,Ovis aries,1,species,Ovis aries,1,0.824
+world-pair-e18,19-w0154b,Ovis aries,below,1,TR,Capreolus capreolus,Bos taurus,1,unsure,,0,0.0,Capreolus capreolus,0,unsure,,0,0.0
+world-pair-e18,19-w0155s,Ovis aries,side,1,UA,Ovis aries,Ovis aries,1,family,"cattle, antelopes, sheep and goats",1,0.824,Ovis aries,1,species,Ovis aries,1,0.611
+world-pair-e18,19-w0156b,Ovis aries,below,1,AU,Ovis aries,Ovis aries,1,family,"cattle, antelopes, sheep and goats",1,0.962,Ovis aries,1,family,"cattle, antelopes, sheep and goats",1,0.953
+world-pair-e18,19-w0157a,Ovis aries,above,1,RO,Ovis aries,Ovis aries,1,species,Ovis aries,1,0.867,Ovis aries,1,species,Ovis aries,1,0.927
+world-pair-e18,19-w0158b,Ovis aries,below,1,AU,Ovis aries,Ovis aries,1,family,"cattle, antelopes, sheep and goats",1,0.884,Ovis aries,1,species,Ovis aries,1,0.767
+world-pair-e18,19-w0159s,Ovis aries,side,1,AU,Equus caballus,Equus caballus,0,family,horses,0,0.66,Equus caballus,0,family,horses,0,0.713
+world-pair-e18,19-w0160s,Ovis aries,side,1,US,Bos taurus,Bos taurus,0,family,"cattle, antelopes, sheep and goats",1,0.811,Bos taurus,0,family,"cattle, antelopes, sheep and goats",1,0.867
+world-pair-e18,19-w0161s,Ovis aries,side,1,PT,Ovis aries,Ovis aries,1,species,Ovis aries,1,0.979,Ovis aries,1,species,Ovis aries,1,0.945
+world-pair-e18,19-w0162s,Ovis aries,side,1,AU,Ovis aries,Ovis aries,1,species,Ovis aries,1,0.965,Ovis aries,1,species,Ovis aries,1,0.972
+world-pair-e18,19-w0163s,Ovis aries,side,1,IT,Ovis aries,Dama dama,1,unsure,,0,0.0,Ovis aries,1,unsure,,0,0.0
+world-pair-e18,19-w0164s,Ovis aries,side,1,AU,Ovis aries,Ovis aries,1,unsure,,0,0.0,Ovis aries,1,unsure,,0,0.0
+world-pair-e18,19-w0165s,Ovis aries,side,1,US,Ovis aries,Ovis aries,1,species,Ovis aries,1,0.948,Ovis aries,1,species,Ovis aries,1,0.983
+world-pair-e18,19-w0166s,Ovis aries,side,1,IT,Ovis aries,Ovis aries,1,species,Ovis aries,1,0.983,Ovis aries,1,species,Ovis aries,1,0.989
+world-pair-e18,19-w0167a,Alces alces,above,1,US,Alces alces,Alces alces,1,family,deer,1,0.935,Alces alces,1,species,Alces alces,1,0.909
+world-pair-e18,19-w0168b,Alces alces,below,1,CA,Alces alces,Alces alces,1,species,Alces alces,1,0.83,Alces alces,1,species,Alces alces,1,0.87
+world-pair-e18,19-w0169a,Alces alces,above,1,RU,Alces alces,Alces alces,1,species,Alces alces,1,0.769,Alces alces,1,species,Alces alces,1,0.757
+world-pair-e18,19-w0170b,Alces alces,below,1,CA,Bos taurus,Bos taurus,1,unsure,,0,0.0,Bos taurus,1,unsure,,0,0.0
+world-pair-e18,19-w0171a,Alces alces,above,1,CA,Alces alces,Alces alces,1,species,Alces alces,1,0.99,Alces alces,1,species,Alces alces,1,0.997
+world-pair-e18,19-w0172b,Alces alces,below,1,CA,Alces alces,Alces alces,1,family,deer,1,0.924,Alces alces,1,family,deer,1,0.967
+world-pair-e18,19-w0173s,Alces alces,side,1,US,Cervus elaphus,Cervus canadensis,1,species,Cervus canadensis,0,0.615,Cervus canadensis,1,species,Cervus canadensis,0,0.694
+world-pair-e18,19-w0174b,Alces alces,below,1,CA,Alces alces,Alces alces,1,species,Alces alces,1,0.979,Alces alces,1,species,Alces alces,1,0.967
+world-pair-e18,19-w0175b,Vulpes vulpes,below,1,AU,Vulpes vulpes,Vulpes vulpes,1,species,Vulpes vulpes,1,0.986,Vulpes vulpes,1,species,Vulpes vulpes,1,0.98
+world-pair-e18,19-w0176a,Vulpes vulpes,above,1,US,Vulpes vulpes,Vulpes vulpes,1,species,Vulpes vulpes,1,0.904,Vulpes vulpes,1,species,Vulpes vulpes,1,0.956
+world-pair-e18,19-w0177a,Vulpes vulpes,above,1,PL,Canis familiaris,Canis familiaris,0,species,Canis familiaris,0,0.754,Canis familiaris,0,species,Canis familiaris,0,0.835
+world-pair-e18,19-w0178s,Vulpes vulpes,side,1,AU,Ovis aries,Capra hircus,1,unsure,,0,0.0,Ovis aries,1,unsure,,0,0.0
+world-pair-e18,19-w0179a,Vulpes vulpes,above,1,US,Vulpes vulpes,Vulpes vulpes,1,species,Vulpes vulpes,1,0.908,Vulpes vulpes,1,species,Vulpes vulpes,1,0.949
+world-pair-e18,19-w0180s,Vulpes vulpes,side,1,ES,Vulpes vulpes,Vulpes vulpes,1,species,Vulpes vulpes,1,0.957,Vulpes vulpes,1,species,Vulpes vulpes,1,0.964
+world-pair-e18,19-w0181b,Vulpes vulpes,below,1,RU,Vulpes vulpes,Vulpes vulpes,1,species,Vulpes vulpes,1,0.898,Vulpes vulpes,1,species,Vulpes vulpes,1,0.914
+world-pair-e18,19-w0182s,Vulpes vulpes,side,1,RU,Vulpes vulpes,Vulpes vulpes,1,species,Vulpes vulpes,1,0.886,Vulpes vulpes,1,species,Vulpes vulpes,1,0.908
+world-pair-e18,19-w0183s,Canis familiaris,side,1,US,Canis familiaris,Canis familiaris,1,species,Canis familiaris,1,0.747,Canis familiaris,1,genus,Canis,1,0.997
+world-pair-e18,19-w0184a,Canis familiaris,above,1,IN,Canis familiaris,Canis familiaris,1,species,Canis familiaris,1,0.786,Canis familiaris,1,species,Canis familiaris,1,0.853
+world-pair-e18,19-w0185s,Canis familiaris,side,1,RU,Canis familiaris,Canis familiaris,1,species,Canis familiaris,1,0.877,Canis familiaris,1,species,Canis familiaris,1,0.945
+world-pair-e18,19-w0186s,Canis familiaris,side,1,BR,Canis familiaris,Canis familiaris,1,species,Canis familiaris,1,0.982,Canis familiaris,1,species,Canis familiaris,1,0.954
+world-pair-e18,19-w0187b,Canis familiaris,below,1,RO,Canis familiaris,Canis familiaris,1,species,Canis familiaris,1,0.829,Canis familiaris,1,species,Canis familiaris,1,0.805
+world-pair-e18,19-w0188s,Canis familiaris,side,1,BR,Canis familiaris,Canis familiaris,1,species,Canis familiaris,1,0.952,Canis familiaris,1,species,Canis familiaris,1,0.938
+world-pair-e18,19-w0189a,Canis familiaris,above,1,RU,Canis familiaris,Canis familiaris,1,species,Canis familiaris,1,0.667,Canis familiaris,1,species,Canis familiaris,1,0.669
+world-pair-e18,19-w0190s,Canis familiaris,side,1,ES,Canis familiaris,Canis familiaris,1,species,Canis familiaris,1,0.957,Canis familiaris,1,species,Canis familiaris,1,0.905
+world-pair-e18,19-w0191s,Capreolus capreolus,side,1,SE,Capreolus capreolus,Capreolus capreolus,1,species,Capreolus capreolus,1,0.943,Capreolus capreolus,1,species,Capreolus capreolus,1,0.939
+world-pair-e18,19-w0192s,Capreolus capreolus,side,1,CZ,Capreolus capreolus,Capreolus capreolus,1,species,Capreolus capreolus,1,0.923,Capreolus capreolus,1,species,Capreolus capreolus,1,0.927
+world-pair-e18,19-w0193s,Capreolus capreolus,side,1,DE,Capreolus capreolus,Capreolus capreolus,1,species,Capreolus capreolus,1,0.991,Capreolus capreolus,1,species,Capreolus capreolus,1,0.99
+world-pair-e18,19-w0194s,Capreolus capreolus,side,1,SE,Capreolus capreolus,Capreolus capreolus,1,species,Capreolus capreolus,1,0.965,Capreolus capreolus,1,species,Capreolus capreolus,1,0.965
+world-pair-e18,19-w0195a,Capreolus capreolus,above,1,CH,Capreolus capreolus,Capreolus capreolus,1,species,Capreolus capreolus,1,0.99,Capreolus capreolus,1,species,Capreolus capreolus,1,0.99
+world-pair-e18,19-w0196a,Capreolus capreolus,above,1,BE,Capreolus capreolus,Capreolus capreolus,1,species,Capreolus capreolus,1,0.93,Capreolus capreolus,1,species,Capreolus capreolus,1,0.927
+world-pair-e18,19-w0197b,Capreolus capreolus,below,1,GB,Alces alces,Capreolus capreolus,1,family,deer,1,0.865,Capreolus capreolus,1,family,deer,1,0.876
+world-pair-e18,19-w0198a,Capreolus capreolus,above,1,PL,Capreolus capreolus,Capreolus capreolus,1,species,Capreolus capreolus,1,0.982,Capreolus capreolus,1,species,Capreolus capreolus,1,0.98
+world-pair-e18,19-w0199a,Sus scrofa,above,1,US,Sus scrofa,Sus scrofa,1,species,Sus scrofa,1,0.795,Sus scrofa,1,species,Sus scrofa,1,0.834
+world-pair-e18,19-w0200b,Sus scrofa,below,1,CA,Sus scrofa,Procyon lotor,1,unsure,,0,0.0,Procyon lotor,1,unsure,,0,0.0
+world-pair-e18,19-w0201s,Sus scrofa,side,1,TH,Sus scrofa,Sus scrofa,1,species,Sus scrofa,1,0.925,Sus scrofa,1,species,Sus scrofa,1,0.902
+world-pair-e18,19-w0202b,Sus scrofa,below,1,US,Sus scrofa,Sus scrofa,1,species,Sus scrofa,1,0.976,Sus scrofa,1,species,Sus scrofa,1,0.959
+world-pair-e18,19-w0203s,Sus scrofa,side,1,US,Sus scrofa,Sus scrofa,1,species,Sus scrofa,1,0.994,Sus scrofa,1,species,Sus scrofa,1,0.997
+world-pair-e18,19-w0204s,Sus scrofa,side,1,FR,Sus scrofa,Sus scrofa,1,species,Sus scrofa,1,0.894,Sus scrofa,1,species,Sus scrofa,1,0.89
+world-pair-e18,19-w0205s,Sus scrofa,side,1,GR,Sus scrofa,Sus scrofa,1,species,Sus scrofa,1,0.99,Sus scrofa,1,species,Sus scrofa,1,0.966
+world-pair-e18,19-w0206a,Sus scrofa,above,1,US,Ovis aries,Bos bison,0,unsure,,0,0.0,Bos taurus,1,unsure,,0,0.0
+world-pair-e18,19-w0207a,Capra hircus,above,0,EG,Ovis aries,Ovis aries,0,family,"cattle, antelopes, sheep and goats",1,0.759,Ovis aries,1,family,"cattle, antelopes, sheep and goats",1,0.744
+world-pair-e18,19-w0208a,Capra hircus,above,0,OM,Ovis aries,Ovis aries,1,family,"cattle, antelopes, sheep and goats",1,0.749,Capra hircus,1,family,"cattle, antelopes, sheep and goats",1,0.757
+world-pair-e18,19-w0209s,Capra hircus,side,0,AU,Ovis aries,Ovis aries,1,family,"cattle, antelopes, sheep and goats",1,0.746,Ovis aries,1,family,"cattle, antelopes, sheep and goats",1,0.669
+world-pair-e18,19-w0210b,Capra hircus,below,0,US,Ovis aries,Ovis aries,1,family,"cattle, antelopes, sheep and goats",1,0.808,Ovis aries,1,family,"cattle, antelopes, sheep and goats",1,0.839
+world-pair-e18,19-w0211a,Capra hircus,above,0,RU,Ovis aries,Capra sibirica,1,family,"cattle, antelopes, sheep and goats",1,0.997,Capra ibex,0,family,"cattle, antelopes, sheep and goats",1,0.994
+world-pair-e18,19-w0212s,Capra hircus,side,0,ES,Ovis aries,Capra hircus,1,species,Capra hircus,1,0.62,Capra hircus,1,species,Capra hircus,1,0.653
+world-pair-e18,19-w0213s,Conepatus leuconotus,side,0,MX,Neogale vison,Mephitis macroura,1,family,skunks,1,0.818,Mephitis macroura,1,species,Mephitis macroura,0,0.719
+world-pair-e18,19-w0214b,Conepatus leuconotus,below,0,GT,Martes martes,Conepatus leuconotus,1,family,skunks,1,0.81,Conepatus leuconotus,1,family,skunks,1,0.848
+world-pair-e18,19-w0215s,Conepatus leuconotus,side,0,US,Meles meles,Mephitis mephitis,0,unsure,,0,0.0,Taxidea taxus,1,unsure,,0,0.0
+world-pair-e18,19-w0216b,Conepatus leuconotus,below,0,MX,Neogale vison,Mephitis mephitis,1,unsure,,0,0.0,Conepatus leuconotus,1,unsure,,0,0.0
+world-pair-e18,19-w0217s,Conepatus leuconotus,side,0,US,Neogale vison,Enhydra lutris,0,unsure,,0,0.0,Mephitis macroura,1,family,skunks,1,0.603
+world-pair-e18,19-w0218s,Conepatus leuconotus,side,0,MX,Mustela putorius,Mephitis mephitis,1,family,skunks,1,0.683,Conepatus leuconotus,1,family,skunks,1,0.692
+world-pair-e18,19-w0219s,Conepatus leuconotus,side,0,US,Lutra lutra,Mephitis mephitis,1,unsure,,0,0.0,Mephitis mephitis,1,family,skunks,1,0.638
+world-pair-e18,19-w0220s,Bos taurus,side,1,US,Bos taurus,Bos taurus,1,species,Bos taurus,1,0.918,Bos taurus,1,species,Bos taurus,1,0.908
+world-pair-e18,19-w0221a,Bos taurus,above,1,IN,Bos taurus,Bos taurus,1,species,Bos taurus,1,0.8,Bos taurus,1,species,Bos taurus,1,0.859
+world-pair-e18,19-w0222s,Bos taurus,side,1,US,Bos taurus,Bos taurus,1,family,"cattle, antelopes, sheep and goats",1,0.664,Bos taurus,1,family,"cattle, antelopes, sheep and goats",1,0.687
+world-pair-e18,19-w0223s,Bos taurus,side,1,US,Bos taurus,Cervus canadensis,1,family,deer,0,0.794,Cervus canadensis,1,species,Cervus canadensis,0,0.753
+world-pair-e18,19-w0224a,Felis catus,above,1,US,Felis catus,Felis catus,1,species,Felis catus,1,0.75,Felis catus,1,species,Felis catus,1,0.761
+world-pair-e18,19-w0225s,Felis catus,side,1,HR,Felis catus,Felis catus,1,species,Felis catus,1,0.817,Felis catus,1,species,Felis catus,1,0.749
+world-pair-e18,19-w0226b,Felis catus,below,1,US,Felis catus,Felis catus,1,species,Felis catus,1,0.759,Felis catus,1,species,Felis catus,1,0.797
+world-pair-e18,19-w0227s,Felis catus,side,1,AU,Felis catus,Felis catus,1,species,Felis catus,1,0.963,Felis catus,1,species,Felis catus,1,0.966
+world-pair-e18,19-w0228a,Felis catus,above,1,US,Felis catus,Felis catus,1,species,Felis catus,1,0.834,Felis catus,1,species,Felis catus,1,0.878
+world-pair-e18,19-w0229s,Felis catus,side,1,RU,Felis catus,Felis catus,1,species,Felis catus,1,0.925,Felis catus,1,species,Felis catus,1,0.897
+world-pair-e18,19-w0230s,Felis catus,side,1,AU,Felis catus,Felis catus,1,species,Felis catus,1,0.895,Felis catus,1,species,Felis catus,1,0.894
+world-pair-e18,19-w0231a,Rusa unicolor,above,0,IN,Cervus elaphus,Rusa unicolor,1,family,deer,1,0.811,Rusa unicolor,1,family,deer,1,0.839
+world-pair-e18,19-w0232a,Rusa unicolor,above,0,AU,Cervus elaphus,Rusa unicolor,1,species,Rusa unicolor,1,0.621,Rusa unicolor,1,species,Rusa unicolor,1,0.753
+world-pair-e18,19-w0233s,Rusa unicolor,side,0,TW,Cervus elaphus,Cervus nippon,0,family,deer,1,0.98,Cervus nippon,1,family,deer,1,0.978
+world-pair-e18,19-w0234a,Rusa unicolor,above,0,TW,Cervus elaphus,Cervus nippon,1,family,deer,1,0.986,Cervus nippon,1,family,deer,1,0.985
+world-pair-e18,19-w0235s,Rusa unicolor,side,0,AU,Cervus elaphus,Dama dama,0,family,deer,1,0.981,Dama dama,1,family,deer,1,0.976
+world-pair-e18,19-w0236s,Rusa unicolor,side,0,AU,Cervus elaphus,Cervus elaphus,1,family,deer,1,0.898,Rusa unicolor,1,family,deer,1,0.93
+world-pair-e18,19-w0237s,Rusa unicolor,side,0,TH,Cervus elaphus,Cervus nippon,1,family,deer,1,0.969,Cervus nippon,1,family,deer,1,0.975
+world-pair-e18,19-w0238a,Ondatra zibethicus,above,1,US,Ondatra zibethicus,Ondatra zibethicus,1,species,Ondatra zibethicus,1,0.973,Ondatra zibethicus,1,species,Ondatra zibethicus,1,0.965
+world-pair-e18,19-w0239b,Ondatra zibethicus,below,1,US,Ondatra zibethicus,Ondatra zibethicus,1,species,Ondatra zibethicus,1,0.989,Ondatra zibethicus,1,species,Ondatra zibethicus,1,0.992
+world-pair-e18,19-w0240a,Procyon cancrivorus,above,0,AR,Canis familiaris,Canis familiaris,0,species,Canis familiaris,0,0.796,Canis familiaris,0,family,dogs,0,0.818
+world-pair-e18,19-w0241a,Procyon cancrivorus,above,0,BO,Nyctereutes procyonoides,Nyctereutes procyonoides,0,family,dogs,0,0.601,Nyctereutes procyonoides,0,unsure,,0,0.0
+world-pair-e18,19-w0242s,Procyon cancrivorus,side,0,BR,Meles meles,Procyon lotor,0,unsure,,0,0.0,Procyon lotor,0,unsure,,0,0.0
+world-pair-e18,19-w0243s,Procyon cancrivorus,side,0,BR,Nyctereutes procyonoides,Nyctereutes procyonoides,0,unsure,,0,0.0,Nyctereutes procyonoides,0,unsure,,0,0.0
+world-pair-e18,19-w0244a,Procyon cancrivorus,above,0,UY,Meles meles,Meles leucurus,0,unsure,,0,0.0,Meles leucurus,0,family,mustelids,0,0.59
+world-pair-e18,19-w0245a,Pseudois nayaur,above,0,CN,Ovis aries,Ovis ammon,0,species,Ovis ammon,0,0.912,Ovis ammon,0,family,"cattle, antelopes, sheep and goats",1,0.994
+world-pair-e18,19-w0246a,Pseudois nayaur,above,0,CN,Ovis aries,Ovis ammon,0,family,"cattle, antelopes, sheep and goats",1,0.996,Capra hircus,0,family,"cattle, antelopes, sheep and goats",1,0.989
+world-pair-e18,19-w0247a,Pseudois nayaur,above,0,CN,Ovis aries,Ovis ammon,0,species,Ovis ammon,0,0.655,Ammotragus lervia,0,family,"cattle, antelopes, sheep and goats",1,0.995
+world-pair-e18,19-w0248a,Pseudois nayaur,above,0,IN,Ovis aries,Ovis canadensis,0,family,"cattle, antelopes, sheep and goats",1,0.996,Ovis ammon,0,species,Ovis ammon,0,0.667
+world-pair-e18,19-w0249a,Pseudois nayaur,above,0,CN,Ovis aries,Ovis ammon,0,family,"cattle, antelopes, sheep and goats",1,0.994,Ovis canadensis,0,family,"cattle, antelopes, sheep and goats",1,0.986
+world-pair-e18,19-w0250s,Sciurus carolinensis,side,1,US,Sciurus vulgaris,Sciurus carolinensis,1,family,squirrels,1,0.909,Sciurus carolinensis,1,species,Sciurus carolinensis,1,0.637
+world-pair-e18,19-w0251s,Sciurus carolinensis,side,1,CA,Plecotus auritus,Blarina brevicauda,0,unsure,,0,0.0,Blarina brevicauda,0,unsure,,0,0.0
+world-pair-e18,19-w0252s,Sciurus carolinensis,side,1,CA,Sciurus carolinensis,Sciurus carolinensis,1,family,squirrels,1,0.97,Sciurus carolinensis,1,family,squirrels,1,0.971
+world-pair-e18,19-w0253s,Sciurus carolinensis,side,1,US,Sciurus carolinensis,Sciurus carolinensis,1,unsure,,0,0.0,Sciurus carolinensis,1,unsure,,0,0.0
+world-pair-e18,19-w0254s,Castor canadensis,side,0,TH,Ondatra zibethicus,Hystrix brachyura,0,unsure,,0,0.0,Hystrix brachyura,0,unsure,,0,0.0
+world-pair-e18,19-w0255b,Castor canadensis,below,0,US,Castor fiber,Castor canadensis,1,species,Castor canadensis,1,0.913,Castor canadensis,1,species,Castor canadensis,1,0.93
+world-pair-e18,19-w0256a,Castor canadensis,above,0,US,Castor fiber,Castor canadensis,1,species,Castor canadensis,1,0.909,Castor canadensis,1,species,Castor canadensis,1,0.949
+world-pair-e18,19-w0257b,Castor canadensis,below,0,US,Ondatra zibethicus,Ondatra zibethicus,1,unsure,,0,0.0,Ondatra zibethicus,1,unsure,,0,0.0
+world-pair-e18,19-w0258a,Equus caballus,above,1,US,Equus caballus,Equus caballus,1,genus,Equus,1,0.913,Equus caballus,1,species,Equus caballus,1,0.751
+world-pair-e18,19-w0259a,Equus caballus,above,1,ES,Ovis aries,Ovis aries,1,unsure,,0,0.0,Sus scrofa,1,unsure,,0,0.0
+world-pair-e18,19-w0260s,Lynx rufus,side,0,MX,Felis catus,Felis catus,1,family,cats,1,0.99,Lynx rufus,1,family,cats,1,0.992
+world-pair-e18,19-w0261s,Lynx rufus,side,0,US,Felis catus,Felis catus,1,species,Felis catus,0,0.719,Felis catus,1,species,Felis catus,0,0.709
+world-pair-e18,19-w0262s,Lynx rufus,side,0,MX,Felis catus,Felis catus,1,species,Felis catus,0,0.693,Felis catus,1,species,Felis catus,0,0.608
+world-pair-e18,19-w0263b,Oryctolagus cuniculus,below,1,AU,Oryctolagus cuniculus,Oryctolagus cuniculus,1,species,Oryctolagus cuniculus,1,0.686,Oryctolagus cuniculus,1,species,Oryctolagus cuniculus,1,0.616
+world-pair-e18,19-w0264s,Oryctolagus cuniculus,side,1,ES,Oryctolagus cuniculus,Oryctolagus cuniculus,1,species,Oryctolagus cuniculus,1,0.766,Oryctolagus cuniculus,1,species,Oryctolagus cuniculus,1,0.737
+world-pair-e18,19-w0265s,Pekania pennanti,side,0,US,Martes martes,Mephitis mephitis,0,unsure,,0,0.0,Mephitis mephitis,0,family,skunks,0,0.606
+world-pair-e18,19-w0266s,Pekania pennanti,side,0,CA,Nyctereutes procyonoides,Ursus americanus,0,family,bears,0,0.627,Ursus americanus,0,unsure,,0,0.0
+world-pair-e18,19-w0267s,Pekania pennanti,side,0,US,Martes martes,Procyon lotor,0,family,raccoons and coatis,0,0.591,Procyon lotor,0,unsure,,0,0.0
+world-pair-e18,19-w0268b,Pekania pennanti,below,0,US,Martes martes,Martes martes,0,family,mustelids,1,0.879,Martes martes,0,family,mustelids,1,0.915
+world-pair-e18,19-w0269a,Raphicerus melanotis,above,0,ZA,Ovis aries,Philantomba monticola,0,species,Philantomba monticola,0,0.752,Philantomba monticola,0,family,"cattle, antelopes, sheep and goats",1,0.868
+world-pair-e18,19-w0270a,Raphicerus melanotis,above,0,ZA,Ovis aries,Ovis aries,0,family,"cattle, antelopes, sheep and goats",1,0.778,Ovis aries,0,family,"cattle, antelopes, sheep and goats",1,0.675
+world-pair-e18,19-w0271s,Raphicerus melanotis,side,0,ZA,Ovis aries,Sylvicapra grimmia,0,family,"cattle, antelopes, sheep and goats",1,0.974,Sylvicapra grimmia,0,family,"cattle, antelopes, sheep and goats",1,0.961
+world-pair-e18,19-w0272s,Raphicerus melanotis,side,0,ZA,Capreolus capreolus,Procavia capensis,0,species,Procavia capensis,0,0.622,Procavia capensis,0,species,Procavia capensis,0,0.641
+world-pair-e18,19-w0273s,Tapirus terrestris,side,0,BR,Equus caballus,Tapirus terrestris,1,species,Tapirus terrestris,1,0.78,Tapirus terrestris,1,species,Tapirus terrestris,1,0.826
+world-pair-e18,19-w0274s,Tapirus terrestris,side,0,BO,Alces alces,Tapirus terrestris,1,species,Tapirus terrestris,1,0.733,Tapirus terrestris,1,species,Tapirus terrestris,1,0.844
+world-pair-e18,19-w0275s,Tapirus terrestris,side,0,SR,Phoca vitulina,Tapirus terrestris,1,unsure,,0,0.0,Tapirus terrestris,1,unsure,,0,0.0
+world-pair-e18,19-w0276a,Tapirus terrestris,above,0,PE,Canis familiaris,Tapirus terrestris,1,species,Tapirus terrestris,1,0.668,Tapirus terrestris,1,species,Tapirus terrestris,1,0.876
+world-pair-e18,19-w0277s,Boselaphus tragocamelus,side,0,IN,Bos taurus,Capra hircus,0,family,"cattle, antelopes, sheep and goats",1,0.95,Capra hircus,0,family,"cattle, antelopes, sheep and goats",1,0.913
+world-pair-e18,19-w0278b,Boselaphus tragocamelus,below,0,US,Ovis aries,Ovis canadensis,0,unsure,,0,0.0,Bos taurus,0,unsure,,0,0.0
+world-pair-e18,19-w0279s,Boselaphus tragocamelus,side,0,IN,Bos taurus,Bos taurus,0,species,Bos taurus,0,0.916,Bos taurus,0,species,Bos taurus,0,0.855
+world-pair-e18,19-w0280a,Cervus elaphus,above,1,PT,Cervus elaphus,Cervus elaphus,1,family,deer,1,0.947,Cervus elaphus,1,family,deer,1,0.959
+world-pair-e18,19-w0281s,Cervus elaphus,side,1,NZ,Cervus elaphus,Cervus elaphus,1,species,Cervus elaphus,1,0.872,Cervus elaphus,1,species,Cervus elaphus,1,0.912
+world-pair-e18,19-w0282s,Cynomys ludovicianus,side,0,US,Sciurus carolinensis,Cynomys ludovicianus,1,family,squirrels,1,0.958,Cynomys ludovicianus,1,species,Cynomys ludovicianus,1,0.729
+world-pair-e18,19-w0283a,Cynomys ludovicianus,above,0,US,Sciurus carolinensis,Cynomys ludovicianus,1,species,Cynomys ludovicianus,1,0.657,Cynomys ludovicianus,1,species,Cynomys ludovicianus,1,0.921
+world-pair-e18,19-w0284s,Cynomys ludovicianus,side,0,US,Sciurus carolinensis,Cynomys ludovicianus,1,family,squirrels,1,0.817,Cynomys ludovicianus,1,species,Cynomys ludovicianus,1,0.784
+world-pair-e18,19-w0285s,Hippopotamus amphibius,side,0,ZA,Sus scrofa,Hippopotamus amphibius,1,species,Hippopotamus amphibius,1,0.952,Hippopotamus amphibius,1,species,Hippopotamus amphibius,1,0.944
+world-pair-e18,19-w0286s,Hippopotamus amphibius,side,0,KE,Sus scrofa,Hippopotamus amphibius,1,species,Hippopotamus amphibius,1,0.824,Hippopotamus amphibius,1,species,Hippopotamus amphibius,1,0.881
+world-pair-e18,19-w0287a,Hippopotamus amphibius,above,0,BR,Halichoerus grypus,Otaria flavescens,0,unsure,,0,0.0,Bos taurus,0,unsure,,0,0.0
+world-pair-e18,19-w0288a,Meles meles,above,1,GB,Meles meles,Meles meles,1,species,Meles meles,1,0.975,Meles meles,1,species,Meles meles,1,0.969
+world-pair-e18,19-w0289b,Meles meles,below,1,DE,Meles meles,Meles meles,1,species,Meles meles,1,0.978,Meles meles,1,species,Meles meles,1,0.983
+world-pair-e18,19-w0290s,Mirounga angustirostris,side,0,US,Halichoerus grypus,Odocoileus hemionus,0,unsure,,0,0.0,Odocoileus hemionus,0,unsure,,0,0.0
+world-pair-e18,19-w0291a,Mirounga angustirostris,above,0,US,Nyctereutes procyonoides,Procyon lotor,0,unsure,,0,0.0,Zalophus californianus,0,unsure,,0,0.0
+world-pair-e18,19-w0292s,Mirounga angustirostris,side,0,US,Halichoerus grypus,Zalophus californianus,0,unsure,,0,0.0,Zalophus californianus,0,unsure,,0,0.0
+world-pair-e18,19-w0293a,Phoca vitulina,above,1,DK,Phoca vitulina,Phoca vitulina,1,species,Phoca vitulina,1,0.845,Phoca vitulina,1,species,Phoca vitulina,1,0.655
+world-pair-e18,19-w0294s,Phoca vitulina,side,1,US,Erinaceus europaeus,Bos bison,1,unsure,,0,0.0,Phoca vitulina,1,unsure,,0,0.0
+world-pair-e18,19-w0295s,Pteropus poliocephalus,side,0,AU,Canis familiaris,Canis familiaris,0,unsure,,0,0.0,Canis familiaris,0,unsure,,0,0.0
+world-pair-e18,19-w0296s,Pteropus poliocephalus,side,0,AU,Martes martes,Bassariscus astutus,0,unsure,,0,0.0,Bassariscus astutus,0,unsure,,0,0.0
+world-pair-e18,19-w0297s,Pteropus poliocephalus,side,0,AU,Erinaceus europaeus,Syconycteris australis,0,family,fruit bats,1,0.589,Epomophorus gambianus,0,unsure,,0,0.0
+world-pair-e18,19-w0298s,Urocitellus parryii,side,0,US,Ondatra zibethicus,Marmota monax,0,family,squirrels,1,0.62,Marmota marmota,0,unsure,,0,0.0
+world-pair-e18,19-w0299b,Urocitellus parryii,below,0,CA,Sciurus vulgaris,Marmota flaviventris,0,family,squirrels,1,0.931,Marmota flaviventris,0,family,squirrels,1,0.87
+world-pair-e18,19-w0300a,Urocitellus richardsonii,above,0,CA,Sciurus vulgaris,Cynomys ludovicianus,1,family,squirrels,1,0.826,Urocitellus richardsonii,1,family,squirrels,1,0.739
+world-pair-e18,19-w0301a,Urocitellus richardsonii,above,0,CA,Neogale vison,Cynomys ludovicianus,1,species,Cynomys ludovicianus,0,0.606,Cynomys ludovicianus,1,family,squirrels,1,0.834
+world-pair-e18,19-w0302b,Wallabia bicolor,below,0,AU,Pipistrellus pipistrellus,Wallabia bicolor,1,family,kangaroos and wallabies,1,0.985,Wallabia bicolor,1,species,Wallabia bicolor,1,0.609
+world-pair-e18,19-w0303a,Wallabia bicolor,above,0,AU,Erinaceus europaeus,Notamacropus rufogriseus,1,family,kangaroos and wallabies,1,0.978,Notamacropus rufogriseus,1,family,kangaroos and wallabies,1,0.957
+world-pair-e18,19-w0304s,Wallabia bicolor,side,0,AU,Meles meles,Phascolarctos cinereus,1,unsure,,0,0.0,Phascolarctos cinereus,1,unsure,,0,0.0
+world-pair-e18,19-w0305a,Zalophus californianus,above,0,US,Phoca vitulina,Zalophus californianus,1,species,Zalophus californianus,1,0.634,Zalophus californianus,1,species,Zalophus californianus,1,0.782
+world-pair-e18,19-w0306a,Zalophus californianus,above,0,US,Phoca vitulina,Zalophus californianus,1,family,sea lions and fur seals,1,0.908,Zalophus californianus,1,species,Zalophus californianus,1,0.691
+world-pair-e18,19-w0307a,Zalophus californianus,above,0,US,Phoca vitulina,Zalophus californianus,1,family,sea lions and fur seals,1,0.899,Zalophus californianus,1,species,Zalophus californianus,1,0.639
+world-pair-e18,19-w0308b,Aplodontia rufa,below,0,US,Ondatra zibethicus,Thomomys talpoides,1,unsure,,0,0.0,Aplodontia rufa,1,unsure,,0,0.0
+world-pair-e18,19-w0309b,Aplodontia rufa,below,0,US,Ondatra zibethicus,Aplodontia rufa,1,species,Aplodontia rufa,1,0.829,Aplodontia rufa,1,species,Aplodontia rufa,1,0.933
+world-pair-e18,19-w0310b,Arvicola amphibius,below,0,AT,Ondatra zibethicus,Microtus arvalis,0,unsure,,0,0.0,Microtus arvalis,0,unsure,,0,0.0
+world-pair-e18,19-w0311b,Arvicola amphibius,below,0,DE,Ondatra zibethicus,Ondatra zibethicus,0,species,Ondatra zibethicus,0,0.963,Ondatra zibethicus,0,species,Ondatra zibethicus,0,0.961
+world-pair-e18,19-w0312s,Atelerix algirus,side,0,ES,Erinaceus europaeus,Erinaceus europaeus,0,unsure,,0,0.0,Erinaceus europaeus,0,unsure,,0,0.0
+world-pair-e18,19-w0313a,Axis axis,above,0,AU,Cervus elaphus,Dama dama,0,family,deer,1,0.959,Axis axis,1,family,deer,1,0.923
+world-pair-e18,19-w0314s,Axis axis,side,0,US,Ovis aries,Ovis aries,0,family,"cattle, antelopes, sheep and goats",0,0.754,Ovis aries,0,species,Ovis aries,0,0.669
+world-pair-e18,19-w0315s,Cervus canadensis,side,0,US,Cervus elaphus,Cervus canadensis,1,species,Cervus canadensis,1,0.755,Cervus canadensis,1,species,Cervus canadensis,1,0.847
+world-pair-e18,19-w0316b,Cervus canadensis,below,0,,Cervus elaphus,,,,,,,,,,,,
+world-pair-e18,19-w0317s,Coendou spinosus,side,0,BR,Sciurus carolinensis,Coendou spinosus,1,unsure,,0,0.0,Coendou spinosus,1,unsure,,0,0.0
+world-pair-e18,19-w0318b,Coendou spinosus,below,0,BR,Sciurus carolinensis,Coendou spinosus,1,unsure,,0,0.0,Coendou spinosus,1,unsure,,0,0.0
+world-pair-e18,19-w0319s,Conepatus chinga,side,0,UY,Neogale vison,Conepatus chinga,1,species,Conepatus chinga,1,0.834,Conepatus chinga,1,species,Conepatus chinga,1,0.808
+world-pair-e18,19-w0320s,Conepatus chinga,side,0,CL,Lutra lutra,Neogale vison,1,family,mustelids,0,0.636,Lutra lutra,1,family,mustelids,0,0.628
+world-pair-e18,19-w0321s,Dasyprocta variegata,side,0,BO,Ondatra zibethicus,Hydrochoerus hydrochaeris,0,species,Hydrochoerus hydrochaeris,0,0.787,Hydrochoerus hydrochaeris,0,species,Hydrochoerus hydrochaeris,0,0.716
+world-pair-e18,19-w0322a,Delphinapterus leucas,above,0,CA,Halichoerus grypus,Delphinapterus leucas,1,species,Delphinapterus leucas,1,0.7,Delphinapterus leucas,1,species,Delphinapterus leucas,1,0.944
+world-pair-e18,19-w0323s,Delphinapterus leucas,side,0,CA,Ovis aries,Delphinapterus leucas,1,unsure,,0,0.0,Delphinapterus leucas,1,species,Delphinapterus leucas,1,0.664
+world-pair-e18,19-w0324b,Dipodomys ordii,below,0,US,Rattus norvegicus,Peromyscus leucopus,0,family,"voles, lemmings and New World mice",0,0.647,Peromyscus maniculatus,0,unsure,,0,0.0
+world-pair-e18,19-w0325b,Dipodomys ordii,below,0,US,Rattus norvegicus,Reithrodontomys megalotis,0,unsure,,0,0.0,Reithrodontomys megalotis,0,family,"voles, lemmings and New World mice",0,0.655
+world-pair-e18,19-w0326a,Eira barbara,above,0,CR,Neogale vison,Conepatus semistriatus,0,unsure,,0,0.0,Conepatus semistriatus,0,unsure,,0,0.0
+world-pair-e18,19-w0327a,Eira barbara,above,0,BR,Neogale vison,Neogale frenata,0,family,mustelids,1,0.723,Neogale frenata,0,family,mustelids,1,0.757
+world-pair-e18,19-w0328s,Erethizon dorsatum,side,0,US,Castor fiber,Erethizon dorsatum,1,species,Erethizon dorsatum,1,0.802,Erethizon dorsatum,1,species,Erethizon dorsatum,1,0.882
+world-pair-e18,19-w0329a,Erethizon dorsatum,above,0,US,Erinaceus europaeus,Erethizon dorsatum,1,family,New World porcupines,1,0.587,Erethizon dorsatum,1,species,Erethizon dorsatum,1,0.796
+world-pair-e18,19-w0330s,Hydropotes inermis,side,0,KR,Cervus elaphus,Capreolus pygargus,0,family,deer,1,0.846,Capreolus pygargus,0,family,deer,1,0.794
+world-pair-e18,19-w0331s,Hydropotes inermis,side,0,KR,Capreolus capreolus,Capreolus pygargus,0,family,deer,1,0.991,Capreolus pygargus,0,family,deer,1,0.988
+world-pair-e18,19-w0332s,Lama guanicoe,side,0,CL,Ovis aries,Lama guanicoe,1,family,camels and llamas,1,0.609,Lama guanicoe,1,family,camels and llamas,1,0.651
+world-pair-e18,19-w0333s,Lama guanicoe,side,0,CL,Ovis aries,Lama guanicoe,1,species,Lama guanicoe,1,0.728,Lama guanicoe,1,species,Lama guanicoe,1,0.845
+world-pair-e18,19-w0334s,Leopardus pardalis,side,0,EC,Felis catus,Felis catus,0,family,cats,1,0.986,Felis catus,0,family,cats,1,0.985
+world-pair-e18,19-w0335s,Leopardus pardalis,side,0,BO,Ovis aries,Hydrochoerus hydrochaeris,0,unsure,,0,0.0,Hydrochoerus hydrochaeris,0,unsure,,0,0.0
+world-pair-e18,19-w0336b,Lepus europaeus,below,1,PL,Lepus europaeus,Lepus europaeus,1,family,hares and rabbits,1,0.926,Lepus europaeus,1,family,hares and rabbits,1,0.942
+world-pair-e18,19-w0337s,Macropus giganteus,side,0,AU,Plecotus auritus,Macropus giganteus,1,family,kangaroos and wallabies,1,0.988,Macropus giganteus,1,family,kangaroos and wallabies,1,0.982
+world-pair-e18,19-w0338s,Macropus giganteus,side,0,AU,Cervus elaphus,Macropus giganteus,1,family,kangaroos and wallabies,1,0.997,Macropus giganteus,1,species,Macropus giganteus,1,0.789
+world-pair-e18,19-w0339s,Mazama temama,side,0,MX,Capreolus capreolus,Odocoileus virginianus,0,unsure,,0,0.0,Odocoileus virginianus,0,unsure,,0,0.0
+world-pair-e18,19-w0340s,Mazama temama,side,0,MX,Capreolus capreolus,Odocoileus virginianus,0,family,deer,1,0.978,Odocoileus virginianus,0,family,deer,1,0.963
+world-pair-e18,19-w0341s,Megascapheus bottae,side,0,US,Ondatra zibethicus,Megascapheus bottae,1,family,pocket gophers,1,0.869,Megascapheus bottae,1,species,Megascapheus bottae,1,0.651
+world-pair-e18,19-w0342s,Megascapheus bottae,side,0,US,Ondatra zibethicus,Ondatra zibethicus,1,species,Ondatra zibethicus,0,0.655,Megascapheus bottae,1,unsure,,0,0.0
+world-pair-e18,19-w0343b,Muntiacus reevesi,below,0,JP,Bos taurus,Muntiacus reevesi,1,family,deer,1,0.678,Muntiacus reevesi,1,family,deer,1,0.732
+world-pair-e18,19-w0344s,Muntiacus reevesi,side,0,TW,Ovis aries,Muntiacus reevesi,1,unsure,,0,0.0,Muntiacus reevesi,1,unsure,,0,0.0
+world-pair-e18,19-w0345a,Mus musculus,above,0,CA,Rattus norvegicus,Mus musculus,1,unsure,,0,0.0,Mus musculus,1,unsure,,0,0.0
+world-pair-e18,19-w0346b,Mus musculus,below,0,US,Rattus norvegicus,Peromyscus leucopus,0,family,"voles, lemmings and New World mice",0,0.669,Rattus rattus,0,family,rats and mice,1,0.668
+world-pair-e18,19-w0347s,Myocastor coypus,side,0,FR,Ondatra zibethicus,Myocastor coypus,1,species,Myocastor coypus,1,0.974,Myocastor coypus,1,species,Myocastor coypus,1,0.973
+world-pair-e18,19-w0348b,Myocastor coypus,below,0,IT,Castor fiber,Myocastor coypus,1,unsure,,0,0.0,Myocastor coypus,1,unsure,,0,0.0
+world-pair-e18,19-w0349a,Notamacropus rufogriseus,above,0,AU,Nyctereutes procyonoides,Wallabia bicolor,1,family,kangaroos and wallabies,1,0.757,Wallabia bicolor,1,family,kangaroos and wallabies,1,0.654
+world-pair-e18,19-w0350b,Notamacropus rufogriseus,below,0,NZ,Cervus elaphus,Notamacropus rufogriseus,1,family,kangaroos and wallabies,1,0.919,Notamacropus rufogriseus,1,species,Notamacropus rufogriseus,1,0.652
+world-pair-e18,19-w0351a,Nyctereutes procyonoides,above,1,LT,Canis familiaris,Canis familiaris,1,family,dogs,1,0.686,Canis familiaris,1,family,dogs,1,0.67
+world-pair-e18,19-w0352s,Oryx gazella,side,0,NA,Ovis aries,Antidorcas marsupialis,0,family,"cattle, antelopes, sheep and goats",1,0.932,Antidorcas marsupialis,0,family,"cattle, antelopes, sheep and goats",1,0.917
+world-pair-e18,19-w0353a,Oryx gazella,above,0,TH,Ovis aries,Kobus ellipsiprymnus,0,species,Kobus ellipsiprymnus,0,0.869,Kobus ellipsiprymnus,0,species,Kobus ellipsiprymnus,0,0.869
+world-pair-e18,19-w0354a,Phacochoerus africanus,above,0,KE,Bos taurus,Bos taurus,0,family,"cattle, antelopes, sheep and goats",0,0.827,Ovis aries,0,family,"cattle, antelopes, sheep and goats",0,0.793
+world-pair-e18,19-w0355s,Puma concolor,side,0,US,Lutra lutra,Puma concolor,1,species,Puma concolor,1,0.627,Puma concolor,1,species,Puma concolor,1,0.678
+world-pair-e18,19-w0356s,Puma concolor,side,0,US,Felis catus,Puma concolor,1,species,Puma concolor,1,0.76,Puma concolor,1,species,Puma concolor,1,0.764
+world-pair-e18,19-w0357s,Sapajus nigritus,side,0,BR,Plecotus auritus,Macaca fascicularis,0,family,Old World monkeys,0,0.931,Macaca fascicularis,0,family,Old World monkeys,0,0.944
+world-pair-e18,19-w0358s,Sapajus nigritus,side,0,BR,Pipistrellus pipistrellus,Lagothrix lagothricha,0,family,howler and spider monkeys,0,0.632,Lagothrix lagothricha,0,family,howler and spider monkeys,0,0.631
+world-pair-e18,19-w0359s,Sciurus niger,side,0,US,Ondatra zibethicus,Castor canadensis,0,unsure,,0,0.0,Ondatra zibethicus,0,unsure,,0,0.0
+world-pair-e18,19-w0360s,Sciurus niger,side,0,US,Sciurus carolinensis,Sciurus carolinensis,1,family,squirrels,1,0.92,Sciurus carolinensis,1,family,squirrels,1,0.934
+world-pair-e18,19-w0361s,Tamiasciurus hudsonicus,side,0,US,Sciurus vulgaris,Sciurus carolinensis,0,family,squirrels,1,0.964,Sciurus niger,1,family,squirrels,1,0.936
+world-pair-e18,19-w0362s,Tamiasciurus hudsonicus,side,0,CA,Sciurus carolinensis,Sciurus carolinensis,1,species,Sciurus carolinensis,0,0.704,Tamiasciurus hudsonicus,1,family,squirrels,1,0.862
+world-pair-e18,19-w0363b,Trichosurus vulpecula,below,0,AU,Nyctereutes procyonoides,Vulpes vulpes,1,unsure,,0,0.0,Vulpes vulpes,1,unsure,,0,0.0
+world-pair-e18,19-w0364b,Vulpes macrotis,below,0,MX,Vulpes vulpes,Vulpes macrotis,1,family,dogs,1,0.929,Vulpes macrotis,1,species,Vulpes macrotis,1,0.755
+world-pair-e18,19-w0365a,Alouatta macconnelli,above,0,BR,Plecotus auritus,Alouatta macconnelli,1,unsure,,0,0.0,Alouatta macconnelli,1,species,Alouatta macconnelli,1,0.642
+world-pair-e18,19-w0366b,Alouatta palliata,below,0,PA,Pipistrellus pipistrellus,Alouatta palliata,1,unsure,,0,0.0,Cebus imitator,1,unsure,,0,0.0
+world-pair-e18,19-w0367a,Antilocapra americana,above,0,US,Ovis aries,Ovis canadensis,1,family,"cattle, antelopes, sheep and goats",0,0.648,Antilocapra americana,1,species,Antilocapra americana,1,0.696
+world-pair-e18,19-w0368b,Arvicola destructor,below,0,IT,Ondatra zibethicus,Microtus agrestis,0,species,Microtus agrestis,0,0.7,Microtus agrestis,0,species,Microtus agrestis,0,0.721
+world-pair-e18,19-w0369s,Arvicola sapidus,side,0,FR,Ondatra zibethicus,Ondatra zibethicus,0,species,Ondatra zibethicus,0,0.769,Ondatra zibethicus,0,species,Ondatra zibethicus,0,0.898
+world-pair-e18,19-w0370s,Blarina brevicauda,side,0,US,Rattus norvegicus,Blarina brevicauda,1,species,Blarina brevicauda,1,0.971,Blarina brevicauda,1,species,Blarina brevicauda,1,0.981
+world-pair-e18,19-w0371a,Bos gaurus,above,0,TH,Bos taurus,Bos taurus,0,family,"cattle, antelopes, sheep and goats",1,0.797,Bos taurus,0,family,"cattle, antelopes, sheep and goats",1,0.743
+world-pair-e18,19-w0372a,Canis aureus,above,0,UA,Vulpes vulpes,Vulpes vulpes,1,family,dogs,1,0.978,Vulpes vulpes,1,species,Vulpes vulpes,0,0.662
+world-pair-e18,19-w0373a,Canis latrans,above,0,US,Vulpes vulpes,Canis latrans,1,family,dogs,1,0.996,Canis latrans,1,species,Canis latrans,1,0.744
+world-pair-e18,19-w0374s,Canis lupus,side,0,IT,Canis familiaris,Canis familiaris,1,genus,Canis,1,0.972,Canis lupus,1,genus,Canis,1,0.978
+world-pair-e18,19-w0375s,Capricornis swinhoei,side,0,TW,Capreolus capreolus,Muntiacus reevesi,1,unsure,,0,0.0,Muntiacus reevesi,1,unsure,,0,0.0
+world-pair-e18,19-w0376s,Cavia aperea,side,0,AR,Rattus norvegicus,Myocastor coypus,1,species,Myocastor coypus,0,0.694,Myocastor coypus,1,species,Myocastor coypus,0,0.748
+world-pair-e18,19-w0377a,Cephalophus silvicultor,above,0,GA,Bos taurus,Sylvicapra grimmia,0,family,"cattle, antelopes, sheep and goats",1,0.893,Capra hircus,0,family,"cattle, antelopes, sheep and goats",1,0.851
+world-pair-e18,19-w0378s,Ceratotherium simum,side,0,ZA,Bos taurus,Ceratotherium simum,1,species,Ceratotherium simum,1,0.803,Ceratotherium simum,1,species,Ceratotherium simum,1,0.849
+world-pair-e18,19-w0379b,Cerdocyon thous,below,0,CO,Vulpes vulpes,Cerdocyon thous,1,family,dogs,1,0.952,Cerdocyon thous,1,family,dogs,1,0.943
+world-pair-e18,19-w0380b,Clethrionomys rutilus,below,0,RU,Ondatra zibethicus,Clethrionomys rutilus,1,family,"voles, lemmings and New World mice",1,0.983,Clethrionomys rutilus,1,species,Clethrionomys rutilus,1,0.728
+world-pair-e18,19-w0381a,Coendou longicaudatus,above,0,CO,Pipistrellus pipistrellus,Choloepus hoffmanni,0,unsure,,0,0.0,Bradypus variegatus,0,unsure,,0,0.0
+world-pair-e18,19-w0382s,Coendou mexicanus,side,0,BZ,Sciurus carolinensis,Coendou mexicanus,1,species,Coendou mexicanus,1,0.643,Coendou mexicanus,1,species,Coendou mexicanus,1,0.607
+world-pair-e18,19-w0383b,Coendou quichua,below,0,EC,Rattus norvegicus,Coendou quichua,1,unsure,,0,0.0,Coendou quichua,1,family,New World porcupines,1,0.614
+world-pair-e18,19-w0384a,Connochaetes taurinus,above,0,ZA,Bos taurus,Connochaetes taurinus,1,family,"cattle, antelopes, sheep and goats",1,0.992,Connochaetes taurinus,1,family,"cattle, antelopes, sheep and goats",1,0.992
+world-pair-e18,19-w0385a,Dama dama,above,0,GB,Cervus elaphus,Cervus elaphus,1,species,Cervus elaphus,0,0.631,Cervus elaphus,0,family,deer,1,0.992
+world-pair-e18,19-w0386b,Didelphis aurita,below,0,BR,Nyctereutes procyonoides,Didelphis albiventris,1,genus,Didelphis,1,0.97,Didelphis albiventris,1,genus,Didelphis,1,0.958
+world-pair-e18,19-w0387s,Didelphis marsupialis,side,0,EC,Nyctereutes procyonoides,Didelphis marsupialis,1,species,Didelphis marsupialis,1,0.742,Didelphis marsupialis,1,species,Didelphis marsupialis,1,0.666
+world-pair-e18,19-w0388a,Dipodomys ingens,above,0,US,Phoca vitulina,Arctocephalus townsendi,0,unsure,,0,0.0,Phoca vitulina,0,unsure,,0,0.0
+world-pair-e18,19-w0389s,Elephas maximus,side,0,TH,Bos taurus,Loxodonta africana,0,species,Loxodonta africana,0,0.777,Loxodonta africana,0,species,Loxodonta africana,0,0.748
+world-pair-e18,19-w0390a,Eptesicus fuscus,above,0,US,Pipistrellus pipistrellus,Saccopteryx bilineata,0,unsure,,0,0.0,Saccopteryx bilineata,0,unsure,,0,0.0
+world-pair-e18,19-w0391s,Equus asinus,side,0,US,Equus caballus,Equus caballus,1,species,Equus caballus,0,0.778,Equus caballus,1,species,Equus caballus,0,0.666
+world-pair-e18,19-w0392s,Equus ferus,side,0,MN,Equus caballus,Equus caballus,0,species,Equus caballus,0,0.969,Equus caballus,0,species,Equus caballus,0,0.974
+world-pair-e18,19-w0393a,Erinaceus amurensis,above,0,CN,Erinaceus europaeus,Erinaceus europaeus,0,species,Erinaceus europaeus,0,0.696,Erinaceus europaeus,0,species,Erinaceus europaeus,0,0.703
+world-pair-e18,19-w0394a,Felis silvestris,above,0,CH,Felis catus,Felis catus,0,species,Felis catus,0,0.903,Felis catus,0,species,Felis catus,0,0.86
+world-pair-e18,19-w0395s,Galictis cuja,side,0,BR,Meles meles,Meles meles,0,family,mustelids,1,0.747,Meles meles,0,family,mustelids,1,0.742
+world-pair-e18,19-w0396a,Gazella dorcas,above,0,NE,Ovis aries,Kobus ellipsiprymnus,0,family,"cattle, antelopes, sheep and goats",1,0.973,Antidorcas marsupialis,0,family,"cattle, antelopes, sheep and goats",1,0.97
+world-pair-e18,19-w0397s,Heterohyrax brucei,side,0,ZA,Vulpes vulpes,Otocyon megalotis,0,unsure,,0,0.0,Syncerus caffer,0,unsure,,0,0.0
+world-pair-e18,19-w0398s,Hydrochoerus hydrochaeris,side,0,AR,Ondatra zibethicus,Myocastor coypus,1,unsure,,0,0.0,Hydrochoerus hydrochaeris,1,family,cavies,1,0.605
+world-pair-e18,19-w0399s,Hystrix cristata,side,0,IT,Sciurus carolinensis,Hystrix cristata,1,unsure,,0,0.0,Hystrix cristata,1,unsure,,0,0.0
+world-pair-e18,19-w0400b,Lagostomus maximus,below,0,AR,Ondatra zibethicus,Myocastor coypus,1,unsure,,0,0.0,Myocastor coypus,1,unsure,,0,0.0
+world-pair-e18,19-w0401a,Leopardus geoffroyi,above,0,AR,Felis catus,Felis catus,0,species,Felis catus,0,0.679,Felis catus,0,family,cats,1,0.987
+world-pair-e18,19-w0402s,Lontra felina,side,0,CL,Lutra lutra,Taxidea taxus,0,unsure,,0,0.0,Taxidea taxus,1,unsure,,0,0.0
+world-pair-e18,19-w0403a,Lontra longicaudis,above,0,BR,Lutra lutra,Lutra lutra,0,family,mustelids,1,0.955,Lutra lutra,0,family,mustelids,1,0.957
+world-pair-e18,19-w0404s,Loxodonta africana,side,0,ZA,Bos taurus,Loxodonta africana,1,species,Loxodonta africana,1,0.973,Loxodonta africana,1,species,Loxodonta africana,1,0.941
+world-pair-e18,19-w0405s,Lupulella mesomelas,side,0,ZA,Vulpes vulpes,Lupulella mesomelas,1,family,dogs,1,0.942,Vulpes vulpes,0,family,dogs,1,0.915
+world-pair-e18,19-w0406s,Lutra lutra,side,1,PT,Lutra lutra,Lutra lutra,1,species,Lutra lutra,1,0.775,Lutra lutra,1,species,Lutra lutra,1,0.862
+world-pair-e18,19-w0407a,Macaca cyclopis,above,0,TW,Felis catus,Chlorocebus pygerythrus,1,family,Old World monkeys,1,0.793,Chlorocebus pygerythrus,1,family,Old World monkeys,1,0.791
+world-pair-e18,19-w0408a,Macaca fascicularis,above,0,ID,Ovis aries,Macaca fascicularis,1,species,Macaca fascicularis,1,0.762,Macaca fascicularis,1,species,Macaca fascicularis,1,0.75
+world-pair-e18,19-w0409a,Mazama rufa,above,0,BR,Cervus elaphus,Blastocerus dichotomus,0,family,deer,1,0.819,Odocoileus virginianus,0,family,deer,1,0.816
+world-pair-e18,19-w0410b,Mephitis mephitis,below,0,US,Neogale vison,Mephitis mephitis,1,species,Mephitis mephitis,1,0.941,Mephitis mephitis,1,species,Mephitis mephitis,1,0.966
+world-pair-e18,19-w0411b,Microtus longicaudus,below,0,US,Ondatra zibethicus,Microtus pennsylvanicus,0,family,"voles, lemmings and New World mice",1,0.989,Microtus townsendii,0,family,"voles, lemmings and New World mice",1,0.984
+world-pair-e18,19-w0412s,Mirounga leonina,side,0,AQ,Halichoerus grypus,Hydrurga leptonyx,0,family,seals,1,0.636,Hydrurga leptonyx,0,family,seals,1,0.609
+world-pair-e18,19-w0413s,Neogale vison,side,1,AR,Neogale vison,Conepatus chinga,0,species,Conepatus chinga,0,0.641,Conepatus chinga,0,species,Conepatus chinga,0,0.644
+world-pair-e18,19-w0414b,Nyctereutes viverrinus,below,0,JP,Nyctereutes procyonoides,Nyctereutes procyonoides,0,family,dogs,1,0.752,Nyctereutes procyonoides,0,species,Nyctereutes procyonoides,0,0.617
+world-pair-e18,19-w0415s,Odocoileus virginianus,side,0,US,Cervus elaphus,Odocoileus virginianus,1,family,deer,1,0.987,Odocoileus virginianus,1,species,Odocoileus virginianus,1,0.724
+world-pair-e18,19-w0416a,Oreamnos americanus,above,0,US,Alces alces,Rangifer tarandus,0,unsure,,0,0.0,Kobus ellipsiprymnus,0,unsure,,0,0.0
+world-pair-e18,19-w0417s,Osphranter robustus,side,0,AU,Mustela putorius,Macropus giganteus,0,species,Macropus giganteus,0,0.747,Macropus giganteus,0,species,Macropus giganteus,0,0.85
+world-pair-e18,19-w0418a,Otaria flavescens,above,0,AR,Phoca vitulina,Otaria flavescens,1,species,Otaria flavescens,1,0.682,Otaria flavescens,1,species,Otaria flavescens,1,0.648
+world-pair-e18,19-w0419s,Otocyon megalotis,side,0,ZA,Nyctereutes procyonoides,Otocyon megalotis,1,family,dogs,1,0.704,Otocyon megalotis,1,species,Otocyon megalotis,1,0.655
+world-pair-e18,19-w0420b,Otospermophilus beecheyi,below,0,US,Sciurus carolinensis,Otospermophilus beecheyi,1,family,squirrels,1,0.996,Otospermophilus beecheyi,1,family,squirrels,1,0.998
+world-pair-e18,19-w0421s,Panthera pardus,side,0,TH,Felis catus,Puma concolor,0,species,Puma concolor,0,0.631,Puma concolor,0,species,Puma concolor,0,0.618
+world-pair-e18,19-w0422a,Papio ursinus,above,0,ZA,Halichoerus grypus,Papio ursinus,1,species,Papio ursinus,1,0.991,Papio ursinus,1,species,Papio ursinus,1,0.993
+world-pair-e18,19-w0423s,Parahyaena brunnea,side,0,ZA,Canis familiaris,Canis familiaris,0,species,Canis familiaris,0,0.628,Canis familiaris,0,family,dogs,0,0.764
+world-pair-e18,19-w0424s,Perameles nasuta,side,0,AU,Talpa europaea,Antechinus mimetes,0,unsure,,0,0.0,Antechinus mimetes,1,unsure,,0,0.0
+world-pair-e18,19-w0425a,Phocoena phocoena,above,0,DE,Ovis aries,Phocoena phocoena,1,species,Phocoena phocoena,1,0.756,Phocoena phocoena,1,species,Phocoena phocoena,1,0.924
+world-pair-e18,19-w0426b,Potorous tridactylus,below,0,AU,Sus scrofa,Trichosurus vulpecula,0,unsure,,0,0.0,Trichosurus vulpecula,0,unsure,,0,0.0
+world-pair-e18,19-w0427a,Procavia capensis,above,0,ZA,Sciurus vulgaris,Procavia capensis,1,species,Procavia capensis,1,0.974,Procavia capensis,1,species,Procavia capensis,1,0.943
+world-pair-e18,19-w0428s,Rattus norvegicus,side,1,CA,Rattus norvegicus,Rattus rattus,1,family,rats and mice,1,0.62,Rattus rattus,1,family,rats and mice,1,0.782
+world-pair-e18,19-w0429s,Rattus rattus,side,0,AU,Rattus norvegicus,Setonix brachyurus,1,family,kangaroos and wallabies,0,0.617,Rattus rattus,1,unsure,,0,0.0
+world-pair-e18,19-w0430s,Sarcophilus harrisii,side,0,AU,Castor fiber,Dugong dugon,0,unsure,,0,0.0,Cuniculus paca,0,unsure,,0,0.0
+world-pair-e18,19-w0431s,Spilogale gracilis,side,0,US,Neogale vison,Neogale vison,0,family,mustelids,0,0.94,Neogale vison,0,family,mustelids,0,0.947
+world-pair-e18,19-w0432s,Sylvilagus floridanus,side,0,US,Sciurus vulgaris,Aplodontia rufa,0,unsure,,0,0.0,Ondatra zibethicus,0,unsure,,0,0.0
+world-pair-e18,19-w0433s,Tamiasciurus douglasii,side,0,US,Castor fiber,Marmota flaviventris,0,family,squirrels,1,0.669,Marmota flaviventris,0,unsure,,0,0.0
+world-pair-e18,19-w0434s,Tapirus bairdii,side,0,MX,Lepus europaeus,Tapirus bairdii,1,species,Tapirus bairdii,1,0.79,Tapirus bairdii,1,species,Tapirus bairdii,1,0.939
+world-pair-e18,19-w0435a,Tragelaphus sylvaticus,above,0,ZA,Bos taurus,Tragelaphus oryx,0,species,Tragelaphus oryx,0,0.77,Tragelaphus oryx,0,species,Tragelaphus oryx,0,0.686
+world-pair-e18,19-w0436s,Urocyon littoralis,side,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,0,unsure,,0,0.0,Urocyon cinereoargenteus,0,unsure,,0,0.0
+world-pair-e18,19-w0437a,Ursus americanus,above,0,CA,Nyctereutes procyonoides,Procyon lotor,1,unsure,,0,0.0,Ursus americanus,1,species,Ursus americanus,1,0.801
+world-pair,19-w0001a,Lontra canadensis,above,0,CA,Lutra lutra,Lontra canadensis,1,species,Lontra canadensis,1,0.876,Lontra canadensis,1,species,Lontra canadensis,1,0.919
+world-pair,19-w0002a,Lontra canadensis,above,0,CA,Lutra lutra,Lontra canadensis,1,species,Lontra canadensis,1,0.604,Lontra canadensis,1,species,Lontra canadensis,1,0.706
+world-pair,19-w0003s,Lontra canadensis,side,0,CA,Lutra lutra,Lontra canadensis,1,family,mustelids,1,0.744,Lontra canadensis,1,family,mustelids,1,0.796
+world-pair,19-w0004s,Lontra canadensis,side,0,US,Lutra lutra,Lontra canadensis,1,unsure,,0,0.0,Lontra canadensis,1,unsure,,0,0.0
+world-pair,19-w0005b,Lontra canadensis,below,0,CA,Lutra lutra,Lontra canadensis,1,species,Lontra canadensis,1,0.607,Lontra canadensis,1,species,Lontra canadensis,1,0.746
+world-pair,19-w0006s,Lontra canadensis,side,0,CA,Neogale vison,Lontra canadensis,1,family,mustelids,1,0.914,Lontra canadensis,1,family,mustelids,1,0.915
+world-pair,19-w0007b,Lontra canadensis,below,0,US,Neogale vison,Lontra canadensis,1,family,mustelids,1,0.568,Lontra canadensis,1,family,mustelids,1,0.761
+world-pair,19-w0008s,Lontra canadensis,side,0,US,Lutra lutra,Lutra lutra,1,family,mustelids,1,0.923,Lutra lutra,1,family,mustelids,1,0.941
+world-pair,19-w0009a,Lontra canadensis,above,0,US,Neogale vison,Neogale frenata,1,family,mustelids,1,0.968,Neogale frenata,1,family,mustelids,1,0.962
+world-pair,19-w0010a,Lontra canadensis,above,0,US,Lutra lutra,Lontra canadensis,1,species,Lontra canadensis,1,0.733,Lontra canadensis,1,species,Lontra canadensis,1,0.816
+world-pair,19-w0011s,Lontra canadensis,side,0,CA,Sciurus carolinensis,Erethizon dorsatum,0,unsure,,0,0.0,Procyon lotor,0,unsure,,0,0.0
+world-pair,19-w0012a,Lontra canadensis,above,0,US,Lutra lutra,Lontra canadensis,1,species,Lontra canadensis,1,0.904,Lontra canadensis,1,species,Lontra canadensis,1,0.961
+world-pair,19-w0013s,Lontra canadensis,side,0,US,Neogale vison,Neogale vison,1,family,mustelids,1,0.907,Lontra canadensis,1,family,mustelids,1,0.922
+world-pair,19-w0014s,Lontra canadensis,side,0,CA,Lutra lutra,Lontra canadensis,1,species,Lontra canadensis,1,0.664,Lontra canadensis,1,species,Lontra canadensis,1,0.732
+world-pair,19-w0015a,Lontra canadensis,above,0,CA,Lutra lutra,Lontra canadensis,1,species,Lontra canadensis,1,0.579,Lontra canadensis,1,species,Lontra canadensis,1,0.596
+world-pair,19-w0016s,Lontra canadensis,side,0,CA,Lutra lutra,Lontra canadensis,1,species,Lontra canadensis,1,0.658,Lontra canadensis,1,species,Lontra canadensis,1,0.773
+world-pair,19-w0017a,Lontra canadensis,above,0,US,Lutra lutra,Lontra canadensis,1,species,Lontra canadensis,1,0.815,Lontra canadensis,1,species,Lontra canadensis,1,0.862
+world-pair,19-w0018b,Lontra canadensis,below,0,US,Lutra lutra,Lontra canadensis,1,species,Lontra canadensis,1,0.725,Lontra canadensis,1,species,Lontra canadensis,1,0.834
+world-pair,19-w0019s,Lontra canadensis,side,0,CA,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,0,0.707,Procyon lotor,1,species,Procyon lotor,0,0.777
+world-pair,19-w0020a,Lontra canadensis,above,0,US,Alces alces,Odocoileus hemionus,0,unsure,,0,0.0,Odocoileus hemionus,0,unsure,,0,0.0
+world-pair,19-w0021s,Lontra canadensis,side,0,US,Lutra lutra,Procyon lotor,1,unsure,,0,0.0,Lontra canadensis,1,unsure,,0,0.0
+world-pair,19-w0022s,Lontra canadensis,side,0,US,Lutra lutra,Taxidea taxus,1,family,mustelids,1,0.612,Lontra canadensis,1,family,mustelids,1,0.573
+world-pair,19-w0023s,Lontra canadensis,side,0,US,Neogale vison,Neogale vison,1,unsure,,0,0.0,Neogale vison,1,family,mustelids,1,0.629
+world-pair,19-w0024b,Lontra canadensis,below,0,CA,Lutra lutra,Lontra canadensis,1,species,Lontra canadensis,1,0.746,Lontra canadensis,1,species,Lontra canadensis,1,0.873
+world-pair,19-w0025s,Lontra canadensis,side,0,US,Lutra lutra,Mephitis mephitis,1,unsure,,0,0.0,Mephitis mephitis,1,unsure,,0,0.0
+world-pair,19-w0026a,Lontra canadensis,above,0,,Lutra lutra,,,,,,,,,,,,
+world-pair,19-w0027a,Lontra canadensis,above,0,CA,Neogale vison,Lontra canadensis,1,species,Lontra canadensis,1,0.789,Lontra canadensis,1,species,Lontra canadensis,1,0.831
+world-pair,19-w0028b,Lontra canadensis,below,0,CA,Neogale vison,Neogale vison,1,unsure,,0,0.0,Blarina brevicauda,1,unsure,,0,0.0
+world-pair,19-w0029s,Lontra canadensis,side,0,US,Lutra lutra,Lontra canadensis,1,family,mustelids,1,0.926,Lontra canadensis,1,family,mustelids,1,0.918
+world-pair,19-w0030s,Lontra canadensis,side,0,US,Lutra lutra,Taxidea taxus,1,family,mustelids,1,0.877,Lontra canadensis,1,family,mustelids,1,0.883
+world-pair,19-w0031s,Lontra canadensis,side,0,CA,Neogale vison,Neogale vison,1,family,mustelids,1,0.977,Lontra canadensis,1,family,mustelids,1,0.983
+world-pair,19-w0032b,Lontra canadensis,below,0,US,Meles meles,Taxidea taxus,0,species,Taxidea taxus,0,0.581,Procyon lotor,0,unsure,,0,0.0
+world-pair,19-w0033b,Lontra canadensis,below,0,CA,Lutra lutra,Lontra canadensis,1,species,Lontra canadensis,1,0.644,Lontra canadensis,1,species,Lontra canadensis,1,0.864
+world-pair,19-w0034s,Lontra canadensis,side,0,US,Lutra lutra,Lontra canadensis,1,family,mustelids,1,0.777,Lontra canadensis,1,species,Lontra canadensis,1,0.62
+world-pair,19-w0035s,Lontra canadensis,side,0,US,Neogale vison,Neogale vison,1,family,mustelids,1,0.923,Lontra canadensis,1,family,mustelids,1,0.94
+world-pair,19-w0036s,Lontra canadensis,side,0,US,Lutra lutra,Lontra canadensis,1,family,mustelids,1,0.757,Lontra canadensis,1,species,Lontra canadensis,1,0.574
+world-pair,19-w0037s,Lontra canadensis,side,0,US,Neogale vison,Mephitis mephitis,0,unsure,,0,0.0,Mephitis mephitis,0,family,mustelids,1,0.569
+world-pair,19-w0038a,Lontra canadensis,above,0,US,Lutra lutra,Enhydra lutris,1,family,mustelids,1,0.723,Lontra canadensis,1,family,mustelids,1,0.737
+world-pair,19-w0039s,Lontra canadensis,side,0,US,Lutra lutra,Lontra canadensis,1,family,mustelids,1,0.663,Lontra canadensis,1,family,mustelids,1,0.647
+world-pair,19-w0040s,Dicotyles tajacu,side,0,US,Sus scrofa,Dicotyles tajacu,1,unsure,,0,0.0,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.806
+world-pair,19-w0041s,Dicotyles tajacu,side,0,MX,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.966,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.968
+world-pair,19-w0042s,Dicotyles tajacu,side,0,MX,Equus caballus,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.854,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.852
+world-pair,19-w0043s,Dicotyles tajacu,side,0,US,Ondatra zibethicus,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.848,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.971
+world-pair,19-w0044a,Dicotyles tajacu,above,0,EC,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.868,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.722
+world-pair,19-w0045s,Dicotyles tajacu,side,0,BR,Sus scrofa,Tayassu pecari,1,species,Tayassu pecari,0,0.566,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.721
+world-pair,19-w0046s,Dicotyles tajacu,side,0,US,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.798,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.965
+world-pair,19-w0047s,Dicotyles tajacu,side,0,MX,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.896,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.864
+world-pair,19-w0048s,Dicotyles tajacu,side,0,MX,Equus caballus,Equus caballus,1,family,horses,0,0.581,Dicotyles tajacu,1,unsure,,0,0.0
+world-pair,19-w0049b,Dicotyles tajacu,below,0,US,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.926,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.988
+world-pair,19-w0050s,Dicotyles tajacu,side,0,MX,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.98,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.987
+world-pair,19-w0051s,Dicotyles tajacu,side,0,US,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.571,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.825
+world-pair,19-w0052s,Dicotyles tajacu,side,0,MX,Sus scrofa,Dicotyles tajacu,1,unsure,,0,0.0,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.644
+world-pair,19-w0053s,Dicotyles tajacu,side,0,MX,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.99,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.995
+world-pair,19-w0054s,Dicotyles tajacu,side,0,MX,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.974,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.972
+world-pair,19-w0055s,Dicotyles tajacu,side,0,US,Halichoerus grypus,Dicotyles tajacu,1,unsure,,0,0.0,Dicotyles tajacu,1,unsure,,0,0.0
+world-pair,19-w0056b,Dicotyles tajacu,below,0,US,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.941,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.99
+world-pair,19-w0057s,Dicotyles tajacu,side,0,US,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.963,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.994
+world-pair,19-w0058s,Dicotyles tajacu,side,0,MX,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.983,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.989
+world-pair,19-w0059s,Dicotyles tajacu,side,0,US,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.958,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.985
+world-pair,19-w0060s,Dicotyles tajacu,side,0,US,Equus caballus,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.864,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.852
+world-pair,19-w0061s,Dicotyles tajacu,side,0,MX,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.578,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.631
+world-pair,19-w0062s,Dicotyles tajacu,side,0,CR,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.98,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.979
+world-pair,19-w0063s,Dicotyles tajacu,side,0,US,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.96,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.993
+world-pair,19-w0064s,Dicotyles tajacu,side,0,AR,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.799,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.883
+world-pair,19-w0065s,Dicotyles tajacu,side,0,US,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.658,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.905
+world-pair,19-w0066s,Dicotyles tajacu,side,0,US,Sus scrofa,Dicotyles tajacu,1,unsure,,0,0.0,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.802
+world-pair,19-w0067s,Dicotyles tajacu,side,0,US,Sus scrofa,Sus scrofa,1,family,pigs,0,0.593,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.788
+world-pair,19-w0068a,Dicotyles tajacu,above,0,MX,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.921,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.868
+world-pair,19-w0069s,Dicotyles tajacu,side,0,US,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.907,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.988
+world-pair,19-w0070a,Dicotyles tajacu,above,0,US,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.652,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.902
+world-pair,19-w0071s,Dicotyles tajacu,side,0,MX,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.647,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.59
+world-pair,19-w0072s,Dicotyles tajacu,side,0,US,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.961,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.993
+world-pair,19-w0073s,Dicotyles tajacu,side,0,BR,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.641,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.844
+world-pair,19-w0074s,Dicotyles tajacu,side,0,US,Sus scrofa,Dicotyles tajacu,1,unsure,,0,0.0,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.808
+world-pair,19-w0075s,Dicotyles tajacu,side,0,MX,Equus caballus,Dicotyles tajacu,1,unsure,,0,0.0,Dicotyles tajacu,1,unsure,,0,0.0
+world-pair,19-w0076s,Dicotyles tajacu,side,0,MX,Sus scrofa,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.958,Dicotyles tajacu,1,species,Dicotyles tajacu,1,0.936
+world-pair,19-w0077s,Dicotyles tajacu,side,0,US,Sus scrofa,Sus scrofa,1,unsure,,0,0.0,Dicotyles tajacu,1,unsure,,0,0.0
+world-pair,19-w0078s,Procyon lotor,side,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.984,Procyon lotor,1,species,Procyon lotor,1,0.985
+world-pair,19-w0079s,Procyon lotor,side,0,US,Meles meles,Procyon lotor,1,species,Procyon lotor,1,0.88,Procyon lotor,1,species,Procyon lotor,1,0.886
+world-pair,19-w0080a,Procyon lotor,above,0,US,Nyctereutes procyonoides,Procyon lotor,1,unsure,,0,0.0,Procyon lotor,1,species,Procyon lotor,1,0.597
+world-pair,19-w0081a,Procyon lotor,above,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.969,Procyon lotor,1,species,Procyon lotor,1,0.973
+world-pair,19-w0082a,Procyon lotor,above,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.993,Procyon lotor,1,species,Procyon lotor,1,0.991
+world-pair,19-w0083s,Procyon lotor,side,0,US,Martes martes,Procyon lotor,1,unsure,,0,0.0,Procyon lotor,1,unsure,,0,0.0
+world-pair,19-w0084a,Procyon lotor,above,0,US,Meles meles,Procyon lotor,1,species,Procyon lotor,1,0.973,Procyon lotor,1,species,Procyon lotor,1,0.979
+world-pair,19-w0085s,Procyon lotor,side,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.897,Procyon lotor,1,species,Procyon lotor,1,0.943
+world-pair,19-w0086s,Procyon lotor,side,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.723,Procyon lotor,1,species,Procyon lotor,1,0.729
+world-pair,19-w0087b,Procyon lotor,below,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.675,Procyon lotor,1,species,Procyon lotor,1,0.686
+world-pair,19-w0088s,Procyon lotor,side,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.909,Procyon lotor,1,species,Procyon lotor,1,0.922
+world-pair,19-w0089b,Procyon lotor,below,0,US,Lutra lutra,Enhydra lutris,0,family,mustelids,0,0.597,Lontra canadensis,0,unsure,,0,0.0
+world-pair,19-w0090s,Procyon lotor,side,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.813,Procyon lotor,1,species,Procyon lotor,1,0.821
+world-pair,19-w0091a,Procyon lotor,above,0,US,Nyctereutes procyonoides,Procyon lotor,1,unsure,,0,0.0,Procyon lotor,1,species,Procyon lotor,1,0.64
+world-pair,19-w0092a,Procyon lotor,above,0,CA,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.981,Procyon lotor,1,species,Procyon lotor,1,0.985
+world-pair,19-w0093a,Procyon lotor,above,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.986,Procyon lotor,1,species,Procyon lotor,1,0.99
+world-pair,19-w0094a,Procyon lotor,above,0,US,Erinaceus europaeus,Procyon lotor,1,species,Procyon lotor,1,0.645,Procyon lotor,1,species,Procyon lotor,1,0.7
+world-pair,19-w0095a,Procyon lotor,above,0,US,Meles meles,Procyon lotor,1,species,Procyon lotor,1,0.96,Procyon lotor,1,species,Procyon lotor,1,0.978
+world-pair,19-w0096b,Procyon lotor,below,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.979,Procyon lotor,1,species,Procyon lotor,1,0.987
+world-pair,19-w0097s,Procyon lotor,side,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.864,Procyon lotor,1,species,Procyon lotor,1,0.884
+world-pair,19-w0098s,Procyon lotor,side,0,US,Meles meles,Procyon lotor,1,species,Procyon lotor,1,0.803,Procyon lotor,1,species,Procyon lotor,1,0.875
+world-pair,19-w0099a,Procyon lotor,above,0,MX,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.914,Procyon lotor,1,species,Procyon lotor,1,0.937
+world-pair,19-w0100s,Procyon lotor,side,0,US,Meles meles,Procyon lotor,1,species,Procyon lotor,1,0.918,Procyon lotor,1,species,Procyon lotor,1,0.929
+world-pair,19-w0101s,Procyon lotor,side,0,CA,Meles meles,Procyon lotor,1,species,Procyon lotor,1,0.972,Procyon lotor,1,species,Procyon lotor,1,0.874
+world-pair,19-w0102s,Procyon lotor,side,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.966,Procyon lotor,1,species,Procyon lotor,1,0.971
+world-pair,19-w0103a,Procyon lotor,above,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.723,Procyon lotor,1,species,Procyon lotor,1,0.745
+world-pair,19-w0104a,Procyon lotor,above,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.785,Procyon lotor,1,species,Procyon lotor,1,0.868
+world-pair,19-w0105a,Procyon lotor,above,0,US,Mustela nivalis,Procyon lotor,1,unsure,,0,0.0,Procyon lotor,1,unsure,,0,0.0
+world-pair,19-w0106a,Procyon lotor,above,0,US,Nyctereutes procyonoides,Procyon lotor,1,unsure,,0,0.0,Procyon lotor,1,unsure,,0,0.0
+world-pair,19-w0107b,Procyon lotor,below,0,US,Meles meles,Procyon lotor,1,species,Procyon lotor,1,0.989,Procyon lotor,1,species,Procyon lotor,1,0.995
+world-pair,19-w0108b,Procyon lotor,below,0,US,Meles meles,Procyon lotor,1,species,Procyon lotor,1,0.893,Procyon lotor,1,species,Procyon lotor,1,0.938
+world-pair,19-w0109a,Procyon lotor,above,0,US,Martes martes,Procyon lotor,1,species,Procyon lotor,1,0.799,Procyon lotor,1,species,Procyon lotor,1,0.848
+world-pair,19-w0110s,Procyon lotor,side,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.807,Procyon lotor,1,species,Procyon lotor,1,0.841
+world-pair,19-w0111s,Procyon lotor,side,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.961,Procyon lotor,1,species,Procyon lotor,1,0.964
+world-pair,19-w0112s,Procyon lotor,side,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,1,0.711,Procyon lotor,1,species,Procyon lotor,1,0.677
+world-pair,19-w0113s,Procyon lotor,side,0,US,Erinaceus europaeus,Procyon lotor,1,species,Procyon lotor,1,0.773,Procyon lotor,1,species,Procyon lotor,1,0.808
+world-pair,19-w0114a,Procyon lotor,above,0,US,Martes foina,Procyon lotor,1,unsure,,0,0.0,Procyon lotor,1,unsure,,0,0.0
+world-pair,19-w0115s,Urocyon cinereoargenteus,side,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,family,dogs,1,0.694,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.569
+world-pair,19-w0116a,Urocyon cinereoargenteus,above,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.638,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.8
+world-pair,19-w0117s,Urocyon cinereoargenteus,side,0,US,Vulpes vulpes,Urocyon cinereoargenteus,1,family,dogs,1,0.626,Urocyon cinereoargenteus,1,family,dogs,1,0.59
+world-pair,19-w0118s,Urocyon cinereoargenteus,side,0,MX,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.639,Urocyon cinereoargenteus,1,family,dogs,1,0.948
+world-pair,19-w0119b,Urocyon cinereoargenteus,below,0,US,Vulpes vulpes,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.625,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.827
+world-pair,19-w0120a,Urocyon cinereoargenteus,above,0,US,Nyctereutes procyonoides,Procyon lotor,1,unsure,,0,0.0,Procyon lotor,1,unsure,,0,0.0
+world-pair,19-w0121s,Urocyon cinereoargenteus,side,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,family,dogs,1,0.778,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.611
+world-pair,19-w0122s,Urocyon cinereoargenteus,side,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,unsure,,0,0.0,Urocyon cinereoargenteus,1,unsure,,0,0.0
+world-pair,19-w0123s,Urocyon cinereoargenteus,side,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.712,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.805
+world-pair,19-w0124b,Urocyon cinereoargenteus,below,0,US,Vulpes vulpes,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.68,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.606
+world-pair,19-w0125a,Urocyon cinereoargenteus,above,0,US,Vulpes vulpes,Urocyon cinereoargenteus,1,family,dogs,1,0.762,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.702
+world-pair,19-w0126b,Urocyon cinereoargenteus,below,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,unsure,,0,0.0,Urocyon cinereoargenteus,1,unsure,,0,0.0
+world-pair,19-w0127s,Urocyon cinereoargenteus,side,0,US,Vulpes vulpes,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.782,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.877
+world-pair,19-w0128a,Urocyon cinereoargenteus,above,0,MX,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.966,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.914
+world-pair,19-w0129s,Urocyon cinereoargenteus,side,0,US,Vulpes vulpes,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.742,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.85
+world-pair,19-w0130a,Urocyon cinereoargenteus,above,0,US,Vulpes vulpes,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.698,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.687
+world-pair,19-w0131a,Urocyon cinereoargenteus,above,0,US,Rattus norvegicus,Sigmodon hispidus,0,unsure,,0,0.0,Urocyon cinereoargenteus,1,unsure,,0,0.0
+world-pair,19-w0132s,Urocyon cinereoargenteus,side,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,family,dogs,1,0.678,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.58
+world-pair,19-w0133b,Urocyon cinereoargenteus,below,0,US,Vulpes vulpes,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.663,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.839
+world-pair,19-w0134b,Urocyon cinereoargenteus,below,0,MX,Felis catus,Bassariscus astutus,0,unsure,,0,0.0,Bassariscus astutus,0,unsure,,0,0.0
+world-pair,19-w0135s,Urocyon cinereoargenteus,side,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,family,dogs,1,0.915,Urocyon cinereoargenteus,1,family,dogs,1,0.887
+world-pair,19-w0136a,Urocyon cinereoargenteus,above,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.65,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.576
+world-pair,19-w0137a,Urocyon cinereoargenteus,above,0,US,Phoca vitulina,Zalophus californianus,1,unsure,,0,0.0,Urocyon cinereoargenteus,1,unsure,,0,0.0
+world-pair,19-w0138a,Urocyon cinereoargenteus,above,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,unsure,,0,0.0,Urocyon cinereoargenteus,1,unsure,,0,0.0
+world-pair,19-w0139b,Urocyon cinereoargenteus,below,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.691,Urocyon cinereoargenteus,1,family,dogs,1,0.931
+world-pair,19-w0140s,Urocyon cinereoargenteus,side,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,unsure,,0,0.0,Urocyon cinereoargenteus,1,family,dogs,1,0.552
+world-pair,19-w0141s,Urocyon cinereoargenteus,side,0,US,Vulpes vulpes,Vulpes vulpes,1,species,Vulpes vulpes,0,0.7,Vulpes vulpes,1,family,dogs,1,0.997
+world-pair,19-w0142b,Urocyon cinereoargenteus,below,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.592,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.741
+world-pair,19-w0143s,Urocyon cinereoargenteus,side,0,US,Vulpes vulpes,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.795,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.73
+world-pair,19-w0144s,Urocyon cinereoargenteus,side,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,family,dogs,1,0.81,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.677
+world-pair,19-w0145a,Urocyon cinereoargenteus,above,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.887,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.811
+world-pair,19-w0146b,Urocyon cinereoargenteus,below,0,US,Vulpes vulpes,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.632,Urocyon cinereoargenteus,1,species,Urocyon cinereoargenteus,1,0.767
+world-pair,19-w0147s,Urocyon cinereoargenteus,side,0,US,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,0,0.656,Procyon lotor,1,species,Procyon lotor,0,0.658
+world-pair,19-w0148a,Urocyon cinereoargenteus,above,0,US,Vulpes vulpes,Urocyon cinereoargenteus,1,family,dogs,1,0.927,Urocyon cinereoargenteus,1,family,dogs,1,0.947
+world-pair,19-w0149s,Urocyon cinereoargenteus,side,0,MX,Nyctereutes procyonoides,Nasua narica,1,unsure,,0,0.0,Canis familiaris,0,unsure,,0,0.0
+world-pair,19-w0150b,Urocyon cinereoargenteus,below,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,unsure,,0,0.0,Urocyon cinereoargenteus,1,family,dogs,1,0.555
+world-pair,19-w0151s,Urocyon cinereoargenteus,side,0,MX,Nyctereutes procyonoides,Urocyon cinereoargenteus,1,unsure,,0,0.0,Urocyon cinereoargenteus,1,unsure,,0,0.0
+world-pair,19-w0152s,Urocyon cinereoargenteus,side,0,US,Vulpes vulpes,Vulpes vulpes,1,family,dogs,1,0.986,Urocyon cinereoargenteus,1,family,dogs,1,0.987
+world-pair,19-w0153a,Ovis aries,above,1,GB,Ovis aries,Ovis aries,1,species,Ovis aries,1,0.699,Ovis aries,1,species,Ovis aries,1,0.829
+world-pair,19-w0154b,Ovis aries,below,1,TR,Capreolus capreolus,Bos taurus,1,unsure,,0,0.0,Capreolus capreolus,0,unsure,,0,0.0
+world-pair,19-w0155s,Ovis aries,side,1,UA,Ovis aries,Ovis aries,1,family,"cattle, antelopes, sheep and goats",1,0.794,Ovis aries,1,species,Ovis aries,1,0.597
+world-pair,19-w0156b,Ovis aries,below,1,AU,Ovis aries,Ovis aries,1,species,Ovis aries,1,0.566,Ovis aries,1,species,Ovis aries,1,0.591
+world-pair,19-w0157a,Ovis aries,above,1,RO,Ovis aries,Ovis aries,1,species,Ovis aries,1,0.855,Ovis aries,1,species,Ovis aries,1,0.899
+world-pair,19-w0158b,Ovis aries,below,1,AU,Ovis aries,Ovis aries,1,family,"cattle, antelopes, sheep and goats",1,0.803,Ovis aries,1,species,Ovis aries,1,0.657
+world-pair,19-w0159s,Ovis aries,side,1,AU,Equus caballus,Equus caballus,1,species,Equus caballus,0,0.609,Equus caballus,0,family,horses,0,0.753
+world-pair,19-w0160s,Ovis aries,side,1,US,Bos taurus,Bos taurus,0,family,"cattle, antelopes, sheep and goats",1,0.783,Bos taurus,0,family,"cattle, antelopes, sheep and goats",1,0.846
+world-pair,19-w0161s,Ovis aries,side,1,PT,Ovis aries,Ovis aries,1,species,Ovis aries,1,0.979,Ovis aries,1,species,Ovis aries,1,0.943
+world-pair,19-w0162s,Ovis aries,side,1,AU,Ovis aries,Ovis aries,1,species,Ovis aries,1,0.966,Ovis aries,1,species,Ovis aries,1,0.969
+world-pair,19-w0163s,Ovis aries,side,1,IT,Ovis aries,Ovis aries,1,family,"cattle, antelopes, sheep and goats",1,0.585,Ovis aries,1,family,"cattle, antelopes, sheep and goats",1,0.595
+world-pair,19-w0164s,Ovis aries,side,1,AU,Ovis aries,Ovis aries,1,unsure,,0,0.0,Ovis aries,1,unsure,,0,0.0
+world-pair,19-w0165s,Ovis aries,side,1,US,Ovis aries,Ovis aries,1,species,Ovis aries,1,0.948,Ovis aries,1,species,Ovis aries,1,0.983
+world-pair,19-w0166s,Ovis aries,side,1,IT,Ovis aries,Ovis aries,1,species,Ovis aries,1,0.985,Ovis aries,1,species,Ovis aries,1,0.99
+world-pair,19-w0167a,Alces alces,above,1,US,Alces alces,Alces alces,1,family,deer,1,0.895,Alces alces,1,species,Alces alces,1,0.907
+world-pair,19-w0168b,Alces alces,below,1,CA,Alces alces,Alces alces,1,species,Alces alces,1,0.849,Alces alces,1,species,Alces alces,1,0.879
+world-pair,19-w0169a,Alces alces,above,1,RU,Alces alces,Alces alces,1,species,Alces alces,1,0.762,Alces alces,1,species,Alces alces,1,0.76
+world-pair,19-w0170b,Alces alces,below,1,CA,Bos taurus,Bos taurus,1,family,"cattle, antelopes, sheep and goats",0,0.565,Bos taurus,1,unsure,,0,0.0
+world-pair,19-w0171a,Alces alces,above,1,CA,Alces alces,Alces alces,1,species,Alces alces,1,0.99,Alces alces,1,species,Alces alces,1,0.996
+world-pair,19-w0172b,Alces alces,below,1,CA,Alces alces,Alces alces,1,family,deer,1,0.906,Alces alces,1,species,Alces alces,1,0.591
+world-pair,19-w0173s,Alces alces,side,1,US,Cervus elaphus,Cervus canadensis,1,species,Cervus canadensis,0,0.567,Cervus canadensis,1,species,Cervus canadensis,0,0.677
+world-pair,19-w0174b,Alces alces,below,1,CA,Alces alces,Alces alces,1,species,Alces alces,1,0.978,Alces alces,1,species,Alces alces,1,0.968
+world-pair,19-w0175b,Vulpes vulpes,below,1,AU,Vulpes vulpes,Vulpes vulpes,1,species,Vulpes vulpes,1,0.976,Vulpes vulpes,1,species,Vulpes vulpes,1,0.966
+world-pair,19-w0176a,Vulpes vulpes,above,1,US,Vulpes vulpes,Vulpes vulpes,1,species,Vulpes vulpes,1,0.831,Vulpes vulpes,1,species,Vulpes vulpes,1,0.912
+world-pair,19-w0177a,Vulpes vulpes,above,1,PL,Canis familiaris,Canis familiaris,0,species,Canis familiaris,0,0.708,Canis familiaris,0,species,Canis familiaris,0,0.805
+world-pair,19-w0178s,Vulpes vulpes,side,1,AU,Ovis aries,Capra hircus,0,unsure,,0,0.0,Ovis aries,0,unsure,,0,0.0
+world-pair,19-w0179a,Vulpes vulpes,above,1,US,Vulpes vulpes,Vulpes vulpes,1,species,Vulpes vulpes,1,0.84,Vulpes vulpes,1,species,Vulpes vulpes,1,0.889
+world-pair,19-w0180s,Vulpes vulpes,side,1,ES,Vulpes vulpes,Vulpes vulpes,1,species,Vulpes vulpes,1,0.907,Vulpes vulpes,1,species,Vulpes vulpes,1,0.922
+world-pair,19-w0181b,Vulpes vulpes,below,1,RU,Vulpes vulpes,Vulpes vulpes,1,species,Vulpes vulpes,1,0.885,Vulpes vulpes,1,species,Vulpes vulpes,1,0.873
+world-pair,19-w0182s,Vulpes vulpes,side,1,RU,Vulpes vulpes,Vulpes vulpes,1,species,Vulpes vulpes,1,0.814,Vulpes vulpes,1,species,Vulpes vulpes,1,0.82
+world-pair,19-w0183s,Canis familiaris,side,1,US,Canis familiaris,Canis familiaris,1,species,Canis familiaris,1,0.739,Canis latrans,1,genus,Canis,1,0.997
+world-pair,19-w0184a,Canis familiaris,above,1,IN,Canis familiaris,Canis familiaris,1,species,Canis familiaris,1,0.823,Canis familiaris,1,species,Canis familiaris,1,0.876
+world-pair,19-w0185s,Canis familiaris,side,1,RU,Canis familiaris,Canis familiaris,1,species,Canis familiaris,1,0.799,Canis familiaris,1,species,Canis familiaris,1,0.92
+world-pair,19-w0186s,Canis familiaris,side,1,BR,Canis familiaris,Canis familiaris,1,species,Canis familiaris,1,0.983,Canis familiaris,1,species,Canis familiaris,1,0.955
+world-pair,19-w0187b,Canis familiaris,below,1,RO,Canis familiaris,Canis familiaris,1,species,Canis familiaris,1,0.811,Canis familiaris,1,species,Canis familiaris,1,0.78
+world-pair,19-w0188s,Canis familiaris,side,1,BR,Canis familiaris,Canis familiaris,1,species,Canis familiaris,1,0.945,Canis familiaris,1,species,Canis familiaris,1,0.929
+world-pair,19-w0189a,Canis familiaris,above,1,RU,Canis familiaris,Canis familiaris,1,species,Canis familiaris,1,0.584,Canis familiaris,1,species,Canis familiaris,1,0.597
+world-pair,19-w0190s,Canis familiaris,side,1,ES,Canis familiaris,Canis familiaris,1,species,Canis familiaris,1,0.95,Canis familiaris,1,species,Canis familiaris,1,0.889
+world-pair,19-w0191s,Capreolus capreolus,side,1,SE,Capreolus capreolus,Capreolus capreolus,1,species,Capreolus capreolus,1,0.938,Capreolus capreolus,1,species,Capreolus capreolus,1,0.932
+world-pair,19-w0192s,Capreolus capreolus,side,1,CZ,Capreolus capreolus,Capreolus capreolus,1,species,Capreolus capreolus,1,0.925,Capreolus capreolus,1,species,Capreolus capreolus,1,0.924
+world-pair,19-w0193s,Capreolus capreolus,side,1,DE,Capreolus capreolus,Capreolus capreolus,1,species,Capreolus capreolus,1,0.987,Capreolus capreolus,1,species,Capreolus capreolus,1,0.984
+world-pair,19-w0194s,Capreolus capreolus,side,1,SE,Capreolus capreolus,Capreolus capreolus,1,species,Capreolus capreolus,1,0.957,Capreolus capreolus,1,species,Capreolus capreolus,1,0.956
+world-pair,19-w0195a,Capreolus capreolus,above,1,CH,Capreolus capreolus,Capreolus capreolus,1,species,Capreolus capreolus,1,0.99,Capreolus capreolus,1,species,Capreolus capreolus,1,0.989
+world-pair,19-w0196a,Capreolus capreolus,above,1,BE,Capreolus capreolus,Capreolus capreolus,1,species,Capreolus capreolus,1,0.928,Capreolus capreolus,1,species,Capreolus capreolus,1,0.925
+world-pair,19-w0197b,Capreolus capreolus,below,1,GB,Alces alces,Capreolus capreolus,1,family,deer,1,0.84,Capreolus capreolus,1,family,deer,1,0.854
+world-pair,19-w0198a,Capreolus capreolus,above,1,PL,Capreolus capreolus,Capreolus capreolus,1,species,Capreolus capreolus,1,0.977,Capreolus capreolus,1,species,Capreolus capreolus,1,0.974
+world-pair,19-w0199a,Sus scrofa,above,1,US,Sus scrofa,Sus scrofa,1,species,Sus scrofa,1,0.595,Sus scrofa,1,species,Sus scrofa,1,0.752
+world-pair,19-w0200b,Sus scrofa,below,1,CA,Sus scrofa,Procyon lotor,1,unsure,,0,0.0,Procyon lotor,1,unsure,,0,0.0
+world-pair,19-w0201s,Sus scrofa,side,1,TH,Sus scrofa,Sus scrofa,1,species,Sus scrofa,1,0.837,Sus scrofa,1,species,Sus scrofa,1,0.796
+world-pair,19-w0202b,Sus scrofa,below,1,US,Sus scrofa,Sus scrofa,1,species,Sus scrofa,1,0.974,Sus scrofa,1,species,Sus scrofa,1,0.958
+world-pair,19-w0203s,Sus scrofa,side,1,US,Sus scrofa,Sus scrofa,1,species,Sus scrofa,1,0.986,Sus scrofa,1,species,Sus scrofa,1,0.99
+world-pair,19-w0204s,Sus scrofa,side,1,FR,Sus scrofa,Sus scrofa,1,species,Sus scrofa,1,0.872,Sus scrofa,1,species,Sus scrofa,1,0.879
+world-pair,19-w0205s,Sus scrofa,side,1,GR,Sus scrofa,Sus scrofa,1,species,Sus scrofa,1,0.982,Sus scrofa,1,species,Sus scrofa,1,0.941
+world-pair,19-w0206a,Sus scrofa,above,1,US,Ovis aries,Bos taurus,0,unsure,,0,0.0,Bos taurus,1,unsure,,0,0.0
+world-pair,19-w0207a,Capra hircus,above,0,EG,Ovis aries,Ovis aries,0,family,"cattle, antelopes, sheep and goats",1,0.757,Ovis aries,1,family,"cattle, antelopes, sheep and goats",1,0.733
+world-pair,19-w0208a,Capra hircus,above,0,OM,Capreolus capreolus,Ovis aries,1,family,"cattle, antelopes, sheep and goats",1,0.744,Capra hircus,1,family,"cattle, antelopes, sheep and goats",1,0.735
+world-pair,19-w0209s,Capra hircus,side,0,AU,Ovis aries,Ovis aries,1,family,"cattle, antelopes, sheep and goats",1,0.711,Ovis aries,0,family,"cattle, antelopes, sheep and goats",1,0.655
+world-pair,19-w0210b,Capra hircus,below,0,US,Ovis aries,Ovis aries,1,family,"cattle, antelopes, sheep and goats",1,0.815,Ovis aries,1,family,"cattle, antelopes, sheep and goats",1,0.831
+world-pair,19-w0211a,Capra hircus,above,0,RU,Ovis aries,Capra sibirica,1,family,"cattle, antelopes, sheep and goats",1,0.996,Capra ibex,0,family,"cattle, antelopes, sheep and goats",1,0.992
+world-pair,19-w0212s,Capra hircus,side,0,ES,Ovis aries,Capra hircus,1,species,Capra hircus,1,0.565,Capra hircus,1,species,Capra hircus,1,0.6
+world-pair,19-w0213s,Conepatus leuconotus,side,0,MX,Neogale vison,Mephitis macroura,1,family,skunks,1,0.828,Mephitis macroura,1,species,Mephitis macroura,0,0.645
+world-pair,19-w0214b,Conepatus leuconotus,below,0,GT,Martes martes,Conepatus leuconotus,1,species,Conepatus leuconotus,1,0.694,Conepatus leuconotus,1,species,Conepatus leuconotus,1,0.699
+world-pair,19-w0215s,Conepatus leuconotus,side,0,US,Lutra lutra,Mephitis mephitis,0,unsure,,0,0.0,Conepatus leuconotus,1,unsure,,0,0.0
+world-pair,19-w0216b,Conepatus leuconotus,below,0,MX,Neogale vison,Conepatus leuconotus,1,unsure,,0,0.0,Conepatus leuconotus,1,unsure,,0,0.0
+world-pair,19-w0217s,Conepatus leuconotus,side,0,US,Neogale vison,Mephitis mephitis,1,unsure,,0,0.0,Conepatus leuconotus,1,family,skunks,1,0.662
+world-pair,19-w0218s,Conepatus leuconotus,side,0,MX,Mustela putorius,Conepatus leuconotus,1,species,Conepatus leuconotus,1,0.606,Conepatus leuconotus,1,species,Conepatus leuconotus,1,0.76
+world-pair,19-w0219s,Conepatus leuconotus,side,0,US,Neogale vison,Mephitis mephitis,1,family,skunks,1,0.636,Conepatus leuconotus,1,species,Conepatus leuconotus,1,0.699
+world-pair,19-w0220s,Bos taurus,side,1,US,Bos taurus,Bos taurus,1,species,Bos taurus,1,0.9,Bos taurus,1,species,Bos taurus,1,0.891
+world-pair,19-w0221a,Bos taurus,above,1,IN,Bos taurus,Bos taurus,1,species,Bos taurus,1,0.711,Bos taurus,1,species,Bos taurus,1,0.816
+world-pair,19-w0222s,Bos taurus,side,1,US,Bos taurus,Bos taurus,1,family,"cattle, antelopes, sheep and goats",1,0.659,Bos taurus,1,family,"cattle, antelopes, sheep and goats",1,0.657
+world-pair,19-w0223s,Bos taurus,side,1,US,Alces alces,Cervus canadensis,1,family,deer,0,0.787,Cervus canadensis,1,species,Cervus canadensis,0,0.741
+world-pair,19-w0224a,Felis catus,above,1,US,Felis catus,Felis catus,1,species,Felis catus,1,0.728,Felis catus,1,species,Felis catus,1,0.739
+world-pair,19-w0225s,Felis catus,side,1,HR,Felis catus,Felis catus,1,species,Felis catus,1,0.704,Felis catus,1,species,Felis catus,1,0.614
+world-pair,19-w0226b,Felis catus,below,1,US,Felis catus,Felis catus,1,species,Felis catus,1,0.726,Felis catus,1,species,Felis catus,1,0.77
+world-pair,19-w0227s,Felis catus,side,1,AU,Felis catus,Felis catus,1,species,Felis catus,1,0.94,Felis catus,1,species,Felis catus,1,0.946
+world-pair,19-w0228a,Felis catus,above,1,US,Felis catus,Felis catus,1,species,Felis catus,1,0.813,Felis catus,1,species,Felis catus,1,0.86
+world-pair,19-w0229s,Felis catus,side,1,RU,Felis catus,Felis catus,1,species,Felis catus,1,0.903,Felis catus,1,species,Felis catus,1,0.858
+world-pair,19-w0230s,Felis catus,side,1,AU,Felis catus,Felis catus,1,species,Felis catus,1,0.862,Felis catus,1,species,Felis catus,1,0.862
+world-pair,19-w0231a,Rusa unicolor,above,0,IN,Cervus elaphus,Rusa unicolor,1,family,deer,1,0.82,Rusa unicolor,1,family,deer,1,0.868
+world-pair,19-w0232a,Rusa unicolor,above,0,AU,Cervus elaphus,Rusa unicolor,1,species,Rusa unicolor,1,0.675,Rusa unicolor,1,species,Rusa unicolor,1,0.811
+world-pair,19-w0233s,Rusa unicolor,side,0,TW,Cervus elaphus,Rusa unicolor,1,family,deer,1,0.968,Rusa unicolor,1,family,deer,1,0.968
+world-pair,19-w0234a,Rusa unicolor,above,0,TW,Cervus elaphus,Rusa unicolor,1,species,Rusa unicolor,1,0.656,Rusa unicolor,1,species,Rusa unicolor,1,0.696
+world-pair,19-w0235s,Rusa unicolor,side,0,AU,Cervus elaphus,Rusa unicolor,1,family,deer,1,0.985,Rusa unicolor,1,family,deer,1,0.985
+world-pair,19-w0236s,Rusa unicolor,side,0,AU,Cervus elaphus,Rusa unicolor,1,species,Rusa unicolor,1,0.732,Rusa unicolor,1,species,Rusa unicolor,1,0.879
+world-pair,19-w0237s,Rusa unicolor,side,0,TH,Cervus elaphus,Rusa unicolor,1,family,deer,1,0.973,Rusa unicolor,1,species,Rusa unicolor,1,0.663
+world-pair,19-w0238a,Ondatra zibethicus,above,1,US,Ondatra zibethicus,Ondatra zibethicus,1,species,Ondatra zibethicus,1,0.955,Ondatra zibethicus,1,species,Ondatra zibethicus,1,0.942
+world-pair,19-w0239b,Ondatra zibethicus,below,1,US,Ondatra zibethicus,Ondatra zibethicus,1,species,Ondatra zibethicus,1,0.957,Ondatra zibethicus,1,species,Ondatra zibethicus,1,0.967
+world-pair,19-w0240a,Procyon cancrivorus,above,0,AR,Canis familiaris,Canis familiaris,0,species,Canis familiaris,0,0.665,Canis familiaris,0,family,dogs,0,0.661
+world-pair,19-w0241a,Procyon cancrivorus,above,0,BO,Nyctereutes procyonoides,Procyon lotor,1,family,raccoons and coatis,1,0.55,Procyon cancrivorus,1,family,raccoons and coatis,1,0.67
+world-pair,19-w0242s,Procyon cancrivorus,side,0,BR,Meles meles,Procyon cancrivorus,1,family,raccoons and coatis,1,0.783,Procyon lotor,1,family,raccoons and coatis,1,0.759
+world-pair,19-w0243s,Procyon cancrivorus,side,0,BR,Nyctereutes procyonoides,Procyon lotor,0,family,raccoons and coatis,1,0.574,Procyon cancrivorus,1,unsure,,0,0.0
+world-pair,19-w0244a,Procyon cancrivorus,above,0,UY,Lutra lutra,Procyon lotor,1,unsure,,0,0.0,Procyon lotor,1,unsure,,0,0.0
+world-pair,19-w0245a,Pseudois nayaur,above,0,CN,Ovis aries,Ovis ammon,0,species,Ovis ammon,0,0.906,Ovis ammon,0,family,"cattle, antelopes, sheep and goats",1,0.994
+world-pair,19-w0246a,Pseudois nayaur,above,0,CN,Ovis aries,Ovis ammon,0,family,"cattle, antelopes, sheep and goats",1,0.995,Ammotragus lervia,0,family,"cattle, antelopes, sheep and goats",1,0.987
+world-pair,19-w0247a,Pseudois nayaur,above,0,CN,Ovis aries,Ovis ammon,0,species,Ovis ammon,0,0.663,Ammotragus lervia,0,family,"cattle, antelopes, sheep and goats",1,0.994
+world-pair,19-w0248a,Pseudois nayaur,above,0,IN,Ovis aries,Ovis canadensis,0,family,"cattle, antelopes, sheep and goats",1,0.995,Ovis ammon,0,species,Ovis ammon,0,0.665
+world-pair,19-w0249a,Pseudois nayaur,above,0,CN,Ovis aries,Ovis ammon,0,species,Ovis ammon,0,0.618,Ovis canadensis,0,family,"cattle, antelopes, sheep and goats",1,0.982
+world-pair,19-w0250s,Sciurus carolinensis,side,1,US,Sciurus vulgaris,Sciurus carolinensis,1,family,squirrels,1,0.892,Sciurus carolinensis,1,family,squirrels,1,0.904
+world-pair,19-w0251s,Sciurus carolinensis,side,1,CA,Plecotus auritus,Blarina brevicauda,0,unsure,,0,0.0,Blarina brevicauda,0,unsure,,0,0.0
+world-pair,19-w0252s,Sciurus carolinensis,side,1,CA,Sciurus carolinensis,Sciurus carolinensis,1,family,squirrels,1,0.961,Sciurus carolinensis,1,family,squirrels,1,0.958
+world-pair,19-w0253s,Sciurus carolinensis,side,1,US,Sciurus carolinensis,Sciurus carolinensis,1,unsure,,0,0.0,Sciurus carolinensis,1,unsure,,0,0.0
+world-pair,19-w0254s,Castor canadensis,side,0,TH,Ondatra zibethicus,Hystrix brachyura,0,unsure,,0,0.0,Hystrix brachyura,0,unsure,,0,0.0
+world-pair,19-w0255b,Castor canadensis,below,0,US,Castor fiber,Castor canadensis,1,species,Castor canadensis,1,0.911,Castor canadensis,1,species,Castor canadensis,1,0.928
+world-pair,19-w0256a,Castor canadensis,above,0,US,Castor fiber,Castor canadensis,1,species,Castor canadensis,1,0.914,Castor canadensis,1,species,Castor canadensis,1,0.953
+world-pair,19-w0257b,Castor canadensis,below,0,US,Ondatra zibethicus,Ondatra zibethicus,1,unsure,,0,0.0,Ondatra zibethicus,1,unsure,,0,0.0
+world-pair,19-w0258a,Equus caballus,above,1,US,Equus caballus,Equus caballus,1,genus,Equus,1,0.905,Equus caballus,1,species,Equus caballus,1,0.741
+world-pair,19-w0259a,Equus caballus,above,1,ES,Ovis aries,Ovis aries,1,unsure,,0,0.0,Sus scrofa,1,unsure,,0,0.0
+world-pair,19-w0260s,Lynx rufus,side,0,MX,Felis catus,Felis catus,1,family,cats,1,0.987,Lynx rufus,1,family,cats,1,0.989
+world-pair,19-w0261s,Lynx rufus,side,0,US,Felis catus,Felis catus,1,species,Felis catus,0,0.701,Felis catus,1,species,Felis catus,0,0.696
+world-pair,19-w0262s,Lynx rufus,side,0,MX,Felis catus,Felis catus,1,species,Felis catus,0,0.649,Felis catus,1,species,Felis catus,0,0.577
+world-pair,19-w0263b,Oryctolagus cuniculus,below,1,AU,Oryctolagus cuniculus,Oryctolagus cuniculus,1,species,Oryctolagus cuniculus,1,0.669,Oryctolagus cuniculus,1,species,Oryctolagus cuniculus,1,0.596
+world-pair,19-w0264s,Oryctolagus cuniculus,side,1,ES,Oryctolagus cuniculus,Oryctolagus cuniculus,1,species,Oryctolagus cuniculus,1,0.749,Oryctolagus cuniculus,1,species,Oryctolagus cuniculus,1,0.717
+world-pair,19-w0265s,Pekania pennanti,side,0,US,Martes martes,Mephitis mephitis,0,unsure,,0,0.0,Mephitis mephitis,1,unsure,,0,0.0
+world-pair,19-w0266s,Pekania pennanti,side,0,CA,Nyctereutes procyonoides,Procyon lotor,0,unsure,,0,0.0,Procyon lotor,0,species,Procyon lotor,0,0.57
+world-pair,19-w0267s,Pekania pennanti,side,0,US,Martes martes,Procyon lotor,0,species,Procyon lotor,0,0.749,Procyon lotor,0,species,Procyon lotor,0,0.745
+world-pair,19-w0268b,Pekania pennanti,below,0,US,Martes martes,Martes martes,0,family,mustelids,1,0.763,Martes martes,0,family,mustelids,1,0.817
+world-pair,19-w0269a,Raphicerus melanotis,above,0,ZA,Ovis aries,Philantomba monticola,0,family,"cattle, antelopes, sheep and goats",1,0.969,Raphicerus campestris,0,family,"cattle, antelopes, sheep and goats",1,0.912
+world-pair,19-w0270a,Raphicerus melanotis,above,0,ZA,Ovis aries,Sylvicapra grimmia,0,family,"cattle, antelopes, sheep and goats",1,0.83,Sylvicapra grimmia,1,family,"cattle, antelopes, sheep and goats",1,0.758
+world-pair,19-w0271s,Raphicerus melanotis,side,0,ZA,Ovis aries,Sylvicapra grimmia,0,family,"cattle, antelopes, sheep and goats",1,0.991,Sylvicapra grimmia,0,family,"cattle, antelopes, sheep and goats",1,0.986
+world-pair,19-w0272s,Raphicerus melanotis,side,0,ZA,Capreolus capreolus,Procavia capensis,0,unsure,,0,0.0,Procavia capensis,1,unsure,,0,0.0
+world-pair,19-w0273s,Tapirus terrestris,side,0,BR,Equus caballus,Tapirus terrestris,1,species,Tapirus terrestris,1,0.786,Tapirus terrestris,1,species,Tapirus terrestris,1,0.812
+world-pair,19-w0274s,Tapirus terrestris,side,0,BO,Alces alces,Tapirus terrestris,1,species,Tapirus terrestris,1,0.834,Tapirus terrestris,1,species,Tapirus terrestris,1,0.908
+world-pair,19-w0275s,Tapirus terrestris,side,0,SR,Phoca vitulina,Tapirus terrestris,1,unsure,,0,0.0,Tapirus terrestris,1,unsure,,0,0.0
+world-pair,19-w0276a,Tapirus terrestris,above,0,PE,Canis familiaris,Tapirus terrestris,1,species,Tapirus terrestris,1,0.714,Tapirus terrestris,1,species,Tapirus terrestris,1,0.885
+world-pair,19-w0277s,Boselaphus tragocamelus,side,0,IN,Bos taurus,Capra hircus,1,family,"cattle, antelopes, sheep and goats",1,0.903,Boselaphus tragocamelus,1,family,"cattle, antelopes, sheep and goats",1,0.897
+world-pair,19-w0278b,Boselaphus tragocamelus,below,0,US,Ovis aries,Ovis canadensis,0,unsure,,0,0.0,Bos taurus,0,unsure,,0,0.0
+world-pair,19-w0279s,Boselaphus tragocamelus,side,0,IN,Bos taurus,Boselaphus tragocamelus,1,family,"cattle, antelopes, sheep and goats",1,0.948,Boselaphus tragocamelus,1,species,Boselaphus tragocamelus,1,0.86
+world-pair,19-w0280a,Cervus elaphus,above,1,PT,Cervus elaphus,Cervus elaphus,1,species,Cervus elaphus,1,0.661,Cervus elaphus,1,species,Cervus elaphus,1,0.707
+world-pair,19-w0281s,Cervus elaphus,side,1,NZ,Cervus elaphus,Cervus elaphus,1,species,Cervus elaphus,1,0.828,Cervus elaphus,1,species,Cervus elaphus,1,0.879
+world-pair,19-w0282s,Cynomys ludovicianus,side,0,US,Sciurus carolinensis,Cynomys ludovicianus,1,family,squirrels,1,0.955,Cynomys ludovicianus,1,species,Cynomys ludovicianus,1,0.805
+world-pair,19-w0283a,Cynomys ludovicianus,above,0,US,Castor fiber,Cynomys ludovicianus,1,species,Cynomys ludovicianus,1,0.767,Cynomys ludovicianus,1,species,Cynomys ludovicianus,1,0.957
+world-pair,19-w0284s,Cynomys ludovicianus,side,0,US,Sciurus carolinensis,Cynomys ludovicianus,1,family,squirrels,1,0.799,Cynomys ludovicianus,1,species,Cynomys ludovicianus,1,0.773
+world-pair,19-w0285s,Hippopotamus amphibius,side,0,ZA,Sus scrofa,Hippopotamus amphibius,1,species,Hippopotamus amphibius,1,0.939,Hippopotamus amphibius,1,species,Hippopotamus amphibius,1,0.92
+world-pair,19-w0286s,Hippopotamus amphibius,side,0,KE,Sus scrofa,Hippopotamus amphibius,1,species,Hippopotamus amphibius,1,0.813,Hippopotamus amphibius,1,species,Hippopotamus amphibius,1,0.865
+world-pair,19-w0287a,Hippopotamus amphibius,above,0,BR,Halichoerus grypus,Loxodonta africana,0,unsure,,0,0.0,Loxodonta africana,0,unsure,,0,0.0
+world-pair,19-w0288a,Meles meles,above,1,GB,Meles meles,Meles meles,1,species,Meles meles,1,0.966,Meles meles,1,species,Meles meles,1,0.959
+world-pair,19-w0289b,Meles meles,below,1,DE,Meles meles,Meles meles,1,species,Meles meles,1,0.976,Meles meles,1,species,Meles meles,1,0.981
+world-pair,19-w0290s,Mirounga angustirostris,side,0,US,Halichoerus grypus,Odocoileus hemionus,0,unsure,,0,0.0,Odocoileus hemionus,0,unsure,,0,0.0
+world-pair,19-w0291a,Mirounga angustirostris,above,0,US,Nyctereutes procyonoides,Procyon lotor,0,unsure,,0,0.0,Mirounga angustirostris,1,unsure,,0,0.0
+world-pair,19-w0292s,Mirounga angustirostris,side,0,US,Halichoerus grypus,Procyon lotor,0,unsure,,0,0.0,Zalophus californianus,0,unsure,,0,0.0
+world-pair,19-w0293a,Phoca vitulina,above,1,DK,Phoca vitulina,Phoca vitulina,1,species,Phoca vitulina,1,0.849,Phoca vitulina,1,species,Phoca vitulina,1,0.66
+world-pair,19-w0294s,Phoca vitulina,side,1,US,Halichoerus grypus,Lupulella adusta,0,unsure,,0,0.0,Phoca vitulina,1,unsure,,0,0.0
+world-pair,19-w0295s,Pteropus poliocephalus,side,0,AU,Canis familiaris,Canis familiaris,0,unsure,,0,0.0,Canis familiaris,0,unsure,,0,0.0
+world-pair,19-w0296s,Pteropus poliocephalus,side,0,AU,Martes foina,Bassariscus astutus,1,unsure,,0,0.0,Bassariscus astutus,1,unsure,,0,0.0
+world-pair,19-w0297s,Pteropus poliocephalus,side,0,AU,Vulpes vulpes,Pteropus poliocephalus,1,family,fruit bats,1,0.748,Pteropus poliocephalus,1,family,fruit bats,1,0.781
+world-pair,19-w0298s,Urocitellus parryii,side,0,US,Ondatra zibethicus,Marmota monax,0,family,squirrels,1,0.571,Urocitellus parryii,1,family,squirrels,1,0.597
+world-pair,19-w0299b,Urocitellus parryii,below,0,CA,Sciurus carolinensis,Marmota flaviventris,0,family,squirrels,1,0.929,Marmota caligata,0,family,squirrels,1,0.896
+world-pair,19-w0300a,Urocitellus richardsonii,above,0,CA,Sciurus vulgaris,Cynomys ludovicianus,1,family,squirrels,1,0.874,Urocitellus richardsonii,1,family,squirrels,1,0.836
+world-pair,19-w0301a,Urocitellus richardsonii,above,0,CA,Neogale vison,Cynomys ludovicianus,1,family,squirrels,1,0.851,Urocitellus richardsonii,1,family,squirrels,1,0.823
+world-pair,19-w0302b,Wallabia bicolor,below,0,AU,Pipistrellus pipistrellus,Wallabia bicolor,1,family,kangaroos and wallabies,1,0.979,Wallabia bicolor,1,family,kangaroos and wallabies,1,0.962
+world-pair,19-w0303a,Wallabia bicolor,above,0,AU,Plecotus auritus,Notamacropus rufogriseus,1,family,kangaroos and wallabies,1,0.97,Wallabia bicolor,1,family,kangaroos and wallabies,1,0.943
+world-pair,19-w0304s,Wallabia bicolor,side,0,AU,Lutra lutra,Phascolarctos cinereus,1,unsure,,0,0.0,Phascolarctos cinereus,1,unsure,,0,0.0
+world-pair,19-w0305a,Zalophus californianus,above,0,US,Phoca vitulina,Zalophus californianus,1,species,Zalophus californianus,1,0.636,Zalophus californianus,1,species,Zalophus californianus,1,0.787
+world-pair,19-w0306a,Zalophus californianus,above,0,US,Phoca vitulina,Zalophus californianus,1,family,sea lions and fur seals,1,0.907,Zalophus californianus,1,species,Zalophus californianus,1,0.718
+world-pair,19-w0307a,Zalophus californianus,above,0,US,Phoca vitulina,Zalophus californianus,1,family,sea lions and fur seals,1,0.905,Zalophus californianus,1,species,Zalophus californianus,1,0.658
+world-pair,19-w0308b,Aplodontia rufa,below,0,US,Ondatra zibethicus,Aplodontia rufa,1,unsure,,0,0.0,Aplodontia rufa,1,unsure,,0,0.0
+world-pair,19-w0309b,Aplodontia rufa,below,0,US,Ondatra zibethicus,Aplodontia rufa,1,species,Aplodontia rufa,1,0.862,Aplodontia rufa,1,species,Aplodontia rufa,1,0.952
+world-pair,19-w0310b,Arvicola amphibius,below,0,AT,Ondatra zibethicus,Arvicola amphibius,1,family,"voles, lemmings and New World mice",1,0.589,Microtus arvalis,1,family,"voles, lemmings and New World mice",1,0.558
+world-pair,19-w0311b,Arvicola amphibius,below,0,DE,Ondatra zibethicus,Ondatra zibethicus,1,species,Ondatra zibethicus,0,0.949,Ondatra zibethicus,1,species,Ondatra zibethicus,0,0.948
+world-pair,19-w0312s,Atelerix algirus,side,0,ES,Erinaceus europaeus,Erinaceus europaeus,1,unsure,,0,0.0,Atelerix algirus,1,unsure,,0,0.0
+world-pair,19-w0313a,Axis axis,above,0,AU,Cervus elaphus,Rusa unicolor,0,family,deer,1,0.943,Axis axis,1,species,Axis axis,1,0.696
+world-pair,19-w0314s,Axis axis,side,0,US,Ovis aries,Ovis aries,0,family,"cattle, antelopes, sheep and goats",0,0.751,Ovis aries,1,species,Ovis aries,0,0.592
+world-pair,19-w0315s,Cervus canadensis,side,0,US,Cervus elaphus,Cervus canadensis,1,species,Cervus canadensis,1,0.778,Cervus canadensis,1,species,Cervus canadensis,1,0.858
+world-pair,19-w0316b,Cervus canadensis,below,0,,Cervus elaphus,,,,,,,,,,,,
+world-pair,19-w0317s,Coendou spinosus,side,0,BR,Sciurus carolinensis,Coendou spinosus,1,species,Coendou spinosus,1,0.822,Coendou spinosus,1,species,Coendou spinosus,1,0.713
+world-pair,19-w0318b,Coendou spinosus,below,0,BR,Sciurus carolinensis,Coendou spinosus,1,species,Coendou spinosus,1,0.574,Coendou spinosus,1,species,Coendou spinosus,1,0.564
+world-pair,19-w0319s,Conepatus chinga,side,0,UY,Lutra lutra,Conepatus chinga,1,species,Conepatus chinga,1,0.748,Conepatus chinga,1,species,Conepatus chinga,1,0.717
+world-pair,19-w0320s,Conepatus chinga,side,0,CL,Martes martes,Conepatus chinga,1,species,Conepatus chinga,1,0.612,Conepatus chinga,1,species,Conepatus chinga,1,0.646
+world-pair,19-w0321s,Dasyprocta variegata,side,0,BO,Ondatra zibethicus,Hydrochoerus hydrochaeris,0,family,cavies,0,0.72,Hydrochoerus hydrochaeris,0,family,cavies,0,0.743
+world-pair,19-w0322a,Delphinapterus leucas,above,0,CA,Ovis aries,Delphinapterus leucas,1,species,Delphinapterus leucas,1,0.767,Delphinapterus leucas,1,species,Delphinapterus leucas,1,0.958
+world-pair,19-w0323s,Delphinapterus leucas,side,0,CA,Ovis aries,Delphinapterus leucas,1,unsure,,0,0.0,Delphinapterus leucas,1,species,Delphinapterus leucas,1,0.729
+world-pair,19-w0324b,Dipodomys ordii,below,0,US,Rattus norvegicus,Peromyscus leucopus,0,unsure,,0,0.0,Peromyscus maniculatus,0,unsure,,0,0.0
+world-pair,19-w0325b,Dipodomys ordii,below,0,US,Rattus norvegicus,Dipodomys ordii,1,unsure,,0,0.0,Dipodomys ordii,1,species,Dipodomys ordii,1,0.584
+world-pair,19-w0326a,Eira barbara,above,0,CR,Lutra lutra,Conepatus semistriatus,0,unsure,,0,0.0,Conepatus semistriatus,0,unsure,,0,0.0
+world-pair,19-w0327a,Eira barbara,above,0,BR,Neogale vison,Neogale frenata,0,family,mustelids,1,0.617,Neogale frenata,0,family,mustelids,1,0.655
+world-pair,19-w0328s,Erethizon dorsatum,side,0,US,Castor fiber,Erethizon dorsatum,1,species,Erethizon dorsatum,1,0.731,Erethizon dorsatum,1,species,Erethizon dorsatum,1,0.803
+world-pair,19-w0329a,Erethizon dorsatum,above,0,US,Erinaceus europaeus,Erethizon dorsatum,1,family,New World porcupines,1,0.565,Erethizon dorsatum,1,species,Erethizon dorsatum,1,0.759
+world-pair,19-w0330s,Hydropotes inermis,side,0,KR,Cervus elaphus,Capreolus pygargus,1,family,deer,1,0.727,Hydropotes inermis,1,family,deer,1,0.693
+world-pair,19-w0331s,Hydropotes inermis,side,0,KR,Capreolus capreolus,Capreolus pygargus,0,species,Capreolus pygargus,0,0.641,Capreolus pygargus,0,family,deer,1,0.978
+world-pair,19-w0332s,Lama guanicoe,side,0,CL,Ovis aries,Lama guanicoe,1,family,camels and llamas,1,0.551,Lama guanicoe,1,family,camels and llamas,1,0.591
+world-pair,19-w0333s,Lama guanicoe,side,0,CL,Ovis aries,Lama guanicoe,1,species,Lama guanicoe,1,0.8,Lama guanicoe,1,species,Lama guanicoe,1,0.908
+world-pair,19-w0334s,Leopardus pardalis,side,0,EC,Felis catus,Felis catus,1,family,cats,1,0.975,Felis catus,1,family,cats,1,0.976
+world-pair,19-w0335s,Leopardus pardalis,side,0,BO,Ovis aries,Dicotyles tajacu,0,unsure,,0,0.0,Dicotyles tajacu,0,unsure,,0,0.0
+world-pair,19-w0336b,Lepus europaeus,below,1,PL,Lepus europaeus,Lepus europaeus,1,family,hares and rabbits,1,0.927,Lepus europaeus,1,family,hares and rabbits,1,0.941
+world-pair,19-w0337s,Macropus giganteus,side,0,AU,Plecotus auritus,Macropus giganteus,1,family,kangaroos and wallabies,1,0.99,Macropus giganteus,1,family,kangaroos and wallabies,1,0.982
+world-pair,19-w0338s,Macropus giganteus,side,0,AU,Cervus elaphus,Macropus giganteus,1,species,Macropus giganteus,1,0.581,Macropus giganteus,1,species,Macropus giganteus,1,0.821
+world-pair,19-w0339s,Mazama temama,side,0,MX,Capreolus capreolus,Odocoileus virginianus,0,unsure,,0,0.0,Odocoileus virginianus,0,unsure,,0,0.0
+world-pair,19-w0340s,Mazama temama,side,0,MX,Capreolus capreolus,Odocoileus virginianus,0,family,deer,1,0.963,Odocoileus virginianus,0,family,deer,1,0.944
+world-pair,19-w0341s,Megascapheus bottae,side,0,US,Ondatra zibethicus,Megascapheus bottae,1,family,pocket gophers,1,0.865,Megascapheus bottae,1,species,Megascapheus bottae,1,0.595
+world-pair,19-w0342s,Megascapheus bottae,side,0,US,Ondatra zibethicus,Ondatra zibethicus,1,family,"voles, lemmings and New World mice",0,0.606,Megascapheus bottae,1,family,pocket gophers,1,0.592
+world-pair,19-w0343b,Muntiacus reevesi,below,0,JP,Bos taurus,Muntiacus reevesi,1,family,deer,1,0.588,Muntiacus reevesi,1,family,deer,1,0.651
+world-pair,19-w0344s,Muntiacus reevesi,side,0,TW,Ovis aries,Muntiacus reevesi,1,unsure,,0,0.0,Muntiacus reevesi,1,unsure,,0,0.0
+world-pair,19-w0345a,Mus musculus,above,0,CA,Rattus norvegicus,Mus musculus,1,unsure,,0,0.0,Mus musculus,1,unsure,,0,0.0
+world-pair,19-w0346b,Mus musculus,below,0,US,Rattus norvegicus,Peromyscus leucopus,0,unsure,,0,0.0,Rattus rattus,1,family,rats and mice,1,0.743
+world-pair,19-w0347s,Myocastor coypus,side,0,FR,Ondatra zibethicus,Myocastor coypus,1,species,Myocastor coypus,1,0.929,Myocastor coypus,1,species,Myocastor coypus,1,0.929
+world-pair,19-w0348b,Myocastor coypus,below,0,IT,Castor fiber,Myocastor coypus,1,unsure,,0,0.0,Myocastor coypus,1,unsure,,0,0.0
+world-pair,19-w0349a,Notamacropus rufogriseus,above,0,AU,Nyctereutes procyonoides,Wallabia bicolor,1,family,kangaroos and wallabies,1,0.717,Wallabia bicolor,1,family,kangaroos and wallabies,1,0.579
+world-pair,19-w0350b,Notamacropus rufogriseus,below,0,NZ,Sus scrofa,Notamacropus rufogriseus,1,family,kangaroos and wallabies,1,0.922,Notamacropus rufogriseus,1,species,Notamacropus rufogriseus,1,0.655
+world-pair,19-w0351a,Nyctereutes procyonoides,above,1,LT,Canis familiaris,Canis familiaris,1,family,dogs,1,0.581,Canis familiaris,1,family,dogs,1,0.559
+world-pair,19-w0352s,Oryx gazella,side,0,NA,Ovis aries,Antidorcas marsupialis,0,family,"cattle, antelopes, sheep and goats",1,0.917,Antidorcas marsupialis,1,family,"cattle, antelopes, sheep and goats",1,0.909
+world-pair,19-w0353a,Oryx gazella,above,0,TH,Ovis aries,Kobus ellipsiprymnus,1,species,Kobus ellipsiprymnus,0,0.723,Kobus ellipsiprymnus,1,species,Kobus ellipsiprymnus,0,0.723
+world-pair,19-w0354a,Phacochoerus africanus,above,0,KE,Ovis aries,Bos taurus,0,family,"cattle, antelopes, sheep and goats",0,0.775,Ovis aries,0,family,"cattle, antelopes, sheep and goats",0,0.771
+world-pair,19-w0355s,Puma concolor,side,0,US,Lutra lutra,Puma concolor,1,family,cats,1,0.785,Puma concolor,1,species,Puma concolor,1,0.575
+world-pair,19-w0356s,Puma concolor,side,0,US,Felis catus,Puma concolor,1,species,Puma concolor,1,0.697,Puma concolor,1,species,Puma concolor,1,0.717
+world-pair,19-w0357s,Sapajus nigritus,side,0,BR,Plecotus auritus,Macaca fascicularis,0,family,Old World monkeys,0,0.586,Macaca fascicularis,0,family,Old World monkeys,0,0.574
+world-pair,19-w0358s,Sapajus nigritus,side,0,BR,Pipistrellus pipistrellus,Cebus imitator,0,family,Cebidae,1,0.588,Cebus imitator,0,unsure,,0,0.0
+world-pair,19-w0359s,Sciurus niger,side,0,US,Ondatra zibethicus,Castor canadensis,0,unsure,,0,0.0,Castor canadensis,0,unsure,,0,0.0
+world-pair,19-w0360s,Sciurus niger,side,0,US,Sciurus carolinensis,Sciurus carolinensis,1,family,squirrels,1,0.885,Sciurus carolinensis,1,family,squirrels,1,0.896
+world-pair,19-w0361s,Tamiasciurus hudsonicus,side,0,US,Sciurus vulgaris,Sciurus carolinensis,1,family,squirrels,1,0.955,Tamiasciurus hudsonicus,1,family,squirrels,1,0.923
+world-pair,19-w0362s,Tamiasciurus hudsonicus,side,0,CA,Sciurus carolinensis,Sciurus carolinensis,1,species,Sciurus carolinensis,0,0.57,Tamiasciurus hudsonicus,1,species,Tamiasciurus hudsonicus,1,0.607
+world-pair,19-w0363b,Trichosurus vulpecula,below,0,AU,Nyctereutes procyonoides,Vulpes vulpes,1,unsure,,0,0.0,Vulpes vulpes,1,unsure,,0,0.0
+world-pair,19-w0364b,Vulpes macrotis,below,0,MX,Vulpes vulpes,Urocyon cinereoargenteus,1,family,dogs,1,0.923,Vulpes macrotis,1,species,Vulpes macrotis,1,0.592
+world-pair,19-w0365a,Alouatta macconnelli,above,0,BR,Nyctereutes procyonoides,Alouatta macconnelli,1,unsure,,0,0.0,Alouatta macconnelli,1,family,howler and spider monkeys,1,0.724
+world-pair,19-w0366b,Alouatta palliata,below,0,PA,Pipistrellus pipistrellus,Alouatta palliata,1,unsure,,0,0.0,Alouatta palliata,1,unsure,,0,0.0
+world-pair,19-w0367a,Antilocapra americana,above,0,US,Ovis aries,Antilocapra americana,1,unsure,,0,0.0,Antilocapra americana,1,species,Antilocapra americana,1,0.829
+world-pair,19-w0368b,Arvicola destructor,below,0,IT,Ondatra zibethicus,Microtus agrestis,0,genus,Microtus,0,0.911,Microtus agrestis,0,family,"voles, lemmings and New World mice",1,0.995
+world-pair,19-w0369s,Arvicola sapidus,side,0,FR,Ondatra zibethicus,Ondatra zibethicus,0,family,"voles, lemmings and New World mice",1,0.946,Ondatra zibethicus,0,species,Ondatra zibethicus,0,0.624
+world-pair,19-w0370s,Blarina brevicauda,side,0,US,Pipistrellus pipistrellus,Blarina brevicauda,1,species,Blarina brevicauda,1,0.948,Blarina brevicauda,1,species,Blarina brevicauda,1,0.973
+world-pair,19-w0371a,Bos gaurus,above,0,TH,Bos taurus,Bos taurus,0,family,"cattle, antelopes, sheep and goats",1,0.581,Rusa unicolor,0,unsure,,0,0.0
+world-pair,19-w0372a,Canis aureus,above,0,UA,Vulpes vulpes,Vulpes vulpes,1,family,dogs,1,0.964,Vulpes vulpes,1,species,Vulpes vulpes,0,0.576
+world-pair,19-w0373a,Canis latrans,above,0,US,Vulpes vulpes,Canis latrans,1,family,dogs,1,0.994,Canis latrans,1,species,Canis latrans,1,0.72
+world-pair,19-w0374s,Canis lupus,side,0,IT,Canis familiaris,Canis familiaris,1,genus,Canis,1,0.965,Canis lupus,1,species,Canis lupus,1,0.609
+world-pair,19-w0375s,Capricornis swinhoei,side,0,TW,Capreolus capreolus,Capricornis swinhoei,1,species,Capricornis swinhoei,1,0.611,Capricornis swinhoei,1,species,Capricornis swinhoei,1,0.617
+world-pair,19-w0376s,Cavia aperea,side,0,AR,Erinaceus europaeus,Cavia aperea,1,family,cavies,1,0.567,Cavia aperea,1,family,cavies,1,0.627
+world-pair,19-w0377a,Cephalophus silvicultor,above,0,GA,Bos taurus,Cephalophus silvicultor,1,family,"cattle, antelopes, sheep and goats",1,0.913,Cephalophus silvicultor,1,family,"cattle, antelopes, sheep and goats",1,0.877
+world-pair,19-w0378s,Ceratotherium simum,side,0,ZA,Bos taurus,Ceratotherium simum,1,species,Ceratotherium simum,1,0.842,Ceratotherium simum,1,species,Ceratotherium simum,1,0.878
+world-pair,19-w0379b,Cerdocyon thous,below,0,CO,Vulpes vulpes,Cerdocyon thous,1,family,dogs,1,0.965,Cerdocyon thous,1,family,dogs,1,0.956
+world-pair,19-w0380b,Clethrionomys rutilus,below,0,RU,Ondatra zibethicus,Clethrionomys rutilus,1,family,"voles, lemmings and New World mice",1,0.978,Clethrionomys rutilus,1,species,Clethrionomys rutilus,1,0.722
+world-pair,19-w0381a,Coendou longicaudatus,above,0,CO,Mustela nivalis,Choloepus hoffmanni,0,unsure,,0,0.0,Desmodus rotundus,0,unsure,,0,0.0
+world-pair,19-w0382s,Coendou mexicanus,side,0,BZ,Sciurus carolinensis,Coendou mexicanus,1,species,Coendou mexicanus,1,0.876,Coendou mexicanus,1,species,Coendou mexicanus,1,0.858
+world-pair,19-w0383b,Coendou quichua,below,0,EC,Rattus norvegicus,Coendou quichua,1,family,New World porcupines,1,0.561,Coendou quichua,1,species,Coendou quichua,1,0.609
+world-pair,19-w0384a,Connochaetes taurinus,above,0,ZA,Bos taurus,Connochaetes taurinus,1,family,"cattle, antelopes, sheep and goats",1,0.989,Connochaetes taurinus,1,species,Connochaetes taurinus,1,0.596
+world-pair,19-w0385a,Dama dama,above,0,GB,Cervus elaphus,Cervus elaphus,1,family,deer,1,0.99,Cervus elaphus,1,family,deer,1,0.986
+world-pair,19-w0386b,Didelphis aurita,below,0,BR,Erinaceus europaeus,Didelphis albiventris,1,genus,Didelphis,1,0.973,Didelphis aurita,1,species,Didelphis aurita,1,0.641
+world-pair,19-w0387s,Didelphis marsupialis,side,0,EC,Nyctereutes procyonoides,Didelphis marsupialis,1,species,Didelphis marsupialis,1,0.789,Didelphis marsupialis,1,species,Didelphis marsupialis,1,0.718
+world-pair,19-w0388a,Dipodomys ingens,above,0,US,Phoca vitulina,Dipodomys ordii,0,unsure,,0,0.0,Phoca vitulina,0,unsure,,0,0.0
+world-pair,19-w0389s,Elephas maximus,side,0,TH,Bos taurus,Loxodonta africana,1,family,Elephantidae,1,0.836,Loxodonta africana,1,family,Elephantidae,1,0.85
+world-pair,19-w0390a,Eptesicus fuscus,above,0,US,Pipistrellus pipistrellus,Tadarida brasiliensis,1,unsure,,0,0.0,Eptesicus fuscus,1,unsure,,0,0.0
+world-pair,19-w0391s,Equus asinus,side,0,US,Equus caballus,Equus caballus,1,species,Equus caballus,0,0.721,Equus caballus,1,species,Equus caballus,0,0.569
+world-pair,19-w0392s,Equus ferus,side,0,MN,Equus caballus,Equus caballus,0,species,Equus caballus,0,0.959,Equus caballus,0,species,Equus caballus,0,0.962
+world-pair,19-w0393a,Erinaceus amurensis,above,0,CN,Erinaceus europaeus,Erinaceus europaeus,0,species,Erinaceus europaeus,0,0.744,Erinaceus europaeus,0,species,Erinaceus europaeus,0,0.742
+world-pair,19-w0394a,Felis silvestris,above,0,CH,Felis catus,Felis catus,0,species,Felis catus,0,0.881,Felis catus,0,species,Felis catus,0,0.834
+world-pair,19-w0395s,Galictis cuja,side,0,BR,Meles meles,Meles meles,0,family,mustelids,1,0.651,Meles meles,0,family,mustelids,1,0.621
+world-pair,19-w0396a,Gazella dorcas,above,0,NE,Ovis aries,Kobus ellipsiprymnus,0,family,"cattle, antelopes, sheep and goats",1,0.956,Antidorcas marsupialis,0,family,"cattle, antelopes, sheep and goats",1,0.95
+world-pair,19-w0397s,Heterohyrax brucei,side,0,ZA,Vulpes vulpes,Raphicerus campestris,0,unsure,,0,0.0,Raphicerus campestris,0,unsure,,0,0.0
+world-pair,19-w0398s,Hydrochoerus hydrochaeris,side,0,AR,Castor fiber,Hydrochoerus hydrochaeris,1,unsure,,0,0.0,Hydrochoerus hydrochaeris,1,species,Hydrochoerus hydrochaeris,1,0.648
+world-pair,19-w0399s,Hystrix cristata,side,0,IT,Sciurus carolinensis,Hystrix cristata,1,unsure,,0,0.0,Hystrix cristata,1,family,Old World porcupines,1,0.578
+world-pair,19-w0400b,Lagostomus maximus,below,0,AR,Ondatra zibethicus,Cavia aperea,1,unsure,,0,0.0,Lagostomus maximus,1,unsure,,0,0.0
+world-pair,19-w0401a,Leopardus geoffroyi,above,0,AR,Felis catus,Felis catus,1,species,Felis catus,0,0.563,Felis catus,1,family,cats,1,0.985
+world-pair,19-w0402s,Lontra felina,side,0,CL,Lutra lutra,Conepatus chinga,0,unsure,,0,0.0,Taxidea taxus,1,unsure,,0,0.0
+world-pair,19-w0403a,Lontra longicaudis,above,0,BR,Lutra lutra,Lontra canadensis,0,family,mustelids,1,0.947,Lontra canadensis,0,family,mustelids,1,0.953
+world-pair,19-w0404s,Loxodonta africana,side,0,ZA,Bos taurus,Loxodonta africana,1,species,Loxodonta africana,1,0.978,Loxodonta africana,1,species,Loxodonta africana,1,0.954
+world-pair,19-w0405s,Lupulella mesomelas,side,0,ZA,Vulpes vulpes,Lupulella mesomelas,1,family,dogs,1,0.969,Vulpes chama,1,family,dogs,1,0.945
+world-pair,19-w0406s,Lutra lutra,side,1,PT,Lutra lutra,Lutra lutra,1,species,Lutra lutra,1,0.691,Lutra lutra,1,species,Lutra lutra,1,0.799
+world-pair,19-w0407a,Macaca cyclopis,above,0,TW,Felis catus,Chlorocebus pygerythrus,1,family,Old World monkeys,1,0.679,Chlorocebus pygerythrus,1,family,Old World monkeys,1,0.683
+world-pair,19-w0408a,Macaca fascicularis,above,0,ID,Ovis aries,Macaca fascicularis,1,species,Macaca fascicularis,1,0.727,Macaca fascicularis,1,species,Macaca fascicularis,1,0.713
+world-pair,19-w0409a,Mazama rufa,above,0,BR,Capreolus capreolus,Blastocerus dichotomus,0,family,deer,1,0.857,Blastocerus dichotomus,0,family,deer,1,0.815
+world-pair,19-w0410b,Mephitis mephitis,below,0,US,Neogale vison,Mephitis mephitis,1,species,Mephitis mephitis,1,0.925,Mephitis mephitis,1,species,Mephitis mephitis,1,0.955
+world-pair,19-w0411b,Microtus longicaudus,below,0,US,Ondatra zibethicus,Microtus pennsylvanicus,0,family,"voles, lemmings and New World mice",1,0.988,Microtus townsendii,0,family,"voles, lemmings and New World mice",1,0.983
+world-pair,19-w0412s,Mirounga leonina,side,0,AQ,Halichoerus grypus,Hydrurga leptonyx,0,family,seals,1,0.589,Hydrurga leptonyx,0,family,seals,1,0.563
+world-pair,19-w0413s,Neogale vison,side,1,AR,Neogale vison,Conepatus chinga,0,unsure,,0,0.0,Conepatus chinga,0,unsure,,0,0.0
+world-pair,19-w0414b,Nyctereutes viverrinus,below,0,JP,Nyctereutes procyonoides,Nyctereutes procyonoides,0,family,dogs,1,0.737,Nyctereutes procyonoides,0,family,dogs,1,0.868
+world-pair,19-w0415s,Odocoileus virginianus,side,0,US,Cervus elaphus,Odocoileus virginianus,1,family,deer,1,0.968,Odocoileus virginianus,1,species,Odocoileus virginianus,1,0.699
+world-pair,19-w0416a,Oreamnos americanus,above,0,US,Alces alces,Capra hircus,0,unsure,,0,0.0,Kobus ellipsiprymnus,0,unsure,,0,0.0
+world-pair,19-w0417s,Osphranter robustus,side,0,AU,Mustela putorius,Macropus giganteus,0,species,Macropus giganteus,0,0.73,Macropus giganteus,0,species,Macropus giganteus,0,0.829
+world-pair,19-w0418a,Otaria flavescens,above,0,AR,Phoca vitulina,Otaria flavescens,1,species,Otaria flavescens,1,0.643,Otaria flavescens,1,species,Otaria flavescens,1,0.607
+world-pair,19-w0419s,Otocyon megalotis,side,0,ZA,Nyctereutes procyonoides,Otocyon megalotis,1,species,Otocyon megalotis,1,0.676,Otocyon megalotis,1,species,Otocyon megalotis,1,0.786
+world-pair,19-w0420b,Otospermophilus beecheyi,below,0,US,Sciurus carolinensis,Otospermophilus beecheyi,1,family,squirrels,1,0.996,Otospermophilus beecheyi,1,species,Otospermophilus beecheyi,1,0.583
+world-pair,19-w0421s,Panthera pardus,side,0,TH,Felis catus,Puma concolor,1,family,cats,1,0.913,Puma concolor,1,family,cats,1,0.917
+world-pair,19-w0422a,Papio ursinus,above,0,ZA,Halichoerus grypus,Papio ursinus,1,species,Papio ursinus,1,0.989,Papio ursinus,1,species,Papio ursinus,1,0.992
+world-pair,19-w0423s,Parahyaena brunnea,side,0,ZA,Canis familiaris,Canis familiaris,1,family,dogs,0,0.683,Canis familiaris,1,family,dogs,0,0.58
+world-pair,19-w0424s,Perameles nasuta,side,0,AU,Talpa europaea,Antechinus mimetes,0,unsure,,0,0.0,Antechinus mimetes,0,unsure,,0,0.0
+world-pair,19-w0425a,Phocoena phocoena,above,0,DE,Ovis aries,Phocoena phocoena,1,species,Phocoena phocoena,1,0.688,Phocoena phocoena,1,species,Phocoena phocoena,1,0.895
+world-pair,19-w0426b,Potorous tridactylus,below,0,AU,Erinaceus europaeus,Trichosurus vulpecula,0,unsure,,0,0.0,Trichosurus vulpecula,0,unsure,,0,0.0
+world-pair,19-w0427a,Procavia capensis,above,0,ZA,Sciurus carolinensis,Procavia capensis,1,species,Procavia capensis,1,0.968,Procavia capensis,1,species,Procavia capensis,1,0.938
+world-pair,19-w0428s,Rattus norvegicus,side,1,CA,Rattus norvegicus,Rattus rattus,1,unsure,,0,0.0,Rattus rattus,1,family,rats and mice,1,0.695
+world-pair,19-w0429s,Rattus rattus,side,0,AU,Rattus norvegicus,Setonix brachyurus,1,unsure,,0,0.0,Rattus rattus,1,unsure,,0,0.0
+world-pair,19-w0430s,Sarcophilus harrisii,side,0,AU,Castor fiber,Vombatus ursinus,0,unsure,,0,0.0,Vombatus ursinus,0,unsure,,0,0.0
+world-pair,19-w0431s,Spilogale gracilis,side,0,US,Neogale vison,Neogale vison,0,family,mustelids,0,0.922,Neogale vison,0,family,mustelids,0,0.929
+world-pair,19-w0432s,Sylvilagus floridanus,side,0,US,Ondatra zibethicus,Aplodontia rufa,0,unsure,,0,0.0,Aplodontia rufa,0,unsure,,0,0.0
+world-pair,19-w0433s,Tamiasciurus douglasii,side,0,US,Castor fiber,Castor canadensis,0,unsure,,0,0.0,Castor canadensis,0,unsure,,0,0.0
+world-pair,19-w0434s,Tapirus bairdii,side,0,MX,Lepus europaeus,Tapirus bairdii,1,family,Tapiridae,1,0.59,Tapirus bairdii,1,species,Tapirus bairdii,1,0.83
+world-pair,19-w0435a,Tragelaphus sylvaticus,above,0,ZA,Ovis aries,Tragelaphus oryx,0,family,"cattle, antelopes, sheep and goats",1,0.985,Kobus ellipsiprymnus,0,family,"cattle, antelopes, sheep and goats",1,0.985
+world-pair,19-w0436s,Urocyon littoralis,side,0,US,Nyctereutes procyonoides,Urocyon cinereoargenteus,0,family,dogs,1,0.707,Urocyon cinereoargenteus,1,family,dogs,1,0.823
+world-pair,19-w0437a,Ursus americanus,above,0,CA,Nyctereutes procyonoides,Procyon lotor,1,species,Procyon lotor,0,0.579,Ursus americanus,1,species,Ursus americanus,1,0.789
