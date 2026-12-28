@@ -1,10 +1,13 @@
 """Turn the maps, the bone records and the borders of Natural Earth into runs/models/places.npz, the table that skullid.place reads.
 
-Run with PYTHONPATH=src .local/museum/bin/python experiments/E019-breadth/pack.py
+With "apart" nothing that the finders of world-finds-v1 ever recorded goes in, so that their finds can be tested at the exact place. That table is only for the test.
+Run with PYTHONPATH=src .local/museum/bin/python experiments/E019-breadth/pack.py [apart]
 """
 
 import csv
 import json
+import sys
+from pathlib import Path
 
 import numpy as np
 from length import PLACE
@@ -15,6 +18,7 @@ from skullid.place import TABLE, packed
 
 EARTH = HOME / "earth"
 FINE = 8  # pixels per square when borders are drawn
+APART = Path("runs/E019/places-apart.npz")
 
 
 def features(name):
@@ -35,7 +39,28 @@ def drawn(shape):
     return np.asarray(im, np.float32).reshape(ROWS, FINE, COLUMNS, FINE).mean((1, 3))
 
 
-def main():
+def barred():
+    """Every record of a finder in the locked test, by number and by the name that GBIF shows."""
+    from more import finders
+
+    from skullbench import sets
+    from skullbench.common import digest
+
+    test = sets.records_of("world-finds-v1")
+    who, out = {r["finder"] for r in test}, {str(r["record"]) for r in test}
+    names = {k for k, codes in finders().items() if codes & who}
+    for line in open("runs/E017/leads.jsonl"):
+        r = json.loads(line)
+        if digest(r["who"])[:12] in who:
+            out.add(str(r["record"]))
+    for line in open(HOME / "bones.jsonl"):
+        r = json.loads(line)
+        if r["rightsHolder"] in names:
+            out.add(r["catalogNumber"])
+    return out
+
+
+def main(table=TABLE, without=()):
     world = list(csv.DictReader(open("src/skullid/world.csv")))
     species = sorted({r["species"] for r in world})
     at, gbif = (
@@ -70,10 +95,13 @@ def main():
                     r["decimalLongitude"],
                 ),
             )
-    for k, lat, lon in taken.values():
+    for record, (k, lat, lon) in taken.items():
         if k in label:
             y, x = cell(lat, lon)
-            dots[label[k], y, x] += 1
+            if record in without:
+                maps[label[k], y, x] = max(maps[label[k], y, x] - 1, 0)
+            else:
+                dots[label[k], y, x] += 1
     everywhere = np.isin(species, EVERYWHERE)
     unknown = (maps.sum((1, 2)) == 0) & ~everywhere
     bent = BEND["bent"](maps)
@@ -158,9 +186,9 @@ def main():
         floor=PLACE["floor"],
         sources="GBIF, iNaturalist research-grade records and Natural Earth, fetched on 28 December 2026",
     )
-    TABLE.parent.mkdir(exist_ok=True)
+    table.parent.mkdir(exist_ok=True)
     np.savez_compressed(
-        TABLE,
+        table,
         settings=json.dumps(settings),
         names=np.array(species),
         rows=rows,
@@ -185,10 +213,10 @@ def main():
         "states,",
         len(towns),
         "towns,",
-        TABLE.stat().st_size // 10**6,
+        table.stat().st_size // 10**6,
         "MB",
     )
 
 
 if __name__ == "__main__":
-    main()
+    main(*((APART, barred()) if "apart" in sys.argv else ()))

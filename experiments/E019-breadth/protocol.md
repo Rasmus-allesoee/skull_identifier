@@ -118,3 +118,8 @@ Ground and light are the same for all sixteen, so they say nothing about the spe
 
 1. *Do scans replace finds?* gap-grey never saw a find of a fox. Its naming step gets the photographs, the renderings on even ground or the renderings on the grounds of finds, of all sixteen species at once. Renderings are worth a large search if they bring at least 20 more of the 188 fox finds back, and more than the photographs do.
 2. *Do they help thin names?* With the development pair and after the left-out finds were added. They teach if the finds of the sixteen species gain at least 2 points together and no other rule above is broken.
+
+**The left-out finds are described, 28 December, 16:21.** All 7,663 by the four encoders, in 58 minutes on two cards. The naming step now learns them in four arms. *old* without them, *all* with them, *all400* with up to 400 instead of 200 photographs per species, side and kind, and *half* with the new ones trusted half as much.
+
+**How world-finds-v1 is opened, written at 16:26 before any arm was scored.** Once, by unseen.py, with the tool as it was shipped at 13:30 and with the chosen arm. Every find is named without a place, with only its country, and at its exact place with a table that holds nothing its finder ever recorded.
+The new naming step is confirmed if, with the country, the first name is right for at least 5 points more of the 437 finds, and if at least 85% of what the tool says is right. If only the first holds it is shipped, since it is better than what it replaces, and the limits are looked at again on development finds.

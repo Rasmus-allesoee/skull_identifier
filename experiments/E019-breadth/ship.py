@@ -1,6 +1,7 @@
 """Give the pair of E018 the world list. The encoders and directions stay as they are, only what the file knows about the answer grows.
 
-ship.py pack       writes runs/models/world-pair.npz from the pair, the lengths of sizes.py and the limits of careful.py
+ship.py pack [FOLDER ARM LIMITS]   writes runs/models/world-pair.npz from the pair, the lengths of sizes.py and the limits of careful.py, and with the
+                                   naming step of an arm of kaggle/refit.py instead of that of E018 when one is given
 ship.py check      names the development finds with the shipped code and tables, to see that they do what the experiment did
 Run with PYTHONPATH=src .local/museum/bin/python
 """
@@ -24,13 +25,16 @@ LIMITS = (0.603, 0.911, 0.58)  # set by careful.py on the first half of the find
 FEW = 60
 
 
-def pack():
+def pack(folder=None, arm=None, limits=None):
     today = {k: v[0] for k, v in world().items()}
-    finds = Counter(
-        today.get(r["label"])
-        for r in json.loads(FINAL.read_text())["rows"]
-        if r["world"] == "finds"
-    )
+    if folder:
+        count = json.loads((Path(folder) / f"{arm}-grey-final-finds.json").read_text())
+    else:
+        rows = json.loads(FINAL.read_text())["rows"]
+        count = Counter(r["label"] for r in rows if r["world"] == "finds")
+    finds = Counter()
+    for k, n in count.items():
+        finds[today.get(k)] += n
     species = sorted(set(today.values()))
     lengths = {
         today[r["species"]]: r
@@ -42,12 +46,17 @@ def pack():
     own = {k: float(lengths[k]["spread"]) for k in species}
     more = dict(
         few=[k for k in species if finds[k] < FEW],
-        limits=LIMITS,
+        limits=json.loads(limits) if limits else LIMITS,
         lengths=dict(centres=centres, own=own, spread=0.12, mix=MIX),
     )
     with np.load(OLD, allow_pickle=False) as z:
         held = {k: z[k] for k in z}
     settings = json.loads(str(held.pop("settings"))) | dict(world=more)
+    for i, run in enumerate(("colour-final", "grey-final")) if folder else ():
+        with np.load(Path(folder) / f"{arm}-{run}.npz", allow_pickle=False) as z:
+            if {f"{i}.{k}" for k in z} != {k for k in held if k.startswith(f"{i}.")}:
+                raise ValueError("The new layer has other parts than the old one")
+            held |= {f"{i}.{k}": z[k] for k in z}
     np.savez_compressed(NEW, settings=json.dumps(settings, sort_keys=True), **held)
     print(
         NEW,
@@ -62,4 +71,4 @@ def pack():
 
 
 if __name__ == "__main__":
-    dict(pack=pack)[sys.argv[1]]()
+    dict(pack=pack)[sys.argv[1]](*sys.argv[2:])

@@ -401,10 +401,7 @@
   "hours": 6,
   "script": "refit.py",
   "modules": [
-   "skullbench/__init__.py",
-   "skullbench/wide.py",
-   "skullbench/sides.py",
-   "skullbench/common.py",
+   "skullbench",
    "skullid"
   ],
   "datasets": [
@@ -447,10 +444,7 @@
   "hours": 6,
   "script": "refit.py",
   "modules": [
-   "skullbench/__init__.py",
-   "skullbench/wide.py",
-   "skullbench/sides.py",
-   "skullbench/common.py",
+   "skullbench",
    "skullid"
   ],
   "datasets": [
@@ -553,10 +547,7 @@
   "hours": 6,
   "script": "refit.py",
   "modules": [
-   "skullbench/__init__.py",
-   "skullbench/wide.py",
-   "skullbench/sides.py",
-   "skullbench/common.py",
+   "skullbench",
    "skullid"
   ],
   "datasets": [
@@ -640,10 +631,7 @@
   "hours": 6,
   "script": "refit.py",
   "modules": [
-   "skullbench/__init__.py",
-   "skullbench/wide.py",
-   "skullbench/sides.py",
-   "skullbench/common.py",
+   "skullbench",
    "skullid"
   ],
   "datasets": [
@@ -701,10 +689,7 @@
   "hours": 6,
   "script": "refit.py",
   "modules": [
-   "skullbench/__init__.py",
-   "skullbench/wide.py",
-   "skullbench/sides.py",
-   "skullbench/common.py",
+   "skullbench",
    "skullid"
   ],
   "datasets": [
