@@ -369,3 +369,12 @@ The downloader hands over what it has and then asks once every two hours. 331 mo
 Fingerprint in datasets/unseen-names-v3.sha256. The three sets hold 289 photographs of 188 records and 119 species.
 
 **The rule for museum pictures, written at the same time.** They are tested like the scans. With them, a third of the finds of hidden names must come back that the pair names today, and other finds may lose at most half a point. The shipped tool then takes the new names if a fifth of the 188 records, 38, is named rightly with the country and the northern and other finds lose at most half a point. The 63 records of the first two sets keep their own rule for the scans alone.
+
+**The type skulls were looked at, every one, 29 December, 07:40.** All 7,524 crops on 17 contact sheets, sorted by side. 6,882 are good, of 2,320 skulls and 1,037 species, 846 of them new to the tool, about 2,290 from each side. [What was left out](../../results/E019/types-look.csv)
+
+- 432 are no skull or too little of one, such as jaws, skins, rulers, labels and long bones. 210 good skulls have a paper tag beside them and stay out, since a tag may carry the name.
+- Numbered files show the skull from above, below and the side in that order. A subspecies called *dorsalis* or *lateralis* had been read as a side. That is corrected and tested.
+- **Confounds.** One museum, one black cloth, one kind of light, and nearly every skull has its number on the bone with a red line under it. 665 of the 1,037 species have a single skull. Only the outlined skull is used, laid on the grounds of finds like the scans.
+- They join the test of hidden names, which now has 102 species with 2,685 finds. Type skulls exist for 29 of these with 591 finds, scans for 95 with 2,647. **Each way of teaching is judged on the species it had pictures of,** which was settled before any of them was described. The rule itself stays.
+
+**Four portions from Sketchfab passed the look, 07:45.** 10,064 pictures of 219 skulls, 96 of each portion at random, and all show the right thing. Some scans are green, blue or violet. These turn grey before they are laid on a ground.

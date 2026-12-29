@@ -1,4 +1,4 @@
-"""Can photographs of 3D scans teach a species whose photographs the naming step never saw?
+"""Can photographs of 3D scans, or of museum skulls off their ground, teach a species whose photographs the naming step never saw?
 
 hidden.py jobs         writes the quarters of hidden species to results/E019/hidden-quarters.csv and the jobs for kaggle/refit.py into kaggle/jobs.json
 hidden.py score        names the development finds with every arm and applies the rule, results/E019/hidden.csv and hidden-species.csv
@@ -16,13 +16,16 @@ import numpy as np
 OUT = Path("results/E019")
 JOBS = Path("experiments/E019-breadth/kaggle/jobs.json")
 QUARTERS, LEAST = 4, 3
+SCANS, TYPES = dict(kinds=["scans"]), dict(kinds=["types"])
 # What teaches the hidden names. "what" says which of their photographs are taken away.
 WAYS = {
     "nothing": dict(what="all"),
-    "scans": dict(what="all", scans={}),
-    "scans-as-finds": dict(what="all", scans=dict(world="finds")),
+    "scans": dict(what="all", scans=SCANS),
+    "scans-as-finds": dict(what="all", scans=dict(SCANS, world="finds")),
+    "types": dict(what="all", scans=TYPES),
+    "scans-types": dict(what="all", scans={}),
     "museum": dict(what="finds"),
-    "museum-scans": dict(what="finds", scans={}),
+    "museum-scans": dict(what="finds", scans=SCANS),
 }
 
 
@@ -48,19 +51,32 @@ def scanned():
     return out
 
 
+def typed():
+    """Species with a good picture of a type specimen without its ground, and how many skulls."""
+    return Counter(k for k, _ in {(r["label"], r["record"]) for r in read("runs/E019/upload/types/skulls.csv")})
+
+
+def taught(way, r):
+    """Whether this way had any picture to teach the species with. One that had none says nothing about it."""
+    kinds = WAYS[way].get("scans", {}).get("kinds", ["scans", "types"]) if way in WAYS else ["scans", "types"]
+    return any(int(r[k]) for k in kinds)
+
+
 def jobs():
     from mistakes import Bench
 
-    b, scans = Bench(), scanned()
+    b, scans, types = Bench(), scanned(), typed()
     finds = Counter(b.truth[b.finds])
-    some = [k for k, n in finds.items() if n >= LEAST and scans[k]]
+    some = [k for k, n in finds.items() if n >= LEAST and (scans[k] or types[k])]
     some.sort(key=lambda k: (b.family(k), k))  # relatives go to different quarters
     quarter = {k: i % QUARTERS for i, k in enumerate(some)}
     with open(OUT / "hidden-quarters.csv", "w", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
-        w.writerow(["species", "family", "quarter", "scans", "finds"])
-        w.writerows([k, b.family(k), quarter[k], scans[k], finds[k]] for k in some)
+        w.writerow(["species", "family", "quarter", "scans", "types", "finds"])
+        w.writerows([k, b.family(k), quarter[k], scans[k], types[k], finds[k]] for k in some)
     print(len(some), "species,", sum(finds[k] for k in some), "finds,", Counter(quarter.values()))
+    for name, n in (("scans", scans), ("types", types)):
+        print(name, sum(bool(n[k]) for k in some), "species,", sum(finds[k] for k in some if n[k]), "finds")
     all_jobs = json.loads(JOBS.read_text())
     base = all_jobs["layer-grey"]
     for run in ("grey", "free-a"):
@@ -81,6 +97,7 @@ def jobs():
                     "lay-again",
                     "lay-sketch",
                     "lay-fig",
+                    "lay-types",
                     "see-scans",
                 ],
                 settings=dict(
@@ -96,7 +113,8 @@ def jobs():
 
 
 def score(folder="runs/E019/hidden"):
-    """The rule: a third of the hidden finds that the pair names today come back, and the other finds lose at most half a point.
+    """The rule: a third of the hidden finds that the pair names today come back, and the other finds lose at most half a point. Each way is judged on the species
+    it had pictures of.
 
     Every name in the world competes, as in the tool when it knows the place. Without the place is told beside.
     """
@@ -128,24 +146,26 @@ def score(folder="runs/E019/hidden"):
         got = {way: named(folder, f"h{q}-{way}") for way in WAYS}
         for way, g in dict(got, today=half).items():
             t = total.setdefault(way, Counter())
+            own = finds & mine & np.isin(truth, [k for k, r in quarters.items() if taught(way, r)])
             for n, name in ((0, "photo"), (2, "place")):
-                t[f"hidden_right_{name}"] += int(g[n][finds & mine].sum())
-                t[f"hidden_three_{name}"] += int(g[n + 1][finds & mine].sum())
-                t[f"back_{name}"] += int((g[n] & half[n])[finds & mine].sum())
+                t[f"hidden_today_{name}"] += int(half[n][own].sum())
+                t[f"hidden_right_{name}"] += int(g[n][own].sum())
+                t[f"hidden_three_{name}"] += int(g[n + 1][own].sum())
+                t[f"back_{name}"] += int((g[n] & half[n])[own].sum())
                 t[f"others_{name}"] += int(g[n][finds & ~mine].sum())
-            t["hidden"] += int((finds & mine).sum())
+            t["hidden"] += int(own.sum())
             t["others"] += int((finds & ~mine).sum())
         for k in sorted(set(truth[finds & mine])):
             at = finds & (truth == k)
-            row = dict(species=k, skulls=quarters[k]["scans"], finds=int(at.sum()))
+            row = dict(species=k, scans=quarters[k]["scans"], types=quarters[k]["types"], finds=int(at.sum()))
             row |= {w: int(g[2][at].sum()) for w, g in dict(today=half, **got).items()}
             each.append(row)
     out = []
     for way, t in total.items():
-        back = t["back_place"] / total["today"]["hidden_right_place"]
+        back = t["back_place"] / t["hidden_today_place"]
         lost = (total["nothing"]["others_place"] - t["others_place"]) / t["others"]
         row = dict(way=way, **t, back=round(back, 3), others_lost_points=round(100 * lost, 2))
-        row["holds"] = way.startswith("scans") and back >= 1 / 3 and lost <= 0.005
+        row["holds"] = way.startswith(("scans", "types")) and back >= 1 / 3 and lost <= 0.005
         out.append(row)
         print(*(f"{x}={v}" for x, v in row.items()), flush=True)
     for name, some in (("hidden.csv", out), ("hidden-species.csv", each)):
@@ -153,12 +173,13 @@ def score(folder="runs/E019/hidden"):
             w = csv.DictWriter(f, list(some[0]), lineterminator="\n")
             w.writeheader()
             w.writerows(some)
-    for low, high in ((1, 1), (2, 3), (4, 99)):  # how much another skull helps
-        some = [r for r in each if low <= int(r["skulls"]) <= high]
-        print(
-            f"{low} to {high} skulls, {len(some)} species:",
-            {w: sum(r[w] for r in some) for w in ("finds", "today", *WAYS)},
-        )
+    for kind in ("scans", "types"):
+        for low, high in ((1, 1), (2, 3), (4, 99)):  # how much another skull helps
+            some = [r for r in each if low <= int(r[kind]) <= high]
+            print(
+                f"{low} to {high} skulls of {kind}, {len(some)} species:",
+                {w: sum(r[w] for r in some) for w in ("finds", "today", *WAYS)},
+            )
 
 
 if __name__ == "__main__":

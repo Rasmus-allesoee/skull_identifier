@@ -66,6 +66,12 @@ def tint(im, alpha):
     return [*a.mean(0).round(1).tolist(), round(float(a.std()), 1)]
 
 
+def bony(im, alpha, far=6):
+    """The picture in grey if the skull is green, blue or violet, as some scans are. Bone is never greener or bluer than red."""
+    red, green, blue, _ = tint(im, alpha)
+    return ImageOps.grayscale(im).convert("RGB") if max(green, blue) > red + far else im
+
+
 def reshot(im, alpha, rng):
     """levelled() as it varies from one photographer to another, sometimes with as few pixels as a museum's crops have."""
     if rng.random() < 0.5:

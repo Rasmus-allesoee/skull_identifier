@@ -4,6 +4,7 @@ museums.py smithsonian  reads the register of the Smithsonian's open data store 
 museums.py gbif         lists the photographs of every mammal in the other museums that GBIF knows, apart from what E018 listed and from fossils
 museums.py table        writes the small pictures of the second list for kaggle/web.py of E018, which obeys every server's rules and waiting times
 museums.py types        writes the skulls of the Smithsonian's type specimens for the same job, with the species of today
+museums.py skulls       writes which crops of those are skulls and which side they show, after every crop was looked at
 museums.py names        what the tool calls the animals of the second list, results/E019/museum-names.csv
 Writes runs/E019/museums/NAME.jsonl, one row a specimen. Only metadata, one file at a time, nothing kept on disk but the rows.
 The pictures lie beside the register in the same store, https://registry.opendata.aws/smithsonian-open-access, and are free of copyright. Its web server
@@ -148,6 +149,33 @@ def number(words):
     return found[0].lstrip("0") if found else ""
 
 
+def side_of(name):
+    """The side that a picture of a type specimen shows. Numbered files begin with above, below and side, and a subspecies called dorsalis says nothing."""
+    told = re.search(r"skull[_ ]?(dorsal|ventral|lateral)", name, re.I)
+    if told:
+        return dict(dorsal="above", ventral="below", lateral="side")[told[1].lower()]
+    last = re.search(r"\D(\d{1,2})$", name)
+    return {"1": "above", "2": "below", "3": "side"}.get(last and last[1], "")
+
+
+def skulls():
+    """Every crop was looked at on 29 December. types-look.csv keeps what is no skull or has a paper tag beside it, and the side where the name does not tell it."""
+    from figshare3d import read
+
+    look = {r["id"]: r for r in read("results/E019/types-look.csv")}
+    rows = []
+    for r in read("runs/E019/upload/types/types.csv"):
+        seen = look.get(r["id"], dict(verdict="good", side=""))
+        side = seen["side"] or side_of(r["url"].rsplit("/", 1)[-1].removesuffix(".jpg"))
+        if seen["verdict"] == "good" and side:
+            rows.append(dict(name=f"thumbs/{r['id']}-0.jpg", label=r["label"], record=r["record"], side=side))
+    with open("runs/E019/upload/types/skulls.csv", "w", newline="") as f:
+        w = csv.DictWriter(f, list(rows[0]), lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+    print(len(rows), "pictures of", len({r["record"] for r in rows}), "skulls,", len({r["label"] for r in rows}), "species", Counter(r["side"] for r in rows))
+
+
 def types():
     """The database states the number of nearly every type specimen, which settles its species. Titles in GBIF name the side, but only the store has
     names for its files. Numbered files of one animal begin with the three pictures of the skull, so of those only the first three are asked for."""
@@ -168,9 +196,8 @@ def types():
             last = re.search(r"\D(\d)$", name)
             if not re.search(r"skull|crani", name, re.I) and (n not in about or last and int(last[1]) > 3):
                 continue
-            view = re.search(r"(dorsal|ventral|lateral)", name, re.I)
             rows.append(dict(id="t" + digest(name)[:15], url=f"{STORE}/media/nmnh/{name}.jpg", full="", label=today, given=r["given"], record="USNM " + n, number=n,
-                             source="Smithsonian", words=name.removeprefix("NMNH-")[:120], country=r["place"][:80], view=view[1].lower() if view else "",
+                             source="Smithsonian", words=name.removeprefix("NMNH-")[:120], country=r["place"][:80], view=side_of(name),
                              settled=int(bool(settled))))  # fmt: skip
     called = {r["given"]: r for r in matched(Counter(r["label"] for r in rows))}
     for r in rows:
@@ -201,4 +228,4 @@ def names():
 
 
 if __name__ == "__main__":
-    dict(smithsonian=smithsonian, gbif=gbif, table=table, types=types, names=names)[sys.argv[1]]()
+    dict(smithsonian=smithsonian, gbif=gbif, table=table, types=types, skulls=skulls, names=names)[sys.argv[1]]()

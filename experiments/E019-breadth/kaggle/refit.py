@@ -3,8 +3,8 @@
 For the development pair every arm is scored at home from what is stored here, one score per name for each development find. For the pair that is shipped only the chosen arm is
 learned, and its layer is kept. Nobody from the locked test teaches, with any photograph.
 An arm may name which kinds of a job teach, such as {"kinds": {"blair-see": ["photos"]}}, as which world they count, and how much each job is trusted.
-An arm may also hide species, "finds" or "all" of their photographs, so that only the pictures of 3D scans in SETTINGS["scans"] can teach them. "only" says which names the scans teach.
-Pictures of scans come without a side. All pictures of a skull vote on which way is up.
+An arm may also hide species, "finds" or "all" of their photographs, so that only the pictures in SETTINGS["scans"] can teach them. "only" says which names those teach, and
+"kinds" whether they show 3D scans, museum skulls off their ground (types) or both. Pictures of scans come without a side. All pictures of a skull vote on which way is up.
 """
 
 import csv
@@ -91,21 +91,25 @@ def sided(run, rows, x):
 
 
 sides_of = {}  # the sides of the scans for every encoder, found once
+KINDS = ("scans", "types")
 
 
 def scanned(run, arm):
-    """The pictures of 3D scans, as many for a skull as the arm allows."""
+    """The pictures of 3D scans and of museum skulls, of the kinds and names that the arm allows."""
     job = SETTINGS["scans"]
     folder = os.path.dirname(next(p for p in find("names.json") if f"/skull-{job}/all/" in p))
     names = json.load(open(f"{folder}/names.json"))
-    keep = [i for i, n in enumerate(names) if about.get(n, {}).get("kind") == "scans"]
+    keep = [i for i, n in enumerate(names) if about.get(n, {}).get("kind") in KINDS]
     rows, x = [about[names[i]] for i in keep], both(folder, f"{run}-")[keep]
     twins = SETTINGS.get("twins", {})  # names that the scans write otherwise than the tool
     rows = [dict(r, label=twins.get(r["label"], r["label"])) for r in rows]
     if run not in sides_of:
-        sides_of[run] = sided(run, rows, x)
-    only = arm["scans"].get("only")
-    some = [i for i, r in enumerate(rows) if only is None or r["label"] in only]
+        sides_of[run] = [r["view"] for r in rows]
+        turned = [i for i, r in enumerate(rows) if r["kind"] == "scans"]
+        for i, side in zip(turned, sided(run, [rows[i] for i in turned], x[turned]), strict=True):
+            sides_of[run][i] = side
+    only, kinds = arm["scans"].get("only"), arm["scans"].get("kinds", KINDS)
+    some = [i for i, r in enumerate(rows) if (only is None or r["label"] in only) and r["kind"] in kinds]
     trust = arm["scans"].get("trust", 1.0)
     return [
         dict(rows[i], view=sides_of[run][i], role="teach", reviewed="0", world=arm["scans"].get("world", "museums"),
@@ -167,7 +171,7 @@ def learned(run, arm):
     if "scans" in arm:
         new, y = scanned(run, arm)
         missing = set(arm["scans"].get("only") or []) - {r["label"] for r in new}
-        say(len(new), "pictures of scans teach", "without a scan:", sorted(missing))
+        say(len(new), "pictures of", Counter(r["kind"] for r in new), "teach, without any:", sorted(missing))
         rows, x = rows + new, np.concatenate([x, y])
     some = wide.share(rows, arm.get("most", 200))
     rows, x = [r for r, k in zip(rows, some, strict=True) if k], x[some]

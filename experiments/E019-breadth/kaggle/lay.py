@@ -1,6 +1,6 @@
-"""Lay the photographs of 3D skulls on the empty grounds of finds, with the light and colour of what lay there. Processors are enough.
+"""Lay the photographs of 3D skulls, or museum skulls without their ground, on the empty grounds of finds, with the light and colour of what lay there. Processors are enough.
 
-Reads what shoot.py stored. The outline is known exactly, so nothing has to be cut out. Keeps the pictures with their outlines in archives, laid.csv and a sheet to look at.
+Reads what shoot.py or lift.py stored. The outline is known exactly, so nothing has to be cut out. Keeps the pictures with their outlines in archives, laid.csv and a sheet to look at.
 """
 
 import csv
@@ -46,6 +46,7 @@ def made(job):
     g = grounds[rng.integers(len(grounds))]
     under = Image.open(io.BytesIO(read(where[g["file"]]))).convert("RGB")
     wanted = [float(g[k]) for k in ("red", "green", "blue", "spread")]
+    skull = ground.bony(skull, alpha)
     skull = ground.dyed(skull, ground.tint(skull, alpha), wanted, rng.uniform(0.3, 1.0))
     out = ground.laid(skull, alpha, ground.piece(under, skull.size, rng), rng)
     picture, outline = io.BytesIO(), io.BytesIO()
@@ -53,7 +54,8 @@ def made(job):
     alpha.save(outline, "PNG")
     stem = "laid/" + Path(r["name"]).stem
     row = dict(
-        name=stem + ".jpg", kind="scans", label=r["label"], view="", world="museums", who=r["who"], record=r["who"], trust=SETTINGS["trust"],
+        name=stem + ".jpg", kind=r.get("kind") or "scans", label=r["label"], view=r.get("view", ""), world="museums", who=r["who"], record=r["who"],
+        trust=r.get("trust") or SETTINGS["trust"],
         towards=r["towards"], up=r["up"], uid=r["uid"], **{k: round(v, 4) for k, v in ground.outline(alpha).items()},
     )  # fmt: skip
     return row, picture.getvalue(), outline.getvalue(), share

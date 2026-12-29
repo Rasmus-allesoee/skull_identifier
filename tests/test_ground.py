@@ -209,3 +209,12 @@ def test_a_jaw_that_lies_apart_is_cut_away_and_a_whole_skull_is_left_alone():
     skull, share = ground.lone(im)
     assert 0.8 < share < 0.95 and skull.size[0] < 110
     assert np.asarray(skull)[..., 3].any(0).all()  # nothing clear is left at the sides
+
+
+def test_only_a_skull_in_a_colour_that_bone_never_has_turns_grey():
+    alpha = Image.new("L", (40, 30), 255)
+    for colour, kept in (((180, 160, 130), True), ((120, 118, 121), True), ((40, 150, 70), False), ((90, 90, 170), False)):  # fmt: skip
+        im = Image.new("RGB", (40, 30), colour)
+        out = ground.bony(im, alpha)
+        assert (out.getpixel((5, 5)) == colour) is kept
+        assert kept or len(set(out.getpixel((5, 5)))) == 1

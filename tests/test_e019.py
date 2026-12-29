@@ -225,3 +225,14 @@ def test_two_places_of_one_photograph_count_as_one():
     assert twice.species[0][1] < apart.species[0][1]  # no surer than one photograph
     mixed = identify.answer(fitted, settings, [a, a, b], photo=[0, 0, 1])
     assert mixed.species == apart.species
+
+
+def test_a_subspecies_called_dorsalis_does_not_name_the_side_of_a_picture(monkeypatch):
+    monkeypatch.syspath_prepend("experiments/E019-breadth")
+    from museums import side_of
+
+    assert side_of("NMNH-USNM77009Reithrodontomyssumichrastidorsalis3") == "side"
+    assert side_of("NMNH-SturniraliliumangeliDeLaTorre1966_USNM361881_Skullventral") == "below"
+    assert side_of("NMNH-PerognathusamplusOsgood1900_USNM34626_Skulllateral-000001") == "side"
+    assert side_of("NMNH-USNM53653Neotomamexicanatorquata1") == "above"
+    assert side_of("NMNH-USNM813Sorextrowbridgiitrowbridgii10") == ""
