@@ -43,8 +43,6 @@ lists = [p for n in ("scans.csv", "fetched.csv") for p in Path("/kaggle/input").
 rows = [r for p in lists for r in csv.DictReader(open(p)) if r["url"]]
 if SETTINGS.get("source"):
     rows = [r for r in rows if r["source"] == SETTINGS["source"]]
-if SETTINGS.get("only"):
-    rows = [r for r in rows if r["uid"] in SETTINGS["only"]]
 models = {p.name: p for p in Path("/kaggle/input").rglob("*.glb")}
 by = defaultdict(list)
 # How many skulls of a species will come in the end, since a list may still be growing
@@ -61,6 +59,10 @@ for species in sorted(by):
     jobs += [(r, views) for r in some]
 # Sketchfab's models arrive in portions, and only those of the attached ones can be photographed.
 jobs = [(r, v) for r, v in jobs if r["url"].startswith("http") or r["url"] in models]
+if SETTINGS.get("again"):  # only the skulls that the attached earlier jobs have lost
+    lists = Path("/kaggle/input").rglob("lost.json")
+    lost = {x["uid"] for p in lists for x in json.loads(p.read_text())}
+    jobs = [(r, v) for r, v in jobs if r["uid"] in lost]
 part, parts = SETTINGS.get("part", 0), SETTINGS.get("parts", 1)
 jobs = jobs[part::parts]
 say(
@@ -88,18 +90,12 @@ def shot(job):
     seed = int.from_bytes(r["uid"].encode()[:6], "big")
     command = [sys.executable, scan.__file__, model, folder, str(views), str(seed)]
     command += [str(SETTINGS["long"]), str(SETTINGS["samples"])]
-    done = subprocess.run(
-        command,
-        capture_output=True,
-        text=True,
-        timeout=SETTINGS["patience"],
-        env=os.environ | dict(PYTHONPATH=BLENDER),
-    )
-    if model.parent == folder:
-        model.unlink()
-    if not (folder / "views.json").exists():
-        raise RuntimeError((done.stdout + done.stderr)[-1500:])
-    about, out = json.loads((folder / "views.json").read_text()), []
+    env, out = os.environ | dict(PYTHONPATH=BLENDER), []
+    try:
+        about = scan.photographed(command, folder, SETTINGS["patience"], env=env)
+    finally:
+        if model.parent == folder:
+            model.unlink()
     for n, view in enumerate(about.pop("views")):
         data = io.BytesIO()
         im = Image.open(folder / f"{n:02d}.png").convert("RGBA")

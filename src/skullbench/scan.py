@@ -9,6 +9,7 @@ The arithmetic is kept apart from Blender so that it can be tested without it.
 
 import json
 import math
+import subprocess
 import sys
 import time
 from pathlib import Path
@@ -132,6 +133,31 @@ def painted(old, bone, rough, mesh):
     return new, "picture" if colour else "corners" if mesh.color_attributes else "none"
 
 
+def noted(folder, about):
+    """Write down the pictures made so far in one move, so that a stopped run leaves a readable list."""
+    (folder / "views.part").write_text(json.dumps(about))
+    (folder / "views.part").replace(folder / "views.json")
+
+
+def photographed(command, folder, patience, least=12, env=None):
+    """Run the photographer. When time runs out, what it has made so far counts if there are enough pictures.
+
+    Skulls that are alone in their species get the most pictures, so losing slow ones loses whole species.
+    """
+    try:
+        done = subprocess.run(
+            command, capture_output=True, text=True, timeout=patience, env=env
+        )
+        said = done.stdout + done.stderr
+    except subprocess.TimeoutExpired:
+        said = f"stopped after {patience} s"
+    note = Path(folder) / "views.json"
+    about = json.loads(note.read_text()) if note.exists() else dict(views=[])
+    if len(about["views"]) < least:
+        raise RuntimeError(f"{len(about['views'])} pictures, {said[-1500:]}")
+    return about
+
+
 def main(model, folder, views, seed, long=640, samples=32):
     import bpy
     from mathutils import Matrix
@@ -183,7 +209,15 @@ def main(model, folder, views, seed, long=640, samples=32):
     scene.cycles.use_denoising = True
     scene.view_settings.view_transform = "Standard"
     out = []
-    for n, towards in enumerate(around(int(views), rng)):
+    about = dict(
+        extent=(high - low).tolist(),
+        faces=faces,
+        shapes=len(shapes),
+        colour=sorted(kinds),
+        views=out,
+    )
+    # In mixed order, so that a run that is stopped early has still seen the skull from all sides.
+    for n, towards in enumerate(rng.permutation(around(int(views), rng))):
         distance = math.exp(rng.uniform(math.log(2.5), math.log(9)))
         place, turned = camera(towards, distance, rng.uniform(0, 2 * math.pi))
         lens, shift, size = framed(points, place, turned, int(long))
@@ -222,14 +256,7 @@ def main(model, folder, views, seed, long=640, samples=32):
                 seconds=round(time.time() - began, 1),
             )
         )
-    about = dict(
-        extent=(high - low).tolist(),
-        faces=faces,
-        shapes=len(shapes),
-        colour=sorted(kinds),
-        views=out,
-    )
-    (folder / "views.json").write_text(json.dumps(about))
+        noted(folder, about)
 
 
 if __name__ == "__main__":

@@ -1,4 +1,8 @@
+import os
+import sys
+
 import numpy as np
+import pytest
 
 from skullbench import scan
 
@@ -53,3 +57,20 @@ def test_all_pictures_of_a_skull_together_tell_which_way_is_up():
     assert found @ up > np.cos(np.radians(20))
     assert np.mean([scan.SIDES[k] == s for k, s in zip(truth, sides, strict=True)]) > 0.85
     assert sure > 0.1
+
+
+def test_pictures_made_before_time_runs_out_are_kept(tmp_path):
+    slow = (
+        "import pathlib, sys, time\nfrom skullbench import scan\nviews = []\n"
+        "for n in range(int(sys.argv[2])):\n    views.append(dict(n=n))\n"
+        "    scan.noted(pathlib.Path(sys.argv[1]), dict(views=views))\ntime.sleep(60)\n"
+    )
+    for made, folder in ((14, tmp_path / "enough"), (5, tmp_path / "few")):
+        folder.mkdir()
+        command = [sys.executable, "-c", slow, str(folder), str(made)]
+        env = dict(os.environ, PYTHONPATH="src")
+        if made == 14:
+            assert len(scan.photographed(command, folder, 5, env=env)["views"]) == 14
+        else:
+            with pytest.raises(RuntimeError, match="5 pictures, stopped"):
+                scan.photographed(command, folder, 5, env=env)
