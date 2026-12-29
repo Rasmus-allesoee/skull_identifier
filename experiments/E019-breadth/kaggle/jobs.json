@@ -7255,5 +7255,97 @@
    },
    "rows_most": 60
   }
+ },
+ "light-grey": {
+  "machine": "cpu",
+  "hours": 9,
+  "script": "light.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1",
+   "grey"
+  ],
+  "settings": {
+   "run": "grey",
+   "grey": true,
+   "few": 6,
+   "seconds": 28000
+  }
+ },
+ "light-free-a": {
+  "machine": "cpu",
+  "hours": 9,
+  "script": "light.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1",
+   "free-a"
+  ],
+  "settings": {
+   "run": "free-a",
+   "grey": false,
+   "few": 6,
+   "seconds": 28000
+  }
  }
 }

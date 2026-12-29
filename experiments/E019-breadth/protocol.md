@@ -465,3 +465,8 @@ Both spellings are asked for now, which makes 20,549 pictures of 1,470 names. Fo
 - Both looks of the one encoder count the same and speak about every name.
 - The rival learns fairly. Today's pair had never read 1,180 of the January teachers that could matter, the museum skulls and the finds of names with fewer than a hundred. *see-january* describes them with it in a quarter of an hour, and *rival-grey* and *rival-free-a* learn them together with the scans and type skulls. The other 16,000 are more raccoons, deer, foxes and dogs, which the pair already knows by the hundred.
 - The 438 records of AnimalClue's test are scored beside the development finds in the same run.
+
+**A faster tool without a new training, begun 29 December, 18:10.** E017 had written its encoder with weights of eight bits too, and nobody had timed it on the Mac. The grey one of E018 needs 0.45 seconds a picture there with four threads and 0.7 with two, against 2.7 today, because this processor counts in eight bits in hardware. It loads in 2.5 seconds
+instead of 4.5 and takes 0.8 GB instead of 1.4. Its vectors point the same way to 0.99, while two skulls lie at 0.7 or less. Whether that costs names is not known. *light-grey* and *light-free-a* describe the development finds with eight bits on free processors, and the layers learned from full vectors name them.
+
+- Rule, written before any find was described: the light encoders ship when the pair names at most half a point fewer of the described finds with the place, and no more than half a point fewer northern ones without it. Only then is a small model still worth training for processors that cannot count this way.
