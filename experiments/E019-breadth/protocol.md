@@ -354,3 +354,13 @@ The downloader hands over what it has and then asks once every two hours. 331 mo
 **The test of hidden names grows with the scans,** before any scan was described. The same rule now gives 95 species and 2,647 finds. The unseen finds of new names grow by 30 records of 14 species to 63 of 37, picked by eye in the same way from 59 further records and locked in datasets/unseen-names-v2.sha256. A fifth of them is 13.
 
 **The dropped Smithsonian skulls are back, 04:30.** 21 skulls of 20 species, 1,008 pictures. 96 at random show the right thing in all. Only one orangutan is still missing, since its file is packed in a way the renderer cannot open, and seven others of its species are there.
+
+**Museum photographs of the whole world, 04:55.** E018 had searched the museums only for the northern animals and their relatives. The search now covers every mammal, and two things turned up.
+
+- **The Smithsonian has photographed the skulls of about 2,500 type specimens,** each from below, above and the side on black with a scale. E018 left the collection out because nearly all of its half million pictures are pages of ledgers. The pictures lie in its [open data store](https://registry.opendata.aws/smithsonian-open-access) and are free of copyright. Its web server for pictures turns programs away, so it is not used.
+- **33,325 pictures of 1,560 species** come from 100 other collections whose servers let programs in, among them Harvard, the Field Museum, Florence, Minnesota, Oslo and Vancouver. Many will show skins or labels, and the sorting model has to find the skulls. [Names](../../results/E019/museum-names.csv)
+- Closed or silent: Symbiota's and Bonn's picture servers, and Arctos, which refused the connection after its rules had been read. Arctos names 9,735 pictures as skulls, with their side, from Chicago, Alaska and Berkeley. It asks for ten seconds between requests and is tried once more later.
+
+**Names come from a table now, not from guesses.** The Mammal Diversity Database lists 66,616 names with the species each belongs to today, and the museum numbers of 14,907 type specimens. The ending of a name had led a chipmunk to a ground squirrel and a tree rat to another genus among the new names. All 528 names of the 3D skulls and the 838 of the shipped tool were checked against it, and none was wrong.
+
+**135 of 300 Figshare skulls were lost at first,** since one with ten million triangles used up the memory and took the waiting ones with it. Every skull now gets a process of its own, and the lost ones are fetched again.

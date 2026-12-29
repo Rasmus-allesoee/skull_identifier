@@ -19,6 +19,8 @@ import zipfile
 from collections import Counter
 from pathlib import Path
 
+from today import species, valid
+
 OUT = Path("results/E019")
 AGENT = {"User-Agent": "skull-identifier-research/0.1 (open-source hobby research)"}
 FILES = "https://ndownloader.figshare.com/files/"
@@ -45,6 +47,17 @@ TODAY = {
     "Antechinus melanurus": "Murexia melanura",
     "Pygathrix sanctorum": "Trachypithecus obscurus",  # the langur of St Matthew Island, by its name of 1910
     "Sus domesticus": "Sus scrofa",
+    # Slips of the pen, read by eye
+    "Daubentonia madagascarensis": "Daubentonia madagascariensis",
+    "Gracilanus agilis": "Gracilinanus agilis",
+    "Lutriolina crassicaudatus": "Lutreolina crassicaudata",
+    "Naemorahedus sumatraensis": "Capricornis sumatraensis",
+    "Naemorhaedus goral": "Naemorhedus goral",
+    "Nanger soemmeringi": "Nanger soemmerringii",
+    "Pygathrix nigriceps": "Pygathrix nigripes",
+    "Rhyncolestes raphanurus": "Rhyncholestes raphanurus",
+    "Saiga tatarcia": "Saiga tatarica",
+    "Neotragus kirki": "Madoqua kirkii",
 }
 
 
@@ -123,60 +136,39 @@ def listed():
     )
 
 
-def names():
-    """The tool's own name for each scanned species, by way of the name of today in the Mammal Diversity Database."""
-    read = lambda p: list(csv.DictReader(open(p)))  # noqa: E731
-    known = {r["sciName"].replace("_", " "): r for r in read("scratch/E019/data/mdd.csv")}
-    endings = {}
-    for k, r in known.items():
-        endings.setdefault((r["family"].capitalize(), k.split()[1][:-2]), []).append(k)
-    tool = {}
+def read(path):
+    return list(csv.DictReader(open(path)))
+
+
+def matched(given):
+    """The tool's own name for each given one, by way of its species of today. given counts skulls by name."""
+    tool, own = {}, {}
     for r in read("src/skullid/world.csv"):
         tool.setdefault(r["species"], []).append(r["name"])
-    own = {r["name"]: r["species"] for r in read("src/skullid/world.csv")}
+        tool.setdefault(species(r["species"]), []).append(r["name"])
+        own[r["name"]] = r["species"]
+    rows = []
+    for name in sorted(given):
+        if name in TODAY:
+            today, way = TODAY[name], "by hand"
+        elif name in own:
+            today, way = own[name], "the tool"
+        else:
+            today = species(name)
+            way = "database" if today else "nothing"
+        name_of = tool.get(today, []) if today else []
+        ours = name if name in own else name_of[0] if name_of else ""
+        rows.append(dict(given=name, skulls=given[name], today=today, tool=ours, label=ours or today, family=valid().get(today, {}).get("family", "").capitalize(), way=way))  # fmt: skip
+    return rows
+
+
+def names():
     given = Counter(r["species"] for r in read(OUT / "scans.csv"))
     given += Counter(
         r["species"] for r in read(OUT / "models3d-look.csv") if r["verdict"] == "good"
     )
     given += Counter(r["given"] for r in read(OUT / "figshare3d.csv"))
-    held = Path("runs/E019/models/gbif-names.json")
-    said = json.loads(held.read_text()) if held.exists() else {}
-    rows = []
-    for name in sorted(given):
-        today, way = (
-            (own[name], "the tool")
-            if name in own
-            else (name, "database")
-            if name in known
-            else ("", "")
-        )
-        if name in TODAY:
-            today, way = TODAY[name], "by hand"
-        if not today:
-            if name not in said:
-                url = "https://api.gbif.org/v1/species/match?" + urllib.parse.urlencode(
-                    dict(name=name, **{"class": "Mammalia"})
-                )
-                with urllib.request.urlopen(
-                    urllib.request.Request(url, headers=AGENT), timeout=60
-                ) as r:
-                    said[name] = json.load(r)
-                held.write_text(json.dumps(said))
-                time.sleep(0.5)
-            also, family = (
-                said[name].get("species") or "",
-                (said[name].get("family") or "").capitalize(),
-            )
-            some = [also] if also in known else []
-            for old in (name, also or name):
-                some += endings.get((family, old.split()[1][:-2]), [])
-            today, way = (
-                (some[0], "GBIF" if some[0] == also else "same ending") if some else ("", "nothing")
-            )
-        name_of = tool.get(today, [])
-        ours = name if name in own else name_of[0] if name_of else ""
-        rows.append(dict(given=name, skulls=given[name], today=today, tool=ours, label=ours or today,
-                         family=known.get(today, {}).get("family", "").capitalize(), way=way))  # fmt: skip
+    rows = matched(given)
     with open(OUT / "scan-names.csv", "w", newline="") as f:
         w = csv.DictWriter(f, list(rows[0]), lineterminator="\n")
         w.writeheader()

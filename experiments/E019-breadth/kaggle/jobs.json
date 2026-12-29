@@ -4470,6 +4470,25 @@
    "skulls": 8
   }
  },
+ "unpack-again": {
+  "machine": "cpu",
+  "hours": 4,
+  "script": "unpack.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/glb.py"
+  ],
+  "datasets": [
+   "e19-scans"
+  ],
+  "after": [
+   "unpack"
+  ],
+  "settings": {
+   "skulls": 8,
+   "again": true
+  }
+ },
  "shoot-fig-0": {
   "machine": "cpu",
   "hours": 8,
@@ -4483,7 +4502,8 @@
    "e19-scans"
   ],
   "after": [
-   "unpack"
+   "unpack",
+   "unpack-again"
   ],
   "settings": {
    "blender": "5.2.6",
@@ -4514,7 +4534,8 @@
    "e19-scans"
   ],
   "after": [
-   "unpack"
+   "unpack",
+   "unpack-again"
   ],
   "settings": {
    "blender": "5.2.6",
@@ -4545,7 +4566,8 @@
    "e19-scans"
   ],
   "after": [
-   "unpack"
+   "unpack",
+   "unpack-again"
   ],
   "settings": {
    "blender": "5.2.6",
@@ -4611,6 +4633,42 @@
    "list": "unseen2.csv",
    "kind": "unseen",
    "second": 0.65
+  }
+ },
+ "fetch-museums": {
+  "machine": "cpu",
+  "hours": 5,
+  "script": "../../E018-scarce/kaggle/web.py",
+  "modules": [
+   "skullaudit/__init__.py",
+   "skullaudit/robots.py",
+   "skullbench/__init__.py",
+   "skullbench/photos.py"
+  ],
+  "datasets": [
+   "e19-museums"
+  ],
+  "after": [],
+  "settings": {
+   "table": "museums.csv",
+   "part": 0,
+   "parts": 1,
+   "threads": 40,
+   "lanes": {
+    "bellatlas-images.s3.msi.umn.edu": 4,
+    "datalake.ibbr.cnr.it:9000": 3,
+    "iiif.mcz.harvard.edu": 3,
+    "fm-digital-assets.fieldmuseum.org": 3,
+    "beaty.b-cdn.net": 3,
+    "www.unimus.no": 2,
+    "s3.hpc.ut.ee": 3,
+    "image.laji.fi": 2
+   },
+   "gap": 0.3,
+   "least": 200,
+   "long": 1200,
+   "quality": 88,
+   "seconds": 14000
   }
  }
 }
