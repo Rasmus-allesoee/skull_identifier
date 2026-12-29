@@ -448,7 +448,7 @@ It is one more reason to let museum skulls compete only with each other in the l
 **Portion 7 of Sketchfab.** 304 pictures of 25 skulls. One cat is sawn in half and left out, the others are good.
 
 **The last 3D skulls looked at, 17:30.** Portion 8 of Sketchfab, the skulls that a time limit had dropped and the third archive portion hold 198 skulls, 184 of them not seen before. A puma whose lower jaw is a hollow half with ragged sheets is left out. Four antelopes and a markhor
-have horns that the scanner cut off and stay in, since finds lose their horns too. In all 882 skulls were judged one by one and twelve never teach. 34,453 pictures of 519 species now lie on natural ground, 96 random ones of each set look right.
+have horns that the scanner cut off and stay in, since finds lose their horns too. The 185 skulls of the Smithsonian, passed on a sample before, were then judged one by one too. All are good but a gibbon in four pieces, which lay.py had left out by itself. In all 1067 skulls were judged and 13 never teach. 34,453 pictures of 519 species now lie on natural ground, 96 random ones of each set look right.
 
 **Twenty-nine species nearly fell out of the test.** The list of what the graphics card describes used the spelling of the first lists, such as *Taurotragus oryx*, while the archive portions already carried the name of today, *Tragelaphus oryx*. Their pictures would have been skipped without a word.
 Both spellings are asked for now, which makes 20,549 pictures of 1,470 names. Found by counting the laid species that the list does not name, before any graphics time was spent.
