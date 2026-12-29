@@ -2,6 +2,7 @@
 
 ship.py pack [FOLDER ARM LIMITS LEAST MARGIN]   writes runs/models/world-pair.npz from the pair, the lengths of sizes.py and the limits of careful.py, and with the
                                    naming step of an arm of kaggle/refit.py instead of that of E018 when one is given
+ship.py lengths    puts the lengths of sizes.py into the shipped file and changes nothing else
 ship.py check      names the development finds with the shipped code and tables, to see that they do what the experiment did
 Run with PYTHONPATH=src .local/museum/bin/python
 """
@@ -26,6 +27,28 @@ FEW = 60
 
 SECOND = 0.65  # overlap of two boxes below which both places are looked at, see boxes.py
 
+def sized(species, today):
+    """Typical length of every species and how much it varies, as the file holds them."""
+    known = {today[r["species"]]: r for r in reversed(list(csv.DictReader(open("results/E019/lengths.csv")))) if r["species"] in today}
+    if set(species) - set(known):
+        raise ValueError(f"No length for {set(species) - set(known)}")
+    centres = {k: round(math.log(float(known[k]["typical_mm"])), 4) for k in species}
+    return dict(centres=centres, own={k: float(known[k]["spread"]) for k in species}, spread=0.12, mix=MIX)
+
+
+def lengths():
+    today = {k: v[0] for k, v in world().items()}
+    with np.load(NEW, allow_pickle=False) as z:
+        held = {k: z[k] for k in z}
+    settings = json.loads(str(held.pop("settings")))
+    before = settings["world"]["lengths"]["centres"]
+    settings["world"]["lengths"] = sized(sorted(before), today)
+    after = settings["world"]["lengths"]["centres"]
+    np.savez_compressed(NEW, settings=json.dumps(settings, sort_keys=True), **held)
+    load(NEW)
+    print(len(after), "species,", sum(abs(after[k] - before[k]) > 0.1 for k in after), "lengths moved by more than a tenth")
+
+
 def pack(folder=None, arm=None, limits=None, least=FEW, margin=None):
     today = {k: v[0] for k, v in world().items()}
     if folder:
@@ -37,18 +60,10 @@ def pack(folder=None, arm=None, limits=None, least=FEW, margin=None):
     for k, n in count.items():
         finds[today.get(k)] += n
     species = sorted(set(today.values()))
-    lengths = {
-        today[r["species"]]: r
-        for r in reversed(list(csv.DictReader(open("results/E019/lengths.csv"))))
-    }
-    if set(species) - set(lengths):
-        raise ValueError(f"No length for {set(species) - set(lengths)}")
-    centres = {k: round(math.log(float(lengths[k]["typical_mm"])), 4) for k in species}
-    own = {k: float(lengths[k]["spread"]) for k in species}
     more = dict(
         few=[k for k in species if finds[k] < int(least)],
         limits=json.loads(limits) if limits else LIMITS,
-        lengths=dict(centres=centres, own=own, spread=0.12, mix=MIX),
+        lengths=sized(species, today),
     )
     with np.load(OLD, allow_pickle=False) as z:
         held = {k: z[k] for k in z}
@@ -78,4 +93,4 @@ def pack(folder=None, arm=None, limits=None, least=FEW, margin=None):
 
 
 if __name__ == "__main__":
-    dict(pack=pack)[sys.argv[1]](*sys.argv[2:])
+    dict(pack=pack, lengths=lengths)[sys.argv[1]](*sys.argv[2:])

@@ -22,7 +22,6 @@ from scipy import ndimage as nd
 
 STORE, CROPS = Path("runs/E019/fetch-types"), Path("runs/E019/crops-types")
 OUT = Path("results/E019/type-lengths.csv")
-OWN, SCALE = 0.08, 0.03  # how much grown skulls of one species vary, and how far a scale may mislead
 
 
 def drawn(g):
@@ -152,45 +151,53 @@ def millimetres(r):
     return None
 
 
+def agreed(sides):
+    """One length for a skull if two of its sides agree within 6%, or why there is none."""
+    found = sorted(v for v in sides.values() if v)
+    if len(found) < 2:
+        return "one side only" if found else "no scale read"
+    gap, a, b = min((math.log(b / a), a, b) for a, b in zip(found, found[1:], strict=False))
+    if gap > 0.06:
+        return "sides differ"
+    # The view from the side often lacks the tip of the nose, so the flat views speak if they are part of the agreement
+    flat = [sides[s] for s in ("above", "below") if sides.get(s) and a * 0.94 <= sides[s] <= b * 1.06]
+    return float(np.mean(flat or [a, b]))
+
+
 def table():
-    """One length for each skull if two of its sides agree within 6%, and one for each species. The rest is told apart by why it was left out."""
+    """One length for each species. A scale misread by a factor of two, five or ten is far from what the species or its kin should measure, so such skulls stay out.
+
+    What the kin should measure is first guessed without these skulls and then with those that passed, since hardly any bat was known before.
+    """
     from sizes import table as sizes
 
     skulls = defaultdict(dict)
     for r in csv.DictReader(open(STORE / "ruler.csv")):
         skulls[r["label"], r["record"]][r["side"]] = millimetres(r)
-    known, *_ = sizes(sorted({k for k, _ in skulls}))
-    why, lengths, each = Counter(), defaultdict(list), []
-    for (label, record), sides in skulls.items():
-        found = sorted(v for v in sides.values() if v)
-        flat = [sides[s] for s in ("above", "below") if sides.get(s)]
-        pairs = [(math.log(b / a), a, b) for a, b in zip(found, found[1:], strict=False)]
-        if not found:
-            why["no scale read"] += 1
-            continue
-        if not pairs or min(pairs)[0] > 0.06:
-            why["one side only" if not pairs else "sides differ"] += 1
-            continue
-        _, a, b = min(pairs)
-        # The view from the side often lacks the tip of the nose, so the flat views speak if they are part of the agreement
-        good = [v for v in flat if a * 0.94 <= v <= b * 1.06] or [a, b]
-        mm = float(np.mean(good))
-        off = math.log(mm) - known[label][0] if label in known else 0.0
-        # A period of five or ten millimetres, or of half a one, is far beyond what separates a skull from its kind
-        if abs(off) > (0.45 if known.get(label, (0, 0, ""))[2] in ("E018", "literature", "judged") else 0.75):
-            why["far from what is known"] += 1
-            each.append((label, record, round(mm, 1), round(off, 2)))
-            continue
-        why["measured"] += 1
-        lengths[label].append(mm)
-    print(len(skulls), "skulls", dict(why))
-    print("far off", sorted(each, key=lambda x: x[-1]))
-    rows = []
-    for k, some in sorted(lengths.items()):
-        mm, n = float(np.exp(np.median(np.log(some)))), len(some)
-        how = known.get(k, (0, 0, ""))[2]
-        rows.append(dict(species=k, skulls=n, typical_mm=round(mm, 1), spread=round(math.sqrt(OWN**2 * (1 + 1 / n) + SCALE**2), 3),
-                         before=round(math.exp(known[k][0]), 1) if k in known else "", source_before=how))  # fmt: skip
+    names, found = sorted({k for k, _ in skulls}), {k: agreed(v) for k, v in skulls.items()}
+    before, *_ = sizes(names, {})
+    measured, sure = {}, ("E018", "literature", "judged")
+    for turn in range(3):
+        known, *_ = sizes(names, measured)
+        guess = {k: before[k] if before[k][2] in sure else known[k] for k in names if k in before}
+        lengths, far = defaultdict(list), []
+        for (label, record), mm in found.items():
+            if isinstance(mm, str):
+                continue
+            how = guess.get(label, (0, 0, "relatives"))[2]
+            off = math.log(mm) - guess[label][0] if label in guess else 0.0
+            others = [math.log(v / mm) for (k, r), v in found.items() if k == label and r != record and not isinstance(v, str)]
+            backed = sum(abs(v) < 0.12 for v in others) >= 2  # two more skulls of its kind say the same
+            if abs(off) > (0.45 if how in sure else 0.53) and not (backed and abs(off) < 1.3):
+                far.append((label, record, round(mm, 1), round(math.exp(guess[label][0]), 1), how))
+            else:
+                lengths[label].append(mm)
+        measured = {k: (float(np.median(np.log(v))), len(v)) for k, v in lengths.items()}
+        print("turn", turn, sum(map(len, lengths.values())), "skulls,", len(measured), "species,", len(far), "far off")
+    print(len(skulls), "skulls", dict(Counter(v if isinstance(v, str) else "agree" for v in found.values())))
+    print("far off", sorted(far))
+    rows = [dict(species=k, skulls=n, typical_mm=round(math.exp(mm), 1), before=round(math.exp(before[k][0]), 1) if k in before else "",
+                 source_before=before[k][2] if k in before else "") for k, (mm, n) in sorted(measured.items())]  # fmt: skip
     with open(OUT, "w", newline="") as f:
         w = csv.DictWriter(f, list(rows[0]), lineterminator="\n")
         w.writeheader()

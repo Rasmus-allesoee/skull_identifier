@@ -386,3 +386,15 @@ Fingerprint in datasets/unseen-names-v3.sha256. The three sets hold 289 photogra
 **The price of a long list is measured too.** The jobs world-grey and world-free-a teach the scans and type skulls to every name without finds, to every name with fewer than twenty, and to all, so that the whole list competes on the development finds.
 
 Arctos refused the connection a second time, 08:01, and is left alone from now on.
+
+**The type skulls are measured, 08:25.** Two sides agree within 6% for 2,130 of 2,320 skulls. 2,124 skulls of 972 species count, and six are left out because the scale was misread by a factor of two or ten. [Every species](../../results/E019/type-lengths.csv)
+
+| Compared with | Species | Middle difference | Half within |
+| --- | ---: | ---: | ---: |
+| Lengths from the literature | 127 | +3.5% | 4.8% |
+| Lengths guessed from body mass | 822 | 0% | 9.4% |
+
+- **The tool had nearly all small bats a quarter too long,** 19 mm for the little brown bat instead of 15, because hardly any bat was in the table that the guess was drawn from. Every family with five known skulls now has a line of its own. On species left out, nine of ten guesses lie within 16%, before within 26% among the names of the tool.
+- 205 of the 834 lengths in the shipped file moved by more than a tenth. Nothing else in it changed. [Lengths](../../results/E019/lengths.csv)
+- On the 20 lengths written down by finders where the two tables differ, half now lie within 10% of the table instead of 18%. The share of development finds named rightly with a length stays the same, since most of them belong to species whose length was known.
+- A type is one animal, sometimes young or with a broken nose, so a species with a single skull keeps a wider spread.

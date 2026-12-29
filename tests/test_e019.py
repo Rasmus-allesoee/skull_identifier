@@ -236,3 +236,26 @@ def test_a_subspecies_called_dorsalis_does_not_name_the_side_of_a_picture(monkey
     assert side_of("NMNH-PerognathusamplusOsgood1900_USNM34626_Skulllateral-000001") == "side"
     assert side_of("NMNH-USNM53653Neotomamexicanatorquata1") == "above"
     assert side_of("NMNH-USNM813Sorextrowbridgiitrowbridgii10") == ""
+
+
+def test_the_scale_beside_a_skull_is_read_from_a_line_or_a_ruler(monkeypatch):
+    pytest.importorskip("scipy")
+    monkeypatch.syspath_prepend("experiments/E019-breadth")
+    from ruler import agreed, drawn, millimetres, ticks
+
+    line = np.full((400, 900), 12, np.float32)
+    line[350:352, 100:420] = 250
+    assert drawn(line) == 320 and ticks(line) is None
+    ruler = np.full((400, 900), 12, np.float32)
+    ruler[300:380] = 220
+    for i, x in enumerate(
+        np.arange(20, 880, 17.4)
+    ):  # a tick a millimetre, every fifth and tenth longer
+        ruler[300 : 330 + 15 * (i % 5 == 0) + 15 * (i % 10 == 0), int(x) : int(x) + 3] = 30
+    found, _, way = ticks(ruler)
+    assert abs(found - 17.4) < 0.2 and way == "flat"
+    assert drawn(ruler) is None
+    assert millimetres(dict(long="640", line="320", tick="", lines="")) == 20
+    assert millimetres(dict(long="640", line="", tick="16", lines="3")) is None
+    assert agreed(dict(above=20.0, below=20.4, side=17)) == pytest.approx(20.2)
+    assert agreed(dict(above=20.0, below=41.0)) == "sides differ"
