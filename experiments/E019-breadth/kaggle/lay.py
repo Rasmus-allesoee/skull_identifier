@@ -23,6 +23,7 @@ start, work = time.time(), Path("/kaggle/working")
 say = lambda *a: print(round(time.time() - start), "s", *a, flush=True)  # noqa: E731
 FIELDS = ["name", "kind", "label", "view", "world", "who", "record", "trust", "area", "unsure", "biggest", "towards", "up", "uid"]  # fmt: skip
 shots = [r for p in Path("/kaggle/input").rglob("shots.csv") for r in csv.DictReader(open(p))]
+shots = list({r["name"]: r for r in shots}.values())  # a skull listed twice was photographed twice
 where = index(nearby("/kaggle/input", "/tmp/photos"))
 table = next(Path("/kaggle/input").rglob("grounds.csv"))
 grounds = [r for r in csv.DictReader(open(table)) if r["file"] in where]

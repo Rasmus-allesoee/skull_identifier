@@ -41,6 +41,7 @@ from skullbench.photos import Shards  # noqa: E402
 
 lists = [p for n in ("scans.csv", "fetched.csv") for p in Path("/kaggle/input").rglob(n)]
 rows = [r for p in lists for r in csv.DictReader(open(p)) if r["url"]]
+rows = list({r["uid"]: r for r in rows}.values())  # two lists may hold the same skull
 if SETTINGS.get("source"):
     rows = [r for r in rows if r["source"] == SETTINGS["source"]]
 models = {p.name: p for p in Path("/kaggle/input").rglob("*.glb")}
