@@ -4718,5 +4718,135 @@
    "quality": 88,
    "seconds": 16000
   }
+ },
+ "crops-types": {
+  "machine": "cpu",
+  "hours": 3,
+  "script": "drawer.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-types"
+  ],
+  "after": [
+   "fetch-types"
+  ],
+  "settings": {
+   "mode": "black",
+   "table": "types.csv",
+   "at_once": 4
+  }
+ },
+ "presort-museums": {
+  "machine": "cpu",
+  "hours": 5,
+  "script": "../../E018-scarce/kaggle/presort.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py"
+  ],
+  "datasets": [
+   "leads",
+   "tools"
+  ],
+  "after": [
+   "thumbs",
+   "thumbs-more",
+   "views-all",
+   "fetch-museums"
+  ],
+  "settings": {
+   "part": 0,
+   "parts": 1
+  }
+ },
+ "search-museums-0": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "drawer.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-museums"
+  ],
+  "after": [
+   "fetch-museums",
+   "presort-museums"
+  ],
+  "settings": {
+   "mode": "search",
+   "table": "museums.csv",
+   "presort": 0.05,
+   "always": [
+    "Collezione"
+   ],
+   "part": 0,
+   "parts": 3,
+   "at_once": 2,
+   "threads": 2,
+   "seconds": 38000
+  }
+ },
+ "search-museums-1": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "drawer.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-museums"
+  ],
+  "after": [
+   "fetch-museums",
+   "presort-museums"
+  ],
+  "settings": {
+   "mode": "search",
+   "table": "museums.csv",
+   "presort": 0.05,
+   "always": [
+    "Collezione"
+   ],
+   "part": 1,
+   "parts": 3,
+   "at_once": 2,
+   "threads": 2,
+   "seconds": 38000
+  }
+ },
+ "search-museums-2": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "drawer.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-museums"
+  ],
+  "after": [
+   "fetch-museums",
+   "presort-museums"
+  ],
+  "settings": {
+   "mode": "search",
+   "table": "museums.csv",
+   "presort": 0.05,
+   "always": [
+    "Collezione"
+   ],
+   "part": 2,
+   "parts": 3,
+   "at_once": 2,
+   "threads": 2,
+   "seconds": 38000
+  }
  }
 }

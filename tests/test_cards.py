@@ -78,3 +78,24 @@ def test_vancouver_skull_is_found_between_card_and_ruler():
     x0, y0, x1, y1 = cards.on_green(im)
     assert 340 < x0 < 362 and 478 < x1 < 500 and 140 < y0 < 162 and 398 < y1 < 420
     assert cards.on_green(Image.new("RGB", (800, 560), (20, 90, 80))) is None
+
+
+def test_black_cloth_shows_the_skull_and_hides_the_scale():
+    im = Image.new("RGB", (1800, 1100), (4, 4, 4))
+    draw = ImageDraw.Draw(im)
+    draw.ellipse([120, 260, 1700, 900], fill=(190, 150, 110))
+    draw.ellipse([700, 330, 900, 450], fill=(4, 4, 4))  # an opening in the skull
+    draw.rectangle([0, 0, 700, 60], fill=(140, 140, 140))  # a grey card along the edge
+    draw.line([120, 960, 420, 960], fill="white", width=5)  # a thin scale bar
+    crop, box = cards.on_black(im)
+    assert abs(box[0] - 57) < 12 and abs(box[2] - 1763) < 12 and abs(box[1] - 197) < 12
+    a = np.asarray(crop).astype(int)
+    pale = (a.min(2) > 100) & (np.ptp(a, axis=2) < 20)
+    assert pale.mean() < 0.0005  # neither the card nor the bar is left
+    assert (np.ptp(a, axis=2) > 40).mean() > 0.4
+
+
+def test_other_grounds_are_left_to_other_croppers():
+    im = Image.new("RGB", (900, 600), (225, 225, 220))
+    ImageDraw.Draw(im).ellipse([200, 150, 700, 450], fill=(190, 150, 110))
+    assert cards.on_black(im) is None

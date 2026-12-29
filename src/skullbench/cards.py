@@ -148,3 +148,55 @@ def on_green(im):
         int(min(x1 + pad, im.width)),
         int(min(y1 + pad, im.height)),
     ]
+
+
+def on_black(im, long=900):
+    """(crop, box) of the biggest bone-coloured thing on black cloth, or None on any other ground.
+
+    Even black needs no model. On studio photographs of the Smithsonian, Harvard, Kansas and the Field Museum this box is the one BiRefNet draws.
+    Scale bars, their figures and grey cards near the skull are painted black, so that they cannot tell where a photograph comes from. What lies
+    within a few pixels of the skull stays, since it may be a loose tooth.
+    """
+    from scipy import ndimage as nd
+
+    small = im.copy()
+    small.thumbnail((long, long))
+    a = np.asarray(small, np.int32)
+    base = ground(a)
+    if base.max() >= 60:
+        return None
+    stands_out = np.abs(a - base).max(2)
+    solid = nd.binary_opening(stands_out > 38, np.ones((3, 3)))
+    solid = nd.binary_closing(solid, np.ones((5, 5)))
+    marks, _ = nd.label(solid, np.ones((3, 3)))
+    best = None
+    for i, (ys, xs) in enumerate(nd.find_objects(marks), 1):
+        mine = marks[ys, xs] == i
+        area = int(nd.binary_fill_holes(mine).sum())
+        # Grey cards have no colour, and a lit stretch of cloth lies along the edge of the picture
+        if area < 0.01 * solid.size or np.ptp(a[ys, xs][mine], axis=1).mean() < 15:
+            continue
+        full = area / mine.size
+        if full > 0.93 or best and area <= best[0]:
+            continue
+        best = area, i, (xs.start, ys.start, xs.stop, ys.stop)
+    if best is None:
+        return None
+    near = nd.binary_dilation(nd.binary_fill_holes(marks == best[1]), iterations=8)
+    hide = (
+        nd.binary_dilation((stands_out > 25) & ~near, iterations=2) & ~near
+    )  # thin scale bars as well
+    clean = im.copy()
+    cover = Image.fromarray(hide.astype(np.uint8) * 255).resize(
+        im.size, Image.Resampling.NEAREST
+    )
+    clean.paste(tuple(int(v) for v in base), (0, 0), cover)
+    x0, y0, x1, y1 = (v * im.width / small.width for v in best[2])
+    pad = 0.04 * max(x1 - x0, y1 - y0)
+    box = [
+        int(max(x0 - pad, 0)),
+        int(max(y0 - pad, 0)),
+        int(min(x1 + pad, im.width)),
+        int(min(y1 + pad, im.height)),
+    ]
+    return clean.crop(box), box
