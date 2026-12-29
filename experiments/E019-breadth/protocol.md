@@ -446,3 +446,15 @@ in portions 0 to 6 were then judged, and twelve of each doubtful one. Ten fail a
 It is one more reason to let museum skulls compete only with each other in the loss.
 
 **Portion 7 of Sketchfab.** 304 pictures of 25 skulls. One cat is sawn in half and left out, the others are good.
+
+**The last 3D skulls looked at, 17:30.** Portion 8 of Sketchfab, the skulls that a time limit had dropped and the third archive portion hold 198 skulls, 184 of them not seen before. A puma whose lower jaw is a hollow half with ragged sheets is left out. Four antelopes and a markhor
+have horns that the scanner cut off and stay in, since finds lose their horns too. In all 882 skulls were judged one by one and twelve never teach. 34,453 pictures of 519 species now lie on natural ground, 96 random ones of each set look right.
+
+**Twenty-nine species nearly fell out of the test.** The list of what the graphics card describes used the spelling of the first lists, such as *Taurotragus oryx*, while the archive portions already carried the name of today, *Tragelaphus oryx*. Their pictures would have been skipped without a word.
+Both spellings are asked for now, which makes 20,549 pictures of 1,470 names. Found by counting the laid species that the list does not name, before any graphics time was spent.
+
+**Blair's renderings lie on natural ground too, 17:50.** 2,280 pictures of 95 skulls, 144 a species, for *learn-scans* only. 96 of 96 look right.
+
+**Both rehearsals on Kaggle passed.** *learn-try* trained a toy encoder for twelve steps on every kind of teacher and stored vectors of all 589 pictures. *see-try* described 24 pictures with the real encoders. So the graphics time goes to scripts that have run once from start to end. see-scans started at 17:58.
+
+**The search of the museum pictures is slower than planned,** 16 seconds a picture. Each of the three jobs stops by itself after ten and a half hours with some 2,300 of its 6,267 pictures. The others follow in a second round on free processors before January.

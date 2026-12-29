@@ -5566,7 +5566,8 @@
     "e70576bf05cc42d4ba1e097b4fd979e2",
     "31073e7537c14a6e89f509e890582d09",
     "adb24aa67270415ca2bf84c008927329",
-    "f2da2cc6d45c4084981953f430b38f48"
+    "f2da2cc6d45c4084981953f430b38f48",
+    "509070d9636e4c9a92e16002935826a8"
    ]
   }
  },
@@ -5616,8 +5617,40 @@
     "e70576bf05cc42d4ba1e097b4fd979e2",
     "31073e7537c14a6e89f509e890582d09",
     "adb24aa67270415ca2bf84c008927329",
-    "f2da2cc6d45c4084981953f430b38f48"
+    "f2da2cc6d45c4084981953f430b38f48",
+    "509070d9636e4c9a92e16002935826a8"
    ]
+  }
+ },
+ "see-try": {
+  "machine": "cpu",
+  "hours": 1.5,
+  "script": "see.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-types"
+  ],
+  "after": [
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "lay-fig",
+   "lay-types",
+   "cut-unseen",
+   "cut-unseen2",
+   "cut-unseen3",
+   "free-a",
+   "grey"
+  ],
+  "settings": {
+   "runs": {
+    "free-a": false,
+    "grey": true
+   },
+   "few": 24
   }
  },
  "see-scans": {

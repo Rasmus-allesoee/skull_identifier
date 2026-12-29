@@ -36,9 +36,7 @@ def read(path):
 
 def twins():
     """What the tool calls the species that the scans write otherwise."""
-    return {
-        r["given"]: r["label"] for r in read(OUT / "scan-names.csv") if r["given"] != r["label"]
-    }
+    return {r["given"]: r["label"] for r in read(OUT / "scan-names.csv") if r["given"] != r["label"]}
 
 
 def scanned():
@@ -117,7 +115,8 @@ def wanted(most=24, tested=48):
     """The graphics card has too little time left to describe everything before the year ends, and names with many finds gain nothing from scans."""
     finds = Counter(json.loads(Path("runs/E019/layer-grey/half-grey-finds.json").read_text()))
     hidden = {r["species"] for r in read(OUT / "hidden-quarters.csv")}
-    given = {r["given"]: r["label"] for r in read(OUT / "scan-names.csv")} | {k: k for k in typed()}
+    names = read(OUT / "scan-names.csv")  # some lists write the name of today already, so both spellings are asked for
+    given = {r[k]: r["label"] for r in names for k in ("given", "label")} | {k: k for k in typed()}
     rows = [dict(label=g, most=tested if k in hidden else most) for g, k in sorted(given.items()) if k in hidden or finds[k] < FEW]
     with open("runs/E019/upload/types/wanted.csv", "w", newline="") as f:
         w = csv.DictWriter(f, list(rows[0]), lineterminator="\n")

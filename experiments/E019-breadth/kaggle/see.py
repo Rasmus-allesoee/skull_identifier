@@ -43,6 +43,9 @@ if limits:
         if r["kind"] not in ("scans", "types") or count[key] <= limits.get(r["label"], 0):
             keep.append(i)
     rows = [rows[i] for i in sorted(keep)]
+say(len(rows), "pictures of", len({r["label"] for r in rows}), "names are wanted")
+if "few" in SETTINGS:  # a rehearsal on a free processor
+    rows = [rows[i] for i in np.linspace(0, len(rows) - 1, SETTINGS["few"]).astype(int)]
 say(Counter(r["kind"] for r in rows), "of", len({r["label"] for r in rows}), "names")
 folder.mkdir()
 json.dump([r["name"] for r in rows], open(folder / "names.json", "w"))
