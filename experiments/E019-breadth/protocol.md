@@ -364,3 +364,8 @@ The downloader hands over what it has and then asks once every two hours. 331 mo
 **Names come from a table now, not from guesses.** The Mammal Diversity Database lists 66,616 names with the species each belongs to today, and the museum numbers of 14,907 type specimens. The ending of a name had led a chipmunk to a ground squirrel and a tree rat to another genus among the new names. All 528 names of the 3D skulls and the 838 of the shipped tool were checked against it, and none was wrong.
 
 **135 of 300 Figshare skulls were lost at first,** since one with ten million triangles used up the memory and took the waiting ones with it. Every skull now gets a process of its own, and the lost ones are fetched again.
+
+**A third set of unseen finds, 05:10,** before a museum picture or a scan was described. The new sources could teach about 1,890 names that the tool lacks, and people have photographed bones of 130 of those beyond the first two sets. Of the 274 records 125 show a skull well enough, 182 photographs of 82 species, picked by eye from twelve sheets. Jaws alone, pellets, dried bodies, loose skull caps and single bones stay out.
+Fingerprint in datasets/unseen-names-v3.sha256. The three sets hold 289 photographs of 188 records and 119 species.
+
+**The rule for museum pictures, written at the same time.** They are tested like the scans. With them, a third of the finds of hidden names must come back that the pair names today, and other finds may lose at most half a point. The shipped tool then takes the new names if a fifth of the 188 records, 38, is named rightly with the country and the northern and other finds lose at most half a point. The 63 records of the first two sets keep their own rule for the scans alone.

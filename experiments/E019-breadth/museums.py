@@ -110,7 +110,7 @@ BONE = re.compile(r"skull|crani|skelet|bone|osteo|head|kallo|schädel|dry|teeth"
 
 
 def small(url):
-    url = re.sub(r"/full/(max|full|![\d,]+)/0/", "/full/!1200,1200/0/", url)
+    url = re.sub(r"/full/(max|full|![\d,]+)/0/", "/full/!1800,1800/0/", url)
     return url
 
 

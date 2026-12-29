@@ -4635,6 +4635,25 @@
    "second": 0.65
   }
  },
+ "cut-unseen3": {
+  "machine": "cpu",
+  "hours": 3,
+  "script": "cut.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-unseen",
+   "tools"
+  ],
+  "after": [],
+  "settings": {
+   "list": "unseen3.csv",
+   "kind": "unseen",
+   "second": 0.65
+  }
+ },
  "fetch-museums": {
   "machine": "cpu",
   "hours": 5,
@@ -4665,10 +4684,39 @@
     "image.laji.fi": 2
    },
    "gap": 0.3,
-   "least": 200,
-   "long": 1200,
-   "quality": 88,
+   "least": 300,
+   "long": 1800,
+   "quality": 85,
    "seconds": 14000
+  }
+ },
+ "fetch-types": {
+  "machine": "cpu",
+  "hours": 5,
+  "script": "../../E018-scarce/kaggle/web.py",
+  "modules": [
+   "skullaudit/__init__.py",
+   "skullaudit/robots.py",
+   "skullbench/__init__.py",
+   "skullbench/photos.py"
+  ],
+  "datasets": [
+   "e19-types"
+  ],
+  "after": [],
+  "settings": {
+   "table": "types.csv",
+   "part": 0,
+   "parts": 1,
+   "threads": 12,
+   "lanes": {
+    "smithsonian-open-access.s3-us-west-2.amazonaws.com": 12
+   },
+   "gap": 0.1,
+   "least": 300,
+   "long": 1800,
+   "quality": 88,
+   "seconds": 16000
   }
  }
 }
