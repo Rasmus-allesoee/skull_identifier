@@ -440,4 +440,9 @@ About 21 of the 30 GPU hours are planned with this. What is left goes to the sma
 in portions 0 to 6 were then judged, and twelve of each doubtful one. Ten fail and never teach. Four are sculptures, two are half table with coloured markers, and the others are a skull on a pillar, half a braincase, a shell full of holes and a crude scan with a label painted on.
 [Every verdict](../../results/E019/scans-look.csv). The earlier looks at 96 random pictures had passed every portion, since one model in fifty is easily missed in a sample. Sources with many makers are looked at model by model from now on. lay.py reads the list from its settings.
 
-**The first two of three archive portions looked at, 13:40.** 184 skulls of the Figshare collections, four pictures each, all good. Sixteen of them stood in two lists and were photographed twice with the same pictures. lay.py now keeps each picture once, and shoot.py each skull.
+**The first two of three archive portions looked at, 13:30.** 184 skulls of the Figshare collections, four pictures each, all good. Sixteen of them stood in two lists and were photographed twice with the same pictures. lay.py now keeps each picture once, and shoot.py each skull.
+
+**The type skulls lie on natural ground, 14:05.** 6,882 pictures of 1,037 species, all with a usable outline, and 96 of 96 random ones look right. Nearly all lie straight and carry an inked number, often underlined in red. Within the museum kind every name has that, so it tells nothing apart there.
+It is one more reason to let museum skulls compete only with each other in the loss.
+
+**Portion 7 of Sketchfab.** 304 pictures of 25 skulls. One cat is sawn in half and left out, the others are good.
