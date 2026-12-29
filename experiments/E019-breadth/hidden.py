@@ -16,14 +16,6 @@ import numpy as np
 OUT = Path("results/E019")
 JOBS = Path("experiments/E019-breadth/kaggle/jobs.json")
 QUARTERS, LEAST = 4, 3
-# Names that the scans write otherwise than the tool does
-TWINS = {
-    "Mustela eversmanii": "Mustela eversmanni",
-    "Lophostoma silvicola": "Lophostoma silvicolum",
-    "Lagothrix lagotricha": "Lagothrix lagothricha",
-    "Sus domesticus": "Sus scrofa",
-    "Sus scrofa domesticus": "Sus scrofa",
-}
 # What teaches the hidden names. "what" says which of their photographs are taken away.
 WAYS = {
     "nothing": dict(what="all"),
@@ -38,13 +30,21 @@ def read(path):
     return list(csv.DictReader(open(path)))
 
 
+def twins():
+    """What the tool calls the species that the scans write otherwise."""
+    return {
+        r["given"]: r["label"] for r in read(OUT / "scan-names.csv") if r["given"] != r["label"]
+    }
+
+
 def scanned():
     """Species with a good scan, by the name the tool gives them, and how many skulls."""
     good = Counter(r["species"] for r in read(OUT / "scans.csv"))
     good += Counter(r["species"] for r in read(OUT / "models3d-look.csv") if r["verdict"] == "good")
-    out = Counter()
+    good += Counter(r["given"] for r in read(OUT / "figshare3d.csv"))
+    out, other = Counter(), twins()
     for k, n in good.items():
-        out[TWINS.get(k, k)] += n
+        out[other.get(k, k)] += n
     return out
 
 
@@ -75,12 +75,19 @@ def jobs():
             all_jobs[f"hidden-{run}-{q}"] = dict(
                 base,
                 hours=8,
-                after=[*base["after"], "lay-smith", "lay-again", "lay-sketch", "see-scans"],
+                after=[
+                    *base["after"],
+                    "lay-smith",
+                    "lay-again",
+                    "lay-sketch",
+                    "lay-fig",
+                    "see-scans",
+                ],
                 settings=dict(
                     rows=["more.csv", "laid.csv"],
                     more=["more-finds"],
                     scans="see-scans",
-                    twins=TWINS,
+                    twins=twins(),
                     runs=[run],
                     arms=arms,
                 ),

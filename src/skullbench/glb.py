@@ -124,7 +124,11 @@ def shape(about, packed):
             corners.append(p @ here[:3, :3].T + here[:3, 3])
             sides.append(i.astype(np.int64).reshape(-1, 3) + held)
             held += len(p)
-    corners, sides = np.concatenate(corners), np.concatenate(sides)
+    return joined(np.concatenate(corners), np.concatenate(sides))
+
+
+def joined(corners, sides):
+    """Triangles that share their corners, since many files write every corner once for each triangle."""
     fine = np.ptp(corners, 0).max() * 1e-6
     _, first, which = np.unique(
         np.round(corners / fine).astype(np.int64),
@@ -148,7 +152,12 @@ def thinned(data, most=400_000):
     coloured = about.get("images") or any("COLOR_0" in p["attributes"] for p in parts)
     if coloured or len(data) < most * 24:
         return data
-    corners, sides = shape(about, packed)
+    out = bare(*shape(about, packed), most)
+    return out if len(out) < len(data) else data
+
+
+def bare(corners, sides, most=400_000):
+    """A model that is nothing but a shape, with smooth shading and no more triangles than most."""
     if len(sides) > most:
         import fast_simplification
 
@@ -169,7 +178,7 @@ def thinned(data, most=400_000):
         views.append(dict(buffer=0, byteOffset=at, byteLength=x.nbytes))
         at += x.nbytes
     low, high = (x.tolist() for x in (pieces[0].min(0), pieces[0].max(0)))
-    bare = dict(
+    about = dict(
         asset=dict(version="2.0"), scene=0, scenes=[dict(nodes=[0])], nodes=[dict(mesh=0)],
         meshes=[dict(primitives=[dict(attributes=dict(POSITION=0, NORMAL=1), indices=2)])],
         accessors=[
@@ -179,5 +188,4 @@ def thinned(data, most=400_000):
         ],
         bufferViews=views, buffers=[dict(byteLength=at)],
     )  # fmt: skip
-    out = closed(bare, b"".join(x.tobytes() for x in pieces))
-    return out if len(out) < len(data) else data
+    return closed(about, b"".join(x.tobytes() for x in pieces))

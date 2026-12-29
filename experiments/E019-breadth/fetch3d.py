@@ -1,7 +1,9 @@
 """Fetch the 3D skulls that were judged good from Sketchfab and pass them on to private storage on Kaggle in portions.
 
 fetch3d.py          goes on where it stopped, one model at a time
+fetch3d.py later    the same when the day's share is known to be used, hands over the portion and asks in two hours
 The token lies in ~/.skull/sketchfab and is never printed. Pictures inside a model are shrunk first and bare shapes get at most 400,000 triangles. A portion is removed here once Kaggle has it.
+Sketchfab allows an account about 300 models a day. When it says so, the portion so far is passed on and one question every two hours is all it hears from us.
 Every model gets one line in runs/E019/models/fetched.csv, in the form that kaggle/shoot.py reads.
 """
 
@@ -11,6 +13,7 @@ import os
 import random
 import shutil
 import subprocess
+import sys
 import time
 from collections import defaultdict
 from pathlib import Path
@@ -37,9 +40,13 @@ KEY = (Path.home() / ".skull/sketchfab").read_text().strip()
 say = lambda *a: print(time.strftime("%H:%M"), *a, flush=True)  # noqa: E731
 
 
-def asked(uid):
-    """Where the model may be fetched for the next five minutes. Waits when the server asks for it."""
-    for wait in (60, 180, 600, 1200, 0):
+class Enough(Exception):
+    """The server wants no more questions today."""
+
+
+def asked(uid, waits=(60, 300, 0)):
+    """Where the model may be fetched for the next five minutes. Waits a little when the server asks for it."""
+    for wait in waits:
         r = requests.get(
             f"https://api.sketchfab.com/v3/models/{uid}/download",
             headers={"Authorization": "Token " + KEY, "User-Agent": AGENT},
@@ -47,8 +54,9 @@ def asked(uid):
         )
         if r.status_code != 429:
             break
-        say("asked to wait", wait, "s")
         time.sleep(wait)
+    if r.status_code == 429:
+        raise Enough
     if r.status_code != 200:
         raise RuntimeError(f"Sketchfab answered {r.status_code}")
     return r.json()
@@ -90,7 +98,7 @@ def passed_on(folder, n):
 
 
 def wanted():
-    """At most EACH skulls of a species, names nobody has photographs of first."""
+    """At most EACH skulls of a species. All get their first skull before any gets a second."""
     rows = [
         r
         for r in csv.DictReader(open("results/E019/models3d-look.csv"))
@@ -102,14 +110,24 @@ def wanted():
     rng, out = random.Random(31), []
     for k in sorted(by):
         rng.shuffle(by[k])
-        out += by[k][:EACH]
-    return sorted(out, key=lambda r: len(by[r["species"]]))
+        out += list(enumerate(by[k][:EACH]))
+    return [r for _, r in sorted(out, key=lambda x: (x[0], len(by[x[1]["species"]])))]
 
 
 def main():
     meta = {r["uid"]: r for r in csv.DictReader(open("results/E019/models3d.csv"))}
     path, new = HERE / "fetched.csv", not (HERE / "fetched.csv").exists()
-    done = set() if new else {r["uid"] for r in csv.DictReader(open(path))}
+    kept = (
+        []
+        if new
+        else [r for r in csv.DictReader(open(path)) if not r["part"].startswith("lost")]
+    )
+    done = {r["uid"] for r in kept}
+    if not new:  # what was lost is asked for again
+        with open(path, "w", newline="") as f:
+            again = csv.DictWriter(f, FIELDS, lineterminator="\n")
+            again.writeheader()
+            again.writerows(kept)
     jobs = [r for r in wanted() if r["uid"] not in done]
     n = len(list(HERE.glob("portion-*.done")))
     folder, start, had = HERE / f"portion-{n}", time.time(), 0
@@ -118,14 +136,46 @@ def main():
     w = csv.DictWriter(out, FIELDS, lineterminator="\n")
     if new:
         w.writeheader()
+    used = "later" in sys.argv
     say(len(jobs), "models to fetch,", len(done), "were fetched before")
+
+    def passed():
+        nonlocal n, folder
+        out.flush()
+        passed_on(folder, n)
+        (HERE / f"portion-{n}.done").touch()
+        n += 1
+        folder = HERE / f"portion-{n}"
+        folder.mkdir(exist_ok=True)
+
+    def patient(uid):
+        """Hands over what there is and comes back every two hours once the day's share is used."""
+        nonlocal used
+        try:
+            if used:
+                raise Enough
+            return asked(uid)
+        except Enough:
+            say("the day's share is used, asking again every two hours")
+            used = False
+        if len(list(folder.glob("*.glb"))) >= 10:
+            passed()
+        while True:
+            time.sleep(7200)
+            try:
+                about = asked(uid, (0,))
+                say("Sketchfab lets us go on")
+                return about
+            except Enough:
+                continue
+
     for i, r in enumerate(jobs, 1):
         if shutil.disk_usage(".").free < ROOM:
             raise SystemExit("Too little room on this Mac")
         line = dict(uid=r["uid"], species=r["species"], who=r["uid"], part="", source="Sketchfab",
                     licence=meta[r["uid"]]["licence"], millimetres="", megabytes=0, url="")  # fmt: skip
         try:
-            about = asked(r["uid"])["glb"]
+            about = patient(r["uid"])["glb"]
             if about["size"] > HEAVY:
                 line["part"] = "too heavy"
             else:
@@ -155,11 +205,7 @@ def main():
                 "min left",
             )
             if size > PORTION or i == len(jobs):
-                passed_on(folder, n)
-                (HERE / f"portion-{n}.done").touch()
-                n += 1
-                folder = HERE / f"portion-{n}"
-                folder.mkdir(exist_ok=True)
+                passed()
         time.sleep(2)
     say("done")
 

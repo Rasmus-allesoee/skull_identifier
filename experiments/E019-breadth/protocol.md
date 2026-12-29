@@ -333,3 +333,22 @@ Cost to the others is measured against the arm where nothing teaches the hidden 
 - 21 skulls were lost to a limit of 20 minutes. They were just the ones that are alone in their species, since those get 48 pictures. The limit is 45 minutes now, and what is finished by then counts. Those skulls are photographed again, and so are the lost ones of the first three Sketchfab portions.
 - In three of the 164 models something lies apart. A gibbon in many pieces leaves the list, and on a sifaka and a douc the loose jaw is cut away. The same rule holds for Sketchfab: below 97% in one piece only the biggest piece stays, below 80% on average the model goes.
 - The scoring of the hidden names is written and was tried on arms that exist (hidden.py). It is judged with the place, among every name in the world, since that is how the tool names animals beyond the north. [Quarters](../../results/E019/hidden-quarters.csv)
+
+**Sketchfab gives an account about 300 models a day, 29 December, 02:35.** After 288 it answered every question with "too many requests". The limit is not in its papers, but [another user met it at the same number](https://axebps-redlib.hf.space/r/DataHoarder/comments/1g2rvkf/wrote_a_script_to_download_the_whole_sketchfab) and could go on the next day.
+The downloader hands over what it has and then asks once every two hours. 331 models are left, and the 60 species without any skull so far go first.
+
+**The register of research data searched for 3D skulls, 03:04.** Four rounds of [DataCite](https://api.datacite.org/dois), about 2,900 entries, and Figshare's own search. The last round brought one more collection, of wolves. Four collections hold ready surfaces with museum names and lie on Figshare, whose interface is open. [Every skull](../../results/E019/figshare3d.csv)
+
+| Collection | Skulls | Names |
+| --- | ---: | ---: |
+| [Cattle, antelopes, sheep and goats](https://doi.org/10.6084/m9.figshare.26861932.v1), Berlin | 135 | 92 |
+| [Primates](https://doi.org/10.6084/m9.figshare.5971231.v1), Duke | 120 | 64 |
+| [Marsupials](https://doi.org/10.25451/flinders.20459793), Flinders | 60 | 56 |
+| [Red squirrels](https://doi.org/10.5522/04/24981558.v1), Edinburgh and London | 165 | 1 |
+
+- **With them the scans cover 520 species instead of 348, and 263 are new to the tool instead of 133.** [Every name](../../results/E019/scan-names.csv)
+- Names were read by eye after a machine matched them. It had led a tiny antelope, *Neotragus moschatus*, to the musk ox. Fossils, casts, people and one skull without its horns stay out.
+- Closed to programs like ours and left alone: MorphoSource, Phenome10K, African Fossils, the Natural History Museum in London, MyMiniFactory, OSF, and the University of Michigan, which has CT scans of at least 60 mammals. Files on Dryad need a login. It holds sixteen kangaroos and relatives, and skulls of many orders in a study of pupils.
+- Zenodo holds about 25 single mammal skulls. Most say that they were copied from Sketchfab, and a few come from the zoology museum in Dundee, which shows its scans on Sketchfab as well.
+
+**The test of hidden names grows with the scans,** before any scan was described. The same rule now gives 95 species and 2,647 finds. The unseen finds of new names grow by 30 records of 14 species to 63 of 37, picked by eye in the same way from 59 further records and locked in datasets/unseen-names-v2.sha256. A fifth of them is 13.

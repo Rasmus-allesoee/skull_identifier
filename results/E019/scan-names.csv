@@ -1,0 +1,529 @@
+given,skulls,today,tool,label,family,way
+Acinonyx jubatus,2,Acinonyx jubatus,Acinonyx jubatus,Acinonyx jubatus,Felidae,the tool
+Acrobates pygmaeus,1,Acrobates pygmaeus,,Acrobates pygmaeus,Acrobatidae,database
+Addax nasomaculatus,1,Addax nasomaculatus,,Addax nasomaculatus,Bovidae,database
+Aepyceros melampus,3,Aepyceros melampus,Aepyceros melampus,Aepyceros melampus,Bovidae,the tool
+Aepyprymnus rufescens,1,Aepyprymnus rufescens,Aepyprymnus rufescens,Aepyprymnus rufescens,Potoroidae,the tool
+Ailuropoda melanoleuca,3,Ailuropoda melanoleuca,,Ailuropoda melanoleuca,Ursidae,database
+Alcelaphus buselaphus,2,Alcelaphus buselaphus,Alcelaphus buselaphus,Alcelaphus buselaphus,Bovidae,the tool
+Alces alces,5,Alces alces,Alces alces,Alces alces,Cervidae,the tool
+Alexandromys oeconomus,1,Alexandromys oeconomus,Alexandromys oeconomus,Alexandromys oeconomus,Cricetidae,the tool
+Allenopithecus nigroviridis,3,Allenopithecus nigroviridis,,Allenopithecus nigroviridis,Cercopithecidae,database
+Alouatta caraya,2,Alouatta caraya,Alouatta caraya,Alouatta caraya,Atelidae,the tool
+Alouatta coibensis,1,Alouatta palliata,Alouatta palliata,Alouatta palliata,Atelidae,GBIF
+Alouatta palliata,2,Alouatta palliata,Alouatta palliata,Alouatta palliata,Atelidae,the tool
+Ammotragus lervia,1,Ammotragus lervia,Ammotragus lervia,Ammotragus lervia,Bovidae,the tool
+Anoura caudifer,1,Anoura caudifer,Anoura caudifer,Anoura caudifer,Phyllostomidae,the tool
+Antechinus flavipes,1,Antechinus flavipes,Antechinus flavipes,Antechinus flavipes,Dasyuridae,the tool
+Antechinus melanurus,1,Murexia melanura,,Murexia melanura,Dasyuridae,by hand
+Antidorcas marsupialis,5,Antidorcas marsupialis,Antidorcas marsupialis,Antidorcas marsupialis,Bovidae,the tool
+Antilocapra americana,7,Antilocapra americana,Antilocapra americana,Antilocapra americana,Antilocapridae,the tool
+Antilope cervicapra,2,Antilope cervicapra,,Antilope cervicapra,Bovidae,database
+Aotus nigriceps,2,Aotus nigriceps,,Aotus nigriceps,Aotidae,database
+Aotus trivirgatus,2,Aotus trivirgatus,,Aotus trivirgatus,Aotidae,database
+Apodemus agrarius,1,Apodemus agrarius,Apodemus agrarius,Apodemus agrarius,Muridae,the tool
+Apodemus flavicollis,1,Apodemus flavicollis,Apodemus flavicollis,Apodemus flavicollis,Muridae,the tool
+Apodemus sylvaticus,1,Apodemus sylvaticus,Apodemus sylvaticus,Apodemus sylvaticus,Muridae,the tool
+Arctocebus aureus,2,Arctocebus aureus,,Arctocebus aureus,Lorisidae,database
+Arctocephalus galapagoensis,1,Arctocephalus galapagoensis,,Arctocephalus galapagoensis,Otariidae,database
+Artibeus jamaicensis,1,Artibeus jamaicensis,Artibeus jamaicensis,Artibeus jamaicensis,Phyllostomidae,the tool
+Artibeus lituratus,1,Artibeus lituratus,Artibeus lituratus,Artibeus lituratus,Phyllostomidae,the tool
+Arvicola amphibius,1,Arvicola amphibius,Arvicola amphibius,Arvicola amphibius,Cricetidae,the tool
+Atelerix algirus,14,Atelerix algirus,Atelerix algirus,Atelerix algirus,Erinaceidae,the tool
+Ateles geoffroyi,2,Ateles geoffroyi,,Ateles geoffroyi,Atelidae,database
+Avahi laniger,2,Avahi laniger,,Avahi laniger,Indriidae,database
+Babyrousa babyrussa,1,Babyrousa babyrussa,,Babyrousa babyrussa,Suidae,database
+Balaena mysticetus,1,Balaena mysticetus,Balaena mysticetus,Balaena mysticetus,Balaenidae,the tool
+Balaenoptera borealis,1,Balaenoptera borealis,,Balaenoptera borealis,Balaenopteridae,database
+Balaenoptera edeni,1,Balaenoptera edeni,,Balaenoptera edeni,Balaenopteridae,database
+Balaenoptera physalus,1,Balaenoptera physalus,Balaenoptera physalus,Balaenoptera physalus,Balaenopteridae,the tool
+Barbastella barbastellus,1,Barbastella barbastellus,,Barbastella barbastellus,Vespertilionidae,database
+Bassariscus astutus,1,Bassariscus astutus,Bassariscus astutus,Bassariscus astutus,Procyonidae,the tool
+Berardius bairdii,1,Berardius bairdii,,Berardius bairdii,Ziphiidae,database
+Bison bison,2,Bos bison,Bos bison,Bos bison,Bovidae,same ending
+Bos bonasus,8,Bos bonasus,Bos bonasus,Bos bonasus,Bovidae,the tool
+Bos gaurus,1,Bos gaurus,Bos gaurus,Bos gaurus,Bovidae,the tool
+Bos javanicus,1,Bos javanicus,,Bos javanicus,Bovidae,database
+Bos taurus,3,Bos taurus,Bos taurus,Bos taurus,Bovidae,the tool
+Boselaphus tragocamelus,3,Boselaphus tragocamelus,Boselaphus tragocamelus,Boselaphus tragocamelus,Bovidae,the tool
+Bradypus variegatus,1,Bradypus variegatus,Bradypus variegatus,Bradypus variegatus,Bradypodidae,the tool
+Bubalus arnee,1,Bubalus arnee,,Bubalus arnee,Bovidae,database
+Bubalus bubalis,1,Bubalus bubalis,Bubalus bubalis,Bubalus bubalis,Bovidae,the tool
+Bubalus depressicornis,3,Bubalus depressicornis,,Bubalus depressicornis,Bovidae,database
+Bubalus mindorensis,3,Bubalus mindorensis,,Bubalus mindorensis,Bovidae,database
+Bubalus quarlesi,2,Bubalus quarlesi,,Bubalus quarlesi,Bovidae,database
+Budorcas taxicolor,2,Budorcas taxicolor,Budorcas taxicolor,Budorcas taxicolor,Bovidae,the tool
+Cacajao calvus,2,Cacajao calvus,,Cacajao calvus,Pitheciidae,database
+Callicebus moloch,2,Plecturocebus moloch,,Plecturocebus moloch,Pitheciidae,GBIF
+Callimico goeldii,1,Callimico goeldii,,Callimico goeldii,Callitrichidae,database
+Callithrix humeralifera,2,Mico humeralifer,,Mico humeralifer,Callitrichidae,GBIF
+Caluromys derbianus,1,Caluromys derbianus,,Caluromys derbianus,Didelphidae,database
+Canis aureus,1,Canis aureus,Canis aureus,Canis aureus,Canidae,the tool
+Canis familiaris,42,Canis familiaris,Canis familiaris,Canis familiaris,Canidae,the tool
+Canis latrans,24,Canis latrans,Canis latrans,Canis latrans,Canidae,the tool
+Canis lupus,17,Canis lupus,Canis lupus,Canis lupus,Canidae,the tool
+Caperea marginata,1,Caperea marginata,,Caperea marginata,Cetotheriidae,database
+Capra aegagrus,1,Capra aegagrus,,Capra aegagrus,Bovidae,database
+Capra falconeri,1,Capra falconeri,,Capra falconeri,Bovidae,database
+Capra hircus,8,Capra hircus,Capra hircus,Capra hircus,Bovidae,the tool
+Capra nubiana,2,Capra nubiana,,Capra nubiana,Bovidae,database
+Capra pyrenaica,1,Capra pyrenaica,,Capra pyrenaica,Bovidae,database
+Capra sibirica,1,Capra sibirica,Capra sibirica,Capra sibirica,Bovidae,the tool
+Capra walie,1,Capra walie,,Capra walie,Bovidae,database
+Capreolus capreolus,12,Capreolus capreolus,Capreolus capreolus,Capreolus capreolus,Cervidae,the tool
+Carlito syrichta,1,Carlito syrichta,,Carlito syrichta,Tarsiidae,database
+Castor canadensis,8,Castor canadensis,Castor canadensis,Castor canadensis,Castoridae,the tool
+Castor fiber,1,Castor fiber,Castor fiber,Castor fiber,Castoridae,the tool
+Cavia porcellus,3,Cavia porcellus,Cavia porcellus,Cavia porcellus,Caviidae,the tool
+Cebuella pygmaea,2,Cebuella pygmaea,,Cebuella pygmaea,Callitrichidae,database
+Cebus apella,2,Sapajus apella,Sapajus apella,Sapajus apella,Cebidae,GBIF
+Centurio senex,1,Centurio senex,,Centurio senex,Phyllostomidae,database
+Cephalopachus bancanus,1,Cephalopachus bancanus,,Cephalopachus bancanus,Tarsiidae,database
+Cephalophus dorsalis,1,Cephalophus dorsalis,,Cephalophus dorsalis,Bovidae,database
+Cephalophus harveyi,1,Cephalophorus natalensis,Cephalophorus natalensis,Cephalophorus natalensis,Bovidae,same ending
+Cephalophus leucogaster,1,Cephalophorus leucogaster,,Cephalophorus leucogaster,Bovidae,same ending
+Cephalophus niger,2,Cephalophorus niger,,Cephalophorus niger,Bovidae,same ending
+Cephalophus nigrifrons,2,Cephalophorus nigrifrons,,Cephalophorus nigrifrons,Bovidae,same ending
+Cephalophus ogilbyi,1,Cephalophorus ogilbyi,,Cephalophorus ogilbyi,Bovidae,same ending
+Cephalophus rufilatus,1,Cephalophorus rufilatus,,Cephalophorus rufilatus,Bovidae,same ending
+Cephalophus spadix,1,Cephalophus spadix,,Cephalophus spadix,Bovidae,database
+Cephalophus sylvicultor,1,Cephalophus silvicultor,Cephalophus silvicultor,Cephalophus silvicultor,Bovidae,GBIF
+Ceratotherium simum,1,Ceratotherium simum,Ceratotherium simum,Ceratotherium simum,Rhinocerotidae,the tool
+Cercocebus albigena,2,Lophocebus albigena,,Lophocebus albigena,Cercopithecidae,GBIF
+Cercopithecus ascanius,1,Cercopithecus ascanius,,Cercopithecus ascanius,Cercopithecidae,database
+Cercopithecus mitis,3,Cercopithecus mitis,Cercopithecus mitis,Cercopithecus mitis,Cercopithecidae,the tool
+Cercopithecus mona,1,Cercopithecus mona,,Cercopithecus mona,Cercopithecidae,database
+Cercopithecus nictitans,2,Cercopithecus nictitans,,Cercopithecus nictitans,Cercopithecidae,database
+Cercopithecus petaurista,2,Cercopithecus petaurista,,Cercopithecus petaurista,Cercopithecidae,database
+Cervus elaphus,4,Cervus elaphus,Cervus elaphus,Cervus elaphus,Cervidae,the tool
+Cervus nippon,1,Cervus nippon,Cervus nippon,Cervus nippon,Cervidae,the tool
+Cheirogaleus major,1,Cheirogaleus major,,Cheirogaleus major,Cheirogaleidae,database
+Chironectes minimus,1,Chironectes minimus,,Chironectes minimus,Didelphidae,database
+Chiropotes chiropotes,2,Chiropotes chiropotes,,Chiropotes chiropotes,Pitheciidae,database
+Chlorocebus pygerythrus,1,Chlorocebus pygerythrus,Chlorocebus pygerythrus,Chlorocebus pygerythrus,Cercopithecidae,the tool
+Chlorocebus sabaeus,3,Chlorocebus sabaeus,,Chlorocebus sabaeus,Cercopithecidae,database
+Choeronycteris mexicana,1,Choeronycteris mexicana,,Choeronycteris mexicana,Phyllostomidae,database
+Choloepus didactylus,1,Choloepus didactylus,Choloepus didactylus,Choloepus didactylus,Choloepodidae,the tool
+Clethrionomys glareolus,1,Clethrionomys glareolus,Clethrionomys glareolus,Clethrionomys glareolus,Cricetidae,the tool
+Colobus polykomos,2,Colobus polykomos,,Colobus polykomos,Cercopithecidae,database
+Conepatus leuconotus,1,Conepatus leuconotus,Conepatus leuconotus,Conepatus leuconotus,Mephitidae,the tool
+Connochaetes gnou,1,Connochaetes gnou,Connochaetes gnou,Connochaetes gnou,Bovidae,the tool
+Connochaetes taurinus,3,Connochaetes taurinus,Connochaetes taurinus,Connochaetes taurinus,Bovidae,the tool
+Corynorhinus townsendii,2,Corynorhinus townsendii,,Corynorhinus townsendii,Vespertilionidae,database
+Cricetus cricetus,1,Cricetus cricetus,Cricetus cricetus,Cricetus cricetus,Cricetidae,the tool
+Crocidura leucodon,1,Crocidura leucodon,Crocidura leucodon,Crocidura leucodon,Soricidae,the tool
+Crocuta crocuta,3,Crocuta crocuta,Crocuta crocuta,Crocuta crocuta,Hyaenidae,the tool
+Cryptonanus unduaviensis,1,Cryptonanus unduaviensis,,Cryptonanus unduaviensis,Didelphidae,database
+Cuniculus paca,2,Cuniculus paca,Cuniculus paca,Cuniculus paca,Cuniculidae,the tool
+Cynomys ludovicianus,1,Cynomys ludovicianus,Cynomys ludovicianus,Cynomys ludovicianus,Sciuridae,the tool
+Dactylopsila trivirgata,1,Dactylopsila trivirgata,,Dactylopsila trivirgata,Petauridae,database
+Dama dama,2,Dama dama,Dama dama,Dama dama,Cervidae,the tool
+Damaliscus lunatus,2,Damaliscus lunatus,Damaliscus lunatus,Damaliscus lunatus,Bovidae,the tool
+Damaliscus pygargus,2,Damaliscus pygargus,Damaliscus pygargus,Damaliscus pygargus,Bovidae,the tool
+Dasyurus viverrinus,1,Dasyurus viverrinus,Dasyurus viverrinus,Dasyurus viverrinus,Dasyuridae,the tool
+Daubentonia madagascarensis,1,Daubentonia madagascariensis,,Daubentonia madagascariensis,Daubentoniidae,GBIF
+Delphinus delphis,1,Delphinus delphis,Delphinus delphis,Delphinus delphis,Delphinidae,the tool
+Dendrolagus inustus,1,Dendrolagus inustus,,Dendrolagus inustus,Macropodidae,database
+Desmodus rotundus,3,Desmodus rotundus,Desmodus rotundus,Desmodus rotundus,Phyllostomidae,the tool
+Didelphis marsupialis,2,Didelphis marsupialis,Didelphis marsupialis,Didelphis marsupialis,Didelphidae,the tool
+Didelphis virginiana,12,Didelphis virginiana,Didelphis virginiana,Didelphis virginiana,Didelphidae,the tool
+Dipodomys ordii,1,Dipodomys ordii,Dipodomys ordii,Dipodomys ordii,Heteromyidae,the tool
+Distoechurus pennatus,1,Distoechurus pennatus,,Distoechurus pennatus,Acrobatidae,database
+Dolichotis patagonum,1,Dolichotis patagonum,,Dolichotis patagonum,Caviidae,database
+Dorcatragus megalotis,1,Dorcatragus megalotis,,Dorcatragus megalotis,Bovidae,database
+Dromiciops gliroides,1,Dromiciops gliroides,,Dromiciops gliroides,Microbiotheriidae,database
+Dryomys nitedula,1,Dryomys nitedula,,Dryomys nitedula,Gliridae,database
+Dugong dugon,4,Dugong dugon,Dugong dugon,Dugong dugon,Dugongidae,the tool
+Echymipera kalubu,1,Echymipera kalubu,,Echymipera kalubu,Peramelidae,database
+Elaphodus michanus,1,Elaphodus cephalophus,,Elaphodus cephalophus,Cervidae,by hand
+Elephas maximus,1,Elephas maximus,Elephas maximus,Elephas maximus,Elephantidae,the tool
+Eliomys quercinus,1,Eliomys quercinus,Eliomys quercinus,Eliomys quercinus,Gliridae,the tool
+Enhydra lutris,4,Enhydra lutris,Enhydra lutris,Enhydra lutris,Mustelidae,the tool
+Eptesicus fuscus,3,Eptesicus fuscus,Eptesicus fuscus,Eptesicus fuscus,Vespertilionidae,the tool
+Equus asinus,1,Equus asinus,Equus asinus,Equus asinus,Equidae,the tool
+Equus caballus,15,Equus caballus,Equus caballus,Equus caballus,Equidae,the tool
+Equus grevyi,1,Equus grevyi,,Equus grevyi,Equidae,database
+Equus hemionus,1,Equus hemionus,,Equus hemionus,Equidae,database
+Erethizon dorsatum,4,Erethizon dorsatum,Erethizon dorsatum,Erethizon dorsatum,Erethizontidae,the tool
+Erinaceus europaeus,2,Erinaceus europaeus,Erinaceus europaeus,Erinaceus europaeus,Erinaceidae,the tool
+Erinaceus roumanicus,1,Erinaceus roumanicus,Erinaceus roumanicus,Erinaceus roumanicus,Erinaceidae,the tool
+Erythrocebus patas,3,Erythrocebus patas,,Erythrocebus patas,Cercopithecidae,database
+Eschrichtius robustus,1,Eschrichtius robustus,Eschrichtius robustus,Eschrichtius robustus,Balaenopteridae,the tool
+Eubalaena australis,1,Eubalaena australis,Eubalaena australis,Eubalaena australis,Balaenidae,the tool
+Euderma maculatum,1,Euderma maculatum,,Euderma maculatum,Vespertilionidae,database
+Eudorcas rufifrons,1,Eudorcas rufifrons,,Eudorcas rufifrons,Bovidae,database
+Eudorcas thomsonii,1,Eudorcas thomsonii,,Eudorcas thomsonii,Bovidae,database
+Eulemur fulvus,2,Eulemur fulvus,,Eulemur fulvus,Lemuridae,database
+Eumetopias jubatus,1,Eumetopias jubatus,Eumetopias jubatus,Eumetopias jubatus,Otariidae,the tool
+Euoticus elegantulus,2,Euoticus elegantulus,,Euoticus elegantulus,Galagidae,database
+Felis catus,25,Felis catus,Felis catus,Felis catus,Felidae,the tool
+Felis margarita,1,Felis margarita,,Felis margarita,Felidae,database
+Felis silvestris,2,Felis silvestris,Felis silvestris,Felis silvestris,Felidae,the tool
+Galago senegalensis,2,Galago senegalensis,,Galago senegalensis,Galagidae,database
+Galeopterus variegatus,1,Galeopterus variegatus,,Galeopterus variegatus,Cynocephalidae,database
+Gazella cuvieri,1,Gazella cuvieri,,Gazella cuvieri,Bovidae,database
+Gazella dorcas,2,Gazella dorcas,,Gazella dorcas,Bovidae,database
+Gazella gazella,3,Gazella gazella,,Gazella gazella,Bovidae,database
+Gazella granti,1,Nanger granti,,Nanger granti,Bovidae,GBIF
+Gazella leptoceros,1,Gazella leptoceros,,Gazella leptoceros,Bovidae,database
+Gazella spekei,2,Gazella spekei,,Gazella spekei,Bovidae,database
+Gazella subgutturosa,1,Gazella subgutturosa,,Gazella subgutturosa,Bovidae,database
+Gazella thomsonii,1,Eudorcas thomsonii,,Eudorcas thomsonii,Bovidae,GBIF
+Genetta genetta,2,Genetta genetta,Genetta genetta,Genetta genetta,Viverridae,the tool
+Giraffa camelopardalis,4,Giraffa camelopardalis,,Giraffa camelopardalis,Giraffidae,database
+Glis glis,1,Glis glis,Glis glis,Glis glis,Gliridae,the tool
+Globicephala macrorhynchus,1,Globicephala macrorhynchus,Globicephala macrorhynchus,Globicephala macrorhynchus,Delphinidae,the tool
+Globicephala melas,1,Globicephala melas,Globicephala melas,Globicephala melas,Delphinidae,the tool
+Glossophaga soricina,1,Glossophaga soricina,Glossophaga soricina,Glossophaga soricina,Phyllostomidae,the tool
+Gorilla beringei,19,Gorilla beringei,,Gorilla beringei,Hominidae,database
+Gorilla gorilla,68,Gorilla gorilla,,Gorilla gorilla,Hominidae,database
+Gracilanus agilis,1,Gracilinanus agilis,,Gracilinanus agilis,Didelphidae,GBIF
+Gracilinanus microtarsus,1,Gracilinanus microtarsus,,Gracilinanus microtarsus,Didelphidae,database
+Gulo gulo,5,Gulo gulo,Gulo gulo,Gulo gulo,Mustelidae,the tool
+Halichoerus grypus,4,Halichoerus grypus,Halichoerus grypus,Halichoerus grypus,Phocidae,the tool
+Hapalemur griseus,2,Hapalemur griseus,,Hapalemur griseus,Lemuridae,database
+Hemibelideus lemuroides,1,Hemibelideus lemuroides,,Hemibelideus lemuroides,Pseudocheiridae,database
+Hemitragus hylocrius,1,Nilgiritragus hylocrius,,Nilgiritragus hylocrius,Bovidae,same ending
+Hemitragus jemlahicus,1,Hemitragus jemlahicus,Hemitragus jemlahicus,Hemitragus jemlahicus,Bovidae,the tool
+Hippopotamus amphibius,2,Hippopotamus amphibius,Hippopotamus amphibius,Hippopotamus amphibius,Hippopotamidae,the tool
+Hippotragus equinus,1,Hippotragus equinus,,Hippotragus equinus,Bovidae,database
+Hippotragus niger,1,Hippotragus niger,,Hippotragus niger,Bovidae,database
+Hoolock hoolock,6,Hoolock hoolock,,Hoolock hoolock,Hylobatidae,database
+Hyaena hyaena,1,Hyaena hyaena,,Hyaena hyaena,Hyaenidae,database
+Hydrochoerus hydrochaeris,3,Hydrochoerus hydrochaeris,Hydrochoerus hydrochaeris,Hydrochoerus hydrochaeris,Caviidae,the tool
+Hydrurga leptonyx,2,Hydrurga leptonyx,Hydrurga leptonyx,Hydrurga leptonyx,Phocidae,the tool
+Hylobates agilis,18,Hylobates agilis,,Hylobates agilis,Hylobatidae,database
+Hylobates albibarbis,6,Hylobates albibarbis,,Hylobates albibarbis,Hylobatidae,database
+Hylobates klossii,12,Hylobates klossii,,Hylobates klossii,Hylobatidae,database
+Hylobates lar,45,Hylobates lar,,Hylobates lar,Hylobatidae,database
+Hylobates moloch,2,Hylobates moloch,,Hylobates moloch,Hylobatidae,database
+Hylobates muelleri,34,Hylobates muelleri,,Hylobates muelleri,Hylobatidae,database
+Hylobates pileatus,11,Hylobates pileatus,,Hylobates pileatus,Hylobatidae,database
+Hyperoodon ampullatus,1,Hyperoodon ampullatus,Hyperoodon ampullatus,Hyperoodon ampullatus,Ziphiidae,the tool
+Hypsignathus monstrosus,2,Hypsignathus monstrosus,,Hypsignathus monstrosus,Pteropodidae,database
+Hypsiprymnodon moschatus,1,Hypsiprymnodon moschatus,,Hypsiprymnodon moschatus,Hypsiprymnodontidae,database
+Indri indri,3,Indri indri,,Indri indri,Indriidae,database
+Isoodon obesulus,2,Isoodon obesulus,,Isoodon obesulus,Peramelidae,database
+Kobus ellipsiprymnus,1,Kobus ellipsiprymnus,Kobus ellipsiprymnus,Kobus ellipsiprymnus,Bovidae,the tool
+Kobus kob,1,Kobus kob,Kobus kob,Kobus kob,Bovidae,the tool
+Kobus leche,1,Kobus leche,,Kobus leche,Bovidae,database
+Kobus megaceros,1,Kobus megaceros,,Kobus megaceros,Bovidae,database
+Kobus vardonii,1,Kobus vardonii,,Kobus vardonii,Bovidae,database
+Kogia breviceps,2,Kogia breviceps,,Kogia breviceps,Kogiidae,database
+Kogia sima,1,Kogia sima,,Kogia sima,Kogiidae,database
+Lagenorhynchus albirostris,2,Lagenorhynchus albirostris,Lagenorhynchus albirostris,Lagenorhynchus albirostris,Delphinidae,the tool
+Lagothrix lagotricha,3,Lagothrix lagothricha,Lagothrix lagothricha,Lagothrix lagothricha,Atelidae,GBIF
+Lama glama,3,Lama glama,Lama glama,Lama glama,Camelidae,the tool
+Lasionycteris noctivagans,2,Lasionycteris noctivagans,,Lasionycteris noctivagans,Vespertilionidae,database
+Lasiurus cinereus,2,Lasiurus cinereus,,Lasiurus cinereus,Vespertilionidae,database
+Lasiurus ega,1,Lasiurus ega,Lasiurus ega,Lasiurus ega,Vespertilionidae,the tool
+Lemmiscus curtatus,1,Lemmiscus curtatus,Lemmiscus curtatus,Lemmiscus curtatus,Cricetidae,the tool
+Lemur catta,2,Lemur catta,,Lemur catta,Lemuridae,database
+Leontopithecus rosalia,2,Leontopithecus rosalia,,Leontopithecus rosalia,Callitrichidae,database
+Leopardus wiedii,1,Leopardus wiedii,Leopardus wiedii,Leopardus wiedii,Felidae,the tool
+Lepilemur mustelinus,3,Lepilemur mustelinus,,Lepilemur mustelinus,Lepilemuridae,database
+Leptonycteris curasoae,1,Leptonycteris curasoae,Leptonycteris curasoae,Leptonycteris curasoae,Phyllostomidae,the tool
+Lepus alleni,1,Lepus alleni,Lepus alleni,Lepus alleni,Leporidae,the tool
+Lepus americanus,1,Lepus americanus,Lepus americanus,Lepus americanus,Leporidae,the tool
+Lepus californicus,2,Lepus californicus,Lepus californicus,Lepus californicus,Leporidae,the tool
+Lepus capensis,1,Lepus capensis,Lepus capensis,Lepus capensis,Leporidae,the tool
+Lepus europaeus,1,Lepus europaeus,Lepus europaeus,Lepus europaeus,Leporidae,the tool
+Lepus timidus,1,Lepus timidus,Lepus timidus,Lepus timidus,Leporidae,the tool
+Lepus townsendii,1,Lepus townsendii,Lepus townsendii,Lepus townsendii,Leporidae,the tool
+Lestoros inca,1,Lestoros inca,,Lestoros inca,Caenolestidae,database
+Litocranius walleri,2,Litocranius walleri,,Litocranius walleri,Bovidae,database
+Lontra canadensis,5,Lontra canadensis,Lontra canadensis,Lontra canadensis,Mustelidae,the tool
+Lophocebus aterrimus,1,Lophocebus aterrimus,,Lophocebus aterrimus,Cercopithecidae,database
+Lophostoma silvicola,1,Lophostoma silvicola,Lophostoma silvicolum,Lophostoma silvicolum,Phyllostomidae,database
+Loris lydekkerianus,2,Loris lydekkerianus,,Loris lydekkerianus,Lorisidae,database
+Loxodonta cyclotis,1,Loxodonta cyclotis,,Loxodonta cyclotis,Elephantidae,database
+Lupulella mesomelas,1,Lupulella mesomelas,Lupulella mesomelas,Lupulella mesomelas,Canidae,the tool
+Lutra lutra,1,Lutra lutra,Lutra lutra,Lutra lutra,Mustelidae,the tool
+Lutriolina crassicaudatus,1,Lutreolina crassicaudata,,Lutreolina crassicaudata,Didelphidae,GBIF
+Lynx canadensis,2,Lynx canadensis,Lynx canadensis,Lynx canadensis,Felidae,the tool
+Lynx lynx,3,Lynx lynx,,Lynx lynx,Felidae,database
+Lynx rufus,15,Lynx rufus,Lynx rufus,Lynx rufus,Felidae,the tool
+Macaca arctoides,1,Macaca arctoides,,Macaca arctoides,Cercopithecidae,database
+Macaca assamensis,2,Macaca assamensis,,Macaca assamensis,Cercopithecidae,database
+Macaca cyclopis,2,Macaca cyclopis,Macaca cyclopis,Macaca cyclopis,Cercopithecidae,the tool
+Macaca fascicularis,5,Macaca fascicularis,Macaca fascicularis,Macaca fascicularis,Cercopithecidae,the tool
+Macaca mulatta,5,Macaca mulatta,,Macaca mulatta,Cercopithecidae,database
+Macaca nemestrina,7,Macaca nemestrina,,Macaca nemestrina,Cercopithecidae,database
+Macaca radiata,2,Macaca radiata,,Macaca radiata,Cercopithecidae,database
+Macaca sinica,2,Macaca sinica,,Macaca sinica,Cercopithecidae,database
+Macaca sylvanus,2,Macaca sylvanus,,Macaca sylvanus,Cercopithecidae,database
+Macaca thibetana,1,Macaca thibetana,,Macaca thibetana,Cercopithecidae,database
+Macropus rufus,1,Osphranter rufus,Osphranter rufus,Osphranter rufus,Macropodidae,same ending
+Macrotis lagotis,1,Macrotis lagotis,,Macrotis lagotis,Thylacomyidae,database
+Madoqua kirki,1,Madoqua kirkii,,Madoqua kirkii,Bovidae,GBIF
+Madoqua saltiana,1,Madoqua saltiana,,Madoqua saltiana,Bovidae,database
+Mandrillus leucophaeus,1,Mandrillus leucophaeus,,Mandrillus leucophaeus,Cercopithecidae,database
+Mandrillus sphinx,3,Mandrillus sphinx,,Mandrillus sphinx,Cercopithecidae,database
+Marmosa alstoni,1,Marmosa alstoni,,Marmosa alstoni,Didelphidae,database
+Marmosa demerarae,1,Marmosa demerarae,,Marmosa demerarae,Didelphidae,database
+Marmosa mexicana,1,Marmosa mexicana,,Marmosa mexicana,Didelphidae,database
+Marmosa murina,1,Marmosa murina,,Marmosa murina,Didelphidae,database
+Marmosa robinsoni,1,Marmosa robinsoni,,Marmosa robinsoni,Didelphidae,database
+Marmosa simonsi,1,Marmosa simonsi,,Marmosa simonsi,Didelphidae,database
+Marmosops incanus,1,Marmosops incanus,,Marmosops incanus,Didelphidae,database
+Marmosops noctivagus,1,Marmosops noctivagus,,Marmosops noctivagus,Didelphidae,database
+Marmota flaviventris,1,Marmota flaviventris,Marmota flaviventris,Marmota flaviventris,Sciuridae,the tool
+Marmota monax,1,Marmota monax,Marmota monax,Marmota monax,Sciuridae,the tool
+Martes americana,4,Martes americana,Martes americana,Martes americana,Mustelidae,the tool
+Martes caurina,1,Martes caurina,Martes caurina,Martes caurina,Mustelidae,the tool
+Martes foina,3,Martes foina,Martes foina,Martes foina,Mustelidae,the tool
+Martes martes,2,Martes martes,Martes martes,Martes martes,Mustelidae,the tool
+Meles meles,6,Meles meles,Meles meles,Meles meles,Mustelidae,the tool
+Mellivora capensis,1,Mellivora capensis,Mellivora capensis,Mellivora capensis,Mustelidae,the tool
+Mephitis mephitis,6,Mephitis mephitis,Mephitis mephitis,Mephitis mephitis,Mephitidae,the tool
+Mesoplodon densirostris,1,Mesoplodon densirostris,,Mesoplodon densirostris,Ziphiidae,database
+Microcebus murinus,2,Microcebus murinus,,Microcebus murinus,Cheirogaleidae,database
+Micromys minutus,1,Micromys minutus,,Micromys minutus,Muridae,database
+Microtus agrestis,1,Microtus agrestis,Microtus agrestis,Microtus agrestis,Cricetidae,the tool
+Microtus arvalis,1,Microtus arvalis,Microtus arvalis,Microtus arvalis,Cricetidae,the tool
+Microtus montanus,1,Microtus montanus,Microtus montanus,Microtus montanus,Cricetidae,the tool
+Microtus subterraneus,1,Microtus subterraneus,Microtus subterraneus,Microtus subterraneus,Cricetidae,the tool
+Microtus tatricus,1,Microtus tatricus,,Microtus tatricus,Cricetidae,database
+Miopithecus ogouensis,4,Miopithecus ogouensis,,Miopithecus ogouensis,Cercopithecidae,database
+Mirounga leonina,3,Mirounga leonina,Mirounga leonina,Mirounga leonina,Phocidae,the tool
+Mirza zaza,1,Mirza zaza,,Mirza zaza,Cheirogaleidae,database
+Monachus monachus,2,Monachus monachus,,Monachus monachus,Phocidae,database
+Monodelphis brevicaudata,1,Monodelphis brevicaudata,,Monodelphis brevicaudata,Didelphidae,database
+Monodelphis domestica,1,Monodelphis domestica,,Monodelphis domestica,Didelphidae,database
+Mus musculus,2,Mus musculus,Mus musculus,Mus musculus,Muridae,the tool
+Muscardinus avellanarius,1,Muscardinus avellanarius,,Muscardinus avellanarius,Gliridae,database
+Mustela erminea,2,Mustela erminea,Mustela erminea,Mustela erminea,Mustelidae,the tool
+Mustela eversmanii,1,Mustela eversmanii,Mustela eversmanni,Mustela eversmanni,Mustelidae,database
+Mustela itatsi,1,Mustela itatsi,,Mustela itatsi,Mustelidae,database
+Mustela nigripes,1,Mustela nigripes,Mustela nigripes,Mustela nigripes,Mustelidae,the tool
+Mustela nivalis,3,Mustela nivalis,Mustela nivalis,Mustela nivalis,Mustelidae,the tool
+Mustela putorius,2,Mustela putorius,Mustela putorius,Mustela putorius,Mustelidae,the tool
+Myocastor coypus,4,Myocastor coypus,Myocastor coypus,Myocastor coypus,Echimyidae,the tool
+Myotis bechsteinii,1,Myotis bechsteinii,Myotis bechsteinii,Myotis bechsteinii,Vespertilionidae,the tool
+Myotis brandtii,1,Myotis brandtii,Myotis brandtii,Myotis brandtii,Vespertilionidae,the tool
+Myotis dasycneme,1,Myotis dasycneme,Myotis dasycneme,Myotis dasycneme,Vespertilionidae,the tool
+Myotis daubentonii,1,Myotis daubentonii,Myotis daubentonii,Myotis daubentonii,Vespertilionidae,the tool
+Myotis evotis,1,Myotis evotis,,Myotis evotis,Vespertilionidae,database
+Myotis leibii,1,Myotis leibii,,Myotis leibii,Vespertilionidae,database
+Myotis lucifugus,2,Myotis lucifugus,Myotis lucifugus,Myotis lucifugus,Vespertilionidae,the tool
+Myotis myotis,1,Myotis myotis,Myotis myotis,Myotis myotis,Vespertilionidae,the tool
+Myotis nattereri,1,Myotis nattereri,Myotis nattereri,Myotis nattereri,Vespertilionidae,the tool
+Myotis thysanodes,1,Myotis thysanodes,,Myotis thysanodes,Vespertilionidae,database
+Myotis volans,1,Myotis volans,,Myotis volans,Vespertilionidae,database
+Myrmecobius fasciatus,2,Myrmecobius fasciatus,,Myrmecobius fasciatus,Myrmecobiidae,database
+Myrmecophaga tridactyla,1,Myrmecophaga tridactyla,,Myrmecophaga tridactyla,Myrmecophagidae,database
+Naemorahedus sumatraensis,1,Capricornis sumatraensis,,Capricornis sumatraensis,Bovidae,GBIF
+Naemorhaedus goral,1,Naemorhedus goral,,Naemorhedus goral,Bovidae,GBIF
+Nanger dama,2,Nanger dama,,Nanger dama,Bovidae,database
+Nanger soemmeringi,1,Nanger soemmerringii,,Nanger soemmerringii,Bovidae,GBIF
+Nasalis larvatus,3,Nasalis larvatus,,Nasalis larvatus,Cercopithecidae,database
+Nasua nasua,2,Nasua nasua,Nasua nasua,Nasua nasua,Procyonidae,the tool
+Neofelis nebulosa,1,Neofelis nebulosa,,Neofelis nebulosa,Felidae,database
+Neogale vison,3,Neogale vison,Neogale vison,Neogale vison,Mustelidae,the tool
+Neomys anomalus,1,Neomys anomalus,,Neomys anomalus,Soricidae,database
+Neomys fodiens,1,Neomys fodiens,Neomys fodiens,Neomys fodiens,Soricidae,the tool
+Neotoma cinerea,1,Neotoma cinerea,Neotoma cinerea,Neotoma cinerea,Cricetidae,the tool
+Neotragus batesi,1,Nesotragus batesi,,Nesotragus batesi,Bovidae,same ending
+Neotragus moschatus,1,Nesotragus moschatus,Nesotragus moschatus,Nesotragus moschatus,Bovidae,by hand
+Nesotragus moschatus,1,Nesotragus moschatus,Nesotragus moschatus,Nesotragus moschatus,Bovidae,the tool
+Noctilio leporinus,1,Noctilio leporinus,Noctilio leporinus,Noctilio leporinus,Noctilionidae,the tool
+Nomascus concolor,6,Nomascus concolor,,Nomascus concolor,Hylobatidae,database
+Nomascus gabriellae,2,Nomascus gabriellae,,Nomascus gabriellae,Hylobatidae,database
+Nomascus leucogenys,5,Nomascus leucogenys,,Nomascus leucogenys,Hylobatidae,database
+Notoryctes caurinus,2,Notoryctes caurinus,,Notoryctes caurinus,Notoryctidae,database
+Nyctalus lasiopterus,1,Nyctalus lasiopterus,,Nyctalus lasiopterus,Vespertilionidae,database
+Nyctalus leisleri,1,Nyctalus leisleri,,Nyctalus leisleri,Vespertilionidae,database
+Nyctalus noctula,1,Nyctalus noctula,Nyctalus noctula,Nyctalus noctula,Vespertilionidae,the tool
+Nyctereutes procyonoides,2,Nyctereutes procyonoides,Nyctereutes procyonoides,Nyctereutes procyonoides,Canidae,the tool
+Nycticebus coucang,6,Nycticebus coucang,,Nycticebus coucang,Lorisidae,database
+Nycticebus menagensis,1,Nycticebus menagensis,,Nycticebus menagensis,Lorisidae,database
+Nyctinomops macrotis,1,Nyctinomops macrotis,Nyctinomops macrotis,Nyctinomops macrotis,Molossidae,the tool
+Ochotona collaris,1,Ochotona collaris,,Ochotona collaris,Ochotonidae,database
+Ochotona princeps,1,Ochotona princeps,,Ochotona princeps,Ochotonidae,database
+Odobenus rosmarus,5,Odobenus rosmarus,Odobenus rosmarus,Odobenus rosmarus,Odobenidae,the tool
+Odocoileus hemionus,6,Odocoileus hemionus,Odocoileus hemionus,Odocoileus hemionus,Cervidae,the tool
+Odocoileus virginianus,9,Odocoileus virginianus,Odocoileus virginianus,Odocoileus virginianus,Cervidae,the tool
+Ondatra zibethicus,8,Ondatra zibethicus,Ondatra zibethicus,Ondatra zibethicus,Cricetidae,the tool
+Onychomys leucogaster,1,Onychomys leucogaster,,Onychomys leucogaster,Cricetidae,database
+Oreamnos americanus,2,Oreamnos americanus,Oreamnos americanus,Oreamnos americanus,Bovidae,the tool
+Oreotragus oreotragus,2,Oreotragus oreotragus,Oreotragus oreotragus,Oreotragus oreotragus,Bovidae,the tool
+Ornithorhynchus anatinus,1,Ornithorhynchus anatinus,Ornithorhynchus anatinus,Ornithorhynchus anatinus,Ornithorhynchidae,the tool
+Oryctolagus cuniculus,5,Oryctolagus cuniculus,Oryctolagus cuniculus,Oryctolagus cuniculus,Leporidae,the tool
+Oryx beisa,1,Oryx beisa,,Oryx beisa,Bovidae,database
+Oryx gazella,1,Oryx gazella,Oryx gazella,Oryx gazella,Bovidae,the tool
+Oryx leucoryx,1,Oryx leucoryx,Oryx leucoryx,Oryx leucoryx,Bovidae,the tool
+Otolemur crassicaudatus,2,Otolemur crassicaudatus,Otolemur crassicaudatus,Otolemur crassicaudatus,Galagidae,the tool
+Ourebia ourebi,2,Ourebia ourebi,,Ourebia ourebi,Bovidae,database
+Ovibos moschatus,3,Ovibos moschatus,Ovibos moschatus,Ovibos moschatus,Bovidae,the tool
+Ovis aries,17,Ovis aries,Ovis aries,Ovis aries,Bovidae,the tool
+Ovis canadensis,1,Ovis canadensis,Ovis canadensis,Ovis canadensis,Bovidae,the tool
+Pagophilus groenlandicus,3,Pagophilus groenlandicus,Pagophilus groenlandicus,Pagophilus groenlandicus,Phocidae,the tool
+Pan paniscus,1,Pan paniscus,,Pan paniscus,Hominidae,database
+Pan troglodytes,42,Pan troglodytes,,Pan troglodytes,Hominidae,database
+Panthera leo,9,Panthera leo,Panthera leo,Panthera leo,Felidae,the tool
+Panthera onca,1,Panthera onca,Panthera onca,Panthera onca,Felidae,the tool
+Panthera pardus,7,Panthera pardus,Panthera pardus,Panthera pardus,Felidae,the tool
+Panthera tigris,2,Panthera tigris,,Panthera tigris,Felidae,database
+Panthera uncia,1,Panthera uncia,Panthera uncia,Panthera uncia,Felidae,the tool
+Pantholops hodgsonii,1,Pantholops hodgsonii,,Pantholops hodgsonii,Bovidae,database
+Papio anubis,1,Papio anubis,Papio anubis,Papio anubis,Cercopithecidae,the tool
+Papio hamadryas,4,Papio hamadryas,,Papio hamadryas,Cercopithecidae,database
+Papio papio,4,Papio papio,Papio papio,Papio papio,Cercopithecidae,the tool
+Papio ursinus,1,Papio ursinus,Papio ursinus,Papio ursinus,Cercopithecidae,the tool
+Parahyaena brunnea,1,Parahyaena brunnea,Parahyaena brunnea,Parahyaena brunnea,Hyaenidae,the tool
+Pekania pennanti,1,Pekania pennanti,Pekania pennanti,Pekania pennanti,Mustelidae,the tool
+Pelea capreolus,1,Pelea capreolus,,Pelea capreolus,Bovidae,database
+Peponocephala electra,2,Peponocephala electra,,Peponocephala electra,Delphinidae,database
+Perameles nasuta,1,Perameles nasuta,Perameles nasuta,Perameles nasuta,Peramelidae,the tool
+Perimyotis subflavus,2,Perimyotis subflavus,,Perimyotis subflavus,Vespertilionidae,database
+Perodicticus edwardsi,2,Perodicticus edwardsi,,Perodicticus edwardsi,Lorisidae,database
+Perodicticus potto,5,Perodicticus potto,,Perodicticus potto,Lorisidae,database
+Perognathus fasciatus,1,Perognathus fasciatus,,Perognathus fasciatus,Heteromyidae,database
+Petauroides volans,1,Petauroides volans,Petauroides volans,Petauroides volans,Pseudocheiridae,the tool
+Petaurus australis,1,Petaurus australis,,Petaurus australis,Petauridae,database
+Petaurus breviceps,1,Petaurus breviceps,,Petaurus breviceps,Petauridae,database
+Petrogale xanthopus,1,Petrogale xanthopus,,Petrogale xanthopus,Macropodidae,database
+Phacochoerus africanus,4,Phacochoerus africanus,Phacochoerus africanus,Phacochoerus africanus,Suidae,the tool
+Phalanger mimicus,1,Phalanger mimicus,,Phalanger mimicus,Phalangeridae,database
+Phalanger vestitus,1,Phalanger vestitus,,Phalanger vestitus,Phalangeridae,database
+Phascogale tapoatafa,1,Phascogale tapoatafa,Phascogale tapoatafa,Phascogale tapoatafa,Dasyuridae,the tool
+Phascolarctos cinereus,1,Phascolarctos cinereus,Phascolarctos cinereus,Phascolarctos cinereus,Phascolarctidae,the tool
+Philander andersoni,1,Philander andersoni,,Philander andersoni,Didelphidae,database
+Philander opossum,1,Philander opossum,,Philander opossum,Didelphidae,database
+Philantomba maxwellii,1,Philantomba maxwellii,Philantomba maxwellii,Philantomba maxwellii,Bovidae,the tool
+Philantomba monticola,1,Philantomba monticola,Philantomba monticola,Philantomba monticola,Bovidae,the tool
+Phoca vitulina,4,Phoca vitulina,Phoca vitulina,Phoca vitulina,Phocidae,the tool
+Phocoena phocoena,1,Phocoena phocoena,Phocoena phocoena,Phocoena phocoena,Phocoenidae,the tool
+Phyllostomus hastatus,1,Phyllostomus hastatus,Phyllostomus hastatus,Phyllostomus hastatus,Phyllostomidae,the tool
+Physeter macrocephalus,1,Physeter macrocephalus,Physeter macrocephalus,Physeter macrocephalus,Physeteridae,the tool
+Piliocolobus badius,1,Piliocolobus badius,,Piliocolobus badius,Cercopithecidae,database
+Piliocolobus temminckii,1,Piliocolobus badius,,Piliocolobus badius,Cercopithecidae,GBIF
+Pipistrellus nathusii,1,Pipistrellus nathusii,,Pipistrellus nathusii,Vespertilionidae,database
+Pipistrellus pipistrellus,1,Pipistrellus pipistrellus,Pipistrellus pipistrellus,Pipistrellus pipistrellus,Vespertilionidae,the tool
+Pipistrellus pygmaeus,1,Pipistrellus pygmaeus,,Pipistrellus pygmaeus,Vespertilionidae,database
+Pithecia pithecia,2,Pithecia pithecia,,Pithecia pithecia,Pitheciidae,database
+Plagiodontia aedium,1,Plagiodontia aedium,,Plagiodontia aedium,Echimyidae,database
+Planigale ingrami,1,Planigale ingrami,,Planigale ingrami,Dasyuridae,database
+Plecotus auritus,1,Plecotus auritus,Plecotus auritus,Plecotus auritus,Vespertilionidae,the tool
+Plecotus austriacus,1,Plecotus austriacus,Plecotus austriacus,Plecotus austriacus,Vespertilionidae,the tool
+Pongo abelii,17,Pongo abelii,,Pongo abelii,Hominidae,database
+Pongo pygmaeus,69,Pongo pygmaeus,,Pongo pygmaeus,Hominidae,database
+Potorous tridactylus,1,Potorous tridactylus,,Potorous tridactylus,Potoroidae,database
+Presbytis femoralis,1,Presbytis femoralis,,Presbytis femoralis,Cercopithecidae,database
+Presbytis potenziani,2,Presbytis potenziani,,Presbytis potenziani,Cercopithecidae,database
+Presbytis rubicunda,3,Presbytis rubicunda,,Presbytis rubicunda,Cercopithecidae,database
+Procapra gutturosa,1,Procapra gutturosa,Procapra gutturosa,Procapra gutturosa,Bovidae,the tool
+Procavia capensis,2,Procavia capensis,Procavia capensis,Procavia capensis,Procaviidae,the tool
+Procolobus badius,2,Piliocolobus badius,,Piliocolobus badius,Cercopithecidae,GBIF
+Procolobus verus,1,Procolobus verus,,Procolobus verus,Cercopithecidae,database
+Procyon lotor,18,Procyon lotor,Procyon lotor,Procyon lotor,Procyonidae,the tool
+Propithecus deckenii,1,Propithecus deckenii,,Propithecus deckenii,Indriidae,database
+Propithecus diadema,2,Propithecus diadema,,Propithecus diadema,Indriidae,database
+Pseudocheirus peregrinus,2,Pseudocheirus peregrinus,Pseudocheirus peregrinus,Pseudocheirus peregrinus,Pseudocheiridae,the tool
+Pteropus lylei,1,Pteropus lylei,,Pteropus lylei,Pteropodidae,database
+Pteropus vampyrus,1,Pteropus vampyrus,,Pteropus vampyrus,Pteropodidae,database
+Puma concolor,10,Puma concolor,Puma concolor,Puma concolor,Felidae,the tool
+Pusa hispida,2,Pusa hispida,Pusa hispida,Pusa hispida,Phocidae,the tool
+Pygathrix nigriceps,2,Pygathrix nigripes,,Pygathrix nigripes,Cercopithecidae,GBIF
+Pygathrix sanctorum,1,Trachypithecus obscurus,,Trachypithecus obscurus,Cercopithecidae,by hand
+Rangifer tarandus,1,Rangifer tarandus,Rangifer tarandus,Rangifer tarandus,Cervidae,the tool
+Raphicerus campestris,1,Raphicerus campestris,Raphicerus campestris,Raphicerus campestris,Bovidae,the tool
+Rattus norvegicus,2,Rattus norvegicus,Rattus norvegicus,Rattus norvegicus,Muridae,the tool
+Redunca arundinum,1,Redunca arundinum,Redunca arundinum,Redunca arundinum,Bovidae,the tool
+Redunca fulvorufula,1,Redunca fulvorufula,,Redunca fulvorufula,Bovidae,database
+Redunca redunca,2,Redunca redunca,,Redunca redunca,Bovidae,database
+Rhinoceros unicornis,1,Rhinoceros unicornis,,Rhinoceros unicornis,Rhinocerotidae,database
+Rhinolophus euryale,1,Rhinolophus euryale,Rhinolophus euryale,Rhinolophus euryale,Rhinolophidae,the tool
+Rhinolophus ferrumequinum,1,Rhinolophus ferrumequinum,Rhinolophus ferrumequinum,Rhinolophus ferrumequinum,Rhinolophidae,the tool
+Rhinolophus hipposideros,1,Rhinolophus hipposideros,Rhinolophus hipposideros,Rhinolophus hipposideros,Rhinolophidae,the tool
+Rhinolophus landeri,1,Rhinolophus landeri,Rhinolophus landeri,Rhinolophus landeri,Rhinolophidae,the tool
+Rhinopithecus roxellana,3,Rhinopithecus roxellana,,Rhinopithecus roxellana,Cercopithecidae,database
+Rhyncolestes raphanurus,1,Rhyncholestes raphanurus,,Rhyncholestes raphanurus,Caenolestidae,GBIF
+Rupicapra pyrenaica,1,Rupicapra pyrenaica,Rupicapra pyrenaica,Rupicapra pyrenaica,Bovidae,the tool
+Rupicapra rupicapra,4,Rupicapra rupicapra,Rupicapra rupicapra,Rupicapra rupicapra,Bovidae,the tool
+Saccopteryx bilineata,1,Saccopteryx bilineata,Saccopteryx bilineata,Saccopteryx bilineata,Emballonuridae,the tool
+Saguinus fuscicollis,2,Saguinus fuscicollis,,Saguinus fuscicollis,Callitrichidae,database
+Saiga tatarcia,1,Saiga tatarica,Saiga tatarica,Saiga tatarica,Bovidae,GBIF
+Saiga tatarica,1,Saiga tatarica,Saiga tatarica,Saiga tatarica,Bovidae,the tool
+Saimiri sciureus,2,Saimiri sciureus,,Saimiri sciureus,Cebidae,database
+Sapajus apella,1,Sapajus apella,Sapajus apella,Sapajus apella,Cebidae,the tool
+Sarcophilus harrisii,3,Sarcophilus harrisii,Sarcophilus harrisii,Sarcophilus harrisii,Dasyuridae,the tool
+Scalopus aquaticus,1,Scalopus aquaticus,Scalopus aquaticus,Scalopus aquaticus,Talpidae,the tool
+Sciurus carolinensis,1,Sciurus carolinensis,Sciurus carolinensis,Sciurus carolinensis,Sciuridae,the tool
+Sciurus griseus,1,Sciurus griseus,Sciurus griseus,Sciurus griseus,Sciuridae,the tool
+Sciurus niger,1,Sciurus niger,Sciurus niger,Sciurus niger,Sciuridae,the tool
+Sciurus vulgaris,168,Sciurus vulgaris,Sciurus vulgaris,Sciurus vulgaris,Sciuridae,the tool
+Semnopithecus entellus,1,Semnopithecus entellus,,Semnopithecus entellus,Cercopithecidae,database
+Semnopithecus priam,1,Semnopithecus priam,,Semnopithecus priam,Cercopithecidae,database
+Semnopithecus schistaceus,3,Semnopithecus schistaceus,Semnopithecus schistaceus,Semnopithecus schistaceus,Cercopithecidae,the tool
+Simias concolor,1,Simias concolor,,Simias concolor,Cercopithecidae,database
+Sminthopsis murina,1,Sminthopsis murina,,Sminthopsis murina,Dasyuridae,database
+Sorex araneus,1,Sorex araneus,Sorex araneus,Sorex araneus,Soricidae,the tool
+Sorex caecutiens,1,Sorex caecutiens,,Sorex caecutiens,Soricidae,database
+Sorex cinereus,1,Sorex cinereus,,Sorex cinereus,Soricidae,database
+Sorex palustris,1,Sorex palustris,,Sorex palustris,Soricidae,database
+Sorex vagrans,1,Sorex vagrans,Sorex vagrans,Sorex vagrans,Soricidae,the tool
+Sousa teuszii,1,Sousa teuszii,,Sousa teuszii,Delphinidae,database
+Spermophilus suslicus,1,Spermophilus suslicus,,Spermophilus suslicus,Sciuridae,database
+Sphaeronycteris toxophyllum,1,Sphaeronycteris toxophyllum,Sphaeronycteris toxophyllum,Sphaeronycteris toxophyllum,Phyllostomidae,the tool
+Spilogale gracilis,1,Spilogale gracilis,Spilogale gracilis,Spilogale gracilis,Mephitidae,the tool
+Stenella coeruleoalba,2,Stenella coeruleoalba,,Stenella coeruleoalba,Delphinidae,database
+Steno bredanensis,1,Steno bredanensis,,Steno bredanensis,Delphinidae,database
+Suricata suricatta,4,Suricata suricatta,Suricata suricatta,Suricata suricatta,Herpestidae,the tool
+Sus domesticus,6,Sus scrofa,Sus scrofa,Sus scrofa,Suidae,by hand
+Sus scrofa,3,Sus scrofa,Sus scrofa,Sus scrofa,Suidae,the tool
+Sylvicapra grimmia,1,Sylvicapra grimmia,Sylvicapra grimmia,Sylvicapra grimmia,Bovidae,the tool
+Sylvilagus audubonii,2,Sylvilagus audubonii,Sylvilagus audubonii,Sylvilagus audubonii,Leporidae,the tool
+Sylvilagus floridanus,1,Sylvilagus floridanus,Sylvilagus floridanus,Sylvilagus floridanus,Leporidae,the tool
+Sylvilagus nuttallii,1,Sylvilagus nuttallii,Sylvilagus nuttallii,Sylvilagus nuttallii,Leporidae,the tool
+Symphalangus syndactylus,13,Symphalangus syndactylus,,Symphalangus syndactylus,Hylobatidae,database
+Syncerus caffer,11,Syncerus caffer,Syncerus caffer,Syncerus caffer,Bovidae,the tool
+Tadarida brasiliensis,1,Tadarida brasiliensis,Tadarida brasiliensis,Tadarida brasiliensis,Molossidae,the tool
+Talpa europaea,2,Talpa europaea,Talpa europaea,Talpa europaea,Talpidae,the tool
+Tamias striatus,1,Tamias striatus,Tamias striatus,Tamias striatus,Sciuridae,the tool
+Tamiasciurus hudsonicus,1,Tamiasciurus hudsonicus,Tamiasciurus hudsonicus,Tamiasciurus hudsonicus,Sciuridae,the tool
+Tapirus terrestris,1,Tapirus terrestris,Tapirus terrestris,Tapirus terrestris,Tapiridae,the tool
+Tarsipes rostratus,1,Tarsipes rostratus,,Tarsipes rostratus,Tarsipedidae,database
+Tarsius tarsius,2,Tarsius tarsier,,Tarsius tarsier,Tarsiidae,same ending
+Taurotragus derbianus,1,Tragelaphus derbianus,,Tragelaphus derbianus,Bovidae,same ending
+Taurotragus oryx,2,Tragelaphus oryx,Tragelaphus oryx,Tragelaphus oryx,Bovidae,same ending
+Taxidea taxus,3,Taxidea taxus,Taxidea taxus,Taxidea taxus,Mustelidae,the tool
+Tetracerus quadricornis,1,Tetracerus quadricornis,,Tetracerus quadricornis,Bovidae,database
+Theropithecus gelada,2,Theropithecus gelada,,Theropithecus gelada,Cercopithecidae,database
+Thomomys clusius,1,Thomomys clusius,,Thomomys clusius,Geomyidae,database
+Thomomys talpoides,1,Thomomys talpoides,Thomomys talpoides,Thomomys talpoides,Geomyidae,the tool
+Thylamys elegans,1,Thylamys elegans,,Thylamys elegans,Didelphidae,database
+Thylamys pallidior,1,Thylamys pallidior,,Thylamys pallidior,Didelphidae,database
+Thylogale stigmatica,1,Thylogale stigmatica,Thylogale stigmatica,Thylogale stigmatica,Macropodidae,the tool
+Trachypithecus cristatus,7,Trachypithecus cristatus,,Trachypithecus cristatus,Cercopithecidae,database
+Trachypithecus francoisi,1,Trachypithecus francoisi,,Trachypithecus francoisi,Cercopithecidae,database
+Trachypithecus phayrei,1,Trachypithecus phayrei,,Trachypithecus phayrei,Cercopithecidae,database
+Trachypithecus shortridgei,1,Trachypithecus shortridgei,,Trachypithecus shortridgei,Cercopithecidae,database
+Tragelaphus angasii,1,Tragelaphus angasii,,Tragelaphus angasii,Bovidae,database
+Tragelaphus eurycerus,1,Tragelaphus eurycerus,,Tragelaphus eurycerus,Bovidae,database
+Tragelaphus imberbis,1,Tragelaphus imberbis,,Tragelaphus imberbis,Bovidae,database
+Tragelaphus scriptus,1,Tragelaphus scriptus,,Tragelaphus scriptus,Bovidae,database
+Tragelaphus spekii,1,Tragelaphus spekii,,Tragelaphus spekii,Bovidae,database
+Tremarctos ornatus,1,Tremarctos ornatus,,Tremarctos ornatus,Ursidae,database
+Trichechus manatus,1,Trichechus manatus,Trichechus manatus,Trichechus manatus,Trichechidae,the tool
+Trichechus senegalensis,1,Trichechus senegalensis,,Trichechus senegalensis,Trichechidae,database
+Trichosurus vulpecula,1,Trichosurus vulpecula,Trichosurus vulpecula,Trichosurus vulpecula,Phalangeridae,the tool
+Tupaia glis,1,Tupaia glis,,Tupaia glis,Tupaiidae,database
+Tursiops truncatus,1,Tursiops truncatus,Tursiops truncatus,Tursiops truncatus,Delphinidae,the tool
+Urocitellus elegans,1,Urocitellus elegans,Urocitellus elegans,Urocitellus elegans,Sciuridae,the tool
+Urocyon cinereoargenteus,8,Urocyon cinereoargenteus,Urocyon cinereoargenteus,Urocyon cinereoargenteus,Canidae,the tool
+Urocyon littoralis,1,Urocyon littoralis,Urocyon littoralis,Urocyon littoralis,Canidae,the tool
+Ursus americanus,10,Ursus americanus,Ursus americanus,Ursus americanus,Ursidae,the tool
+Ursus arctos,11,Ursus arctos,Ursus arctos,Ursus arctos,Ursidae,the tool
+Ursus maritimus,4,Ursus maritimus,Ursus maritimus,Ursus maritimus,Ursidae,the tool
+Ursus thibetanus,1,Ursus thibetanus,,Ursus thibetanus,Ursidae,database
+Vampyrum spectrum,1,Vampyrum spectrum,Vampyrum spectrum,Vampyrum spectrum,Phyllostomidae,the tool
+Varecia variegata,3,Varecia variegata,,Varecia variegata,Lemuridae,database
+Vespertilio murinus,1,Vespertilio murinus,,Vespertilio murinus,Vespertilionidae,database
+Vombatus ursinus,2,Vombatus ursinus,Vombatus ursinus,Vombatus ursinus,Vombatidae,the tool
+Vulpes lagopus,2,Vulpes lagopus,Vulpes lagopus,Vulpes lagopus,Canidae,the tool
+Vulpes macrotis,1,Vulpes macrotis,Vulpes macrotis,Vulpes macrotis,Canidae,the tool
+Vulpes velox,2,Vulpes velox,Vulpes velox,Vulpes velox,Canidae,the tool
+Vulpes vulpes,20,Vulpes vulpes,Vulpes vulpes,Vulpes vulpes,Canidae,the tool
+Zalophus californianus,5,Zalophus californianus,Zalophus californianus,Zalophus californianus,Otariidae,the tool
+Ziphius cavirostris,1,Ziphius cavirostris,Ziphius cavirostris,Ziphius cavirostris,Ziphiidae,the tool
