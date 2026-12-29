@@ -352,3 +352,5 @@ The downloader hands over what it has and then asks once every two hours. 331 mo
 - Zenodo holds about 25 single mammal skulls. Most say that they were copied from Sketchfab, and a few come from the zoology museum in Dundee, which shows its scans on Sketchfab as well.
 
 **The test of hidden names grows with the scans,** before any scan was described. The same rule now gives 95 species and 2,647 finds. The unseen finds of new names grow by 30 records of 14 species to 63 of 37, picked by eye in the same way from 59 further records and locked in datasets/unseen-names-v2.sha256. A fifth of them is 13.
+
+**The dropped Smithsonian skulls are back, 04:30.** 21 skulls of 20 species, 1,008 pictures. 96 at random show the right thing in all. Only one orangutan is still missing, since its file is packed in a way the renderer cannot open, and seven others of its species are there.
