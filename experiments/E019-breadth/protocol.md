@@ -325,3 +325,5 @@ Fingerprint in datasets/unseen-names-v1.sha256. 33 records are few, so a share o
 
 **The hidden names, laid out before anything was described.** 88 species have a good scan and at least three development finds, 2,609 in all. A quarter of them at a time loses its photographs in five ways: nothing teaches it, scans on the grounds of finds, the same counted as finds, its museum photographs alone, and museum photographs with scans.
 Cost to the others is measured against the arm where nothing teaches the hidden quarter.
+
+**The unseen skulls are cut out, 29 December, 01:10.** The box around the large model's outline holds the skull on all 49 photographs. In ten the small model saw another place, twice around a hand and an arm and once around two long bones, and both places are kept as the tool does it.
