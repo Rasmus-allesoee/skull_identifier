@@ -470,3 +470,9 @@ Both spellings are asked for now, which makes 20,549 pictures of 1,470 names. Fo
 instead of 4.5 and takes 0.8 GB instead of 1.4. Its vectors point the same way to 0.99, while two skulls lie at 0.7 or less. Whether that costs names is not known. *light-grey* and *light-free-a* describe the development finds with eight bits on free processors, and the layers learned from full vectors name them.
 
 - Rule, written before any find was described: the light encoders ship when the pair names at most half a point fewer of the described finds with the place, and no more than half a point fewer northern ones without it. Only then is a small model still worth training for processors that cannot count this way.
+
+**The outlines of January were rehearsed, and the plan was wrong by half, 29 December, 18:45.** 29,703 photographs lack an outline, not 15,000. Seven thousand of them are raccoons and three thousand white-tailed deer. Without outlines the training would show a raccoon nearly always on its own ground and a marten mostly on a strange one, so a strange ground would speak against raccoons.
+So names outside the north now teach with at most 500 finds each, one of every finder before anyone's second, and every teacher gets an outline. That leaves 31,762 teachers instead of 42,510. Every find of a northern name stays. The rule and both runs are otherwise as written.
+Of 64 outlines in the rehearsal 63 show the skull. One shows a folding rule and no skull, and is believed. The tool uses the same outline model alone, so the encoder meets such cases there too. The bad ones with a boot, a hand and a ruler were not believed.
+
+**Eight bits, first numbers.** On a Kaggle processor without the special instructions the light vectors point the same way to 0.988 with a scale for each column and 0.985 with one for each matrix. The finds are being described with the first.

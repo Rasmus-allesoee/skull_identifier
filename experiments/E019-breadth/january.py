@@ -2,7 +2,8 @@
 
 E018's table, the finds it left out, the new raccoons and deer and every spent test. Nobody from world-finds-v2 teaches, with any photograph.
 Rows with the role spare belong to people whose finds measure progress, and those with the role clue to the test part of AnimalClue, the only published test on bones that
-the public found. Both teach only in the final run.
+the public found. Both teach only in the final run. Rows with the role plenty never teach. Every teacher needs an outline, or a raccoon would be known by never lying on a
+strange ground, and seven thousand of them would cost hours of graphics time that the names of the north and the thin ones need more.
 Run with PYTHONPATH=src .venv/bin/python experiments/E019-breadth/january.py
 january.py rival makes the list of teachers that the pair of E018 has never described, so that both sides of the comparison learn from the same skulls.
 """
@@ -13,6 +14,8 @@ import re
 import sys
 from collections import Counter
 from pathlib import Path
+
+import numpy as np
 
 from skullbench import sets
 from skullbench.common import digest
@@ -157,6 +160,7 @@ def main():
         r["family"] = families[r["label"]]
     lost = sorted(k for k, v in families.items() if not v)
     assert not lost, f"No family for {lost}"
+    plenty(out)
     # A name with a single photograph has nothing to be compared with, but it may gain skulls from museums later
     OUT.mkdir(parents=True, exist_ok=True)
     with open(OUT / "january.csv", "w", newline="") as f:
@@ -172,6 +176,23 @@ def main():
     finds = Counter(r["label"] for r in teach if r["world"] == "finds")
     print(len(teach), "teach,", len({r["label"] for r in teach}), "names,", sum(n >= 30 for n in finds.values()), "with 30 finds,", len(finds), "with any,",
           "northern", sum(finds[k] for k in SPECIES), finds.most_common(8))  # fmt: skip
+
+
+def plenty(rows, most=500):
+    """Mark the finds of a name outside the north beyond most. Those with an outline stay first, then one of every finder, then their second ones."""
+    drawn = {r["name"] for p in Path("runs/E018/outlines").rglob("outline-[0-9]*.csv") for r in table(p)}
+    turn, count, places = Counter(), Counter(), []
+    for i in np.random.default_rng(43).permutation(len(rows)):
+        r = rows[i]
+        if r["world"] == "finds" and r["role"] in ("teach", "spare") and r["label"] not in SPECIES:
+            turn[r["label"], r["who"]] += 1
+            places.append((r["role"] == "spare", r["name"] not in drawn, turn[r["label"], r["who"]], int(i)))
+    for *_, i in sorted(places):
+        count[rows[i]["label"]] += 1
+        if count[rows[i]["label"]] > most and rows[i]["name"] not in drawn:
+            rows[i]["role"] = "plenty"
+    used = [r for r in rows if r["role"] == "teach"]
+    print(sum(r["role"] == "plenty" for r in rows), "rows of plentiful names stay out,", sum(r["name"] not in drawn for r in used), "of", len(used), "teachers lack an outline")
 
 
 def rival(enough=100):

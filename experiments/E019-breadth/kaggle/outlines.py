@@ -30,7 +30,8 @@ say = lambda *a: print(round(time.time() - start), "s", *a, flush=True)  # noqa:
 find = lambda name: sorted(glob.glob(f"/kaggle/input/**/{name}", recursive=True))  # noqa: E731
 where, cards = index(nearby("/kaggle/input", "/tmp/photos")), torch.cuda.device_count()
 done = {r["name"] for n in ("outline-[0-9]*.csv", "cut-dynamic.csv") for p in find(n) for r in csv.DictReader(open(p)) if r["file"] in where}
-crops = [r for r in csv.DictReader(open(find("january.csv")[0])) if r["name"] in where and r["name"] not in done]
+roles = SETTINGS.get("roles", ["teach", "check", "clue"])
+crops = [r for r in csv.DictReader(open(find("january.csv")[0])) if r["name"] in where and r["name"] not in done and r["role"] in roles]
 count, studio = Counter(), []
 blair = list(csv.DictReader(open(find("photos.csv")[0]))) if SETTINGS["each"] else []
 for i in np.random.default_rng(31).permutation(len(blair)):

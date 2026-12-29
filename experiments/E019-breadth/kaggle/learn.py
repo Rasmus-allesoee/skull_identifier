@@ -45,7 +45,7 @@ photos = [r | dict(kind="photo") for r in csv.DictReader(open(find("january.csv"
 for r in photos:
     if r["role"] in ("spare", "clue") and SETTINGS.get("everyone"):
         r["role"] = "teach"
-photos = [r for r in photos if r["role"] != "spare"]
+photos = [r for r in photos if r["role"] not in ("spare", "plenty")]
 family = {r["label"]: r["family"] for p in find("families.csv") for r in csv.DictReader(open(p))}
 twins = {r["name"]: r["label"] for p in find("twins.csv") for r in csv.DictReader(open(p))}
 laid, unknown = [], Counter()
