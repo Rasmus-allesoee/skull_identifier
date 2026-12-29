@@ -327,3 +327,9 @@ Fingerprint in datasets/unseen-names-v1.sha256. 33 records are few, so a share o
 Cost to the others is measured against the arm where nothing teaches the hidden quarter.
 
 **The unseen skulls are cut out, 29 December, 01:10.** The box around the large model's outline holds the skull on all 49 photographs. In ten the small model saw another place, twice around a hand and an arm and once around two long bones, and both places are kept as the tool does it.
+
+**The Smithsonian's skulls are photographed and laid on grounds, 29 December, 02:29.** 164 skulls of 55 species, 3,681 pictures. All of the 288 clear ones and 96 laid ones that were looked at show the right thing: whole bone, clean teeth, every direction, and a natural place on leaves, hands and stone.
+
+- 21 skulls were lost to a limit of 20 minutes. They were just the ones that are alone in their species, since those get 48 pictures. The limit is 45 minutes now, and what is finished by then counts. Those skulls are photographed again, and so are the lost ones of the first three Sketchfab portions.
+- In three of the 164 models something lies apart. A gibbon in many pieces leaves the list, and on a sifaka and a douc the loose jaw is cut away. The same rule holds for Sketchfab: below 97% in one piece only the biggest piece stays, below 80% on average the model goes.
+- The scoring of the hidden names is written and was tried on arms that exist (hidden.py). It is judged with the place, among every name in the world, since that is how the tool names animals beyond the north. [Quarters](../../results/E019/hidden-quarters.csv)

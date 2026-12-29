@@ -124,6 +124,22 @@ def dyed(skull, own, wanted, strength):
     return skull.point(table)
 
 
+def lone(im, enough=0.97):
+    """The picture without a jaw or a piece that lies apart from the skull, and the share of the biggest piece."""
+    solid = np.asarray(im.getchannel("A")) > 128
+    if not solid.any():
+        return im, 0.0
+    biggest = largest(solid)
+    share = float(biggest.sum() / solid.sum())
+    if share > enough:
+        return im, share
+    clear = Image.new("L", im.size)
+    near = Image.fromarray(biggest).convert("L").filter(ImageFilter.MaxFilter(5))
+    im = im.copy()
+    im.putalpha(Image.composite(im.getchannel("A"), clear, near))
+    return im.crop(im.getchannel("A").getbbox()), share
+
+
 def laid(skull, alpha, ground, rng):
     """The skull over a ground of the same size, most often with a soft shadow."""
     if rng.random() < 0.7:

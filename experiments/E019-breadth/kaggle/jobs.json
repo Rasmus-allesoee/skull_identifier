@@ -1806,5 +1806,2240 @@
    "source": "Sketchfab",
    "again": true
   }
+ },
+ "hidden-grey-0": {
+  "machine": "cpu",
+  "hours": 8,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds",
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "see-scans"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv",
+    "laid.csv"
+   ],
+   "more": [
+    "more-finds"
+   ],
+   "scans": "see-scans",
+   "twins": {
+    "Mustela eversmanii": "Mustela eversmanni",
+    "Lophostoma silvicola": "Lophostoma silvicolum",
+    "Lagothrix lagotricha": "Lagothrix lagothricha",
+    "Sus domesticus": "Sus scrofa",
+    "Sus scrofa domesticus": "Sus scrofa"
+   },
+   "runs": [
+    "grey"
+   ],
+   "arms": {
+    "h0-nothing": {
+     "what": "all",
+     "hide": [
+      "Alouatta palliata",
+      "Apodemus sylvaticus",
+      "Arvicola amphibius",
+      "Bassariscus astutus",
+      "Canis aureus",
+      "Capreolus capreolus",
+      "Cavia porcellus",
+      "Cuniculus paca",
+      "Eumetopias jubatus",
+      "Felis catus",
+      "Hippopotamus amphibius",
+      "Lontra canadensis",
+      "Meles meles",
+      "Myocastor coypus",
+      "Neogale vison",
+      "Oreamnos americanus",
+      "Oryctolagus cuniculus",
+      "Phoca vitulina",
+      "Sciurus carolinensis",
+      "Tamiasciurus hudsonicus",
+      "Tapirus terrestris",
+      "Urocyon cinereoargenteus"
+     ],
+     "trust": 0.5
+    },
+    "h0-scans": {
+     "what": "all",
+     "scans": {
+      "only": [
+       "Alouatta palliata",
+       "Apodemus sylvaticus",
+       "Arvicola amphibius",
+       "Bassariscus astutus",
+       "Canis aureus",
+       "Capreolus capreolus",
+       "Cavia porcellus",
+       "Cuniculus paca",
+       "Eumetopias jubatus",
+       "Felis catus",
+       "Hippopotamus amphibius",
+       "Lontra canadensis",
+       "Meles meles",
+       "Myocastor coypus",
+       "Neogale vison",
+       "Oreamnos americanus",
+       "Oryctolagus cuniculus",
+       "Phoca vitulina",
+       "Sciurus carolinensis",
+       "Tamiasciurus hudsonicus",
+       "Tapirus terrestris",
+       "Urocyon cinereoargenteus"
+      ]
+     },
+     "hide": [
+      "Alouatta palliata",
+      "Apodemus sylvaticus",
+      "Arvicola amphibius",
+      "Bassariscus astutus",
+      "Canis aureus",
+      "Capreolus capreolus",
+      "Cavia porcellus",
+      "Cuniculus paca",
+      "Eumetopias jubatus",
+      "Felis catus",
+      "Hippopotamus amphibius",
+      "Lontra canadensis",
+      "Meles meles",
+      "Myocastor coypus",
+      "Neogale vison",
+      "Oreamnos americanus",
+      "Oryctolagus cuniculus",
+      "Phoca vitulina",
+      "Sciurus carolinensis",
+      "Tamiasciurus hudsonicus",
+      "Tapirus terrestris",
+      "Urocyon cinereoargenteus"
+     ],
+     "trust": 0.5
+    },
+    "h0-scans-as-finds": {
+     "what": "all",
+     "scans": {
+      "world": "finds",
+      "only": [
+       "Alouatta palliata",
+       "Apodemus sylvaticus",
+       "Arvicola amphibius",
+       "Bassariscus astutus",
+       "Canis aureus",
+       "Capreolus capreolus",
+       "Cavia porcellus",
+       "Cuniculus paca",
+       "Eumetopias jubatus",
+       "Felis catus",
+       "Hippopotamus amphibius",
+       "Lontra canadensis",
+       "Meles meles",
+       "Myocastor coypus",
+       "Neogale vison",
+       "Oreamnos americanus",
+       "Oryctolagus cuniculus",
+       "Phoca vitulina",
+       "Sciurus carolinensis",
+       "Tamiasciurus hudsonicus",
+       "Tapirus terrestris",
+       "Urocyon cinereoargenteus"
+      ]
+     },
+     "hide": [
+      "Alouatta palliata",
+      "Apodemus sylvaticus",
+      "Arvicola amphibius",
+      "Bassariscus astutus",
+      "Canis aureus",
+      "Capreolus capreolus",
+      "Cavia porcellus",
+      "Cuniculus paca",
+      "Eumetopias jubatus",
+      "Felis catus",
+      "Hippopotamus amphibius",
+      "Lontra canadensis",
+      "Meles meles",
+      "Myocastor coypus",
+      "Neogale vison",
+      "Oreamnos americanus",
+      "Oryctolagus cuniculus",
+      "Phoca vitulina",
+      "Sciurus carolinensis",
+      "Tamiasciurus hudsonicus",
+      "Tapirus terrestris",
+      "Urocyon cinereoargenteus"
+     ],
+     "trust": 0.5
+    },
+    "h0-museum": {
+     "what": "finds",
+     "hide": [
+      "Alouatta palliata",
+      "Apodemus sylvaticus",
+      "Arvicola amphibius",
+      "Bassariscus astutus",
+      "Canis aureus",
+      "Capreolus capreolus",
+      "Cavia porcellus",
+      "Cuniculus paca",
+      "Eumetopias jubatus",
+      "Felis catus",
+      "Hippopotamus amphibius",
+      "Lontra canadensis",
+      "Meles meles",
+      "Myocastor coypus",
+      "Neogale vison",
+      "Oreamnos americanus",
+      "Oryctolagus cuniculus",
+      "Phoca vitulina",
+      "Sciurus carolinensis",
+      "Tamiasciurus hudsonicus",
+      "Tapirus terrestris",
+      "Urocyon cinereoargenteus"
+     ],
+     "trust": 0.5
+    },
+    "h0-museum-scans": {
+     "what": "finds",
+     "scans": {
+      "only": [
+       "Alouatta palliata",
+       "Apodemus sylvaticus",
+       "Arvicola amphibius",
+       "Bassariscus astutus",
+       "Canis aureus",
+       "Capreolus capreolus",
+       "Cavia porcellus",
+       "Cuniculus paca",
+       "Eumetopias jubatus",
+       "Felis catus",
+       "Hippopotamus amphibius",
+       "Lontra canadensis",
+       "Meles meles",
+       "Myocastor coypus",
+       "Neogale vison",
+       "Oreamnos americanus",
+       "Oryctolagus cuniculus",
+       "Phoca vitulina",
+       "Sciurus carolinensis",
+       "Tamiasciurus hudsonicus",
+       "Tapirus terrestris",
+       "Urocyon cinereoargenteus"
+      ]
+     },
+     "hide": [
+      "Alouatta palliata",
+      "Apodemus sylvaticus",
+      "Arvicola amphibius",
+      "Bassariscus astutus",
+      "Canis aureus",
+      "Capreolus capreolus",
+      "Cavia porcellus",
+      "Cuniculus paca",
+      "Eumetopias jubatus",
+      "Felis catus",
+      "Hippopotamus amphibius",
+      "Lontra canadensis",
+      "Meles meles",
+      "Myocastor coypus",
+      "Neogale vison",
+      "Oreamnos americanus",
+      "Oryctolagus cuniculus",
+      "Phoca vitulina",
+      "Sciurus carolinensis",
+      "Tamiasciurus hudsonicus",
+      "Tapirus terrestris",
+      "Urocyon cinereoargenteus"
+     ],
+     "trust": 0.5
+    }
+   }
+  }
+ },
+ "hidden-grey-1": {
+  "machine": "cpu",
+  "hours": 8,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds",
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "see-scans"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv",
+    "laid.csv"
+   ],
+   "more": [
+    "more-finds"
+   ],
+   "scans": "see-scans",
+   "twins": {
+    "Mustela eversmanii": "Mustela eversmanni",
+    "Lophostoma silvicola": "Lophostoma silvicolum",
+    "Lagothrix lagotricha": "Lagothrix lagothricha",
+    "Sus domesticus": "Sus scrofa",
+    "Sus scrofa domesticus": "Sus scrofa"
+   },
+   "runs": [
+    "grey"
+   ],
+   "arms": {
+    "h1-nothing": {
+     "what": "all",
+     "hide": [
+      "Bos taurus",
+      "Canis familiaris",
+      "Cervus elaphus",
+      "Crocuta crocuta",
+      "Equus caballus",
+      "Globicephala melas",
+      "Hydrochoerus hydrochaeris",
+      "Lutra lutra",
+      "Lynx rufus",
+      "Microtus agrestis",
+      "Mus musculus",
+      "Mustela erminea",
+      "Ovibos moschatus",
+      "Pekania pennanti",
+      "Phascolarctos cinereus",
+      "Procyon lotor",
+      "Pusa hispida",
+      "Sciurus niger",
+      "Sus scrofa",
+      "Sylvilagus floridanus",
+      "Ursus americanus",
+      "Vulpes vulpes"
+     ],
+     "trust": 0.5
+    },
+    "h1-scans": {
+     "what": "all",
+     "scans": {
+      "only": [
+       "Bos taurus",
+       "Canis familiaris",
+       "Cervus elaphus",
+       "Crocuta crocuta",
+       "Equus caballus",
+       "Globicephala melas",
+       "Hydrochoerus hydrochaeris",
+       "Lutra lutra",
+       "Lynx rufus",
+       "Microtus agrestis",
+       "Mus musculus",
+       "Mustela erminea",
+       "Ovibos moschatus",
+       "Pekania pennanti",
+       "Phascolarctos cinereus",
+       "Procyon lotor",
+       "Pusa hispida",
+       "Sciurus niger",
+       "Sus scrofa",
+       "Sylvilagus floridanus",
+       "Ursus americanus",
+       "Vulpes vulpes"
+      ]
+     },
+     "hide": [
+      "Bos taurus",
+      "Canis familiaris",
+      "Cervus elaphus",
+      "Crocuta crocuta",
+      "Equus caballus",
+      "Globicephala melas",
+      "Hydrochoerus hydrochaeris",
+      "Lutra lutra",
+      "Lynx rufus",
+      "Microtus agrestis",
+      "Mus musculus",
+      "Mustela erminea",
+      "Ovibos moschatus",
+      "Pekania pennanti",
+      "Phascolarctos cinereus",
+      "Procyon lotor",
+      "Pusa hispida",
+      "Sciurus niger",
+      "Sus scrofa",
+      "Sylvilagus floridanus",
+      "Ursus americanus",
+      "Vulpes vulpes"
+     ],
+     "trust": 0.5
+    },
+    "h1-scans-as-finds": {
+     "what": "all",
+     "scans": {
+      "world": "finds",
+      "only": [
+       "Bos taurus",
+       "Canis familiaris",
+       "Cervus elaphus",
+       "Crocuta crocuta",
+       "Equus caballus",
+       "Globicephala melas",
+       "Hydrochoerus hydrochaeris",
+       "Lutra lutra",
+       "Lynx rufus",
+       "Microtus agrestis",
+       "Mus musculus",
+       "Mustela erminea",
+       "Ovibos moschatus",
+       "Pekania pennanti",
+       "Phascolarctos cinereus",
+       "Procyon lotor",
+       "Pusa hispida",
+       "Sciurus niger",
+       "Sus scrofa",
+       "Sylvilagus floridanus",
+       "Ursus americanus",
+       "Vulpes vulpes"
+      ]
+     },
+     "hide": [
+      "Bos taurus",
+      "Canis familiaris",
+      "Cervus elaphus",
+      "Crocuta crocuta",
+      "Equus caballus",
+      "Globicephala melas",
+      "Hydrochoerus hydrochaeris",
+      "Lutra lutra",
+      "Lynx rufus",
+      "Microtus agrestis",
+      "Mus musculus",
+      "Mustela erminea",
+      "Ovibos moschatus",
+      "Pekania pennanti",
+      "Phascolarctos cinereus",
+      "Procyon lotor",
+      "Pusa hispida",
+      "Sciurus niger",
+      "Sus scrofa",
+      "Sylvilagus floridanus",
+      "Ursus americanus",
+      "Vulpes vulpes"
+     ],
+     "trust": 0.5
+    },
+    "h1-museum": {
+     "what": "finds",
+     "hide": [
+      "Bos taurus",
+      "Canis familiaris",
+      "Cervus elaphus",
+      "Crocuta crocuta",
+      "Equus caballus",
+      "Globicephala melas",
+      "Hydrochoerus hydrochaeris",
+      "Lutra lutra",
+      "Lynx rufus",
+      "Microtus agrestis",
+      "Mus musculus",
+      "Mustela erminea",
+      "Ovibos moschatus",
+      "Pekania pennanti",
+      "Phascolarctos cinereus",
+      "Procyon lotor",
+      "Pusa hispida",
+      "Sciurus niger",
+      "Sus scrofa",
+      "Sylvilagus floridanus",
+      "Ursus americanus",
+      "Vulpes vulpes"
+     ],
+     "trust": 0.5
+    },
+    "h1-museum-scans": {
+     "what": "finds",
+     "scans": {
+      "only": [
+       "Bos taurus",
+       "Canis familiaris",
+       "Cervus elaphus",
+       "Crocuta crocuta",
+       "Equus caballus",
+       "Globicephala melas",
+       "Hydrochoerus hydrochaeris",
+       "Lutra lutra",
+       "Lynx rufus",
+       "Microtus agrestis",
+       "Mus musculus",
+       "Mustela erminea",
+       "Ovibos moschatus",
+       "Pekania pennanti",
+       "Phascolarctos cinereus",
+       "Procyon lotor",
+       "Pusa hispida",
+       "Sciurus niger",
+       "Sus scrofa",
+       "Sylvilagus floridanus",
+       "Ursus americanus",
+       "Vulpes vulpes"
+      ]
+     },
+     "hide": [
+      "Bos taurus",
+      "Canis familiaris",
+      "Cervus elaphus",
+      "Crocuta crocuta",
+      "Equus caballus",
+      "Globicephala melas",
+      "Hydrochoerus hydrochaeris",
+      "Lutra lutra",
+      "Lynx rufus",
+      "Microtus agrestis",
+      "Mus musculus",
+      "Mustela erminea",
+      "Ovibos moschatus",
+      "Pekania pennanti",
+      "Phascolarctos cinereus",
+      "Procyon lotor",
+      "Pusa hispida",
+      "Sciurus niger",
+      "Sus scrofa",
+      "Sylvilagus floridanus",
+      "Ursus americanus",
+      "Vulpes vulpes"
+     ],
+     "trust": 0.5
+    }
+   }
+  }
+ },
+ "hidden-grey-2": {
+  "machine": "cpu",
+  "hours": 8,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds",
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "see-scans"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv",
+    "laid.csv"
+   ],
+   "more": [
+    "more-finds"
+   ],
+   "scans": "see-scans",
+   "twins": {
+    "Mustela eversmanii": "Mustela eversmanni",
+    "Lophostoma silvicola": "Lophostoma silvicolum",
+    "Lagothrix lagotricha": "Lagothrix lagothricha",
+    "Sus domesticus": "Sus scrofa",
+    "Sus scrofa domesticus": "Sus scrofa"
+   },
+   "runs": [
+    "grey"
+   ],
+   "arms": {
+    "h2-nothing": {
+     "what": "all",
+     "hide": [
+      "Bubalus bubalis",
+      "Canis lupus",
+      "Castor canadensis",
+      "Conepatus leuconotus",
+      "Cynomys ludovicianus",
+      "Dama dama",
+      "Eptesicus fuscus",
+      "Erethizon dorsatum",
+      "Halichoerus grypus",
+      "Lepus californicus",
+      "Martes foina",
+      "Microtus arvalis",
+      "Mustela nivalis",
+      "Ovis aries",
+      "Papio ursinus",
+      "Phocoena phocoena",
+      "Puma concolor",
+      "Rattus norvegicus",
+      "Scalopus aquaticus",
+      "Sciurus vulgaris",
+      "Taxidea taxus",
+      "Tursiops truncatus"
+     ],
+     "trust": 0.5
+    },
+    "h2-scans": {
+     "what": "all",
+     "scans": {
+      "only": [
+       "Bubalus bubalis",
+       "Canis lupus",
+       "Castor canadensis",
+       "Conepatus leuconotus",
+       "Cynomys ludovicianus",
+       "Dama dama",
+       "Eptesicus fuscus",
+       "Erethizon dorsatum",
+       "Halichoerus grypus",
+       "Lepus californicus",
+       "Martes foina",
+       "Microtus arvalis",
+       "Mustela nivalis",
+       "Ovis aries",
+       "Papio ursinus",
+       "Phocoena phocoena",
+       "Puma concolor",
+       "Rattus norvegicus",
+       "Scalopus aquaticus",
+       "Sciurus vulgaris",
+       "Taxidea taxus",
+       "Tursiops truncatus"
+      ]
+     },
+     "hide": [
+      "Bubalus bubalis",
+      "Canis lupus",
+      "Castor canadensis",
+      "Conepatus leuconotus",
+      "Cynomys ludovicianus",
+      "Dama dama",
+      "Eptesicus fuscus",
+      "Erethizon dorsatum",
+      "Halichoerus grypus",
+      "Lepus californicus",
+      "Martes foina",
+      "Microtus arvalis",
+      "Mustela nivalis",
+      "Ovis aries",
+      "Papio ursinus",
+      "Phocoena phocoena",
+      "Puma concolor",
+      "Rattus norvegicus",
+      "Scalopus aquaticus",
+      "Sciurus vulgaris",
+      "Taxidea taxus",
+      "Tursiops truncatus"
+     ],
+     "trust": 0.5
+    },
+    "h2-scans-as-finds": {
+     "what": "all",
+     "scans": {
+      "world": "finds",
+      "only": [
+       "Bubalus bubalis",
+       "Canis lupus",
+       "Castor canadensis",
+       "Conepatus leuconotus",
+       "Cynomys ludovicianus",
+       "Dama dama",
+       "Eptesicus fuscus",
+       "Erethizon dorsatum",
+       "Halichoerus grypus",
+       "Lepus californicus",
+       "Martes foina",
+       "Microtus arvalis",
+       "Mustela nivalis",
+       "Ovis aries",
+       "Papio ursinus",
+       "Phocoena phocoena",
+       "Puma concolor",
+       "Rattus norvegicus",
+       "Scalopus aquaticus",
+       "Sciurus vulgaris",
+       "Taxidea taxus",
+       "Tursiops truncatus"
+      ]
+     },
+     "hide": [
+      "Bubalus bubalis",
+      "Canis lupus",
+      "Castor canadensis",
+      "Conepatus leuconotus",
+      "Cynomys ludovicianus",
+      "Dama dama",
+      "Eptesicus fuscus",
+      "Erethizon dorsatum",
+      "Halichoerus grypus",
+      "Lepus californicus",
+      "Martes foina",
+      "Microtus arvalis",
+      "Mustela nivalis",
+      "Ovis aries",
+      "Papio ursinus",
+      "Phocoena phocoena",
+      "Puma concolor",
+      "Rattus norvegicus",
+      "Scalopus aquaticus",
+      "Sciurus vulgaris",
+      "Taxidea taxus",
+      "Tursiops truncatus"
+     ],
+     "trust": 0.5
+    },
+    "h2-museum": {
+     "what": "finds",
+     "hide": [
+      "Bubalus bubalis",
+      "Canis lupus",
+      "Castor canadensis",
+      "Conepatus leuconotus",
+      "Cynomys ludovicianus",
+      "Dama dama",
+      "Eptesicus fuscus",
+      "Erethizon dorsatum",
+      "Halichoerus grypus",
+      "Lepus californicus",
+      "Martes foina",
+      "Microtus arvalis",
+      "Mustela nivalis",
+      "Ovis aries",
+      "Papio ursinus",
+      "Phocoena phocoena",
+      "Puma concolor",
+      "Rattus norvegicus",
+      "Scalopus aquaticus",
+      "Sciurus vulgaris",
+      "Taxidea taxus",
+      "Tursiops truncatus"
+     ],
+     "trust": 0.5
+    },
+    "h2-museum-scans": {
+     "what": "finds",
+     "scans": {
+      "only": [
+       "Bubalus bubalis",
+       "Canis lupus",
+       "Castor canadensis",
+       "Conepatus leuconotus",
+       "Cynomys ludovicianus",
+       "Dama dama",
+       "Eptesicus fuscus",
+       "Erethizon dorsatum",
+       "Halichoerus grypus",
+       "Lepus californicus",
+       "Martes foina",
+       "Microtus arvalis",
+       "Mustela nivalis",
+       "Ovis aries",
+       "Papio ursinus",
+       "Phocoena phocoena",
+       "Puma concolor",
+       "Rattus norvegicus",
+       "Scalopus aquaticus",
+       "Sciurus vulgaris",
+       "Taxidea taxus",
+       "Tursiops truncatus"
+      ]
+     },
+     "hide": [
+      "Bubalus bubalis",
+      "Canis lupus",
+      "Castor canadensis",
+      "Conepatus leuconotus",
+      "Cynomys ludovicianus",
+      "Dama dama",
+      "Eptesicus fuscus",
+      "Erethizon dorsatum",
+      "Halichoerus grypus",
+      "Lepus californicus",
+      "Martes foina",
+      "Microtus arvalis",
+      "Mustela nivalis",
+      "Ovis aries",
+      "Papio ursinus",
+      "Phocoena phocoena",
+      "Puma concolor",
+      "Rattus norvegicus",
+      "Scalopus aquaticus",
+      "Sciurus vulgaris",
+      "Taxidea taxus",
+      "Tursiops truncatus"
+     ],
+     "trust": 0.5
+    }
+   }
+  }
+ },
+ "hidden-grey-3": {
+  "machine": "cpu",
+  "hours": 8,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds",
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "see-scans"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv",
+    "laid.csv"
+   ],
+   "more": [
+    "more-finds"
+   ],
+   "scans": "see-scans",
+   "twins": {
+    "Mustela eversmanii": "Mustela eversmanni",
+    "Lophostoma silvicola": "Lophostoma silvicolum",
+    "Lagothrix lagotricha": "Lagothrix lagothricha",
+    "Sus domesticus": "Sus scrofa",
+    "Sus scrofa domesticus": "Sus scrofa"
+   },
+   "runs": [
+    "grey"
+   ],
+   "arms": {
+    "h3-nothing": {
+     "what": "all",
+     "hide": [
+      "Alces alces",
+      "Capra hircus",
+      "Castor fiber",
+      "Didelphis virginiana",
+      "Enhydra lutris",
+      "Erinaceus europaeus",
+      "Lepus europaeus",
+      "Marmota monax",
+      "Martes martes",
+      "Mephitis mephitis",
+      "Mustela putorius",
+      "Nyctereutes procyonoides",
+      "Odobenus rosmarus",
+      "Odocoileus virginianus",
+      "Ondatra zibethicus",
+      "Pagophilus groenlandicus",
+      "Procavia capensis",
+      "Rupicapra rupicapra",
+      "Talpa europaea",
+      "Tamias striatus",
+      "Thomomys talpoides",
+      "Vombatus ursinus"
+     ],
+     "trust": 0.5
+    },
+    "h3-scans": {
+     "what": "all",
+     "scans": {
+      "only": [
+       "Alces alces",
+       "Capra hircus",
+       "Castor fiber",
+       "Didelphis virginiana",
+       "Enhydra lutris",
+       "Erinaceus europaeus",
+       "Lepus europaeus",
+       "Marmota monax",
+       "Martes martes",
+       "Mephitis mephitis",
+       "Mustela putorius",
+       "Nyctereutes procyonoides",
+       "Odobenus rosmarus",
+       "Odocoileus virginianus",
+       "Ondatra zibethicus",
+       "Pagophilus groenlandicus",
+       "Procavia capensis",
+       "Rupicapra rupicapra",
+       "Talpa europaea",
+       "Tamias striatus",
+       "Thomomys talpoides",
+       "Vombatus ursinus"
+      ]
+     },
+     "hide": [
+      "Alces alces",
+      "Capra hircus",
+      "Castor fiber",
+      "Didelphis virginiana",
+      "Enhydra lutris",
+      "Erinaceus europaeus",
+      "Lepus europaeus",
+      "Marmota monax",
+      "Martes martes",
+      "Mephitis mephitis",
+      "Mustela putorius",
+      "Nyctereutes procyonoides",
+      "Odobenus rosmarus",
+      "Odocoileus virginianus",
+      "Ondatra zibethicus",
+      "Pagophilus groenlandicus",
+      "Procavia capensis",
+      "Rupicapra rupicapra",
+      "Talpa europaea",
+      "Tamias striatus",
+      "Thomomys talpoides",
+      "Vombatus ursinus"
+     ],
+     "trust": 0.5
+    },
+    "h3-scans-as-finds": {
+     "what": "all",
+     "scans": {
+      "world": "finds",
+      "only": [
+       "Alces alces",
+       "Capra hircus",
+       "Castor fiber",
+       "Didelphis virginiana",
+       "Enhydra lutris",
+       "Erinaceus europaeus",
+       "Lepus europaeus",
+       "Marmota monax",
+       "Martes martes",
+       "Mephitis mephitis",
+       "Mustela putorius",
+       "Nyctereutes procyonoides",
+       "Odobenus rosmarus",
+       "Odocoileus virginianus",
+       "Ondatra zibethicus",
+       "Pagophilus groenlandicus",
+       "Procavia capensis",
+       "Rupicapra rupicapra",
+       "Talpa europaea",
+       "Tamias striatus",
+       "Thomomys talpoides",
+       "Vombatus ursinus"
+      ]
+     },
+     "hide": [
+      "Alces alces",
+      "Capra hircus",
+      "Castor fiber",
+      "Didelphis virginiana",
+      "Enhydra lutris",
+      "Erinaceus europaeus",
+      "Lepus europaeus",
+      "Marmota monax",
+      "Martes martes",
+      "Mephitis mephitis",
+      "Mustela putorius",
+      "Nyctereutes procyonoides",
+      "Odobenus rosmarus",
+      "Odocoileus virginianus",
+      "Ondatra zibethicus",
+      "Pagophilus groenlandicus",
+      "Procavia capensis",
+      "Rupicapra rupicapra",
+      "Talpa europaea",
+      "Tamias striatus",
+      "Thomomys talpoides",
+      "Vombatus ursinus"
+     ],
+     "trust": 0.5
+    },
+    "h3-museum": {
+     "what": "finds",
+     "hide": [
+      "Alces alces",
+      "Capra hircus",
+      "Castor fiber",
+      "Didelphis virginiana",
+      "Enhydra lutris",
+      "Erinaceus europaeus",
+      "Lepus europaeus",
+      "Marmota monax",
+      "Martes martes",
+      "Mephitis mephitis",
+      "Mustela putorius",
+      "Nyctereutes procyonoides",
+      "Odobenus rosmarus",
+      "Odocoileus virginianus",
+      "Ondatra zibethicus",
+      "Pagophilus groenlandicus",
+      "Procavia capensis",
+      "Rupicapra rupicapra",
+      "Talpa europaea",
+      "Tamias striatus",
+      "Thomomys talpoides",
+      "Vombatus ursinus"
+     ],
+     "trust": 0.5
+    },
+    "h3-museum-scans": {
+     "what": "finds",
+     "scans": {
+      "only": [
+       "Alces alces",
+       "Capra hircus",
+       "Castor fiber",
+       "Didelphis virginiana",
+       "Enhydra lutris",
+       "Erinaceus europaeus",
+       "Lepus europaeus",
+       "Marmota monax",
+       "Martes martes",
+       "Mephitis mephitis",
+       "Mustela putorius",
+       "Nyctereutes procyonoides",
+       "Odobenus rosmarus",
+       "Odocoileus virginianus",
+       "Ondatra zibethicus",
+       "Pagophilus groenlandicus",
+       "Procavia capensis",
+       "Rupicapra rupicapra",
+       "Talpa europaea",
+       "Tamias striatus",
+       "Thomomys talpoides",
+       "Vombatus ursinus"
+      ]
+     },
+     "hide": [
+      "Alces alces",
+      "Capra hircus",
+      "Castor fiber",
+      "Didelphis virginiana",
+      "Enhydra lutris",
+      "Erinaceus europaeus",
+      "Lepus europaeus",
+      "Marmota monax",
+      "Martes martes",
+      "Mephitis mephitis",
+      "Mustela putorius",
+      "Nyctereutes procyonoides",
+      "Odobenus rosmarus",
+      "Odocoileus virginianus",
+      "Ondatra zibethicus",
+      "Pagophilus groenlandicus",
+      "Procavia capensis",
+      "Rupicapra rupicapra",
+      "Talpa europaea",
+      "Tamias striatus",
+      "Thomomys talpoides",
+      "Vombatus ursinus"
+     ],
+     "trust": 0.5
+    }
+   }
+  }
+ },
+ "hidden-free-a-0": {
+  "machine": "cpu",
+  "hours": 8,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds",
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "see-scans"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv",
+    "laid.csv"
+   ],
+   "more": [
+    "more-finds"
+   ],
+   "scans": "see-scans",
+   "twins": {
+    "Mustela eversmanii": "Mustela eversmanni",
+    "Lophostoma silvicola": "Lophostoma silvicolum",
+    "Lagothrix lagotricha": "Lagothrix lagothricha",
+    "Sus domesticus": "Sus scrofa",
+    "Sus scrofa domesticus": "Sus scrofa"
+   },
+   "runs": [
+    "free-a"
+   ],
+   "arms": {
+    "h0-nothing": {
+     "what": "all",
+     "hide": [
+      "Alouatta palliata",
+      "Apodemus sylvaticus",
+      "Arvicola amphibius",
+      "Bassariscus astutus",
+      "Canis aureus",
+      "Capreolus capreolus",
+      "Cavia porcellus",
+      "Cuniculus paca",
+      "Eumetopias jubatus",
+      "Felis catus",
+      "Hippopotamus amphibius",
+      "Lontra canadensis",
+      "Meles meles",
+      "Myocastor coypus",
+      "Neogale vison",
+      "Oreamnos americanus",
+      "Oryctolagus cuniculus",
+      "Phoca vitulina",
+      "Sciurus carolinensis",
+      "Tamiasciurus hudsonicus",
+      "Tapirus terrestris",
+      "Urocyon cinereoargenteus"
+     ],
+     "trust": 0.5
+    },
+    "h0-scans": {
+     "what": "all",
+     "scans": {
+      "only": [
+       "Alouatta palliata",
+       "Apodemus sylvaticus",
+       "Arvicola amphibius",
+       "Bassariscus astutus",
+       "Canis aureus",
+       "Capreolus capreolus",
+       "Cavia porcellus",
+       "Cuniculus paca",
+       "Eumetopias jubatus",
+       "Felis catus",
+       "Hippopotamus amphibius",
+       "Lontra canadensis",
+       "Meles meles",
+       "Myocastor coypus",
+       "Neogale vison",
+       "Oreamnos americanus",
+       "Oryctolagus cuniculus",
+       "Phoca vitulina",
+       "Sciurus carolinensis",
+       "Tamiasciurus hudsonicus",
+       "Tapirus terrestris",
+       "Urocyon cinereoargenteus"
+      ]
+     },
+     "hide": [
+      "Alouatta palliata",
+      "Apodemus sylvaticus",
+      "Arvicola amphibius",
+      "Bassariscus astutus",
+      "Canis aureus",
+      "Capreolus capreolus",
+      "Cavia porcellus",
+      "Cuniculus paca",
+      "Eumetopias jubatus",
+      "Felis catus",
+      "Hippopotamus amphibius",
+      "Lontra canadensis",
+      "Meles meles",
+      "Myocastor coypus",
+      "Neogale vison",
+      "Oreamnos americanus",
+      "Oryctolagus cuniculus",
+      "Phoca vitulina",
+      "Sciurus carolinensis",
+      "Tamiasciurus hudsonicus",
+      "Tapirus terrestris",
+      "Urocyon cinereoargenteus"
+     ],
+     "trust": 0.5
+    },
+    "h0-scans-as-finds": {
+     "what": "all",
+     "scans": {
+      "world": "finds",
+      "only": [
+       "Alouatta palliata",
+       "Apodemus sylvaticus",
+       "Arvicola amphibius",
+       "Bassariscus astutus",
+       "Canis aureus",
+       "Capreolus capreolus",
+       "Cavia porcellus",
+       "Cuniculus paca",
+       "Eumetopias jubatus",
+       "Felis catus",
+       "Hippopotamus amphibius",
+       "Lontra canadensis",
+       "Meles meles",
+       "Myocastor coypus",
+       "Neogale vison",
+       "Oreamnos americanus",
+       "Oryctolagus cuniculus",
+       "Phoca vitulina",
+       "Sciurus carolinensis",
+       "Tamiasciurus hudsonicus",
+       "Tapirus terrestris",
+       "Urocyon cinereoargenteus"
+      ]
+     },
+     "hide": [
+      "Alouatta palliata",
+      "Apodemus sylvaticus",
+      "Arvicola amphibius",
+      "Bassariscus astutus",
+      "Canis aureus",
+      "Capreolus capreolus",
+      "Cavia porcellus",
+      "Cuniculus paca",
+      "Eumetopias jubatus",
+      "Felis catus",
+      "Hippopotamus amphibius",
+      "Lontra canadensis",
+      "Meles meles",
+      "Myocastor coypus",
+      "Neogale vison",
+      "Oreamnos americanus",
+      "Oryctolagus cuniculus",
+      "Phoca vitulina",
+      "Sciurus carolinensis",
+      "Tamiasciurus hudsonicus",
+      "Tapirus terrestris",
+      "Urocyon cinereoargenteus"
+     ],
+     "trust": 0.5
+    },
+    "h0-museum": {
+     "what": "finds",
+     "hide": [
+      "Alouatta palliata",
+      "Apodemus sylvaticus",
+      "Arvicola amphibius",
+      "Bassariscus astutus",
+      "Canis aureus",
+      "Capreolus capreolus",
+      "Cavia porcellus",
+      "Cuniculus paca",
+      "Eumetopias jubatus",
+      "Felis catus",
+      "Hippopotamus amphibius",
+      "Lontra canadensis",
+      "Meles meles",
+      "Myocastor coypus",
+      "Neogale vison",
+      "Oreamnos americanus",
+      "Oryctolagus cuniculus",
+      "Phoca vitulina",
+      "Sciurus carolinensis",
+      "Tamiasciurus hudsonicus",
+      "Tapirus terrestris",
+      "Urocyon cinereoargenteus"
+     ],
+     "trust": 0.5
+    },
+    "h0-museum-scans": {
+     "what": "finds",
+     "scans": {
+      "only": [
+       "Alouatta palliata",
+       "Apodemus sylvaticus",
+       "Arvicola amphibius",
+       "Bassariscus astutus",
+       "Canis aureus",
+       "Capreolus capreolus",
+       "Cavia porcellus",
+       "Cuniculus paca",
+       "Eumetopias jubatus",
+       "Felis catus",
+       "Hippopotamus amphibius",
+       "Lontra canadensis",
+       "Meles meles",
+       "Myocastor coypus",
+       "Neogale vison",
+       "Oreamnos americanus",
+       "Oryctolagus cuniculus",
+       "Phoca vitulina",
+       "Sciurus carolinensis",
+       "Tamiasciurus hudsonicus",
+       "Tapirus terrestris",
+       "Urocyon cinereoargenteus"
+      ]
+     },
+     "hide": [
+      "Alouatta palliata",
+      "Apodemus sylvaticus",
+      "Arvicola amphibius",
+      "Bassariscus astutus",
+      "Canis aureus",
+      "Capreolus capreolus",
+      "Cavia porcellus",
+      "Cuniculus paca",
+      "Eumetopias jubatus",
+      "Felis catus",
+      "Hippopotamus amphibius",
+      "Lontra canadensis",
+      "Meles meles",
+      "Myocastor coypus",
+      "Neogale vison",
+      "Oreamnos americanus",
+      "Oryctolagus cuniculus",
+      "Phoca vitulina",
+      "Sciurus carolinensis",
+      "Tamiasciurus hudsonicus",
+      "Tapirus terrestris",
+      "Urocyon cinereoargenteus"
+     ],
+     "trust": 0.5
+    }
+   }
+  }
+ },
+ "hidden-free-a-1": {
+  "machine": "cpu",
+  "hours": 8,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds",
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "see-scans"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv",
+    "laid.csv"
+   ],
+   "more": [
+    "more-finds"
+   ],
+   "scans": "see-scans",
+   "twins": {
+    "Mustela eversmanii": "Mustela eversmanni",
+    "Lophostoma silvicola": "Lophostoma silvicolum",
+    "Lagothrix lagotricha": "Lagothrix lagothricha",
+    "Sus domesticus": "Sus scrofa",
+    "Sus scrofa domesticus": "Sus scrofa"
+   },
+   "runs": [
+    "free-a"
+   ],
+   "arms": {
+    "h1-nothing": {
+     "what": "all",
+     "hide": [
+      "Bos taurus",
+      "Canis familiaris",
+      "Cervus elaphus",
+      "Crocuta crocuta",
+      "Equus caballus",
+      "Globicephala melas",
+      "Hydrochoerus hydrochaeris",
+      "Lutra lutra",
+      "Lynx rufus",
+      "Microtus agrestis",
+      "Mus musculus",
+      "Mustela erminea",
+      "Ovibos moschatus",
+      "Pekania pennanti",
+      "Phascolarctos cinereus",
+      "Procyon lotor",
+      "Pusa hispida",
+      "Sciurus niger",
+      "Sus scrofa",
+      "Sylvilagus floridanus",
+      "Ursus americanus",
+      "Vulpes vulpes"
+     ],
+     "trust": 0.5
+    },
+    "h1-scans": {
+     "what": "all",
+     "scans": {
+      "only": [
+       "Bos taurus",
+       "Canis familiaris",
+       "Cervus elaphus",
+       "Crocuta crocuta",
+       "Equus caballus",
+       "Globicephala melas",
+       "Hydrochoerus hydrochaeris",
+       "Lutra lutra",
+       "Lynx rufus",
+       "Microtus agrestis",
+       "Mus musculus",
+       "Mustela erminea",
+       "Ovibos moschatus",
+       "Pekania pennanti",
+       "Phascolarctos cinereus",
+       "Procyon lotor",
+       "Pusa hispida",
+       "Sciurus niger",
+       "Sus scrofa",
+       "Sylvilagus floridanus",
+       "Ursus americanus",
+       "Vulpes vulpes"
+      ]
+     },
+     "hide": [
+      "Bos taurus",
+      "Canis familiaris",
+      "Cervus elaphus",
+      "Crocuta crocuta",
+      "Equus caballus",
+      "Globicephala melas",
+      "Hydrochoerus hydrochaeris",
+      "Lutra lutra",
+      "Lynx rufus",
+      "Microtus agrestis",
+      "Mus musculus",
+      "Mustela erminea",
+      "Ovibos moschatus",
+      "Pekania pennanti",
+      "Phascolarctos cinereus",
+      "Procyon lotor",
+      "Pusa hispida",
+      "Sciurus niger",
+      "Sus scrofa",
+      "Sylvilagus floridanus",
+      "Ursus americanus",
+      "Vulpes vulpes"
+     ],
+     "trust": 0.5
+    },
+    "h1-scans-as-finds": {
+     "what": "all",
+     "scans": {
+      "world": "finds",
+      "only": [
+       "Bos taurus",
+       "Canis familiaris",
+       "Cervus elaphus",
+       "Crocuta crocuta",
+       "Equus caballus",
+       "Globicephala melas",
+       "Hydrochoerus hydrochaeris",
+       "Lutra lutra",
+       "Lynx rufus",
+       "Microtus agrestis",
+       "Mus musculus",
+       "Mustela erminea",
+       "Ovibos moschatus",
+       "Pekania pennanti",
+       "Phascolarctos cinereus",
+       "Procyon lotor",
+       "Pusa hispida",
+       "Sciurus niger",
+       "Sus scrofa",
+       "Sylvilagus floridanus",
+       "Ursus americanus",
+       "Vulpes vulpes"
+      ]
+     },
+     "hide": [
+      "Bos taurus",
+      "Canis familiaris",
+      "Cervus elaphus",
+      "Crocuta crocuta",
+      "Equus caballus",
+      "Globicephala melas",
+      "Hydrochoerus hydrochaeris",
+      "Lutra lutra",
+      "Lynx rufus",
+      "Microtus agrestis",
+      "Mus musculus",
+      "Mustela erminea",
+      "Ovibos moschatus",
+      "Pekania pennanti",
+      "Phascolarctos cinereus",
+      "Procyon lotor",
+      "Pusa hispida",
+      "Sciurus niger",
+      "Sus scrofa",
+      "Sylvilagus floridanus",
+      "Ursus americanus",
+      "Vulpes vulpes"
+     ],
+     "trust": 0.5
+    },
+    "h1-museum": {
+     "what": "finds",
+     "hide": [
+      "Bos taurus",
+      "Canis familiaris",
+      "Cervus elaphus",
+      "Crocuta crocuta",
+      "Equus caballus",
+      "Globicephala melas",
+      "Hydrochoerus hydrochaeris",
+      "Lutra lutra",
+      "Lynx rufus",
+      "Microtus agrestis",
+      "Mus musculus",
+      "Mustela erminea",
+      "Ovibos moschatus",
+      "Pekania pennanti",
+      "Phascolarctos cinereus",
+      "Procyon lotor",
+      "Pusa hispida",
+      "Sciurus niger",
+      "Sus scrofa",
+      "Sylvilagus floridanus",
+      "Ursus americanus",
+      "Vulpes vulpes"
+     ],
+     "trust": 0.5
+    },
+    "h1-museum-scans": {
+     "what": "finds",
+     "scans": {
+      "only": [
+       "Bos taurus",
+       "Canis familiaris",
+       "Cervus elaphus",
+       "Crocuta crocuta",
+       "Equus caballus",
+       "Globicephala melas",
+       "Hydrochoerus hydrochaeris",
+       "Lutra lutra",
+       "Lynx rufus",
+       "Microtus agrestis",
+       "Mus musculus",
+       "Mustela erminea",
+       "Ovibos moschatus",
+       "Pekania pennanti",
+       "Phascolarctos cinereus",
+       "Procyon lotor",
+       "Pusa hispida",
+       "Sciurus niger",
+       "Sus scrofa",
+       "Sylvilagus floridanus",
+       "Ursus americanus",
+       "Vulpes vulpes"
+      ]
+     },
+     "hide": [
+      "Bos taurus",
+      "Canis familiaris",
+      "Cervus elaphus",
+      "Crocuta crocuta",
+      "Equus caballus",
+      "Globicephala melas",
+      "Hydrochoerus hydrochaeris",
+      "Lutra lutra",
+      "Lynx rufus",
+      "Microtus agrestis",
+      "Mus musculus",
+      "Mustela erminea",
+      "Ovibos moschatus",
+      "Pekania pennanti",
+      "Phascolarctos cinereus",
+      "Procyon lotor",
+      "Pusa hispida",
+      "Sciurus niger",
+      "Sus scrofa",
+      "Sylvilagus floridanus",
+      "Ursus americanus",
+      "Vulpes vulpes"
+     ],
+     "trust": 0.5
+    }
+   }
+  }
+ },
+ "hidden-free-a-2": {
+  "machine": "cpu",
+  "hours": 8,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds",
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "see-scans"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv",
+    "laid.csv"
+   ],
+   "more": [
+    "more-finds"
+   ],
+   "scans": "see-scans",
+   "twins": {
+    "Mustela eversmanii": "Mustela eversmanni",
+    "Lophostoma silvicola": "Lophostoma silvicolum",
+    "Lagothrix lagotricha": "Lagothrix lagothricha",
+    "Sus domesticus": "Sus scrofa",
+    "Sus scrofa domesticus": "Sus scrofa"
+   },
+   "runs": [
+    "free-a"
+   ],
+   "arms": {
+    "h2-nothing": {
+     "what": "all",
+     "hide": [
+      "Bubalus bubalis",
+      "Canis lupus",
+      "Castor canadensis",
+      "Conepatus leuconotus",
+      "Cynomys ludovicianus",
+      "Dama dama",
+      "Eptesicus fuscus",
+      "Erethizon dorsatum",
+      "Halichoerus grypus",
+      "Lepus californicus",
+      "Martes foina",
+      "Microtus arvalis",
+      "Mustela nivalis",
+      "Ovis aries",
+      "Papio ursinus",
+      "Phocoena phocoena",
+      "Puma concolor",
+      "Rattus norvegicus",
+      "Scalopus aquaticus",
+      "Sciurus vulgaris",
+      "Taxidea taxus",
+      "Tursiops truncatus"
+     ],
+     "trust": 0.5
+    },
+    "h2-scans": {
+     "what": "all",
+     "scans": {
+      "only": [
+       "Bubalus bubalis",
+       "Canis lupus",
+       "Castor canadensis",
+       "Conepatus leuconotus",
+       "Cynomys ludovicianus",
+       "Dama dama",
+       "Eptesicus fuscus",
+       "Erethizon dorsatum",
+       "Halichoerus grypus",
+       "Lepus californicus",
+       "Martes foina",
+       "Microtus arvalis",
+       "Mustela nivalis",
+       "Ovis aries",
+       "Papio ursinus",
+       "Phocoena phocoena",
+       "Puma concolor",
+       "Rattus norvegicus",
+       "Scalopus aquaticus",
+       "Sciurus vulgaris",
+       "Taxidea taxus",
+       "Tursiops truncatus"
+      ]
+     },
+     "hide": [
+      "Bubalus bubalis",
+      "Canis lupus",
+      "Castor canadensis",
+      "Conepatus leuconotus",
+      "Cynomys ludovicianus",
+      "Dama dama",
+      "Eptesicus fuscus",
+      "Erethizon dorsatum",
+      "Halichoerus grypus",
+      "Lepus californicus",
+      "Martes foina",
+      "Microtus arvalis",
+      "Mustela nivalis",
+      "Ovis aries",
+      "Papio ursinus",
+      "Phocoena phocoena",
+      "Puma concolor",
+      "Rattus norvegicus",
+      "Scalopus aquaticus",
+      "Sciurus vulgaris",
+      "Taxidea taxus",
+      "Tursiops truncatus"
+     ],
+     "trust": 0.5
+    },
+    "h2-scans-as-finds": {
+     "what": "all",
+     "scans": {
+      "world": "finds",
+      "only": [
+       "Bubalus bubalis",
+       "Canis lupus",
+       "Castor canadensis",
+       "Conepatus leuconotus",
+       "Cynomys ludovicianus",
+       "Dama dama",
+       "Eptesicus fuscus",
+       "Erethizon dorsatum",
+       "Halichoerus grypus",
+       "Lepus californicus",
+       "Martes foina",
+       "Microtus arvalis",
+       "Mustela nivalis",
+       "Ovis aries",
+       "Papio ursinus",
+       "Phocoena phocoena",
+       "Puma concolor",
+       "Rattus norvegicus",
+       "Scalopus aquaticus",
+       "Sciurus vulgaris",
+       "Taxidea taxus",
+       "Tursiops truncatus"
+      ]
+     },
+     "hide": [
+      "Bubalus bubalis",
+      "Canis lupus",
+      "Castor canadensis",
+      "Conepatus leuconotus",
+      "Cynomys ludovicianus",
+      "Dama dama",
+      "Eptesicus fuscus",
+      "Erethizon dorsatum",
+      "Halichoerus grypus",
+      "Lepus californicus",
+      "Martes foina",
+      "Microtus arvalis",
+      "Mustela nivalis",
+      "Ovis aries",
+      "Papio ursinus",
+      "Phocoena phocoena",
+      "Puma concolor",
+      "Rattus norvegicus",
+      "Scalopus aquaticus",
+      "Sciurus vulgaris",
+      "Taxidea taxus",
+      "Tursiops truncatus"
+     ],
+     "trust": 0.5
+    },
+    "h2-museum": {
+     "what": "finds",
+     "hide": [
+      "Bubalus bubalis",
+      "Canis lupus",
+      "Castor canadensis",
+      "Conepatus leuconotus",
+      "Cynomys ludovicianus",
+      "Dama dama",
+      "Eptesicus fuscus",
+      "Erethizon dorsatum",
+      "Halichoerus grypus",
+      "Lepus californicus",
+      "Martes foina",
+      "Microtus arvalis",
+      "Mustela nivalis",
+      "Ovis aries",
+      "Papio ursinus",
+      "Phocoena phocoena",
+      "Puma concolor",
+      "Rattus norvegicus",
+      "Scalopus aquaticus",
+      "Sciurus vulgaris",
+      "Taxidea taxus",
+      "Tursiops truncatus"
+     ],
+     "trust": 0.5
+    },
+    "h2-museum-scans": {
+     "what": "finds",
+     "scans": {
+      "only": [
+       "Bubalus bubalis",
+       "Canis lupus",
+       "Castor canadensis",
+       "Conepatus leuconotus",
+       "Cynomys ludovicianus",
+       "Dama dama",
+       "Eptesicus fuscus",
+       "Erethizon dorsatum",
+       "Halichoerus grypus",
+       "Lepus californicus",
+       "Martes foina",
+       "Microtus arvalis",
+       "Mustela nivalis",
+       "Ovis aries",
+       "Papio ursinus",
+       "Phocoena phocoena",
+       "Puma concolor",
+       "Rattus norvegicus",
+       "Scalopus aquaticus",
+       "Sciurus vulgaris",
+       "Taxidea taxus",
+       "Tursiops truncatus"
+      ]
+     },
+     "hide": [
+      "Bubalus bubalis",
+      "Canis lupus",
+      "Castor canadensis",
+      "Conepatus leuconotus",
+      "Cynomys ludovicianus",
+      "Dama dama",
+      "Eptesicus fuscus",
+      "Erethizon dorsatum",
+      "Halichoerus grypus",
+      "Lepus californicus",
+      "Martes foina",
+      "Microtus arvalis",
+      "Mustela nivalis",
+      "Ovis aries",
+      "Papio ursinus",
+      "Phocoena phocoena",
+      "Puma concolor",
+      "Rattus norvegicus",
+      "Scalopus aquaticus",
+      "Sciurus vulgaris",
+      "Taxidea taxus",
+      "Tursiops truncatus"
+     ],
+     "trust": 0.5
+    }
+   }
+  }
+ },
+ "hidden-free-a-3": {
+  "machine": "cpu",
+  "hours": 8,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds",
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "see-scans"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv",
+    "laid.csv"
+   ],
+   "more": [
+    "more-finds"
+   ],
+   "scans": "see-scans",
+   "twins": {
+    "Mustela eversmanii": "Mustela eversmanni",
+    "Lophostoma silvicola": "Lophostoma silvicolum",
+    "Lagothrix lagotricha": "Lagothrix lagothricha",
+    "Sus domesticus": "Sus scrofa",
+    "Sus scrofa domesticus": "Sus scrofa"
+   },
+   "runs": [
+    "free-a"
+   ],
+   "arms": {
+    "h3-nothing": {
+     "what": "all",
+     "hide": [
+      "Alces alces",
+      "Capra hircus",
+      "Castor fiber",
+      "Didelphis virginiana",
+      "Enhydra lutris",
+      "Erinaceus europaeus",
+      "Lepus europaeus",
+      "Marmota monax",
+      "Martes martes",
+      "Mephitis mephitis",
+      "Mustela putorius",
+      "Nyctereutes procyonoides",
+      "Odobenus rosmarus",
+      "Odocoileus virginianus",
+      "Ondatra zibethicus",
+      "Pagophilus groenlandicus",
+      "Procavia capensis",
+      "Rupicapra rupicapra",
+      "Talpa europaea",
+      "Tamias striatus",
+      "Thomomys talpoides",
+      "Vombatus ursinus"
+     ],
+     "trust": 0.5
+    },
+    "h3-scans": {
+     "what": "all",
+     "scans": {
+      "only": [
+       "Alces alces",
+       "Capra hircus",
+       "Castor fiber",
+       "Didelphis virginiana",
+       "Enhydra lutris",
+       "Erinaceus europaeus",
+       "Lepus europaeus",
+       "Marmota monax",
+       "Martes martes",
+       "Mephitis mephitis",
+       "Mustela putorius",
+       "Nyctereutes procyonoides",
+       "Odobenus rosmarus",
+       "Odocoileus virginianus",
+       "Ondatra zibethicus",
+       "Pagophilus groenlandicus",
+       "Procavia capensis",
+       "Rupicapra rupicapra",
+       "Talpa europaea",
+       "Tamias striatus",
+       "Thomomys talpoides",
+       "Vombatus ursinus"
+      ]
+     },
+     "hide": [
+      "Alces alces",
+      "Capra hircus",
+      "Castor fiber",
+      "Didelphis virginiana",
+      "Enhydra lutris",
+      "Erinaceus europaeus",
+      "Lepus europaeus",
+      "Marmota monax",
+      "Martes martes",
+      "Mephitis mephitis",
+      "Mustela putorius",
+      "Nyctereutes procyonoides",
+      "Odobenus rosmarus",
+      "Odocoileus virginianus",
+      "Ondatra zibethicus",
+      "Pagophilus groenlandicus",
+      "Procavia capensis",
+      "Rupicapra rupicapra",
+      "Talpa europaea",
+      "Tamias striatus",
+      "Thomomys talpoides",
+      "Vombatus ursinus"
+     ],
+     "trust": 0.5
+    },
+    "h3-scans-as-finds": {
+     "what": "all",
+     "scans": {
+      "world": "finds",
+      "only": [
+       "Alces alces",
+       "Capra hircus",
+       "Castor fiber",
+       "Didelphis virginiana",
+       "Enhydra lutris",
+       "Erinaceus europaeus",
+       "Lepus europaeus",
+       "Marmota monax",
+       "Martes martes",
+       "Mephitis mephitis",
+       "Mustela putorius",
+       "Nyctereutes procyonoides",
+       "Odobenus rosmarus",
+       "Odocoileus virginianus",
+       "Ondatra zibethicus",
+       "Pagophilus groenlandicus",
+       "Procavia capensis",
+       "Rupicapra rupicapra",
+       "Talpa europaea",
+       "Tamias striatus",
+       "Thomomys talpoides",
+       "Vombatus ursinus"
+      ]
+     },
+     "hide": [
+      "Alces alces",
+      "Capra hircus",
+      "Castor fiber",
+      "Didelphis virginiana",
+      "Enhydra lutris",
+      "Erinaceus europaeus",
+      "Lepus europaeus",
+      "Marmota monax",
+      "Martes martes",
+      "Mephitis mephitis",
+      "Mustela putorius",
+      "Nyctereutes procyonoides",
+      "Odobenus rosmarus",
+      "Odocoileus virginianus",
+      "Ondatra zibethicus",
+      "Pagophilus groenlandicus",
+      "Procavia capensis",
+      "Rupicapra rupicapra",
+      "Talpa europaea",
+      "Tamias striatus",
+      "Thomomys talpoides",
+      "Vombatus ursinus"
+     ],
+     "trust": 0.5
+    },
+    "h3-museum": {
+     "what": "finds",
+     "hide": [
+      "Alces alces",
+      "Capra hircus",
+      "Castor fiber",
+      "Didelphis virginiana",
+      "Enhydra lutris",
+      "Erinaceus europaeus",
+      "Lepus europaeus",
+      "Marmota monax",
+      "Martes martes",
+      "Mephitis mephitis",
+      "Mustela putorius",
+      "Nyctereutes procyonoides",
+      "Odobenus rosmarus",
+      "Odocoileus virginianus",
+      "Ondatra zibethicus",
+      "Pagophilus groenlandicus",
+      "Procavia capensis",
+      "Rupicapra rupicapra",
+      "Talpa europaea",
+      "Tamias striatus",
+      "Thomomys talpoides",
+      "Vombatus ursinus"
+     ],
+     "trust": 0.5
+    },
+    "h3-museum-scans": {
+     "what": "finds",
+     "scans": {
+      "only": [
+       "Alces alces",
+       "Capra hircus",
+       "Castor fiber",
+       "Didelphis virginiana",
+       "Enhydra lutris",
+       "Erinaceus europaeus",
+       "Lepus europaeus",
+       "Marmota monax",
+       "Martes martes",
+       "Mephitis mephitis",
+       "Mustela putorius",
+       "Nyctereutes procyonoides",
+       "Odobenus rosmarus",
+       "Odocoileus virginianus",
+       "Ondatra zibethicus",
+       "Pagophilus groenlandicus",
+       "Procavia capensis",
+       "Rupicapra rupicapra",
+       "Talpa europaea",
+       "Tamias striatus",
+       "Thomomys talpoides",
+       "Vombatus ursinus"
+      ]
+     },
+     "hide": [
+      "Alces alces",
+      "Capra hircus",
+      "Castor fiber",
+      "Didelphis virginiana",
+      "Enhydra lutris",
+      "Erinaceus europaeus",
+      "Lepus europaeus",
+      "Marmota monax",
+      "Martes martes",
+      "Mephitis mephitis",
+      "Mustela putorius",
+      "Nyctereutes procyonoides",
+      "Odobenus rosmarus",
+      "Odocoileus virginianus",
+      "Ondatra zibethicus",
+      "Pagophilus groenlandicus",
+      "Procavia capensis",
+      "Rupicapra rupicapra",
+      "Talpa europaea",
+      "Tamias striatus",
+      "Thomomys talpoides",
+      "Vombatus ursinus"
+     ],
+     "trust": 0.5
+    }
+   }
+  }
+ },
+ "lay-again": {
+  "machine": "cpu",
+  "hours": 3,
+  "script": "lay.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [],
+  "after": [
+   "shoot-again-smith",
+   "shoot-again-sketch",
+   "free-gap",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1"
+  ],
+  "settings": {
+   "trust": 0.3
+  }
+ },
+ "lay-sketch": {
+  "machine": "cpu",
+  "hours": 3,
+  "script": "lay.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [],
+  "after": [
+   "shoot-sketch-0",
+   "shoot-sketch-1",
+   "shoot-sketch-2",
+   "shoot-sketch-3",
+   "shoot-sketch-4",
+   "shoot-sketch-5",
+   "shoot-sketch-6",
+   "shoot-sketch-7",
+   "shoot-sketch-8",
+   "free-gap",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1"
+  ],
+  "settings": {
+   "trust": 0.3
+  }
+ },
+ "see-scans": {
+  "machine": "gpu",
+  "hours": 1.5,
+  "script": "see.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [],
+  "after": [
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "cut-unseen",
+   "free-a",
+   "grey"
+  ],
+  "settings": {
+   "runs": {
+    "free-a": false,
+    "grey": true
+   }
+  }
+ },
+ "see-scans-final": {
+  "machine": "gpu",
+  "hours": 1.5,
+  "script": "see.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [],
+  "after": [
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "cut-unseen",
+   "colour-final",
+   "grey-final"
+  ],
+  "settings": {
+   "runs": {
+    "colour-final": false,
+    "grey-final": true
+   }
+  }
  }
 }

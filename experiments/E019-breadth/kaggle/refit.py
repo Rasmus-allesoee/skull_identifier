@@ -98,8 +98,10 @@ def scanned(run, arm):
     job = SETTINGS["scans"]
     folder = os.path.dirname(next(p for p in find("names.json") if f"/skull-{job}/all/" in p))
     names = json.load(open(f"{folder}/names.json"))
-    keep = [i for i, n in enumerate(names) if about[n]["kind"] == "scans"]
+    keep = [i for i, n in enumerate(names) if about.get(n, {}).get("kind") == "scans"]
     rows, x = [about[names[i]] for i in keep], both(folder, f"{run}-")[keep]
+    twins = SETTINGS.get("twins", {})  # names that the scans write otherwise than the tool
+    rows = [dict(r, label=twins.get(r["label"], r["label"])) for r in rows]
     if run not in sides_of:
         sides_of[run] = sided(run, rows, x)
     only = arm["scans"].get("only")
@@ -164,6 +166,8 @@ def learned(run, arm):
     rows, x = [rows[i] for i in keep], x[keep]
     if "scans" in arm:
         new, y = scanned(run, arm)
+        missing = set(arm["scans"].get("only") or []) - {r["label"] for r in new}
+        say(len(new), "pictures of scans teach", "without a scan:", sorted(missing))
         rows, x = rows + new, np.concatenate([x, y])
     some = wide.share(rows, arm.get("most", 200))
     rows, x = [r for r, k in zip(rows, some, strict=True) if k], x[some]

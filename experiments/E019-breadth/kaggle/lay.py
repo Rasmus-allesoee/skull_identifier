@@ -40,7 +40,7 @@ say(
 def made(job):
     r, seed = job
     rng = np.random.default_rng([29, seed])
-    im = Image.open(io.BytesIO(read(where[r["name"]]))).convert("RGBA")
+    im, share = ground.lone(Image.open(io.BytesIO(read(where[r["name"]]))).convert("RGBA"))
     im = ImageOps.expand(im, int(rng.uniform(0.02, 0.12) * max(im.size)), (0, 0, 0, 0))
     skull, alpha = im.convert("RGB"), im.getchannel("A")
     g = grounds[rng.integers(len(grounds))]
@@ -56,20 +56,25 @@ def made(job):
         name=stem + ".jpg", kind="scans", label=r["label"], view="", world="museums", who=r["who"], record=r["who"], trust=SETTINGS["trust"],
         towards=r["towards"], up=r["up"], uid=r["uid"], **{k: round(v, 4) for k, v in ground.outline(alpha).items()},
     )  # fmt: skip
-    return row, picture.getvalue(), outline.getvalue()
+    return row, picture.getvalue(), outline.getvalue(), share
 
 
-rows, shards = [], Shards(work / "laid")
+rows, shards, shares = [], Shards(work / "laid"), {}
 with ProcessPoolExecutor(os.cpu_count()) as pool:
-    for row, picture, outline in pool.map(
+    for row, picture, outline, share in pool.map(
         made, [(r, i) for i, r in enumerate(shots)], chunksize=16
     ):
         shards.add(row["name"], picture)
         shards.add(row["name"].replace(".jpg", ".png"), outline)
         rows.append(row)
+        shares.setdefault(row["uid"], []).append(share)
         if len(rows) % 1000 == 0:
             say(len(rows), "laid")
 shards.close()
+# A jaw apart is cut away, but a model that is one heap of pieces teaches nothing.
+pieces = {k for k, v in shares.items() if np.mean(v) < 0.8}
+say("in pieces and left out:", sorted({(r["label"], r["uid"]) for r in rows if r["uid"] in pieces}))
+rows = [r for r in rows if r["uid"] not in pieces]
 with open(work / "laid.csv", "w") as f:
     out = csv.DictWriter(f, FIELDS, lineterminator="\n")
     out.writeheader()

@@ -3,7 +3,7 @@
 import csv
 
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw
 
 from skullbench import ground
 
@@ -198,3 +198,14 @@ def test_a_rendering_is_cut_out_of_its_flat_ground():
     assert (alpha == wanted).mean() > 0.99
     assert alpha[92, 202] and not alpha[100, 110] and not alpha[5, 5]
     assert ground.usable(ground.outline(Image.fromarray((alpha * 255).astype(np.uint8))))
+
+
+def test_a_jaw_that_lies_apart_is_cut_away_and_a_whole_skull_is_left_alone():
+    im = Image.new("RGBA", (200, 100), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(im)
+    draw.ellipse((10, 10, 110, 90), fill=(200, 190, 170, 255))
+    assert ground.lone(im) == (im, 1.0)
+    draw.rectangle((150, 40, 190, 60), fill=(200, 190, 170, 255))
+    skull, share = ground.lone(im)
+    assert 0.8 < share < 0.95 and skull.size[0] < 110
+    assert np.asarray(skull)[..., 3].any(0).all()  # nothing clear is left at the sides
