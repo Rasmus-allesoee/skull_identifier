@@ -402,3 +402,36 @@ Arctos refused the connection a second time, 08:01, and is left alone from now o
 **The type skulls are cut out, 09:30.** 6,882 outlines, 96 looked at and all clean, and every one in a single piece. All 626 skulls from Sketchfab are fetched.
 
 **What fits into the graphics time that is left.** 1.32 hours remain until 2 January, and the two encoders together describe about 6.4 pictures a second. All pictures would need two hours. So the test describes the hidden names with at most 48 pictures of scans, every other name with fewer than twenty finds with at most 24, taken from its skulls in turn, and nearly all type skulls. Names with many finds wait for January, since the scans of Blair cost those a little. This was settled before anything was described.
+
+## The training of January, planned 29 December before any of it ran
+
+**What may teach.** january.py joins E018's table, the left-out finds, the new raccoons and deer and every spent test, 42,510 photographs of 809 names. Nobody from world-finds-v2 is in it. 438 records
+of AnimalClue's test part are set aside with the role clue, so that one of the runs can be put beside the only published score on bones that the public found. Two spellings of one
+animal are merged, and fossils are out. Museum skulls of about 1,000 names and 3D scans of about 500 come on top.
+
+**What is new in the training.**
+
+- One encoder sees half of its pictures in grey. If it reads both looks as well as the pair does with two encoders, the tool needs half the memory.
+- 3D scans are a kind of their own. They compete only with each other in the loss, as finds and museum photographs do, so that nothing is learned from the lack of finds.
+- Finds, museums and scans get a fixed part of all draws. Left alone, a thousand names from museums would have pushed finds from 67% of the draws to 44% and northern names from 36% to 21%.
+- All pictures of one scanned skull count as much as four photographs.
+
+**Two runs.** *learn-wide* learns from photographs and museum skulls, 6,800 steps. *learn-scans* adds the scans and Blair's renderings, 8,000 steps, so that both see the same number of finds.
+Each takes about 4.5 GPU hours with describing, and the outlines of 15,000 photographs before them about one.
+
+**The rival** is the pair of E018 whose naming step has learned the same photographs and skulls. All are compared on the 3,000 development finds, among the names of the longer list.
+
+**The rule.**
+
+1. A new encoder replaces the pair when it names at least 1.5 points more of the development finds right with the place, and loses at most half a point on the northern names without one.
+2. The scans stay in when *learn-scans* is no worse than *learn-wide* in sum and better on names with fewer than ten finds.
+3. If one encoder alone does not reach the pair, it is tested together with a second one before anything is given up.
+4. The winner is trained once more with everybody but the finders of world-finds-v2, and only then is that set opened, once.
+
+About 21 of the 30 GPU hours are planned with this. What is left goes to the small fast model that the winner teaches.
+
+**Rehearsed on the Mac** with a toy encoder, from the tables to the stored vectors. The first full rehearsal on Kaggle, *learn-try*, needs a processor and the laid scans.
+
+**Portions 4 and 5 from Sketchfab passed the look, 10:55.** 192 random pictures of 172 skulls, all right. One goat has loose specks around it, which lay.py cuts away.
+
+**The first sorting of the museum pictures.** 15,760 of the 28,330 fetched could show a skull, from 7,406 records of 1,227 species, most of them from Harvard, the Field Museum, Vancouver, Florence and Tallinn. Florence's drawers are searched in any case.

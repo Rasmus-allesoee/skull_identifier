@@ -59,26 +59,37 @@ def changed(im, size, rng, much=0.4):
     return gpu.square(im, size)
 
 
-def chances(rows, power, finds, listed):
-    """How often each photograph is drawn. Common species count more, but less than their number."""
+def kind(row):
+    """Finds, museum photographs, pictures of 3D scans and pasted ones differ in look, and each kind lacks some species."""
+    if row["name"].split("/")[0] in ("pasted", "moved"):
+        return "pasted"
+    return row["world"] if row["world"] in ("finds", "scans") else "museum"
+
+
+def chances(rows, power, finds, listed, overall=None):
+    """How often each photograph is drawn. Common species count more, but less than their number.
+
+    finds is the share of finds where a species has museum photographs too, or a share for each of finds, museum and scans.
+    overall holds how much of everything each of them gets. Without it a thousand names from museums would push the finds aside.
+    """
+    parts = finds if isinstance(finds, dict) else dict(finds=finds, museum=1 - finds)
     labels = np.array([r["label"] for r in rows])
-    places = np.array([r["world"] == "finds" for r in rows])
+    places = np.array(
+        [r["world"] if r["world"] in ("finds", "scans") else "museum" for r in rows]
+    )
     trust = np.array([float(r["trust"]) for r in rows])
     out = np.zeros(len(rows))
     for k in np.unique(labels):
         mine = labels == k
-        both = [m for m in (mine & places, mine & ~places) if m.any()]
-        for m in both:
-            share = 1 if len(both) == 1 else finds if places[m][0] else 1 - finds
-            out[m] = share * trust[m] / trust[m].sum()
+        here = np.unique(places[mine])
+        whole = sum(parts[p] for p in here)
+        for p in here:
+            m = mine & (places == p)
+            out[m] = parts[p] / whole * trust[m] / trust[m].sum()
         out[mine] *= trust[mine].sum() ** power * (listed if k in SPECIES else 1)
+    for p, share in (overall or {}).items():
+        out[places == p] *= share / max(out[places == p].sum(), 1e-12)
     return out / out.sum()
-
-
-def kind(row):
-    """Finds, museum photographs and pasted pictures differ in look, and each kind lacks some species."""
-    pasted = row["name"].split("/")[0] in ("pasted", "moved")
-    return "pasted" if pasted else "finds" if row["world"] == "finds" else "museum"
 
 
 def shares(targets, kinds, chance, size):
@@ -121,7 +132,8 @@ class Grounds:
     """Outlines of skulls and empty grounds of finds, and how often a skull keeps its own ground.
 
     mix gives the shares of its own, an even and another finder's ground, for finds and for museum skulls. Skulls without a
-    believed outline keep their own ground. grey takes the colour out of every picture and gives all skulls the same tones.
+    believed outline keep their own ground. grey takes the colour out of every picture and gives all skulls the same tones. As a number
+    it is how often that happens, so that one encoder learns to read both.
     """
 
     def __init__(self, folder, where, mix, broken=0.0, grey=False):
@@ -144,13 +156,14 @@ class Grounds:
 
     def view(self, im, row, size, rng):
         """The skull on a ground drawn for it or on its own, and whether the ground is new."""
+        grey = self.grey if self.grey in (0, 1) else rng.random() < self.grey
         mine = "finds" if row["world"] == "finds" else "museum"
         way = ground.WAYS[int(np.searchsorted(self.mix[mine], rng.random(), side="right"))]
         alpha = None
-        if row["name"] in self.alpha and (way != "own" or self.grey):
+        if row["name"] in self.alpha and (way != "own" or grey):
             alpha = Image.open(io.BytesIO(read(self.alpha[row["name"]]))).convert("L")
         much = 0.4
-        if self.grey:  # the tones are set anew before every answer, so they vary less
+        if grey:  # the tones are set anew before every answer, so they vary less
             im, much = ground.reshot(im, alpha, rng), 0.25
         if way == "own" or alpha is None:
             return changed(im, size, rng, much), False
@@ -158,7 +171,7 @@ class Grounds:
         if way == "other":
             place, wanted = self.empty[rng.integers(len(self.empty))]
             other = Image.open(io.BytesIO(read(place))).convert("RGB")
-            if self.grey:
+            if grey:
                 other, wanted = (
                     ground.greyed(other),
                     [float(np.mean(wanted[:3]))] * 3 + wanted[3:],
@@ -166,7 +179,7 @@ class Grounds:
         # A museum skull takes on more of the colour of what finders photograph.
         pull = (0.0, 0.6) if mine == "finds" else (0.3, 1.0)
         out = ground.swapped(im, alpha, rng, size, other, wanted, pull, self.broken)
-        out = ground.greyed(out) if self.grey else out
+        out = ground.greyed(out) if grey else out
         return gpu.square(ground.weathered(out, rng, much), size), True
 
 
@@ -281,7 +294,9 @@ def prepare(settings, say=print):
     codes = [{n: i for i, n in enumerate(some)} for some in names]
     targets = np.array([[c[r[k]] for k, c in zip(RANKS, codes, strict=True)] for r in teach])
     say(len(teach), "teach", len(check), "check", "classes", [len(n) for n in names])
-    chance = chances(teach, settings["power"], settings["finds"], settings["listed"])
+    chance = chances(
+        teach, settings["power"], settings["finds"], settings["listed"], settings.get("overall")
+    )
     looks = [kind(r) for r in teach]
     grounds = laid = found = None
     if settings.get("mix"):
@@ -376,7 +391,7 @@ def main(settings):
         """Names by the species head alone, on whole crops. Quicker and lower than the full recipe."""
         listed = [i for i, n in enumerate(names[0]) if n in SPECIES]
         model.eval()
-        look, guess = gpu.grey if settings.get("grey") else gpu.whole, []
+        look, guess = gpu.grey if settings.get("grey") == 1 else gpu.whole, []
         for x in DataLoader(
             gpu.Pictures([where[r["name"]] for r in check], settings["size"], look),
             64,

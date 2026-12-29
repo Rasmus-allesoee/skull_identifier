@@ -148,6 +148,38 @@ def test_every_kind_of_photograph_has_its_own_rivals():
     ]
     kinds = [tune.kind(r) for r in rows]
     assert kinds == ["finds", "pasted", "museum"]
+    assert tune.kind(dict(name="laid/4.jpg", world="scans")) == "scans"
     at, share = tune.shares(np.array([0, 1, 1]), kinds, np.array([0.5, 0.2, 0.3]), 3)
     assert at.tolist() == [0, 2, 1]
     assert share.tolist() == [[1, 0, 0], [0, 1, 0], [0, 1, 0]]
+
+
+def test_kinds_share_the_draws_of_a_species():
+    """Many renderings of one skull must not crowd out the few finds of the same species."""
+    from skullbench import tune
+
+    row = lambda label, world, trust=1.0: dict(label=label, world=world, trust=trust)  # noqa: E731
+    rows = [
+        row("a", "finds"),
+        row("a", "museums"),
+        *[row("a", "scans", 0.1)] * 10,
+        row("b", "museums"),
+    ]
+    share = tune.chances(rows, 0.5, dict(finds=0.6, museum=0.3, scans=0.1), 1)
+    assert np.allclose(share[:2] / share[:12].sum(), (0.6, 0.3))
+    assert np.isclose(share[12] / share[:12].sum(), 1 / 3**0.5)
+    old = tune.chances(rows[:2] + rows[12:], 0.5, 0.6, 1)
+    assert np.allclose(old[:2] / old[:2].sum(), (0.6, 0.4))
+    # However many names only museums have, finds keep their part of the whole
+    fixed = tune.chances(
+        rows,
+        0.5,
+        dict(finds=0.6, museum=0.3, scans=0.1),
+        1,
+        dict(finds=0.5, museum=0.3, scans=0.2),
+    )
+    assert (
+        np.isclose(fixed[0], 0.5)
+        and np.isclose(fixed[2:12].sum(), 0.2)
+        and np.isclose(fixed.sum(), 1)
+    )

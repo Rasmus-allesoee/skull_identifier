@@ -1,0 +1,176 @@
+"""One table of every photograph that may teach the encoders of January, and of those that measure progress.
+
+E018's table, the finds it left out, the new raccoons and deer and every spent test. Nobody from world-finds-v2 teaches, with any photograph.
+Rows with the role spare belong to people whose finds measure progress, and those with the role clue to the test part of AnimalClue, the only published test on bones that
+the public found. Both teach only in the final run.
+Run with PYTHONPATH=src .venv/bin/python experiments/E019-breadth/january.py
+"""
+
+import csv
+import json
+import re
+from collections import Counter
+from pathlib import Path
+
+from skullbench import sets
+from skullbench.common import digest
+from skullid.species import SPECIES
+
+OUT = Path("runs/E019/upload/january")
+FIELDS = ["name", "label", "genus", "family", "view", "world", "who", "trust", "role", "reviewed", "record"]
+SAME = {"Mustela richardsonii": "Mustela erminea", "Mustela frenata": "Neogale frenata"}  # stoats of America teach as E018 had them
+SAME |= {r["name"]: r["species"] for r in csv.DictReader(open("src/skullid/world.csv")) if r["name"] != r["species"]}  # two spellings are one animal
+CLUE = OUT / "animalclue.json"  # iNaturalist's record numbers of the published test, from the open list of its files
+
+
+def table(path):
+    return list(csv.DictReader(open(path)))
+
+
+def ranks():
+    """Genus and family of a name, from E018's table and GBIF. A name that both lack takes the family of its genus."""
+    out = {SAME.get(r["label"], r["label"]): r["family"].capitalize() for r in table("runs/E018/upload/full/full.csv")}
+    for k, r in json.loads(Path("runs/E019/place/names.json").read_text()).items():
+        if r.get("family"):
+            out.setdefault(SAME.get(k, k), r["family"])
+    genera = {k.split()[0]: v for k, v in out.items()}
+    return lambda k: (k.split()[0], out.get(k) or genera.get(k.split()[0]))
+
+
+def others(known):
+    """Every other name that museum skulls and 3D scans bring, as (families, twins) for kaggle/learn.py. A twin is what a source calls an animal that the tool calls otherwise.
+
+    Fossils and names that no database knows have an empty twin, and their pictures do not teach.
+    """
+    twins, families = dict(SAME), {}
+    for f in ("museum-names", "scan-names"):
+        for r in table(f"results/E019/{f}.csv"):
+            label = SAME.get(r["label"], r["label"])
+            if label:
+                families[label] = r["family"]
+            if r["given"] != label:
+                twins[r["given"]] = label
+    for f, k in (("types/skulls.csv", "label"), ("museums/museums.csv", "label"), ("scans/fetched.csv", "species")):
+        for r in table(f"runs/E019/upload/{f}"):
+            label = twins.get(r[k], r[k])
+            if label:
+                families.setdefault(label, None)
+    return {k: known(k)[1] or v for k, v in families.items()}, twins
+
+
+def write(name, fields, rows):
+    with open(OUT / name, "w", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerows([fields, *rows])
+
+
+def spent():
+    """Photographs of finished tests that lie in no table yet, under the names they have in the archives on Kaggle."""
+    for name in ("scarce-collections-v1", "scarce-finds-v1", "scarce-strangers-v1"):
+        for r in sets.records_of(name):
+            world = "museums" if r["kind"] == "museum" else "finds"
+            if name == "scarce-strangers-v1" and r["source"] != "iNaturalist":
+                world = "museums" if "ollection" in r["source"] or "useum" in r["source"] else "finds"
+            yield dict(
+                name=f"fresh/{digest(r['id'])[:16]}.jpg",
+                label=r["label"],
+                view=r["view"],
+                world=world,
+                who=r["finder"],
+                trust="1.0",
+                record=r["record"],
+                reviewed="1",
+            )
+
+
+def recorded():
+    """iNaturalist's record number of a row, or nothing. Older sets hold GBIF's number instead, so the photograph decides."""
+    of = {}
+    for line in open("runs/E017/leads.jsonl"):
+        r = json.loads(line)
+        of[str(r["id"])] = str(r["record"])
+    held = {}
+    for path in Path("runs/bank").glob("*/records.json"):
+        for r in json.loads(path.read_text()):
+            photo = re.search(r"/photos/(\d+)", r.get("url") or "")
+            if photo:
+                held[f"{path.parent.name}/{r['key']}"] = of.get(photo[1])
+
+    def record(r):
+        stem = r["name"].rsplit(".", 1)[0]
+        return of.get(stem.split("/")[1]) if stem.startswith("crops/") else held.get(stem)
+
+    return record
+
+
+def main():
+    v2 = sets.records_of("world-finds-v2")
+    never = {r["finder"] for r in v2}
+    away = json.loads(Path("runs/E019/upload/away/away.json").read_text())
+    assert never <= set(away["locked"]), "The list of people who may never teach is old"
+    measured, known = set(away["check"]), ranks()
+    clue, record = set(json.loads(CLUE.read_text())), recorded()
+    rows, count = {}, Counter()
+
+    def add(r, source, role=None):
+        label = SAME.get(r["label"], r["label"])
+        role = role or r["role"]
+        if r["who"] in never:
+            count["never", source] += 1
+            return
+        number = record(r) or r.get("record", "")
+        if role == "teach" and record(r) in clue:
+            role = "clue"
+        if role == "teach" and r["who"] in measured and source != "full":
+            role = "spare"
+        if r["name"] in rows:
+            count["twice", source] += 1
+            return
+        genus, family = known(label)
+        if not family:
+            count["no family", label] += 1
+            return
+        rows[r["name"]] = {k: r.get(k, "") for k in FIELDS} | dict(
+            label=label, genus=genus, family=family, role=role, reviewed=r.get("reviewed", "0"), source=source, record=number
+        )
+        count[role, source] += 1
+
+    for r in table("runs/E018/upload/full/full.csv"):
+        add(r, "full")
+    for r in spent():
+        add(r, "spent", "teach")
+    for r in table("runs/E019/upload/more/more.csv"):
+        add(r, "left out", "teach")
+    for r in table("runs/E019/upload/new/new.csv"):
+        add(r, "new", "teach")
+    out = list(rows.values())
+    families, twins = others(known)
+    out = [r for r in out if twins.get(r["label"]) != ""]
+    families |= {r["label"]: r["family"] for r in out}
+    genera = {}  # one genus lies in one family, whatever its sources say
+    for k, v in families.items():
+        genera.setdefault(k.split()[0], Counter())[v] += 1
+    families = {k: genera[k.split()[0]].most_common(1)[0][0] for k in families}
+    for r in out:
+        r["family"] = families[r["label"]]
+    lost = sorted(k for k, v in families.items() if not v)
+    assert not lost, f"No family for {lost}"
+    # A name with a single photograph has nothing to be compared with, but it may gain skulls from museums later
+    OUT.mkdir(parents=True, exist_ok=True)
+    with open(OUT / "january.csv", "w", newline="") as f:
+        w = csv.DictWriter(f, [*FIELDS, "source"], lineterminator="\n")
+        w.writeheader()
+        w.writerows(out)
+    write("families.csv", ("label", "family"), sorted(families.items()))
+    write("twins.csv", ("name", "label"), sorted(twins.items()))
+    print(len(families), "names with a family,", len(twins), "twins")
+    for k, n in sorted(count.items(), key=str):
+        print(n, *k)
+    teach = [r for r in out if r["role"] == "teach"]
+    finds = Counter(r["label"] for r in teach if r["world"] == "finds")
+    print(len(teach), "teach,", len({r["label"] for r in teach}), "names,", sum(n >= 30 for n in finds.values()), "with 30 finds,", len(finds), "with any,",
+          "northern", sum(finds[k] for k in SPECIES), finds.most_common(8))  # fmt: skip
+
+
+if __name__ == "__main__":
+    main()

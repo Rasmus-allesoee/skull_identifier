@@ -101,6 +101,15 @@ def test_teachers_draw_grounds_only_with_a_believed_outline(tmp_path):
         some.view(im, dict(name="x/a.jpg", world="museums"), 64, rng)[1] for _ in range(20)
     )
     assert not some.view(im, dict(name="x/b.jpg", world="finds"), 64, rng)[1]
+    # One encoder can learn from grey pictures and coloured ones in turn
+    both = tune.Grounds(tmp_path, where, dict(finds=[0, 1, 0], museum=[0, 0, 1]), grey=0.5)
+    blue = Image.new("RGB", im.size, (40, 90, 200))
+    seen = [
+        np.asarray(both.view(blue, dict(name="x/a.jpg", world="finds"), 64, rng)[0], int)
+        for _ in range(60)
+    ]
+    grey = np.mean([np.ptp(v, axis=-1).max() < 4 for v in seen])
+    assert 0.3 < grey < 0.8
 
 
 def test_a_photograph_with_an_outline_is_seen_alone(tmp_path):
