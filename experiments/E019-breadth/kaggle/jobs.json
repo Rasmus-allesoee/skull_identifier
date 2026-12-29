@@ -5554,7 +5554,19 @@
    "outline-gpu1"
   ],
   "settings": {
-   "trust": 0.3
+   "trust": 0.3,
+   "never": [
+    "b325aea5be93434095dbbfab19770017",
+    "10e2381bea284a8fadcecd7a495d7c2f",
+    "c8dd9b5f32b041ffb339e1d75070d274",
+    "22dba291e88341ba8f7c91d1841bbe78",
+    "d8756c6737cd404fbe6eea721495f52b",
+    "b440e1a679c946449770a7dd61b8f6de",
+    "9bafcd0c374e4dfeafee191fb6b36323",
+    "e70576bf05cc42d4ba1e097b4fd979e2",
+    "31073e7537c14a6e89f509e890582d09",
+    "adb24aa67270415ca2bf84c008927329"
+   ]
   }
  },
  "lay-sketch": {
@@ -5591,7 +5603,19 @@
    "outline-gpu1"
   ],
   "settings": {
-   "trust": 0.3
+   "trust": 0.3,
+   "never": [
+    "b325aea5be93434095dbbfab19770017",
+    "10e2381bea284a8fadcecd7a495d7c2f",
+    "c8dd9b5f32b041ffb339e1d75070d274",
+    "22dba291e88341ba8f7c91d1841bbe78",
+    "d8756c6737cd404fbe6eea721495f52b",
+    "b440e1a679c946449770a7dd61b8f6de",
+    "9bafcd0c374e4dfeafee191fb6b36323",
+    "e70576bf05cc42d4ba1e097b4fd979e2",
+    "31073e7537c14a6e89f509e890582d09",
+    "adb24aa67270415ca2bf84c008927329"
+   ]
   }
  },
  "see-scans": {

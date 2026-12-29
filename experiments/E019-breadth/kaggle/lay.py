@@ -27,6 +27,9 @@ where = index(nearby("/kaggle/input", "/tmp/photos"))
 table = next(Path("/kaggle/input").rglob("grounds.csv"))
 grounds = [r for r in csv.DictReader(open(table)) if r["file"] in where]
 shots = [r for r in shots if r["name"] in where]
+never = set(SETTINGS.get("never", []))  # models that failed the look, see results/E019/scans-look.csv
+say("left out after the look:", sorted({(r["label"], r["uid"]) for r in shots if r["uid"] in never}))
+shots = [r for r in shots if r["uid"] not in never]
 say(
     len(shots),
     "pictures of",

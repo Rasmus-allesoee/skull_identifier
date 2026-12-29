@@ -43,7 +43,7 @@ including the current plan. A default is a starting point, never a veto on ideas
   crops, scans and alternate views of one skull travel together. Keep labels,
   accession text, file names and evaluation metadata out of model inputs.
 - Look before anything learns. Judge a random sample of at least 96 crops of every source by eye
-  with skullbench.look and keep the verdicts. No source teaches or is scored until it passes. Cards with
+  with skullbench.look, and every single 3D model, and keep the verdicts. No source teaches or is scored until it passes. Cards with
   names once reached an encoder because nobody had looked (E017).
 - For every new source, tabulate label against backdrop, provider and preparation
   before scoring. Record confounds on its card in datasets/, not only in a report.

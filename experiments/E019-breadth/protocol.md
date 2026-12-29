@@ -435,3 +435,7 @@ About 21 of the 30 GPU hours are planned with this. What is left goes to the sma
 **Portions 4 and 5 from Sketchfab passed the look, 10:55.** 192 random pictures of 172 skulls, all right. One goat has loose specks around it, which lay.py cuts away.
 
 **The first sorting of the museum pictures.** 15,760 of the 28,330 fetched could show a skull, from 7,406 records of 1,227 species, most of them from Harvard, the Field Museum, Vancouver, Florence and Tallinn. Florence's drawers are searched in any case.
+
+**Every model of Sketchfab looked at, not a sample, 29 December, 12:50.** Portion 6 has 1,394 pictures of 98 skulls. Two of the 96 random pictures showed a rabbit that is half table with coloured markers, and another a goat that is a sculpture. Four pictures of each of the 489 models
+in portions 0 to 6 were then judged, and twelve of each doubtful one. Ten fail and never teach. Four are sculptures, two are half table with coloured markers, and the others are a skull on a pillar, half a braincase, a shell full of holes and a crude scan with a label painted on.
+[Every verdict](../../results/E019/scans-look.csv). The earlier looks at 96 random pictures had passed every portion, since one model in fifty is easily missed in a sample. Sources with many makers are looked at model by model from now on. lay.py reads the list from its settings.
