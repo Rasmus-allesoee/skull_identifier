@@ -378,3 +378,11 @@ Fingerprint in datasets/unseen-names-v3.sha256. The three sets hold 289 photogra
 - They join the test of hidden names, which now has 102 species with 2,685 finds. Type skulls exist for 29 of these with 591 finds, scans for 95 with 2,647. **Each way of teaching is judged on the species it had pictures of,** which was settled before any of them was described. The rule itself stays.
 
 **Four portions from Sketchfab passed the look, 07:45.** 10,064 pictures of 219 skulls, 96 of each portion at random, and all show the right thing. Some scans are green, blue or violet. These turn grey before they are laid on a ground.
+
+**Places for the new names, 07:50.** World maps of 1,802 further species from GBIF, the same way as for the first 844. 63 are counted there as part of another species and get a map of their own, six are so new that they borrow the map of the species they were split from.
+
+**Measured lengths instead of guessed ones.** Every photograph of a type specimen shows a scale, either a drawn line of one centimetre or a ruler. ruler.py reads it and the outline of the skull. On the first 160 photographs the two kinds of scale agree within a few percent on most skulls that show both, and ten species whose length is known from the literature come out within 4% in the middle, where body mass is off by 9%. All are being measured.
+
+**The price of a long list is measured too.** The jobs world-grey and world-free-a teach the scans and type skulls to every name without finds, to every name with fewer than twenty, and to all, so that the whole list competes on the development finds.
+
+Arctos refused the connection a second time, 08:01, and is left alone from now on.

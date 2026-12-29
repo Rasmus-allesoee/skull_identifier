@@ -6092,5 +6092,331 @@
   "settings": {
    "trust": 1.0
   }
+ },
+ "sort-museums-0": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "sort.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/gpu.py",
+   "skullid"
+  ],
+  "datasets": [
+   "leads"
+  ],
+  "after": [
+   "search-museums-0",
+   "views-all"
+  ],
+  "settings": {
+   "encoders": [
+    "bioclip2",
+    "dinov2-b"
+   ],
+   "amount": 0.001,
+   "part": 0,
+   "parts": 1,
+   "from": "skull-search-museums-0"
+  }
+ },
+ "sort-museums-1": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "sort.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/gpu.py",
+   "skullid"
+  ],
+  "datasets": [
+   "leads"
+  ],
+  "after": [
+   "search-museums-1",
+   "views-all"
+  ],
+  "settings": {
+   "encoders": [
+    "bioclip2",
+    "dinov2-b"
+   ],
+   "amount": 0.001,
+   "part": 0,
+   "parts": 1,
+   "from": "skull-search-museums-1"
+  }
+ },
+ "sort-museums-2": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "sort.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/gpu.py",
+   "skullid"
+  ],
+  "datasets": [
+   "leads"
+  ],
+  "after": [
+   "search-museums-2",
+   "views-all"
+  ],
+  "settings": {
+   "encoders": [
+    "bioclip2",
+    "dinov2-b"
+   ],
+   "amount": 0.001,
+   "part": 0,
+   "parts": 1,
+   "from": "skull-search-museums-2"
+  }
+ },
+ "world-grey": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds",
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "lay-fig",
+   "lay-types",
+   "see-scans"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv",
+    "laid.csv"
+   ],
+   "more": [
+    "more-finds"
+   ],
+   "scans": "see-scans",
+   "twins": {
+    "Alouatta coibensis": "Alouatta palliata",
+    "Antechinus melanurus": "Murexia melanura",
+    "Bison bison": "Bos bison",
+    "Callicebus moloch": "Plecturocebus moloch",
+    "Callithrix humeralifera": "Mico humeralifer",
+    "Cebus apella": "Sapajus apella",
+    "Cephalophus harveyi": "Cephalophorus natalensis",
+    "Cephalophus leucogaster": "Cephalophorus leucogaster",
+    "Cephalophus niger": "Cephalophorus niger",
+    "Cephalophus nigrifrons": "Cephalophorus nigrifrons",
+    "Cephalophus ogilbyi": "Cephalophorus ogilbyi",
+    "Cephalophus rufilatus": "Cephalophorus rufilatus",
+    "Cephalophus sylvicultor": "Cephalophus silvicultor",
+    "Cercocebus albigena": "Lophocebus albigena",
+    "Daubentonia madagascarensis": "Daubentonia madagascariensis",
+    "Elaphodus michanus": "Elaphodus cephalophus",
+    "Gazella granti": "Nanger granti",
+    "Gazella thomsonii": "Eudorcas thomsonii",
+    "Gracilanus agilis": "Gracilinanus agilis",
+    "Hemitragus hylocrius": "Nilgiritragus hylocrius",
+    "Lagothrix lagotricha": "Lagothrix lagothricha",
+    "Lophostoma silvicola": "Lophostoma silvicolum",
+    "Lutriolina crassicaudatus": "Lutreolina crassicaudata",
+    "Macropus rufus": "Osphranter rufus",
+    "Madoqua kirki": "Madoqua kirkii",
+    "Mustela eversmanii": "Mustela eversmanni",
+    "Naemorahedus sumatraensis": "Capricornis sumatraensis",
+    "Naemorhaedus goral": "Naemorhedus goral",
+    "Nanger soemmeringi": "Nanger soemmerringii",
+    "Neotragus batesi": "Nesotragus batesi",
+    "Neotragus moschatus": "Nesotragus moschatus",
+    "Piliocolobus temminckii": "Piliocolobus badius",
+    "Procolobus badius": "Piliocolobus badius",
+    "Pygathrix nigriceps": "Pygathrix nigripes",
+    "Pygathrix sanctorum": "Trachypithecus obscurus",
+    "Rhyncolestes raphanurus": "Rhyncholestes raphanurus",
+    "Saiga tatarcia": "Saiga tatarica",
+    "Sus domesticus": "Sus scrofa",
+    "Tarsius tarsius": "Tarsius tarsier",
+    "Taurotragus derbianus": "Tragelaphus derbianus",
+    "Taurotragus oryx": "Tragelaphus oryx"
+   },
+   "runs": [
+    "grey"
+   ],
+   "arms": {
+    "none": {
+     "trust": 0.5
+    },
+    "new": {
+     "trust": 0.5,
+     "scans": {
+      "few": 1
+     }
+    },
+    "few": {
+     "trust": 0.5,
+     "scans": {
+      "few": 20
+     }
+    },
+    "every": {
+     "trust": 0.5,
+     "scans": {}
+    },
+    "new-scans": {
+     "trust": 0.5,
+     "scans": {
+      "few": 1,
+      "kinds": [
+       "scans"
+      ]
+     }
+    },
+    "new-types": {
+     "trust": 0.5,
+     "scans": {
+      "few": 1,
+      "kinds": [
+       "types"
+      ]
+     }
+    }
+   }
+  }
+ },
+ "world-free-a": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds",
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "lay-fig",
+   "lay-types",
+   "see-scans"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv",
+    "laid.csv"
+   ],
+   "more": [
+    "more-finds"
+   ],
+   "scans": "see-scans",
+   "twins": {
+    "Alouatta coibensis": "Alouatta palliata",
+    "Antechinus melanurus": "Murexia melanura",
+    "Bison bison": "Bos bison",
+    "Callicebus moloch": "Plecturocebus moloch",
+    "Callithrix humeralifera": "Mico humeralifer",
+    "Cebus apella": "Sapajus apella",
+    "Cephalophus harveyi": "Cephalophorus natalensis",
+    "Cephalophus leucogaster": "Cephalophorus leucogaster",
+    "Cephalophus niger": "Cephalophorus niger",
+    "Cephalophus nigrifrons": "Cephalophorus nigrifrons",
+    "Cephalophus ogilbyi": "Cephalophorus ogilbyi",
+    "Cephalophus rufilatus": "Cephalophorus rufilatus",
+    "Cephalophus sylvicultor": "Cephalophus silvicultor",
+    "Cercocebus albigena": "Lophocebus albigena",
+    "Daubentonia madagascarensis": "Daubentonia madagascariensis",
+    "Elaphodus michanus": "Elaphodus cephalophus",
+    "Gazella granti": "Nanger granti",
+    "Gazella thomsonii": "Eudorcas thomsonii",
+    "Gracilanus agilis": "Gracilinanus agilis",
+    "Hemitragus hylocrius": "Nilgiritragus hylocrius",
+    "Lagothrix lagotricha": "Lagothrix lagothricha",
+    "Lophostoma silvicola": "Lophostoma silvicolum",
+    "Lutriolina crassicaudatus": "Lutreolina crassicaudata",
+    "Macropus rufus": "Osphranter rufus",
+    "Madoqua kirki": "Madoqua kirkii",
+    "Mustela eversmanii": "Mustela eversmanni",
+    "Naemorahedus sumatraensis": "Capricornis sumatraensis",
+    "Naemorhaedus goral": "Naemorhedus goral",
+    "Nanger soemmeringi": "Nanger soemmerringii",
+    "Neotragus batesi": "Nesotragus batesi",
+    "Neotragus moschatus": "Nesotragus moschatus",
+    "Piliocolobus temminckii": "Piliocolobus badius",
+    "Procolobus badius": "Piliocolobus badius",
+    "Pygathrix nigriceps": "Pygathrix nigripes",
+    "Pygathrix sanctorum": "Trachypithecus obscurus",
+    "Rhyncolestes raphanurus": "Rhyncholestes raphanurus",
+    "Saiga tatarcia": "Saiga tatarica",
+    "Sus domesticus": "Sus scrofa",
+    "Tarsius tarsius": "Tarsius tarsier",
+    "Taurotragus derbianus": "Tragelaphus derbianus",
+    "Taurotragus oryx": "Tragelaphus oryx"
+   },
+   "runs": [
+    "free-a"
+   ],
+   "arms": {
+    "none": {
+     "trust": 0.5
+    },
+    "new": {
+     "trust": 0.5,
+     "scans": {
+      "few": 1
+     }
+    },
+    "few": {
+     "trust": 0.5,
+     "scans": {
+      "few": 20
+     }
+    },
+    "every": {
+     "trust": 0.5,
+     "scans": {}
+    },
+    "new-scans": {
+     "trust": 0.5,
+     "scans": {
+      "few": 1,
+      "kinds": [
+       "scans"
+      ]
+     }
+    },
+    "new-types": {
+     "trust": 0.5,
+     "scans": {
+      "few": 1,
+      "kinds": [
+       "types"
+      ]
+     }
+    }
+   }
+  }
  }
 }

@@ -4,7 +4,7 @@ For the development pair every arm is scored at home from what is stored here, o
 learned, and its layer is kept. Nobody from the locked test teaches, with any photograph.
 An arm may name which kinds of a job teach, such as {"kinds": {"blair-see": ["photos"]}}, as which world they count, and how much each job is trusted.
 An arm may also hide species, "finds" or "all" of their photographs, so that only the pictures in SETTINGS["scans"] can teach them. "only" says which names those teach, and
-"kinds" whether they show 3D scans, museum skulls off their ground (types) or both. Pictures of scans come without a side. All pictures of a skull vote on which way is up.
+"few" keeps them to names with fewer finds than that, and "kinds" says whether they show 3D scans, museum skulls off their ground (types) or both. Pictures of scans come without a side. All pictures of a skull vote on which way is up.
 """
 
 import csv
@@ -94,7 +94,7 @@ sides_of = {}  # the sides of the scans for every encoder, found once
 KINDS = ("scans", "types")
 
 
-def scanned(run, arm):
+def scanned(run, arm, finds):
     """The pictures of 3D scans and of museum skulls, of the kinds and names that the arm allows."""
     job = SETTINGS["scans"]
     folder = os.path.dirname(next(p for p in find("names.json") if f"/skull-{job}/all/" in p))
@@ -109,7 +109,8 @@ def scanned(run, arm):
         for i, side in zip(turned, sided(run, [rows[i] for i in turned], x[turned]), strict=True):
             sides_of[run][i] = side
     only, kinds = arm["scans"].get("only"), arm["scans"].get("kinds", KINDS)
-    some = [i for i, r in enumerate(rows) if (only is None or r["label"] in only) and r["kind"] in kinds]
+    few = arm["scans"].get("few", float("inf"))
+    some = [i for i, r in enumerate(rows) if (only is None or r["label"] in only) and r["kind"] in kinds and finds[r["label"]] < few]
     trust = arm["scans"].get("trust", 1.0)
     return [
         dict(rows[i], view=sides_of[run][i], role="teach", reviewed="0", world=arm["scans"].get("world", "museums"),
@@ -169,7 +170,7 @@ def learned(run, arm):
     ]
     rows, x = [rows[i] for i in keep], x[keep]
     if "scans" in arm:
-        new, y = scanned(run, arm)
+        new, y = scanned(run, arm, Counter(r["label"] for r in rows if r["role"] == "teach" and r["world"] == "finds"))
         missing = set(arm["scans"].get("only") or []) - {r["label"] for r in new}
         say(len(new), "pictures of", Counter(r["kind"] for r in new), "teach, without any:", sorted(missing))
         rows, x = rows + new, np.concatenate([x, y])

@@ -1,6 +1,7 @@
 """Fetch where every mammal the encoders know was recorded, from GBIF's open interfaces. Counts and places only, no photographs.
 
 maps.py names   looks up each name in GBIF's register
+maps.py more    adds the names that only 3D skulls and museum pictures can teach, those that are there stay as they are
 maps.py worlds [YEAR]  one grid of the world per species and one of all mammals, half a degree fine, records since 1970 without fossils and tracked animals
 maps.py bones   every checked mammal record of iNaturalist in GBIF that is marked as bone, with place and picture addresses
 
@@ -37,7 +38,8 @@ OLDER = {
     "Megascapheus bottae": "Thomomys bottae", "Megascapheus bulbivorus": "Thomomys bulbivorus", "Megascapheus fulvus": "Thomomys bottae",
     "Megascapheus laticeps": "Thomomys bottae", "Megascapheus townsendii": "Thomomys townsendii", "Otospermophilus douglasii": "Otospermophilus beecheyi",
     "Lupulella mesomelas": "Canis mesomelas", "Subulo gouazoubira": "Mazama gouazoubira", "Nyctereutes viverrinus": "Nyctereutes procyonoides",
-    "Glaucomys oregonensis": "Glaucomys sabrinus",
+    "Glaucomys oregonensis": "Glaucomys sabrinus", "Hylomys macarong": "Hylomys suillus", "Hylomys maxi": "Hylomys suillus", "Hylomys vorax": "Hylomys suillus",
+    "Tlacuatzin insularis": "Tlacuatzin canescens", "Myotis moratellii": "Myotis nigricans", "Rhinolophus hirsutus": "Rhinolophus macrotis",
 }  # fmt: skip
 gate = Gate(0.12)
 
@@ -142,6 +144,40 @@ def world(key, until=2026):
             if 0 <= x < 512 and 0 <= y < 512:
                 grid[int(y), 512 * half + int(x)] += n
     return grid
+
+
+FIELDS = ("usageKey", "acceptedUsageKey", "speciesKey", "species", "matchType", "status", "order", "family", "classKey")
+
+
+def matched(*names):
+    """GBIF's entry for the first of these names that it knows as a mammal species."""
+    found = {}
+    for name in names:
+        for asked in (dict(name=name, **{"class": "Mammalia"}), dict(name=name)):
+            found = get("https://api.gbif.org/v1/species/match", **asked).json()
+            if found.get("classKey") == MAMMALS and found.get("speciesKey") and found.get("matchType") != "HIGHERRANK":
+                return {f: found.get(f) for f in FIELDS} | dict(asked=name)
+    return {f: found.get(f) for f in FIELDS} | dict(asked=None, speciesKey=None)
+
+
+def more():
+    out = json.loads((OUT / "names.json").read_text())
+    given = {}
+    for path in ("results/E019/scan-names.csv", "results/E019/museum-names.csv", "runs/E019/upload/types/types.csv"):
+        for r in csv.DictReader(open(path)):
+            if r["label"] and not (out.get(r["label"]) or {}).get("key"):
+                given.setdefault(r["label"], Counter())[" ".join(r["given"].split()[:2])] += 1
+    with ThreadPoolExecutor(4) as pool:
+        new = dict(zip(given, pool.map(lambda k: matched(k, *(g for g, _ in given[k].most_common(4) if g != k), *([OLDER[k]] if k in OLDER else [])), given), strict=True))
+    accepted = {v["species"] for v in (*out.values(), *new.values())} & {*out, *new}
+    for k, v in new.items():
+        part = v["speciesKey"] and v["species"] in accepted and v["species"] != k
+        own = v["acceptedUsageKey"] if v["acceptedUsageKey"] and v["acceptedUsageKey"] != v["speciesKey"] else v["usageKey"]
+        v["key"], v["part_of"] = own if part else v["speciesKey"], v["species"] if part else None
+    (OUT / "names.json").write_text(json.dumps(out | new, indent=1))
+    print(len(new), "new names,", sum(v["key"] is None for v in new.values()), "unknown to GBIF", [k for k, v in new.items() if v["key"] is None])
+    print("part of another", {k: v["part_of"] for k, v in new.items() if v["part_of"]})
+    print("under an older name", sum(v["asked"] not in (None, k) for k, v in new.items()))
 
 
 def names():
@@ -283,4 +319,4 @@ def bones():
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    dict(names=names, worlds=worlds, bones=bones)[sys.argv[1]](*sys.argv[2:])
+    dict(names=names, more=more, worlds=worlds, bones=bones)[sys.argv[1]](*sys.argv[2:])
