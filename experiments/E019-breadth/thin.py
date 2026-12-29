@@ -3,6 +3,7 @@
 Reads what kaggle/refit.py stored for each arm and names the development finds with it, alone and with the place. Places, limits and halves are those of careful.py.
 thin.py read              reads the maps of all names at every development find, a few names at a time
 thin.py FOLDER [ARM...]   scores the arms. ARM@20 lets the colour half speak about every name with 20 finds, where the pair of E018 asked for 60
+                          ARM:EYE+EYE names the eyes, such as all:learn-scans.grey+learn-scans.colour. They count the same and speak about every name
 Run with PYTHONPATH=src .local/museum/bin/python
 """
 
@@ -96,25 +97,50 @@ def read(portion=60):
     print(len(names), "names read at", len(y), "finds")
 
 
+def in_order(stored, rows):
+    """Where the development finds of the old bench lie in what an arm stored. Runs of learn.py list them in an order of their own."""
+    if "files" not in stored or not str(stored["files"][0]):
+        return rows
+    names = json.loads(Path("runs/E018/colour/names.json").read_text())
+    files = [n for n, r in zip(names["names"], names["rows"], strict=True) if r["role"] == "check"]
+    at = {str(n): i for i, n in enumerate(stored["files"])}
+    return np.array([at[files[i]] for i in rows])
+
+
+def as_before(names):
+    """The spelling of the bench for animals that january.py brought under one name."""
+    truth = {r["label"] for r in json.loads(Path("runs/E018/colour/names.json").read_text())["rows"]}
+    with open("runs/E019/upload/january/twins.csv") as f:
+        old = {r["label"]: r["name"] for r in csv.DictReader(f) if r["name"] in truth and r["label"] not in truth}
+    if isinstance(names, dict):
+        return {old.get(k, k): v for k, v in names.items()}
+    return [old.get(k, k) for k in names]
+
+
 class Arm:
     """The scores of one arm for the development finds that have a place."""
 
     def __init__(self, folder, arm, seen, rows):
         arm, _, few = arm.partition("@")
-        self.few = int(few or FEW)
-        both = [np.load(Path(folder) / f"{arm}-{run}.npz") for run in ("free-a", "grey")]
-        self.names = [str(k) for k in both[0]["names"]]
-        if self.names != [str(k) for k in both[1]["names"]]:
-            raise ValueError("The two halves know different names")
-        self.colour, self.grey = (z["scores"][rows] for z in both)
-        self.finds = json.loads((Path(folder) / f"{arm}-grey-finds.json").read_text())
+        arm, _, eyes = arm.partition(":")
+        self.few = 0 if eyes else int(few or FEW)
+        eyes = eyes.split("+") if eyes else ["free-a", "grey"]
+        stored = [np.load(Path(folder) / f"{arm}-{eye}.npz") for eye in eyes]
+        self.names = [str(k) for k in stored[0]["names"]]
+        if any(self.names != [str(k) for k in z["names"]] for z in stored):
+            raise ValueError("The eyes know different names")
+        self.eyes = [z["scores"][in_order(z, rows)] for z in stored]
+        self.finds = json.loads((Path(folder) / f"{arm}-{eyes[-1]}-finds.json").read_text())
+        self.names, self.finds = (as_before(x) for x in (self.names, self.finds))
         at = {str(k): i for i, k in enumerate(seen["names"])}
         self.at = np.array([at.get(k, -1) for k in self.names])
         self.seen = seen
 
     def pair(self, keep):
         k = np.array(self.names)[keep]
-        a, b = self.colour[:, keep], self.grey[:, keep]
+        if not self.few:
+            return k, sum(s[:, keep] for s in self.eyes) / len(self.eyes) * SHARP
+        a, b = (s[:, keep] for s in self.eyes)
         few = np.array([self.finds.get(x, 0) < self.few for x in k])
         shift = b[:, ~few].max(1) - a[:, ~few].max(1)
         return k, np.where(few, b, (a + shift[:, None] + b) / 2) * SHARP

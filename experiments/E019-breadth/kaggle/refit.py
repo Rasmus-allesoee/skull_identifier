@@ -5,6 +5,8 @@ learned, and its layer is kept. Nobody from the locked test teaches, with any ph
 An arm may name which kinds of a job teach, such as {"kinds": {"blair-see": ["photos"]}}, as which world they count, and how much each job is trusted.
 An arm may also hide species, "finds" or "all" of their photographs, so that only the pictures in SETTINGS["scans"] can teach them. "only" says which names those teach, and
 "few" keeps them to names with fewer finds than that, and "kinds" says whether they show 3D scans, museum skulls off their ground (types) or both. Pictures of scans come without a side. All pictures of a skull vote on which way is up.
+A run of learn.py is named with its look, such as learn-scans:grey. It brings all its teachers along, so such an arm only says which kinds stay away ("without": ["scans"]) and which
+world a kind counts as ("as": {"scans": "museums"}). The finds of AnimalClue are scored beside the development finds and teach nothing.
 """
 
 import csv
@@ -42,7 +44,10 @@ def both(folder, stem=""):
 
 def held(run):
     """Rows and vectors of a finished run, without its pasted pictures. In the shipped run the checked finds teach too."""
-    path = of_run("names.json", run)
+    job, _, look = run.partition(":")
+    path = of_run("names.json", job)
+    if look:
+        return json.load(open(path))["rows"], both(os.path.dirname(path), f"{look}-")
     rows, x = json.load(open(path))["rows"], both(os.path.dirname(path), "tuned-")
     keep = [i for i, r in enumerate(rows) if r["role"] in ("teach", "check")]
     rows = [
@@ -148,9 +153,24 @@ def more(run, arm):
     return rows, np.concatenate(x)
 
 
-def learned(run, arm):
+def brought(run, arm):
+    """What a run of learn.py stored, with a side for every picture of a scan."""
     rows, x = held(run)
-    if arm.get("more", 1):
+    if run not in sides_of:
+        sides_of[run] = [r["view"] for r in rows]
+        turned = [i for i, v in enumerate(sides_of[run]) if not v]
+        if turned:
+            some = [dict(rows[i], towards=about[rows[i]["name"]]["towards"]) for i in turned]
+            for i, side in zip(turned, sided(run, some, x[turned]), strict=True):
+                sides_of[run][i] = side
+    keep = [i for i, r in enumerate(rows) if r["role"] != "teach" or r["kind"] not in arm.get("without", [])]
+    world = arm.get("as", {})
+    return [dict(rows[i], view=sides_of[run][i], world=world.get(rows[i]["world"], rows[i]["world"])) for i in keep], x[keep]
+
+
+def learned(run, arm):
+    rows, x = brought(run, arm) if ":" in run else held(run)
+    if ":" not in run and arm.get("more", 1):
         new, y = more(run, arm)
         known = Counter(r["label"] for r in rows if r["role"] == "teach") + Counter(
             r["label"] for r in new
@@ -198,7 +218,7 @@ for name, arm in SETTINGS["arms"].items():
         rows, x, fitted, finds = learned(run, arm)
         teach = sum(r["role"] == "teach" for r in rows)
         say(name, run, teach, "teachers,", len(fitted["keys"]), "classes")
-        stem = f"/kaggle/working/{name}-{run}"
+        stem = f"/kaggle/working/{name}-{run.replace(':', '.')}"
         json.dump(dict(finds), open(f"{stem}-finds.json", "w"))
         species, sides = zip(*fitted["keys"], strict=True)
         arrays = dict(
@@ -207,7 +227,7 @@ for name, arm in SETTINGS["arms"].items():
             directions=fitted["directions"],
             offsets=fitted["offsets"],
         )
-        final = run.endswith("-final")
+        final = run.endswith("-final") or not any(r["role"] == "check" for r in rows)
         np.savez(
             f"{stem}.npz" if final else f"{stem}-layer.npz",
             names=np.array(species),
@@ -217,14 +237,15 @@ for name, arm in SETTINGS["arms"].items():
         )
         if final:
             continue
-        check = np.array([r["role"] == "check" for r in rows])
+        check = np.array([r["role"] in ("check", "clue") for r in rows])
         s, keys = wide.scores(fitted, x[check]), np.array([k for k, _ in fitted["keys"]])
         listed = np.unique(keys)
         out = np.stack([wide.worlds.added(s[:, keys == k], 16.0) for k in listed], 1)
         truth = np.array([r["label"] for r in rows])[check]
+        role = np.array([r["role"] for r in rows])[check]
         finds_of = np.array([r["world"] == "finds" for r in rows])[check] & np.isin(
             truth, listed
-        )
+        ) & (role == "check")  # fmt: skip
         say(
             "SAID",
             name,
@@ -236,5 +257,6 @@ for name, arm in SETTINGS["arms"].items():
             len(listed),
             "names",
         )
-        np.savez_compressed(f"{stem}.npz", names=listed, scores=out.astype(np.float32))
+        files = np.array([r.get("name", "") for r in rows])[check]
+        np.savez_compressed(f"{stem}.npz", names=listed, scores=out.astype(np.float32), files=files, role=role, truth=truth)
 say("done")

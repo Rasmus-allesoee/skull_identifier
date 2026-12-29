@@ -4,11 +4,13 @@ E018's table, the finds it left out, the new raccoons and deer and every spent t
 Rows with the role spare belong to people whose finds measure progress, and those with the role clue to the test part of AnimalClue, the only published test on bones that
 the public found. Both teach only in the final run.
 Run with PYTHONPATH=src .venv/bin/python experiments/E019-breadth/january.py
+january.py rival makes the list of teachers that the pair of E018 has never described, so that both sides of the comparison learn from the same skulls.
 """
 
 import csv
 import json
 import re
+import sys
 from collections import Counter
 from pathlib import Path
 
@@ -172,5 +174,21 @@ def main():
           "northern", sum(finds[k] for k in SPECIES), finds.most_common(8))  # fmt: skip
 
 
+def rival(enough=100):
+    """Museum skulls, and finds of names that have fewer than enough in what the pair has read. More photographs of a raccoon would not change its naming step."""
+    e018 = json.loads(Path("runs/E018/colour/names.json").read_text())
+    known = set(e018["names"]) | set(json.loads(Path("runs/E019/more-finds/all/names.json").read_text()))
+    before = {r["label"] for r in e018["rows"]}
+    old = {r["label"]: r["name"] for r in table(OUT / "twins.csv") if r["name"] in before and r["label"] not in before}
+    rows = [r for r in table(OUT / "january.csv") if r["role"] == "teach"]
+    count = Counter(r["label"] for r in rows if r["world"] == "finds" and r["name"] in known)
+    rows = [r | dict(label=old.get(r["label"], r["label"])) for r in rows if r["name"] not in known and (r["world"] != "finds" or count[r["label"]] < enough)]
+    with open(OUT / "rival.csv", "w", newline="") as f:
+        w = csv.DictWriter(f, [*FIELDS, "source"], lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+    print(len(rows), "photographs of", len({r["label"] for r in rows}), "names,", Counter(r["world"] for r in rows))
+
+
 if __name__ == "__main__":
-    main()
+    rival() if sys.argv[1:] == ["rival"] else main()

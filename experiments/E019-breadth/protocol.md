@@ -458,3 +458,10 @@ Both spellings are asked for now, which makes 20,549 pictures of 1,470 names. Fo
 **Both rehearsals on Kaggle passed.** *learn-try* trained a toy encoder for twelve steps on every kind of teacher and stored vectors of all 589 pictures. *see-try* described 24 pictures with the real encoders. So the graphics time goes to scripts that have run once from start to end. see-scans started at 17:58.
 
 **The search of the museum pictures is slower than planned,** 16 seconds a picture. Each of the three jobs stops by itself after ten and a half hours with some 2,300 of its 6,267 pictures. The others follow in a second round on free processors before January.
+
+**How the runs of January are named, written 29 December before any of them ran.** refit.py now reads the vectors of learn.py on a free processor, with a side voted for every scan, and thin.py scores one eye or several on the same finds in the same order. Tried on the vectors of *learn-try* and on shuffled copies of today's scores, which gave the same numbers.
+
+- *name-wide* has one arm, *all*. *name-scans* is judged by the arm *one*, where scans count as museum skulls in the naming step as they do in the test of the hidden names. *all*, with scans as a kind of their own, and *photos*, without any scan in the naming step, are told beside it and decide nothing.
+- Both looks of the one encoder count the same and speak about every name.
+- The rival learns fairly. Today's pair had never read 1,180 of the January teachers that could matter, the museum skulls and the finds of names with fewer than a hundred. *see-january* describes them with it in a quarter of an hour, and *rival-grey* and *rival-free-a* learn them together with the scans and type skulls. The other 16,000 are more raccoons, deer, foxes and dogs, which the pair already knows by the hundred.
+- The 438 records of AnimalClue's test are scored beside the development finds in the same run.

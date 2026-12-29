@@ -6517,6 +6517,55 @@
    "trust": 0.3
   }
  },
+ "outline-try": {
+  "machine": "cpu",
+  "hours": 1.5,
+  "script": "outlines.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2",
+   "e19-january"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1",
+   "cutter",
+   "crops-new",
+   "crops-rest",
+   "blair-keep"
+  ],
+  "settings": {
+   "each": 4,
+   "seconds": 9000,
+   "every": 500
+  }
+ },
  "outline-january": {
   "machine": "gpu",
   "hours": 3,
@@ -6787,6 +6836,306 @@
      "world": "scans",
      "most": 24,
      "total": 4
+    }
+   }
+  }
+ },
+ "see-january": {
+  "machine": "gpu",
+  "hours": 0.7,
+  "script": "more.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2",
+   "e19-january"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "crops-new",
+   "crops-rest",
+   "free-a",
+   "grey"
+  ],
+  "settings": {
+   "rows": "rival.csv",
+   "runs": {
+    "free-a": false,
+    "grey": true
+   }
+  }
+ },
+ "name-wide": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-away"
+  ],
+  "after": [
+   "learn-wide",
+   "lay-types",
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "lay-fig",
+   "lay-blair"
+  ],
+  "settings": {
+   "rows": [
+    "laid.csv"
+   ],
+   "runs": [
+    "learn-wide:grey",
+    "learn-wide:colour"
+   ],
+   "arms": {
+    "all": {}
+   }
+  }
+ },
+ "name-scans": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-away"
+  ],
+  "after": [
+   "learn-scans",
+   "lay-types",
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "lay-fig",
+   "lay-blair"
+  ],
+  "settings": {
+   "rows": [
+    "laid.csv"
+   ],
+   "runs": [
+    "learn-scans:grey",
+    "learn-scans:colour"
+   ],
+   "arms": {
+    "one": {
+     "as": {
+      "scans": "museums"
+     }
+    },
+    "all": {},
+    "photos": {
+     "without": [
+      "scans",
+      "renders"
+     ]
+    }
+   }
+  }
+ },
+ "rival-grey": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away",
+   "e19-january"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds",
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "lay-fig",
+   "lay-types",
+   "see-scans",
+   "see-january"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv",
+    "rival.csv",
+    "laid.csv"
+   ],
+   "more": [
+    "more-finds",
+    "see-january"
+   ],
+   "scans": "see-scans",
+   "twins": {
+    "Alouatta coibensis": "Alouatta palliata",
+    "Antechinus melanurus": "Murexia melanura",
+    "Bison bison": "Bos bison",
+    "Callicebus moloch": "Plecturocebus moloch",
+    "Callithrix humeralifera": "Mico humeralifer",
+    "Cebus apella": "Sapajus apella",
+    "Cephalophus harveyi": "Cephalophorus natalensis",
+    "Cephalophus leucogaster": "Cephalophorus leucogaster",
+    "Cephalophus niger": "Cephalophorus niger",
+    "Cephalophus nigrifrons": "Cephalophorus nigrifrons",
+    "Cephalophus ogilbyi": "Cephalophorus ogilbyi",
+    "Cephalophus rufilatus": "Cephalophorus rufilatus",
+    "Cephalophus sylvicultor": "Cephalophus silvicultor",
+    "Cercocebus albigena": "Lophocebus albigena",
+    "Daubentonia madagascarensis": "Daubentonia madagascariensis",
+    "Elaphodus michanus": "Elaphodus cephalophus",
+    "Gazella granti": "Nanger granti",
+    "Gazella thomsonii": "Eudorcas thomsonii",
+    "Gracilanus agilis": "Gracilinanus agilis",
+    "Hemitragus hylocrius": "Nilgiritragus hylocrius",
+    "Lagothrix lagotricha": "Lagothrix lagothricha",
+    "Lophostoma silvicola": "Lophostoma silvicolum",
+    "Lutriolina crassicaudatus": "Lutreolina crassicaudata",
+    "Macropus rufus": "Osphranter rufus",
+    "Madoqua kirki": "Madoqua kirkii",
+    "Mustela eversmanii": "Mustela eversmanni",
+    "Naemorahedus sumatraensis": "Capricornis sumatraensis",
+    "Naemorhaedus goral": "Naemorhedus goral",
+    "Nanger soemmeringi": "Nanger soemmerringii",
+    "Neotragus batesi": "Nesotragus batesi",
+    "Neotragus moschatus": "Nesotragus moschatus",
+    "Piliocolobus temminckii": "Piliocolobus badius",
+    "Procolobus badius": "Piliocolobus badius",
+    "Pygathrix nigriceps": "Pygathrix nigripes",
+    "Pygathrix sanctorum": "Trachypithecus obscurus",
+    "Rhyncolestes raphanurus": "Rhyncholestes raphanurus",
+    "Saiga tatarcia": "Saiga tatarica",
+    "Sus domesticus": "Sus scrofa",
+    "Tarsius tarsius": "Tarsius tarsier",
+    "Taurotragus derbianus": "Tragelaphus derbianus",
+    "Taurotragus oryx": "Tragelaphus oryx"
+   },
+   "runs": [
+    "grey"
+   ],
+   "arms": {
+    "rival": {
+     "trust": 0.5,
+     "scans": {}
+    }
+   }
+  }
+ },
+ "rival-free-a": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-more",
+   "e19-away",
+   "e19-january"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "colour-final",
+   "grey-final",
+   "more-finds",
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "lay-fig",
+   "lay-types",
+   "see-scans",
+   "see-january"
+  ],
+  "settings": {
+   "rows": [
+    "more.csv",
+    "rival.csv",
+    "laid.csv"
+   ],
+   "more": [
+    "more-finds",
+    "see-january"
+   ],
+   "scans": "see-scans",
+   "twins": {
+    "Alouatta coibensis": "Alouatta palliata",
+    "Antechinus melanurus": "Murexia melanura",
+    "Bison bison": "Bos bison",
+    "Callicebus moloch": "Plecturocebus moloch",
+    "Callithrix humeralifera": "Mico humeralifer",
+    "Cebus apella": "Sapajus apella",
+    "Cephalophus harveyi": "Cephalophorus natalensis",
+    "Cephalophus leucogaster": "Cephalophorus leucogaster",
+    "Cephalophus niger": "Cephalophorus niger",
+    "Cephalophus nigrifrons": "Cephalophorus nigrifrons",
+    "Cephalophus ogilbyi": "Cephalophorus ogilbyi",
+    "Cephalophus rufilatus": "Cephalophorus rufilatus",
+    "Cephalophus sylvicultor": "Cephalophus silvicultor",
+    "Cercocebus albigena": "Lophocebus albigena",
+    "Daubentonia madagascarensis": "Daubentonia madagascariensis",
+    "Elaphodus michanus": "Elaphodus cephalophus",
+    "Gazella granti": "Nanger granti",
+    "Gazella thomsonii": "Eudorcas thomsonii",
+    "Gracilanus agilis": "Gracilinanus agilis",
+    "Hemitragus hylocrius": "Nilgiritragus hylocrius",
+    "Lagothrix lagotricha": "Lagothrix lagothricha",
+    "Lophostoma silvicola": "Lophostoma silvicolum",
+    "Lutriolina crassicaudatus": "Lutreolina crassicaudata",
+    "Macropus rufus": "Osphranter rufus",
+    "Madoqua kirki": "Madoqua kirkii",
+    "Mustela eversmanii": "Mustela eversmanni",
+    "Naemorahedus sumatraensis": "Capricornis sumatraensis",
+    "Naemorhaedus goral": "Naemorhedus goral",
+    "Nanger soemmeringi": "Nanger soemmerringii",
+    "Neotragus batesi": "Nesotragus batesi",
+    "Neotragus moschatus": "Nesotragus moschatus",
+    "Piliocolobus temminckii": "Piliocolobus badius",
+    "Procolobus badius": "Piliocolobus badius",
+    "Pygathrix nigriceps": "Pygathrix nigripes",
+    "Pygathrix sanctorum": "Trachypithecus obscurus",
+    "Rhyncolestes raphanurus": "Rhyncholestes raphanurus",
+    "Saiga tatarcia": "Saiga tatarica",
+    "Sus domesticus": "Sus scrofa",
+    "Tarsius tarsius": "Tarsius tarsier",
+    "Taurotragus derbianus": "Tragelaphus derbianus",
+    "Taurotragus oryx": "Tragelaphus oryx"
+   },
+   "runs": [
+    "free-a"
+   ],
+   "arms": {
+    "rival": {
+     "trust": 0.5,
+     "scans": {}
     }
    }
   }
