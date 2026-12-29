@@ -5596,13 +5596,15 @@
  },
  "see-scans": {
   "machine": "gpu",
-  "hours": 1.5,
+  "hours": 1.25,
   "script": "see.py",
   "modules": [
    "skullbench",
    "skullid"
   ],
-  "datasets": [],
+  "datasets": [
+   "e19-types"
+  ],
   "after": [
    "lay-smith",
    "lay-again",
@@ -5833,7 +5835,7 @@
  },
  "cut-unseen3": {
   "machine": "cpu",
-  "hours": 3,
+  "hours": 7,
   "script": "cut.py",
   "modules": [
    "skullbench",
@@ -6273,10 +6275,6 @@
       "few": 20
      }
     },
-    "every": {
-     "trust": 0.5,
-     "scans": {}
-    },
     "new-scans": {
      "trust": 0.5,
      "scans": {
@@ -6393,10 +6391,6 @@
      "scans": {
       "few": 20
      }
-    },
-    "every": {
-     "trust": 0.5,
-     "scans": {}
     },
     "new-scans": {
      "trust": 0.5,

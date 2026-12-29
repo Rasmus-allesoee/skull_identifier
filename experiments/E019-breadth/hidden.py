@@ -1,6 +1,7 @@
 """Can photographs of 3D scans, or of museum skulls off their ground, teach a species whose photographs the naming step never saw?
 
 hidden.py jobs         writes the quarters of hidden species to results/E019/hidden-quarters.csv and the jobs for kaggle/refit.py into kaggle/jobs.json
+hidden.py wanted       lists the names whose pictures the tests need, hidden ones and those with fewer than FEW finds, for kaggle/see.py
 hidden.py score        names the development finds with every arm and applies the rule, results/E019/hidden.csv and hidden-species.csv
 Run with PYTHONPATH=src .local/museum/bin/python
 """
@@ -15,7 +16,7 @@ import numpy as np
 
 OUT = Path("results/E019")
 JOBS = Path("experiments/E019-breadth/kaggle/jobs.json")
-QUARTERS, LEAST = 4, 3
+QUARTERS, LEAST, FEW = 4, 3, 20
 SCANS, TYPES = dict(kinds=["scans"]), dict(kinds=["types"])
 # What teaches the hidden names. "what" says which of their photographs are taken away.
 WAYS = {
@@ -112,6 +113,19 @@ def jobs():
     JOBS.write_text(json.dumps(all_jobs, indent=1) + "\n")
 
 
+def wanted(most=24, tested=48):
+    """The graphics card has too little time left to describe everything before the year ends, and names with many finds gain nothing from scans."""
+    finds = Counter(json.loads(Path("runs/E019/layer-grey/half-grey-finds.json").read_text()))
+    hidden = {r["species"] for r in read(OUT / "hidden-quarters.csv")}
+    given = {r["given"]: r["label"] for r in read(OUT / "scan-names.csv")} | {k: k for k in typed()}
+    rows = [dict(label=g, most=tested if k in hidden else most) for g, k in sorted(given.items()) if k in hidden or finds[k] < FEW]
+    with open("runs/E019/upload/types/wanted.csv", "w", newline="") as f:
+        w = csv.DictWriter(f, list(rows[0]), lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+    print(len(rows), "of", len(given), "names,", sum(finds[given[r["label"]]] == 0 for r in rows), "without a find")
+
+
 def score(folder="runs/E019/hidden"):
     """The rule: a third of the hidden finds that the pair names today come back, and the other finds lose at most half a point. Each way is judged on the species
     it had pictures of.
@@ -183,4 +197,4 @@ def score(folder="runs/E019/hidden"):
 
 
 if __name__ == "__main__":
-    dict(jobs=jobs, score=score)[sys.argv[1]](*sys.argv[2:])
+    dict(jobs=jobs, wanted=wanted, score=score)[sys.argv[1]](*sys.argv[2:])

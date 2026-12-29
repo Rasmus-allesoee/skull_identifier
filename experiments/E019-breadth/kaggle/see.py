@@ -1,4 +1,8 @@
-"""Describe laid pictures with the encoders of E018, the photograph and the skull alone. Nothing but the encoders runs here, to spare the graphics cards."""
+"""Describe laid pictures with the encoders of E018, the photograph and the skull alone. Nothing but the encoders runs here, to spare the graphics cards.
+
+Two cards describe about 13 pictures a second with one encoder. A table wanted.csv with label and most keeps to some names, and to so many pictures of each, taken
+from its skulls in turn. Pictures of finds are always described.
+"""
 
 import csv
 import glob
@@ -6,6 +10,7 @@ import json
 import os
 import subprocess
 import time
+from collections import Counter
 from pathlib import Path
 
 subprocess.run("pip install -q open_clip_torch timm kornia einops 2>&1 | tail -1", shell=True)
@@ -24,6 +29,21 @@ unit = lambda x: x / np.linalg.norm(x, axis=-1, keepdims=True).clip(1e-6)  # noq
 find = lambda name: sorted(glob.glob(f"/kaggle/input/**/{name}", recursive=True))  # noqa: E731
 where = index(nearby("/kaggle/input", "/tmp/photos"))
 rows = [r for p in find("laid.csv") for r in csv.DictReader(open(p)) if r["name"] in where]
+limits = {r["label"]: int(r["most"]) for p in find("wanted.csv") for r in csv.DictReader(open(p))}
+if limits:
+    count, turn, places = Counter(), Counter(), []
+    for i in np.random.default_rng(29).permutation(len(rows)):
+        turn[rows[i].get("uid") or rows[i]["name"]] += 1
+        places.append((turn[rows[i].get("uid") or rows[i]["name"]], int(i)))
+    keep = []
+    for _, i in sorted(places):
+        r = rows[i]
+        key = r["label"], r["kind"]
+        count[key] += 1
+        if r["kind"] not in ("scans", "types") or count[key] <= limits.get(r["label"], 0):
+            keep.append(i)
+    rows = [rows[i] for i in sorted(keep)]
+say(Counter(r["kind"] for r in rows), "of", len({r["label"] for r in rows}), "names")
 folder.mkdir()
 json.dump([r["name"] for r in rows], open(folder / "names.json", "w"))
 say(len(rows), "pictures")

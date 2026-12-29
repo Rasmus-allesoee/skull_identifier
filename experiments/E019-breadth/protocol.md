@@ -398,3 +398,7 @@ Arctos refused the connection a second time, 08:01, and is left alone from now o
 - 205 of the 834 lengths in the shipped file moved by more than a tenth. Nothing else in it changed. [Lengths](../../results/E019/lengths.csv)
 - On the 20 lengths written down by finders where the two tables differ, half now lie within 10% of the table instead of 18%. The share of development finds named rightly with a length stays the same, since most of them belong to species whose length was known.
 - A type is one animal, sometimes young or with a broken nose, so a species with a single skull keeps a wider spread.
+
+**The type skulls are cut out, 09:30.** 6,882 outlines, 96 looked at and all clean, and every one in a single piece. All 626 skulls from Sketchfab are fetched.
+
+**What fits into the graphics time that is left.** 1.32 hours remain until 2 January, and the two encoders together describe about 6.4 pictures a second. All pictures would need two hours. So the test describes the hidden names with at most 48 pictures of scans, every other name with fewer than twenty finds with at most 24, taken from its skulls in turn, and nearly all type skulls. Names with many finds wait for January, since the scans of Blair cost those a little. This was settled before anything was described.
