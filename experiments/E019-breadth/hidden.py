@@ -29,6 +29,8 @@ WAYS = {
     "museum-scans": dict(what="finds", scans=SCANS),
 }
 
+KEPT = ("scans", "types", "scans-types")  # ways that are also told with a second layer for the new names alone, see Joined in thin.py
+
 
 def read(path):
     return list(csv.DictReader(open(path)))
@@ -130,10 +132,11 @@ def score(folder="runs/E019/hidden"):
     it had pictures of.
 
     Every name in the world competes, as in the tool when it knows the place. Without the place is told beside.
+    A second layer for the new names was thought of after the first scores were known.
     """
     from mistakes import Bench
     from place import HOME
-    from thin import Arm
+    from thin import arm_of
 
     quarters = {r["species"]: r for r in read(OUT / "hidden-quarters.csv")}
     b = Bench()
@@ -144,7 +147,7 @@ def score(folder="runs/E019/hidden"):
 
     def named(where, arm):
         """For every find whether the right name comes first, and whether it is among three, without and with the place."""
-        a = Arm(where, f"{arm}@20", seen, rows)
+        a = arm_of(where, arm, seen, rows)
         k, s = a.pair(np.ones(len(a.names), bool))
         out = []
         for v in (s, s + a.place(np.ones(len(k), bool))):
@@ -153,25 +156,27 @@ def score(folder="runs/E019/hidden"):
             out += [rank == 0, rank < 3]
         return out
 
-    half, total, each = named("runs/E019/thin", "half"), {}, []
+    half, total, each = named("runs/E019/thin", "half@20"), {}, []
     for q in range(QUARTERS):
         mine = np.isin(truth, [k for k, r in quarters.items() if int(r["quarter"]) == q])
-        got = {way: named(folder, f"h{q}-{way}") for way in WAYS}
-        for way, g in dict(got, today=half).items():
-            t = total.setdefault(way, Counter())
+        got = {way: named(folder, f"h{q}-{way}@20") for way in WAYS}
+        for way in KEPT:
+            got[f"{way}, old names kept"] = named(folder, f"h{q}-nothing@20>h{q}-{way}@20")
+        for name, g in dict(got, today=half).items():
+            way, t = name.partition(",")[0], total.setdefault(name, Counter())
             own = finds & mine & np.isin(truth, [k for k, r in quarters.items() if taught(way, r)])
-            for n, name in ((0, "photo"), (2, "place")):
-                t[f"hidden_today_{name}"] += int(half[n][own].sum())
-                t[f"hidden_right_{name}"] += int(g[n][own].sum())
-                t[f"hidden_three_{name}"] += int(g[n + 1][own].sum())
-                t[f"back_{name}"] += int((g[n] & half[n])[own].sum())
-                t[f"others_{name}"] += int(g[n][finds & ~mine].sum())
+            for n, how in ((0, "photo"), (2, "place")):
+                t[f"hidden_today_{how}"] += int(half[n][own].sum())
+                t[f"hidden_right_{how}"] += int(g[n][own].sum())
+                t[f"hidden_three_{how}"] += int(g[n + 1][own].sum())
+                t[f"back_{how}"] += int((g[n] & half[n])[own].sum())
+                t[f"others_{how}"] += int(g[n][finds & ~mine].sum())
             t["hidden"] += int(own.sum())
             t["others"] += int((finds & ~mine).sum())
         for k in sorted(set(truth[finds & mine])):
             at = finds & (truth == k)
             row = dict(species=k, scans=quarters[k]["scans"], types=quarters[k]["types"], finds=int(at.sum()))
-            row |= {w: int(g[2][at].sum()) for w, g in dict(today=half, **got).items()}
+            row |= {w: int(g[2][at].sum()) for w, g in dict(today=half, **got).items() if "," not in w}
             each.append(row)
     out = []
     for way, t in total.items():

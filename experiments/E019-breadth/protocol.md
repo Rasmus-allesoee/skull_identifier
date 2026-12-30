@@ -551,3 +551,21 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 - cuts.py applies the rule for the faster outline. It was tried on made-up files: the same vectors lose nothing, skulls of other finds lose 32 points.
 - In January they are a kind of their own, *drawers*, with at most six pictures of a skull. The pair of today never described them. So the arms that the rule of January compares leave them out of the naming step, and both sides know the same names. The arm *drawers* takes them in and shows what 600 further names cost and bring.
 
+**The names that would be added, 30 December, 10:26. As one layer every way fails, and beside the old layer every way holds.** Development finds with the place, 2,078 northern ones and 853 of other names. [All numbers](../../results/E019/world-names.csv)
+
+| New names from | Names | Northern right | Others right | Same names, old layer kept: northern | Others |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Nothing | 733 | 1,780 | 441 | | |
+| Scans | 1,020 | 1,744 | 446 | 1,779 | 444 |
+| Type skulls | 1,596 | 1,762 | 444 | 1,775 | 443 |
+| Both | 1,835 | 1,741 | 449 | 1,773 | 443 |
+| Both, and scans for names with fewer than 20 finds | 1,835 | 1,717 | 456 | 1,778 | 445 |
+
+- **By the rule as written no way passes.** Learned as one layer, scans cost the northern finds 1.7 points, type skulls 0.9 and both 1.9, where half a point was allowed.
+- **The new names hardly take a find.** Of 51 northern finds that were lost to both ways together, five went to a new name. The others went to a name the tool has today, brown rat to black rat seven times, cat to bobcat four times. 1,102 more names share the same training, and it draws the lines between fox, dog and rat less carefully.
+- **So the names of today keep their layer, and a second one only adds names.** For every picture the second layer is moved so that the best name with finds scores the same in both. `BASE>LATER` in thin.py does this. Both ways together then cost the northern finds 0.3 points and the others gain 0.2. The last row costs 0.1 and gains 0.5. In all of them the 204 names of today that never had a find come from the second layer too.
+- **Hidden names answer as well as before.** With the old layer kept, 64% of the hidden finds come back from scans, 66% from type skulls and 68% from both, as against 64, 66 and 69.
+- This was thought of after the scores were seen, on the same development finds. It has one free choice, which names are kept, and I took the plainest one, those with a find. Taking names with fewer than 3, 5, 10 or 20 finds from the second layer gave 1,774, 1,769, 1,768 and 1,761 northern finds and 450, 449, 451 and 457 others. The locked records of new names and world-finds-v2 judge it once, with the models of January.
+- With 1,835 names the tool is a little less sure of itself. It names a species for 69% of the finds instead of 72%, and is right in 90% of what it says, as before.
+- **How much a single skull teaches.** Hidden animals with one scanned skull are right for 20 finds, where the pair of today names 150. With two or three skulls it is 34 against 42, with four or more 721 against 1,140. Most new names have one or two skulls, so the tool will often only reach their genus or family.
+- *core-grey* and *core-free-a* ask whether today's layer suffers in the same way from its own thin names. They learn only names with 1, 5 or 20 finds, and the others are added from *none* or *few*. **Rule, written before they ran:** such a layer replaces today's if it names at least 15 more of the 2,931 finds right with the place, half a point, and loses none in sum in either group.

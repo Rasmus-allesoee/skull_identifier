@@ -4,6 +4,7 @@ Reads what kaggle/refit.py stored for each arm and names the development finds w
 thin.py read              reads the maps of all names at every development find, a few names at a time
 thin.py FOLDER [ARM...]   scores the arms. ARM@20 lets the colour half speak about every name with 20 finds, where the pair of E018 asked for 60
                           ARM:EYE+EYE names the eyes, such as all:learn-scans.grey+learn-scans.colour. They count the same and speak about every name
+                          BASE>LATER keeps the layer of the first arm as it is and takes only the names without a find from the second one
 Run with PYTHONPATH=src .local/museum/bin/python
 """
 
@@ -159,6 +160,31 @@ class Arm:
         return np.log(PLACE["floor"] + (1 - PLACE["floor"]) * x)
 
 
+class Joined(Arm):
+    """An arm that knows more names than another, without moving the scores of the names that finders photograph.
+
+    Those keep the scores of the base. Names that it does not know, or knows without a find, come from the later arm, moved per picture so that the best of the
+    kept names scores the same in both.
+    """
+
+    def __init__(self, base, later):
+        kept = [k for k in base.names if base.finds.get(k, 0)]
+        added = [k for k in later.names if k not in set(kept)]
+        if set(kept) - set(later.names) or set(base.names) - set(kept) - set(added):
+            raise ValueError("The later arm has to know every name of the base")
+        i, j, new = [base.names.index(k) for k in kept], [later.names.index(k) for k in kept], [later.names.index(k) for k in added]
+        self.eyes = [np.c_[x[:, i], y[:, new] + (x[:, i].max(1) - y[:, j].max(1))[:, None]] for x, y in zip(base.eyes, later.eyes, strict=True)]
+        self.names, self.few, self.seen = kept + added, base.few, base.seen
+        self.finds = later.finds | base.finds
+        self.at = np.r_[base.at[i], later.at[new]]
+
+
+def arm_of(folder, arm, seen, rows):
+    base, _, later = arm.partition(">")
+    base = Arm(folder, base, seen, rows)
+    return Joined(base, Arm(folder, later, seen, rows)) if later else base
+
+
 def main(folder, *arms):
     b = Bench()
     with np.load(HOME / "seen-every.npz") as z:
@@ -190,7 +216,7 @@ def main(folder, *arms):
         "old",
         *(f"{a}@{n}" for a in ("old", "all", "all400", "half") for n in (20, 60)),
     ):
-        a = Arm(folder, arm, seen, rows)
+        a = arm_of(folder, arm, seen, rows)
         short, full = np.isin(a.names, list(SPECIES)), np.ones(len(a.names), bool)
         # In whole numbers beside the shares, since the rule asks for half a point.
         k, s = a.pair(short)

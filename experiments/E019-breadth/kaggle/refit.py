@@ -7,6 +7,7 @@ An arm may also hide species, "finds" or "all" of their photographs, so that onl
 "few" keeps them to names with fewer finds than that, and "kinds" says whether they show 3D scans, museum skulls off their ground (types) or both. Pictures of scans come without a side. All pictures of a skull vote on which way is up.
 A run of learn.py is named with its look, such as learn-scans:grey. It brings all its teachers along, so such an arm only says which kinds stay away ("without": ["scans"]) and which
 world a kind counts as ("as": {"scans": "museums"}). The finds of AnimalClue are scored beside the development finds and teach nothing.
+"least" keeps only names with so many finds in the layer. The others can be added from a second layer, see Joined in thin.py.
 """
 
 import csv
@@ -189,6 +190,10 @@ def learned(run, arm):
         or (what == "finds" and r["world"] != "finds")
     ]
     rows, x = [rows[i] for i in keep], x[keep]
+    if arm.get("least"):
+        n = Counter(r["label"] for r in rows if r["role"] == "teach" and r["world"] == "finds")
+        keep = [i for i, r in enumerate(rows) if r["role"] != "teach" or n[r["label"]] >= arm["least"]]
+        rows, x = [rows[i] for i in keep], x[keep]
     if "scans" in arm:
         new, y = scanned(run, arm, Counter(r["label"] for r in rows if r["role"] == "teach" and r["world"] == "finds"))
         missing = set(arm["scans"].get("only") or []) - {r["label"] for r in new}
