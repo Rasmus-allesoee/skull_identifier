@@ -478,3 +478,14 @@ Of 64 outlines in the rehearsal 63 show the skull. One shows a folding rule and 
 **Eight bits, first numbers.** On a Kaggle processor without the special instructions the light vectors point the same way to 0.988 with a scale for each column and 0.985 with one for each matrix. The finds are being described with the first.
 
 **The 11,771 finds left out of January are kept, not dropped.** Outlining them too would cost about 45 more GPU minutes, so time is not the reason. The training draws a fixed 435,200 pictures, and a name is drawn by the square root of its photographs. All 7,396 raccoons would raise its share of the draws from about 0.7 to 2.6 percent, taken from the other names. That more photographs of these eight names teach little is an assumption, not a measurement. If GPU hours are left before the final training with everyone, outline them and let them teach with their names drawn no more often than now, so they add variety and take nothing from the others.
+
+**The light grey eye, 30 December, 02:00.** *light-grey* described 1,897 of the 3,035 development finds, drawn by lot, before its time was up. eight.py names them with the layers learned from full vectors, and from the stored full vectors it finds the stored scores again to 0.000003. With the light grey eye beside the full colour one:
+
+| Finds | Full | Light grey | Points | Error |
+| --- | ---: | ---: | ---: | ---: |
+| All, with the place, 1,830 | 1,377 | 1,377 | 0.0 | 0.2 |
+| Northern, with the place, 1,308 | 1,110 | 1,107 | -0.2 | 0.3 |
+| Others, with the place, 522 | 267 | 270 | +0.6 | 0.4 |
+| Northern without a place, 1,345 | 1,165 | 1,160 | -0.4 | 0.3 |
+
+Within the rule so far, but the rule is about both eyes, so *light-free-a* decides. The files on the Mac have one scale for each matrix and the test used one for each column, so *export-light-colour* and *export-light-grey* write the shipped encoders again if the rule holds.

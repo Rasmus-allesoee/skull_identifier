@@ -7347,5 +7347,53 @@
    "few": 6,
    "seconds": 28000
   }
+ },
+ "export-light-colour": {
+  "machine": "cpu",
+  "hours": 3,
+  "script": "../../E017-tuning/kaggle/export.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "teach"
+  ],
+  "after": [
+   "colour-final"
+  ],
+  "settings": {
+   "run": "colour-final",
+   "encoder": "bioclip25",
+   "size": 224,
+   "name": "bioclip25-colour",
+   "photos": 40,
+   "columns": true
+  }
+ },
+ "export-light-grey": {
+  "machine": "cpu",
+  "hours": 3,
+  "script": "../../E017-tuning/kaggle/export.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "teach"
+  ],
+  "after": [
+   "grey-final"
+  ],
+  "settings": {
+   "run": "grey-final",
+   "encoder": "bioclip25",
+   "size": 224,
+   "name": "bioclip25-grey",
+   "photos": 40,
+   "columns": true
+  }
  }
 }

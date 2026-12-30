@@ -60,7 +60,8 @@ say(len(casts), "weights narrowed")
 say("half precision", os.path.getsize(out) // 10**6, "MB")
 small = f"/kaggle/working/{name}-int8.onnx"
 try:
-    quantize_dynamic("/tmp/wide/model.onnx", small, weight_type=QuantType.QInt8, op_types_to_quantize=["MatMul", "Gemm"], use_external_data_format=False)
+    quantize_dynamic("/tmp/wide/model.onnx", small, weight_type=QuantType.QInt8, op_types_to_quantize=["MatMul", "Gemm"],
+                     per_channel=SETTINGS.get("columns", False), use_external_data_format=False)  # fmt: skip
     say("eight bits", os.path.getsize(small) // 10**6, "MB")
 except Exception as e:  # noqa: BLE001
     say("eight bits failed", repr(e)[:300])
