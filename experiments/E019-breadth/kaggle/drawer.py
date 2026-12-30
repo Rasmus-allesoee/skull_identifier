@@ -115,6 +115,8 @@ if __name__ == "__main__":
         chance = {r["name"]: float(r["chance"]) for p in Path("/kaggle/input").rglob("presort-*.csv") for r in csv.DictReader(open(p))}
         always = tuple(SETTINGS.get("always", []))
         rows = [r for r in rows if r["source"].startswith(always) or chance.get(f"web/{r['id']}.jpg", 0) >= SETTINGS["presort"]]
+    if done := SETTINGS.get("done"):  # how far each part of an earlier round came, so that the next one takes the rest
+        rows = [r for i, r in enumerate(rows) if i // len(done) >= done[i % len(done)]]
     rows = rows[SETTINGS.get("part", 0) :: SETTINGS.get("parts", 1)]
     say(len(rows), "pictures of", len({r["label"] for r in rows}), "species")
     shards, table, sample = Shards(work / "thumbs"), [], {}
