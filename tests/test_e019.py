@@ -298,3 +298,27 @@ def test_light_encoders_run_at_full_speed_and_match_their_twins(tmp_path, monkey
         )
         encoders.Encoder("made-up", path)
     assert given == ["lean", "full speed"]
+
+
+def test_a_smaller_outline_keeps_the_shape_of_the_picture():
+    from skullid.outline import shape
+
+    assert shape((1024, 678), False) == (1024, 672)
+    assert shape((1024, 678), False, 512) == (512, 352)
+    assert shape((3000, 40), False, 512) == (512, 32)
+    assert shape((1024, 678), True, 512) == (512, 512)
+
+
+def test_the_faster_bent_look_gives_the_same_numbers():
+    torch = pytest.importorskip("torch")
+    ops = pytest.importorskip("torchvision.ops")
+    from skullid.outline import bent
+
+    draw = torch.Generator().manual_seed(1)
+    x, bias = torch.randn(2, 8, 33, 20, generator=draw), torch.randn(5, generator=draw)
+    for k, pad in ((1, 0), (3, 1), (7, 3)):
+        offset = torch.randn(2, 2 * k * k, 33, 20, generator=draw) * 4
+        mask, weight = torch.rand(2, k * k, 33, 20), torch.randn(5, 8, k, k, generator=draw)
+        how = dict(padding=(pad, pad), mask=mask)
+        old = ops.deform_conv2d(x, offset, weight, bias, **how)
+        assert torch.allclose(old, bent(x, offset, weight, bias, **how), atol=1e-3)

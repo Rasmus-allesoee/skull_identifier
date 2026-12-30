@@ -274,7 +274,7 @@ class Identifier:
         if self.cutter is None:
             from skullid.outline import Outliner
 
-            self.cutter = Outliner(self.members[0]["cutter"])
+            self.cutter = Outliner(self.members[0]["cutter"], light=True)
         small = crop.copy()
         small.thumbnail((1024, 1024))
         alpha = self.cutter(small)

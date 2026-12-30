@@ -7720,6 +7720,244 @@
    "seconds": 28000
   }
  },
+ "cut-full-0": {
+  "machine": "cpu",
+  "hours": 10,
+  "script": "cutters.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "grey",
+   "free-a",
+   "light-grey",
+   "light-free-a"
+  ],
+  "settings": {
+   "cutter": "BiRefNet_dynamic",
+   "long": 1024,
+   "part": 0,
+   "parts": 2,
+   "seconds": 33000
+  }
+ },
+ "cut-full-1": {
+  "machine": "cpu",
+  "hours": 10,
+  "script": "cutters.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "grey",
+   "free-a",
+   "light-grey",
+   "light-free-a"
+  ],
+  "settings": {
+   "cutter": "BiRefNet_dynamic",
+   "long": 1024,
+   "part": 1,
+   "parts": 2,
+   "seconds": 33000
+  }
+ },
+ "cut-768": {
+  "machine": "cpu",
+  "hours": 10,
+  "script": "cutters.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "grey",
+   "free-a",
+   "light-grey",
+   "light-free-a"
+  ],
+  "settings": {
+   "cutter": "BiRefNet_dynamic",
+   "long": 768,
+   "part": 0,
+   "parts": 1,
+   "seconds": 33000
+  }
+ },
+ "cut-512": {
+  "machine": "cpu",
+  "hours": 10,
+  "script": "cutters.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "grey",
+   "free-a",
+   "light-grey",
+   "light-free-a"
+  ],
+  "settings": {
+   "cutter": "BiRefNet_dynamic",
+   "long": 512,
+   "part": 0,
+   "parts": 1,
+   "seconds": 33000
+  }
+ },
+ "cut-lite": {
+  "machine": "cpu",
+  "hours": 10,
+  "script": "cutters.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "grey",
+   "free-a",
+   "light-grey",
+   "light-free-a"
+  ],
+  "settings": {
+   "cutter": "BiRefNet_lite",
+   "long": 512,
+   "part": 0,
+   "parts": 1,
+   "seconds": 33000
+  }
+ },
+ "whole-512": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "cutters.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-boxes"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "boxes"
+  ],
+  "settings": {
+   "whole": true,
+   "cutter": "BiRefNet_dynamic",
+   "long": 512,
+   "same": 0.9,
+   "seconds": 37000
+  }
+ },
+ "whole-768": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "cutters.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-boxes"
+  ],
+  "after": [
+   "free-a",
+   "grey",
+   "boxes"
+  ],
+  "settings": {
+   "whole": true,
+   "cutter": "BiRefNet_dynamic",
+   "long": 768,
+   "same": 0.9,
+   "seconds": 37000
+  }
+ },
  "export-light-colour": {
   "machine": "cpu",
   "hours": 3,

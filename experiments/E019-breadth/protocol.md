@@ -508,3 +508,22 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 - A look takes 0.6 to 0.8 seconds on the Mac with everything else running, and loading 6 to 7 seconds instead of 38.
 - **The tool as a whole is still slow, because of the outline.** One photograph took 47 seconds, or 83 to 98 when the two opinions of where the skull is differ, and only 7 to 15 of them were the encoders. BiRefNet dynamic needs 16 to 28 seconds a pass, and there are two or three passes. It also takes 4.3 of the 5.7 GB. The 8 to 20 seconds in STATE.md were for one pass.
 - Two of the three pictures for this clock were taken by mistake from the folders of the locked sets of new names. 715048976 is in unseen2.csv, and the tool said "cattle, antelopes, sheep and goats". 720494961 lies in the folder of the third set but not in its table, and the tool said "dolphins". Their true names were not looked up, and nothing was chosen by them. Clocks now run on spent photographs only.
+
+**A faster outline, begun 30 December, 05:00.** Ten spent finds, one after the other on the Mac with four threads, against the outline of today:
+
+| Outline model | Long side | Counts with | Seconds | Overlap, mean | Lowest | GB |
+| --- | ---: | --- | ---: | ---: | ---: | ---: |
+| BiRefNet dynamic, today | 1,024 | full | 19.0 | 1.000 | 1.00 | 4.3 |
+| BiRefNet dynamic | 1,024 | eight bits | 14.5 | 0.999 | 1.00 | 4.0 |
+| BiRefNet dynamic | 768 | eight bits | 7.8 | 0.992 | 0.97 | 3.3 |
+| BiRefNet dynamic | 640 | eight bits | 6.1 | 0.981 | 0.94 | 2.8 |
+| BiRefNet dynamic | 512 | eight bits | 4.1 | 0.983 | 0.94 | 2.8 |
+| BiRefNet lite | 1,024 | eight bits | 12.0 | 0.973 | 0.91 | 2.6 |
+| BiRefNet lite | 512 | eight bits | 2.8 | 0.972 | 0.92 | 1.3 |
+
+- "Eight bits" also holds a second way of computing the bent looks of BiRefNet (`bent` in src/skullid/outline.py). torchvision does them on a single core. The numbers are the same to a millionth.
+- Whether a smaller outline costs names is asked on Kaggle's processors. *cut-full-0* and *cut-full-1*, *cut-768*, *cut-512* and *cut-lite* cut the 1,897 finds out that both light encoders have described, as the tool does it, and describe the skulls alone again. Everything else stays.
+- **Rule, written before any find was cut out:** the fastest way ships for which the light pair names at most half a point fewer finds with the place, and at most half a point fewer northern ones without it, than with the outline of 1,024 pixels.
+- The tool now counts with eight bits in the outline model too, at the full 1,024 pixels, since its outlines are the same to 0.999.
+- *whole-512* and *whole-768* ask the same of the first pass, which looks for the skull in the whole photograph. They take the 1,800 photographs of the second opinion, and describe a crop again only where the smaller outline gives another box (overlap below 0.9). On 70 copies of 360 pixels dynamic at 512 found the same place to 0.93 and another one, below 0.65, four times. Lite did so twelve times and is out for this pass. The rule is the same half point, among all names and among the 33, without a place.
+
