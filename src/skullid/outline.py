@@ -83,11 +83,11 @@ class Outliner:
             sys.modules[type(model).__module__].deform_conv2d = bent
             self.model = lightened(self.model) if light else self.model
 
-    def __call__(self, im):
+    def __call__(self, im, long=None):
         import numpy as np
         import torch
 
-        size = shape(im.size, self.square, self.long)
+        size = shape(im.size, self.square, long or self.long)
         way = Image.Resampling.LANCZOS if max(size) < max(im.size) else Image.Resampling.BICUBIC
         x = np.asarray(im.convert("RGB").resize(size, way), np.float32) / 255
         x = (x - np.float32([0.485, 0.456, 0.406])) / np.float32([0.229, 0.224, 0.225])

@@ -72,7 +72,7 @@ def test_the_identifier_looks_at_the_photograph_and_at_the_skull_alone():
     def seen(ways, cutter):
         some = Identifier.__new__(Identifier)
         some.settings = dict(ways=ways, grey=True, cutter="x")
-        some.members, some.encoders, some.cutter = [some.settings], [encode], cutter
+        some.members, some.encoders, some.cutters = [some.settings], [encode], dict(x=cutter)
         return some.vector(im)
 
     def one(look):
@@ -80,10 +80,12 @@ def test_the_identifier_looks_at_the_photograph_and_at_the_skull_alone():
         return unit(whole + 0.5 * sum(ends))
 
     photo, alone = one(Look(grey=True)(im, alpha)), one(Look(True, True)(im, alpha))
-    assert np.allclose(seen(("photo", "alone"), lambda x: alpha), unit(photo + alone))
+    assert np.allclose(seen(("photo", "alone"), lambda x, long: alpha), unit(photo + alone))
     # Without an outline worth trusting the photograph is all there is.
     nothing = Image.new("L", im.size)
-    assert np.allclose(seen(("photo", "alone"), lambda x: nothing), one(Look(grey=True)(im)))
+    assert np.allclose(
+        seen(("photo", "alone"), lambda x, long: nothing), one(Look(grey=True)(im))
+    )
 
 
 def test_colour_has_no_say_about_the_few():

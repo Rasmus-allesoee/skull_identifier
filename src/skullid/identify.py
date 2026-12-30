@@ -246,7 +246,7 @@ class Identifier:
             Encoder(how["encoder"], w or weights_of(how), threads)
             for how, w in zip(self.members, weights, strict=True)
         ]
-        self.masker = self.cutter = None
+        self.masker, self.cutters = None, {}
 
     def places(self, im):
         """Where the skull may be. One box, or two when the model file asks for a second opinion and it differs.
@@ -257,7 +257,7 @@ class Identifier:
         box, least = propose(im, self.masker), self.settings.get("second_box")
         if not least:
             return [box]
-        other = around(self.cut(im), im.size)
+        other = around(self.cut(im, whole=True), im.size)
         return [box] if other is None or overlap(box, other) >= least else [other, box]
 
     def crop(self, im, box=None):
@@ -269,15 +269,20 @@ class Identifier:
             raise ValueError("The box lies outside the photograph")
         return im.crop(box), list(box)
 
-    def cut(self, crop):
-        """Outline of the main object at no more than 640 pixels, as the teachers have it."""
-        if self.cutter is None:
-            from skullid.outline import Outliner
+    def cut(self, crop, whole=False):
+        """Outline of the main object at no more than 640 pixels, as the teachers have it.
 
-            self.cutter = Outliner(self.members[0]["cutter"], light=True)
+        The model file may name another outline model and size for whole photographs and for crops of the skull.
+        """
+        from skullid.outline import LONG, Outliner
+
+        some = self.settings.get("outlines", {}).get("whole" if whole else "skull")
+        name, long = some or (self.members[0]["cutter"], LONG)
+        if name not in self.cutters:
+            self.cutters[name] = Outliner(name, light=True)
         small = crop.copy()
         small.thumbnail((1024, 1024))
-        alpha = self.cutter(small)
+        alpha = self.cutters[name](small, long)
         small.thumbnail((640, 640))
         return alpha.resize(small.size, Image.Resampling.BOX)
 

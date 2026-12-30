@@ -7028,7 +7028,8 @@
    "crops-new",
    "crops-rest",
    "outline-january",
-   "lay-types"
+   "lay-types",
+   "lay-drawers"
   ],
   "settings": {
    "encoder": "bioclip25",
@@ -7087,6 +7088,10 @@
      "world": "museums",
      "most": 12,
      "total": 4
+    },
+    "drawers": {
+     "world": "museums",
+     "most": 6
     }
    }
   }
@@ -7138,7 +7143,8 @@
    "lay-again",
    "lay-sketch",
    "lay-fig",
-   "lay-blair"
+   "lay-blair",
+   "lay-drawers"
   ],
   "settings": {
    "encoder": "bioclip25",
@@ -7208,6 +7214,10 @@
      "world": "scans",
      "most": 24,
      "total": 4
+    },
+    "drawers": {
+     "world": "museums",
+     "most": 6
     }
    }
   }
@@ -7269,7 +7279,8 @@
    "lay-again",
    "lay-sketch",
    "lay-fig",
-   "lay-blair"
+   "lay-blair",
+   "lay-drawers"
   ],
   "settings": {
    "rows": [
@@ -7280,7 +7291,12 @@
     "learn-wide:colour"
    ],
    "arms": {
-    "all": {}
+    "all": {
+     "without": [
+      "drawers"
+     ]
+    },
+    "drawers": {}
    }
   }
  },
@@ -7302,7 +7318,8 @@
    "lay-again",
    "lay-sketch",
    "lay-fig",
-   "lay-blair"
+   "lay-blair",
+   "lay-drawers"
   ],
   "settings": {
    "rows": [
@@ -7316,14 +7333,27 @@
     "one": {
      "as": {
       "scans": "museums"
-     }
+     },
+     "without": [
+      "drawers"
+     ]
     },
-    "all": {},
+    "all": {
+     "without": [
+      "drawers"
+     ]
+    },
     "photos": {
      "without": [
       "scans",
-      "renders"
+      "renders",
+      "drawers"
      ]
+    },
+    "drawers": {
+     "as": {
+      "scans": "museums"
+     }
     }
    }
   }
@@ -8004,6 +8034,62 @@
    "name": "bioclip25-grey",
    "photos": 40,
    "columns": true
+  }
+ },
+ "lift-drawers": {
+  "machine": "gpu",
+  "hours": 1,
+  "script": "lift.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-drawers"
+  ],
+  "after": [
+   "search-museums-0",
+   "search-museums-1",
+   "search-museums-2",
+   "search-more-0",
+   "search-more-1",
+   "search-more-2",
+   "search-more-3",
+   "search-more-4",
+   "search-more-5"
+  ],
+  "settings": {
+   "kind": "drawers",
+   "trust": 1.0
+  }
+ },
+ "lay-drawers": {
+  "machine": "cpu",
+  "hours": 3,
+  "script": "lay.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [],
+  "after": [
+   "lift-drawers",
+   "free-gap",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1"
+  ],
+  "settings": {
+   "trust": 1.0
   }
  }
 }

@@ -549,4 +549,5 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 
 - They count as museum pictures like the type skulls and follow the same rule. They are lifted and laid on 2 January, about 25 minutes on the graphics cards, beside the outlines of the finds.
 - cuts.py applies the rule for the faster outline. It was tried on made-up files: the same vectors lose nothing, skulls of other finds lose 32 points.
+- In January they are a kind of their own, *drawers*, with at most six pictures of a skull. The pair of today never described them. So the arms that the rule of January compares leave them out of the naming step, and both sides know the same names. The arm *drawers* takes them in and shows what 600 further names cost and bring.
 

@@ -196,7 +196,7 @@ def test_two_places_of_one_photograph_count_as_one():
     im, marks = Image.new("RGB", (200, 100)), {}
     it = identify.Identifier.__new__(identify.Identifier)
     it.settings, it.masker = dict(second_box=0.65), object()
-    it.cut = lambda _: marks["alpha"]
+    it.cut = lambda _, whole: marks["alpha"]
     alpha = np.zeros((100, 200), np.uint8)
     alpha[20:80, 20:100] = 255
     marks["alpha"] = Image.fromarray(alpha)
@@ -322,3 +322,24 @@ def test_the_faster_bent_look_gives_the_same_numbers():
         how = dict(padding=(pad, pad), mask=mask)
         old = ops.deform_conv2d(x, offset, weight, bias, **how)
         assert torch.allclose(old, bent(x, offset, weight, bias, **how), atol=1e-3)
+
+
+def test_the_model_file_chooses_how_skulls_are_cut_out():
+    from PIL import Image
+
+    from skullid.identify import Identifier
+
+    asked, im = [], Image.new("RGB", (2000, 1000))
+    some = Identifier.__new__(Identifier)
+    some.members = [dict(cutter="large")]
+    some.cutters = {
+        k: lambda x, long, k=k: asked.append((k, x.size, long)) or Image.new("L", x.size)
+        for k in ("large", "small")
+    }
+    some.settings = {}
+    assert some.cut(im).size == some.cut(im, whole=True).size == (640, 320)
+    assert asked == [("large", (1024, 512), 1024)] * 2
+    some.settings = dict(outlines=dict(whole=["large", 768], skull=["small", 512]))
+    some.cut(im)
+    some.cut(im, whole=True)
+    assert asked[2:] == [("small", (1024, 512), 512), ("large", (1024, 512), 768)]
