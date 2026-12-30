@@ -527,3 +527,26 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 - The tool now counts with eight bits in the outline model too, at the full 1,024 pixels, since its outlines are the same to 0.999.
 - *whole-512* and *whole-768* ask the same of the first pass, which looks for the skull in the whole photograph. They take the 1,800 photographs of the second opinion, and describe a crop again only where the smaller outline gives another box (overlap below 0.9). On 70 copies of 360 pixels dynamic at 512 found the same place to 0.93 and another one, below 0.65, four times. Lite did so twelve times and is out for this pass. The rule is the same half point, among all names and among the 33, without a place.
 
+**The hidden names, 30 December, 07:41. The type skulls hold the rule, the scans do not.** All seven ways, four quarters and both eyes, with the place and every name in the world as rivals. [Every way](../../results/E019/hidden.csv), [every species](../../results/E019/hidden-species.csv)
+
+| What teaches the hidden names | Finds of them | Right today | Of these right again | Share | Points the other finds lose |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Nothing | 2,587 | 2,102 | 0 | 0% | 0 |
+| Scans | 2,549 | 2,075 | 1,337 | 64% | 2.0 |
+| Scans, counted as finds | 2,549 | 2,075 | 1,245 | 60% | 0.9 |
+| Type skulls | 579 | 468 | 311 | 66% | 0.05 |
+| Scans and type skulls | 2,587 | 2,102 | 1,443 | 69% | 2.2 |
+| Museum photographs, as today | 2,587 | 2,102 | 1,139 | 54% | 0.3 |
+| Museum photographs and scans | 2,549 | 2,075 | 1,619 | 78% | 2.2 |
+| *Everything the pair has today, finds included* | 2,587 | 2,102 | 2,102 | 100% | 1.7 |
+
+- **Scans alone teach better than the museum photographs of today,** 64 against 54 percent, and best together with them. The encoders have seen these animals as finds, so all shares are upper limits.
+- **The limit of half a point was a poor yardstick, and I only saw that with the result.** It compares with a list where a quarter of the common animals is missing. Bringing dog, cattle, fox and rabbit back costs other species finds whatever teaches them. The real photographs of the same animals cost 1.7 points, so nothing that works could have passed. 161 of the 199 finds that the scans cost go to a hidden name, most often dog, cattle and fox. Against the pair of today the scans cost 0.3 points more and the two together 0.5.
+- **What follows, written while *world-grey* and *world-free-a* still run and before any of their scores was seen.** Rule 1 stays failed for the scans. It was meant to guard against new names that take finds from the names of today, and the second test measures exactly that, with the names that would really be added. So its limit decides about the cost for scans, types and both alike: on the development finds the northern and the other finds may lose at most half a point against the arm *none*. A way that costs more does not teach new names in the tool.
+- The locked records of new names stay closed until the models of January exist, so that they are opened once. Until then a way that passes on cost is a candidate and not shipped as proven.
+
+**The first third of the other collections passed the look, 30 December, 07:48.** Sorting left 4,865 of 16,445 crops with a chance of more than 0.3 to be a skull. All were looked at on eleven sheets, sorted by side. 3,440 are good, 1,878 skulls of 633 species, 607 of them new to the tool and 479 new beyond the type skulls too. 240 of the good ones, drawn again and larger, all show a skull. [Card](../../datasets/world-teachers.md)
+
+- They count as museum pictures like the type skulls and follow the same rule. They are lifted and laid on 2 January, about 25 minutes on the graphics cards, beside the outlines of the finds.
+- cuts.py applies the rule for the faster outline. It was tried on made-up files: the same vectors lose nothing, skulls of other finds lose 32 points.
+

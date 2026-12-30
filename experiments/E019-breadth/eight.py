@@ -45,12 +45,63 @@ def eye_of(eye, light):
     return files, listed, dict(stored=stored, full=named(eye, full, listed), light=named(eye, light["vectors"], listed)), near
 
 
+class Finds:
+    """Names described development finds with the pair, in the four ways that the rules ask about."""
+
+    def __init__(self, files, listed):
+        b = Bench()
+        with np.load(HOME / "seen-every.npz") as z:
+            seen = {k: z[k] for k in z}
+        truth_of = dict(zip(b.files, b.truth, strict=True))
+        row_of = {b.files[r]: j for j, r in enumerate(seen["rows"])}
+        self.placed = np.array([n in row_of for n in files])
+        self.truth = np.array([truth_of[n] for n in files])
+        self.old = np.isin(self.truth, list(SPECIES))
+        self.arm = arm = object.__new__(Arm)
+        arm.names, arm.few = [str(k) for k in listed], 20
+        arm.finds = json.loads(Path("runs/E019/layer-grey/half-grey-finds.json").read_text())
+        where = {str(k): i for i, k in enumerate(seen["names"])}
+        arm.at = np.array([where.get(k, -1) for k in arm.names])
+        here = [row_of[n] for n in files if n in row_of]
+        arm.seen = {k: v[here] if k.startswith(("bent", "bones")) else v for k, v in seen.items()}
+
+    def right(self, some):
+        """Which finds get their right name, from the scores of both eyes."""
+        arm, truth, old, placed = self.arm, self.truth, self.old, self.placed
+        short, every = np.isin(arm.names, list(SPECIES)), np.ones(len(arm.names), bool)
+        arm.eyes = [some["free-a"], some["grey"]]
+        k, s = arm.pair(short)
+        north = (k[s.argmax(1)] == truth)[old]
+        k, s = arm.pair(every)
+        place = k[(s[placed] + arm.place(every)).argmax(1)] == truth[placed]
+        alone = {eye: (np.array(arm.names)[short][x[:, short].argmax(1)] == truth)[old] for eye, x in some.items()}
+        return dict(
+            northern_33=north,
+            northern_place=place[old[placed]],
+            others_place=place[~old[placed]],
+            all_place=place,
+            **{f"{eye}_alone_33": v for eye, v in alone.items()},
+        )
+
+
+def beside(what, a, c, one="full", other="light"):
+    """Two ways to name the same finds, a before and c after."""
+    won, lost = int((c & ~a).sum()), int((a & ~c).sum())
+    # The change of a share when each find is drawn again, since both ways see the same finds.
+    error = 100 * np.sqrt(max(won + lost - (won - lost) ** 2 / len(a), 0)) / len(a)
+    return {
+        "what": what,
+        "finds": len(a),
+        one: int(a.sum()),
+        other: int(c.sum()),
+        "points": round(float(100 * (c.mean() - a.mean())), 2),
+        "error": round(float(error), 2),
+        f"only_{other}": won,
+        f"only_{one}": lost,
+    }
+
+
 def main(*folders):
-    b = Bench()
-    with np.load(HOME / "seen-every.npz") as z:
-        seen = {k: z[k] for k in z}
-    truth_of = dict(zip(b.files, b.truth, strict=True))
-    row_of = {b.files[r]: j for j, r in enumerate(seen["rows"])}
     eyes = {}
     for folder in folders:
         eye = "free-a" if "free-a" in folder else "grey"
@@ -68,58 +119,16 @@ def main(*folders):
             np.abs(scores["stored"] - scores["full"]).max(),
         )
     files = sorted(set.intersection(*(set(at) for at, _ in eyes.values())))
-    placed = np.array([n in row_of for n in files])
-    truth = np.array([truth_of[n] for n in files])
-    old = np.isin(truth, list(SPECIES))
-    arm = object.__new__(Arm)
-    arm.names, arm.few = [str(k) for k in listed], 20
-    arm.finds = json.loads(Path("runs/E019/layer-grey/half-grey-finds.json").read_text())
-    where = {str(k): i for i, k in enumerate(seen["names"])}
-    arm.at = np.array([where.get(k, -1) for k in arm.names])
-    here = [row_of[n] for n in files if n in row_of]
-    arm.seen = {k: v[here] if k.startswith(("bent", "bones")) else v for k, v in seen.items()}
-    short, every = np.isin(arm.names, list(SPECIES)), np.ones(len(arm.names), bool)
-    rest = {}
+    finds, rest = Finds(files, listed), {}
     for eye in FULL:
         if eye not in eyes:
             names = json.loads((FULL[eye] / "names.json").read_text())
             check = {names["names"][i]: j for j, i in enumerate(i for i, r in enumerate(names["rows"]) if r["role"] == "check")}
             with np.load(f"runs/E019/layer-{eye}/half-{eye}.npz") as z:
                 rest[eye] = z["scores"][[check[n] for n in files]]
-    out, hits = [], {}
-    for way in ("full", "light"):
-        some = {eye: scores[way][[at[n] for n in files]] for eye, (at, scores) in eyes.items()} | rest
-        arm.eyes = [some["free-a"], some["grey"]]
-        k, s = arm.pair(short)
-        north = (k[s.argmax(1)] == truth)[old]
-        k, s = arm.pair(every)
-        place = k[(s[placed] + arm.place(every)).argmax(1)] == truth[placed]
-        alone = {eye: (np.array(arm.names)[short][x[:, short].argmax(1)] == truth)[old] for eye, x in some.items()}
-        hits[way] = dict(
-            northern_33=north,
-            northern_place=place[old[placed]],
-            others_place=place[~old[placed]],
-            all_place=place,
-            **{f"{eye}_alone_33": v for eye, v in alone.items()},
-        )
-    for what in hits["full"]:
-        a, c = hits["full"][what], hits["light"][what]
-        won, lost = int((c & ~a).sum()), int((a & ~c).sum())
-        # The change of a share when each find is drawn again, since both ways see the same finds.
-        error = 100 * np.sqrt(max(won + lost - (won - lost) ** 2 / len(a), 0)) / len(a)
-        out.append(
-            dict(
-                what=what,
-                finds=len(a),
-                full=int(a.sum()),
-                light=int(c.sum()),
-                points=round(float(100 * (c.mean() - a.mean())), 2),
-                error=round(float(error), 2),
-                only_light=won,
-                only_full=lost,
-            )
-        )
-        print(out[-1])
+    hits = {way: finds.right({eye: scores[way][[at[n] for n in files]] for eye, (at, scores) in eyes.items()} | rest) for way in ("full", "light")}
+    out = [beside(what, hits["full"][what], hits["light"][what]) for what in hits["full"]]
+    print(*out, sep="\n")
     with open(OUT / "eight.csv", "w", newline="") as f:
         w = csv.DictWriter(f, list(out[0]), lineterminator="\n")
         w.writeheader()

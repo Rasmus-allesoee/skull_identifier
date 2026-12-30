@@ -34,17 +34,22 @@ def layer(run, x):
     return listed, np.stack([added(s[:, names == k], sharp) for k in listed], 1)
 
 
+def joined(finds, names):
+    """The scores of both eyes in one, the colour half silent about names with few finds."""
+    depth = json.loads(Path("runs/E019/layer-grey/half-grey-finds.json").read_text())
+    few = np.array([depth.get(k, 0) < FEW for k in names])
+    a, b = finds["free-a"], finds["grey"]
+    shift = b[:, ~few].max(1) - a[:, ~few].max(1)
+    return np.where(few, b, (a + shift[:, None] + b) / 2) * SHARP
+
+
 def told():
     made = list(csv.DictReader(open(HOME / "boxes-found.csv")))
     finds = {}
     for run in RUNS:
         x = sum(np.load(HOME / f"{run}-{w}.npy").astype(np.float32) for w in ("photo", "alone"))
         names, finds[run] = layer(run, unit(x))
-    depth = json.loads(Path("runs/E019/layer-grey/half-grey-finds.json").read_text())
-    few = np.array([depth.get(k, 0) < FEW for k in names])
-    a, b = finds["free-a"], finds["grey"]
-    shift = b[:, ~few].max(1) - a[:, ~few].max(1)
-    return made, names, np.where(few, b, (a + shift[:, None] + b) / 2) * SHARP
+    return made, names, joined(finds, names)
 
 
 def score():
@@ -62,9 +67,7 @@ def score():
     outlined = np.array([usable(json.loads(made[j]["whole"])) for j in new])
     finder = np.array([who[k] for k in ids])
     people = np.unique(finder)
-    first = np.isin(
-        finder, np.random.default_rng(19).choice(people, len(people) // 2, replace=False)
-    )
+    first = np.isin(finder, np.random.default_rng(19).choice(people, len(people) // 2, replace=False))
     ways = {"u2": old, "cut": new, "cut if outlined": np.where(outlined, new, old)}
     for least in (0.2, 0.35, 0.5, 0.65, 0.8):
         ways[f"cut below {least}"] = np.where(outlined & (same < least), new, old)
