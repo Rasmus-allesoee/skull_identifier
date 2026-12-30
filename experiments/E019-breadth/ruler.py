@@ -24,6 +24,12 @@ STORE, CROPS = Path("runs/E019/fetch-types"), Path("runs/E019/crops-types")
 OUT = Path("results/E019/type-lengths.csv")
 
 
+# Read by eye among the skulls far from what their weight and their kin say. The drawn line is half a centimetre on the first ones, and the others lack the nose or
+# the back of the head, or are young.
+HALF = {"USNM 164642", "USNM 181813", "USNM 251989", "USNM 310255", "USNM 361881", "USNM 361882", "USNM 370119"}
+SHORT = {"USNM 18993", "USNM 53633", "USNM 175436", "USNM 391813"}
+
+
 def drawn(g):
     """Pixels of the line that is one centimetre long, or None. It is thin, white all along and has black above and below."""
     white = g > 150
@@ -145,7 +151,7 @@ def millimetres(r):
     if not long:
         return None
     if r["line"]:
-        return 10 * long / float(r["line"])
+        return (5 if r.get("record") in HALF else 10) * long / float(r["line"])
     if r["tick"] and int(r["lines"]) >= 6:
         return long / float(r["tick"])
     return None
@@ -173,7 +179,7 @@ def table():
 
     skulls = defaultdict(dict)
     for r in csv.DictReader(open(STORE / "ruler.csv")):
-        skulls[r["label"], r["record"]][r["side"]] = millimetres(r)
+        skulls[r["label"], r["record"]][r["side"]] = None if r["record"] in SHORT else millimetres(r)
     names, found = sorted({k for k, _ in skulls}), {k: agreed(v) for k, v in skulls.items()}
     before, *_ = sizes(names, {})
     measured, sure = {}, ("E018", "literature", "judged")

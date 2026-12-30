@@ -6,7 +6,7 @@ Acomys cineraceus,1,28.1,26.1,body mass
 Aeretes melanopterus,1,63.4,42.6,relatives
 Aethomys hindei,1,38.4,40.7,body mass
 Aethomys kaiseri,1,37.8,35.9,body mass
-Afronycteris helios,1,22.0,16.3,body mass
+Afronycteris helios,1,11.0,16.3,body mass
 Ailurops furvus,1,109.4,131.7,body mass
 Akodon surdus,1,27.9,28.8,body mass
 Akodon torques,1,27.7,28.8,body mass
@@ -21,6 +21,7 @@ Ammospermophilus harrisii,1,40.2,38.3,body mass
 Ammospermophilus leucurus,3,39.2,36.3,body mass
 Ammospermophilus nelsoni,1,42.7,40.9,body mass
 Anoura cultrata,1,26.7,25.2,body mass
+Anoura latidens,1,23.9,24.2,body mass
 Antrozous pallidus,4,20.1,27.0,body mass
 Aotus zonalis,1,62.9,61.4,body mass
 Aplodontia rufa,3,74.4,70.1,literature
@@ -150,6 +151,7 @@ Crocidura hildegardeae,4,19.6,20.4,body mass
 Crocidura lea,1,18.2,20.7,body mass
 Crocidura lepidura,1,21.8,20.7,body mass
 Crocidura levicula,1,16.8,20.7,body mass
+Crocidura littoralis,1,23.8,24.1,body mass
 Crocidura longipes,1,25.6,24.3,body mass
 Crocidura mindorus,1,22.7,20.7,body mass
 Crocidura muricauda,1,18.7,20.7,body mass
@@ -370,7 +372,6 @@ Lasiurus frantzii,1,12.4,24.2,body mass
 Lasiurus intermedius,1,18.7,27.2,body mass
 Lasiurus minor,1,12.6,24.2,body mass
 Lasiurus semotus,1,16.5,24.2,body mass
-Lavia frons,1,18.2,27.5,body mass
 Lemmiscus curtatus,2,23.9,26.3,body mass
 Lemmus nigripes,5,29.7,33.8,body mass
 Lemniscomys hoogstraali,1,32.5,28.5,body mass
@@ -684,7 +685,6 @@ Phoniscus atrox,1,15.2,17.7,body mass
 Phoniscus jagorii,1,16.3,17.6,body mass
 Phyllonycteris aphylla,1,26.2,23.8,body mass
 Phyllonycteris poeyi,1,24.4,23.8,body mass
-Phyllotis vaccarum,1,21.2,31.4,literature
 Phyllotis xanthopygus,1,31.4,31.4,literature
 Pipistrellus aero,1,12.4,18.3,body mass
 Pithecheirops otion,1,32.7,36.6,relatives
@@ -828,13 +828,11 @@ Sorex nanus,1,15.0,13.9,body mass
 Sorex navigator,2,19.9,20.1,literature
 Sorex obscurus,4,18.5,18.0,body mass
 Sorex oreopolus,1,18.5,18.4,body mass
-Sorex orizabae,1,11.2,18.0,body mass
 Sorex ornatus,5,16.8,17.0,body mass
 Sorex pacificus,8,19.7,21.6,literature
 Sorex palustris,1,21.1,20.1,literature
 Sorex planiceps,1,17.1,18.0,body mass
 Sorex preblei,1,14.9,14.7,body mass
-Sorex roboratus,1,14.1,21.8,body mass
 Sorex salvini,4,18.6,18.0,body mass
 Sorex saussurei,1,19.0,16.4,body mass
 Sorex sclateri,1,20.6,18.4,body mass
@@ -850,9 +848,9 @@ Steatomys caurinus,1,26.8,23.3,body mass
 Steatomys parvus,1,24.2,16.2,body mass
 Sturnira angeli,1,26.4,26.5,body mass
 Sturnira aratathomasi,1,29.8,33.7,body mass
-Sturnira bogotensis,1,43.8,26.2,body mass
+Sturnira bogotensis,1,21.9,26.2,body mass
 Sturnira mordax,1,25.8,22.7,body mass
-Sturnira paulsoni,1,43.5,26.5,body mass
+Sturnira paulsoni,1,21.8,26.5,body mass
 Suncus aequatorius,1,19.2,17.3,body mass
 Suncus megalurus,1,18.1,17.1,body mass
 Suncus murinus,1,31.8,28.1,literature

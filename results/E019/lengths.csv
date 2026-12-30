@@ -1,93 +1,93 @@
 species,typical_mm,spread,source
-Abrocoma bennettii,48.9,0.141,body mass
+Abrocoma bennettii,49.0,0.141,body mass
 Acinonyx jubatus,226.0,0.094,literature
 Aepyceros melampus,237.5,0.094,literature
 Aepyprymnus rufescens,72.8,0.094,literature
-Ailurops ursinus,130.6,0.177,body mass
-Akodon azarae,25.4,0.127,body mass
-Alcelaphus buselaphus,360.4,0.157,body mass
+Ailurops ursinus,130.5,0.177,body mass
+Akodon azarae,25.4,0.126,body mass
+Alcelaphus buselaphus,360.7,0.157,body mass
 Alces alces,560.0,0.15,E018
 Alexandromys oeconomus,26.6,0.091,both
 Alouatta caraya,124.0,0.094,literature
 Alouatta macconnelli,109.7,0.199,body mass
 Alouatta palliata,117.8,0.094,literature
-Ametrida centurio,20.3,0.163,body mass
-Ammotragus lervia,311.6,0.157,body mass
+Ametrida centurio,20.2,0.132,body mass
+Ammotragus lervia,311.7,0.157,body mass
 Andinocervus rufinus,189.4,0.199,body mass
-Anoura caudifer,20.4,0.163,body mass
-Anoura geoffroyi,22.4,0.163,body mass
+Anoura caudifer,20.3,0.132,body mass
+Anoura geoffroyi,22.2,0.132,body mass
 Antechinus agilis,28.1,0.123,body mass
 Antechinus flavipes,33.9,0.123,body mass
-Antechinus mimetes,34.1,0.194,body mass
+Antechinus mimetes,34.2,0.194,body mass
 Antechinus minimus,28.3,0.094,literature
 Antidorcas marsupialis,235.4,0.157,body mass
 Antilocapra americana,266.6,0.094,literature
 Aplodontia rufa,72.0,0.088,both
 Apodemus agrarius,29.8,0.102,measured
-Apodemus flavicollis,28.4,0.142,body mass
-Apodemus sylvaticus,25.7,0.142,body mass
+Apodemus flavicollis,28.3,0.142,body mass
+Apodemus sylvaticus,25.6,0.142,body mass
 Arctocephalus australis,231.2,0.145,body mass
 Arctocephalus forsteri,257.7,0.145,body mass
 Arctocephalus gazella,254.4,0.145,body mass
-Arctocephalus pusillus,300.6,0.145,body mass
-Arctocephalus townsendi,257.6,0.145,body mass
-Arctonyx albogularis,125.4,0.211,body mass
-Arielulus circumdatus,16.7,0.151,body mass
+Arctocephalus pusillus,300.7,0.145,body mass
+Arctocephalus townsendi,257.5,0.145,body mass
+Arctonyx albogularis,125.4,0.212,body mass
+Arielulus circumdatus,16.7,0.124,body mass
 Artibeus jamaicensis,28.9,0.102,measured
 Artibeus lituratus,29.9,0.117,measured
-Arvicola amphibius,38.8,0.127,body mass
-Arvicola destructor,38.8,0.127,body mass
-Arvicola sapidus,45.7,0.127,body mass
-Asellia tridens,19.9,0.188,body mass
-Aselliscus tricuspidatus,14.6,0.188,body mass
+Arvicola amphibius,38.8,0.126,body mass
+Arvicola destructor,38.8,0.126,body mass
+Arvicola sapidus,45.8,0.126,body mass
+Asellia tridens,19.9,0.174,body mass
+Aselliscus tricuspidatus,14.6,0.174,body mass
 Atelerix algirus,50.0,0.094,literature
 Atilax paludinosus,105.9,0.094,literature
 Axis axis,280.0,0.199,body mass
 Axis porcinus,236.7,0.199,body mass
-Balaena mysticetus,1921.1,0.167,body mass
-Balaenoptera acutorostrata,933.1,0.167,body mass
-Balaenoptera musculus,2299.0,0.167,body mass
-Balaenoptera physalus,1669.2,0.167,body mass
+Balaena mysticetus,5500.0,0.2,judged
+Balaenoptera acutorostrata,1800.0,0.2,judged
+Balaenoptera musculus,5500.0,0.2,judged
+Balaenoptera physalus,4800.0,0.2,judged
 Bassariscus astutus,75.4,0.094,literature
 Bathyergus suillus,66.6,0.141,body mass
 Bettongia gaimardi,80.2,0.177,body mass
 Bettongia lesueur,77.2,0.177,body mass
 Blarina brevicauda,21.9,0.088,both
 Blarina carolinensis,20.4,0.117,measured
-Blastocerus dichotomus,319.2,0.199,body mass
-Bos bison,521.0,0.157,body mass
+Blastocerus dichotomus,319.3,0.199,body mass
+Bos bison,521.6,0.157,body mass
 Bos bonasus,473.9,0.094,literature
-Bos gaurus,557.3,0.157,body mass
-Bos grunniens,490.5,0.157,body mass
+Bos gaurus,558.0,0.157,body mass
+Bos grunniens,491.0,0.157,body mass
 Bos taurus,480.0,0.175,E018
 Boselaphus tragocamelus,415.6,0.094,literature
 Brachyphylla cavernarum,29.8,0.117,measured
 Bradypus variegatus,77.2,0.094,literature
-Bubalus bubalis,580.4,0.157,body mass
-Budorcas taxicolor,424.8,0.157,body mass
+Bubalus bubalis,581.2,0.157,body mass
+Budorcas taxicolor,425.1,0.157,body mass
 Cabassous centralis,82.9,0.117,measured
 Caenolestes condorensis,36.1,0.08,body mass
 Callorhinus ursinus,218.8,0.145,body mass
 Callosciurus notatus,49.0,0.087,measured
 Callospermophilus lateralis,43.2,0.086,both
-Caluromys lanatus,59.4,0.135,body mass
+Caluromys lanatus,59.4,0.134,body mass
 Camelus bactrianus,539.1,0.094,literature
-Camelus dromedarius,482.4,0.167,body mass
-Canis aureus,151.8,0.135,body mass
+Camelus dromedarius,483.0,0.167,body mass
+Canis aureus,151.7,0.135,body mass
 Canis familiaris,190.0,0.313,E018
 Canis latrans,170.2,0.094,literature
 Canis lupaster,166.9,0.202,body mass
 Canis lupus,234.8,0.094,literature
 Canis lycaon,166.9,0.202,body mass
-Canis simensis,169.1,0.135,body mass
+Canis simensis,169.0,0.135,body mass
 Capra hircus,230.0,0.15,judged
 Capra ibex,287.0,0.157,body mass
-Capra sibirica,340.1,0.157,body mass
+Capra sibirica,340.3,0.157,body mass
 Capreolus capreolus,195.0,0.135,E018
 Capreolus pygargus,243.2,0.199,body mass
 Capricornis crispus,251.9,0.157,body mass
 Capricornis swinhoei,286.5,0.217,body mass
-Capromys pilorides,119.0,0.137,body mass
+Capromys pilorides,119.2,0.138,body mass
 Caracal caracal,140.1,0.127,body mass
 Castor canadensis,128.6,0.094,literature
 Castor fiber,140.0,0.15,E018
@@ -97,10 +97,10 @@ Cavia porcellus,68.5,0.153,body mass
 Cavia tschudii,74.7,0.153,body mass
 Cebus imitator,102.0,0.117,measured
 Centronycteris maximiliani,21.5,0.137,body mass
-Cephalophorus natalensis,180.9,0.157,body mass
+Cephalophorus natalensis,180.8,0.157,body mass
 Cephalophus silvicultor,278.2,0.157,body mass
-Cephalorhynchus hectori,259.1,0.167,body mass
-Ceratotherium simum,743.3,0.118,body mass
+Cephalorhynchus hectori,259.2,0.167,body mass
+Ceratotherium simum,743.9,0.118,body mass
 Cercartetus nana,20.2,0.094,literature
 Cercopithecus mitis,112.8,0.094,literature
 Cerdocyon thous,109.1,0.094,literature
@@ -113,12 +113,12 @@ Chaerephon nigeriae,19.1,0.175,body mass
 Chaerephon plicatus,18.0,0.117,measured
 Chaerephon pumilus,17.3,0.117,measured
 Chaetophractus villosus,102.3,0.128,body mass
-Chionomys nivalis,29.1,0.127,body mass
+Chionomys nivalis,29.2,0.126,body mass
 Chiroderma villosum,25.0,0.117,measured
 Chlorocebus pygerythrus,99.3,0.094,literature
-Choloepus didactylus,129.9,0.44,body mass
+Choloepus didactylus,130.0,0.439,body mass
 Choloepus hoffmanni,106.3,0.094,literature
-Chrotopterus auritus,35.0,0.163,body mass
+Chrotopterus auritus,34.7,0.132,body mass
 Civettictis civetta,147.2,0.094,literature
 Clethrionomys gapperi,24.9,0.088,measured
 Clethrionomys glareolus,25.8,0.097,measured
@@ -133,26 +133,26 @@ Coendou spinosus,69.9,0.117,measured
 Conepatus chinga,69.0,0.094,literature
 Conepatus leuconotus,70.9,0.094,literature
 Conepatus semistriatus,77.6,0.094,literature
-Connochaetes gnou,357.7,0.157,body mass
-Connochaetes taurinus,381.6,0.157,body mass
+Connochaetes gnou,358.0,0.157,body mass
+Connochaetes taurinus,381.9,0.157,body mass
 Cormura brevirostris,16.8,0.137,body mass
-Craseomys rufocanus,28.0,0.127,body mass
+Craseomys rufocanus,28.1,0.126,body mass
 Cratogeomys castanops,52.5,0.089,measured
 Cratogeomys fumosus,42.1,0.123,body mass
 Cratogeomys merriami,64.9,0.117,measured
 Cricetomys gambianus,75.1,0.094,literature
-Cricetus cricetus,54.8,0.127,body mass
-Crocidura cyanea,19.5,0.128,body mass
-Crocidura leucodon,20.8,0.128,body mass
+Cricetus cricetus,54.9,0.126,body mass
+Crocidura cyanea,19.5,0.117,body mass
+Crocidura leucodon,20.8,0.117,body mass
 Crocidura russula,18.2,0.102,measured
-Crocuta crocuta,226.9,0.145,body mass
+Crocuta crocuta,226.8,0.145,body mass
 Cryptomys hottentotus,35.3,0.141,body mass
 Ctenomys australis,55.7,0.141,body mass
-Ctenomys maulinus,46.9,0.141,body mass
+Ctenomys maulinus,47.0,0.141,body mass
 Ctenomys minutus,37.3,0.141,body mass
 Cuniculus paca,154.7,0.094,literature
 Cuniculus taczanowskii,113.5,0.094,literature
-Cynictis penicillata,67.8,0.121,body mass
+Cynictis penicillata,67.7,0.12,body mass
 Cynomops abrasus,22.2,0.175,body mass
 Cynomops paranus,16.6,0.175,body mass
 Cynomys gunnisoni,57.7,0.102,measured
@@ -161,40 +161,40 @@ Cynomys ludovicianus,63.6,0.094,literature
 Cynomys mexicanus,62.4,0.117,measured
 Cynopterus sphinx,30.7,0.094,measured
 Dama dama,265.6,0.199,body mass
-Damaliscus lunatus,344.3,0.157,body mass
-Damaliscus pygargus,295.8,0.157,body mass
+Damaliscus lunatus,344.5,0.157,body mass
+Damaliscus pygargus,295.9,0.157,body mass
 Dasyprocta fuliginosa,111.8,0.094,literature
-Dasyprocta iacki,96.1,0.206,body mass
-Dasyprocta leporina,96.2,0.141,body mass
-Dasyprocta variegata,96.1,0.206,body mass
+Dasyprocta iacki,96.2,0.206,body mass
+Dasyprocta leporina,96.3,0.141,body mass
+Dasyprocta variegata,96.2,0.206,body mass
 Dasypus fenestratus,97.0,0.094,literature
 Dasypus mexicanus,98.5,0.091,both
 Dasypus novemcinctus,97.0,0.094,literature
-Dasyurus geoffroii,81.3,0.123,body mass
+Dasyurus geoffroii,81.4,0.123,body mass
 Dasyurus maculatus,97.5,0.094,literature
 Dasyurus viverrinus,78.0,0.094,literature
-Delphinapterus leucas,638.4,0.167,body mass
-Delphinus delphis,293.6,0.167,body mass
+Delphinapterus leucas,639.4,0.167,body mass
+Delphinus delphis,293.8,0.167,body mass
 Dendrohyrax arboreus,85.2,0.094,literature
-Desmodus rotundus,27.7,0.163,body mass
+Desmodus rotundus,27.5,0.132,body mass
 Diceros bicornis,547.7,0.094,literature
 Diclidurus scutatus,18.7,0.137,body mass
 Didelphis albiventris,86.5,0.094,literature
 Didelphis aurita,99.8,0.094,literature
-Didelphis marsupialis,81.7,0.135,body mass
+Didelphis marsupialis,81.8,0.134,body mass
 Didelphis pernigra,98.9,0.094,literature
 Didelphis virginiana,102.7,0.094,literature
-Dinaromys bogdanovi,31.5,0.127,body mass
+Dinaromys bogdanovi,31.5,0.126,body mass
 Dipodomys ordii,38.4,0.085,both
 Dipodomys simulans,38.7,0.097,measured
 Dolichotis salinicola,79.3,0.094,literature
-Dugong dugon,358.4,0.215,body mass
-Ectophylla macconelli,18.0,0.163,body mass
+Dugong dugon,359.1,0.215,body mass
+Ectophylla macconelli,17.9,0.132,body mass
 Eidolon dupreanum,57.8,0.111,body mass
 Eidolon helvum,55.4,0.111,body mass
-Elephas maximus,688.9,0.215,body mass
+Elephas maximus,691.0,0.215,body mass
 Eliomys quercinus,34.0,0.117,measured
-Ellobius talpinus,28.8,0.127,body mass
+Ellobius talpinus,28.8,0.126,body mass
 Ellobius tancrei,31.6,0.196,body mass
 Enhydra lutris,135.8,0.094,literature
 Eothenomys colurnus,23.7,0.196,body mass
@@ -205,26 +205,26 @@ Equus caballus,540.0,0.201,E018
 Equus quagga,482.5,0.094,literature
 Equus zebra,421.1,0.118,body mass
 Erethizon dorsatum,97.6,0.088,both
-Erignathus barbatus,339.7,0.145,body mass
-Erinaceus concolor,59.3,0.141,body mass
+Erignathus barbatus,339.8,0.145,body mass
+Erinaceus concolor,59.4,0.141,body mass
 Erinaceus europaeus,52.3,0.127,E018
 Erinaceus roumanicus,60.6,0.206,body mass
 Erophylla sezekorni,25.8,0.102,measured
-Eschrichtius robustus,1436.3,0.167,body mass
-Eubalaena australis,1370.6,0.167,body mass
-Eumetopias jubatus,369.8,0.145,body mass
+Eschrichtius robustus,1440.2,0.167,body mass
+Eubalaena australis,4300.0,0.2,judged
+Eumetopias jubatus,369.9,0.145,body mass
 Eumops trumbulli,21.7,0.231,body mass
 Euphractus sexcinctus,112.9,0.094,literature
-Falsistrellus mordax,20.7,0.213,body mass
+Falsistrellus mordax,20.6,0.194,body mass
 Felis catus,92.0,0.135,E018
-Felis lybica,107.9,0.127,body mass
+Felis lybica,107.8,0.127,body mass
 Felis nigripes,77.6,0.127,body mass
-Felis silvestris,107.9,0.127,body mass
-Feresa attenuata,361.3,0.167,body mass
+Felis silvestris,107.8,0.127,body mass
+Feresa attenuata,361.6,0.167,body mass
 Fukomys damarensis,39.3,0.141,body mass
 Galago moholi,41.1,0.135,body mass
-Galictis cuja,70.9,0.149,body mass
-Galidia elegans,69.4,0.145,body mass
+Galictis cuja,70.8,0.149,body mass
+Galidia elegans,69.3,0.145,body mass
 Genetta felina,87.2,0.094,literature
 Genetta fieldiana,91.0,0.108,body mass
 Genetta genetta,87.2,0.094,literature
@@ -232,25 +232,25 @@ Geomys attwateri,37.9,0.117,measured
 Geomys bursarius,44.1,0.117,measured
 Geomys pinetis,48.4,0.094,literature
 Georychus capensis,45.3,0.141,body mass
-Geosciurus inauris,61.0,0.132,body mass
+Geosciurus inauris,61.1,0.133,body mass
 Gerbilliscus afer,37.9,0.142,body mass
-Giraffa giraffa,579.0,0.224,body mass
+Giraffa giraffa,579.9,0.224,body mass
 Glaucomys oregonensis,39.5,0.102,measured
 Glaucomys volans,34.7,0.087,both
-Glauconycteris argentata,16.2,0.151,body mass
-Glauconycteris beatrix,15.3,0.151,body mass
+Glauconycteris argentata,16.2,0.124,body mass
+Glauconycteris beatrix,15.2,0.124,body mass
 Glis glis,40.8,0.141,body mass
-Globicephala macrorhynchus,536.0,0.167,body mass
-Globicephala melas,550.3,0.167,body mass
+Globicephala macrorhynchus,536.7,0.167,body mass
+Globicephala melas,551.1,0.167,body mass
 Glossophaga longirostris,22.9,0.097,measured
 Glossophaga soricina,21.4,0.117,measured
-Grampus griseus,451.9,0.167,body mass
+Grampus griseus,452.4,0.167,body mass
 Gulo gulo,139.5,0.094,literature
 Halichoerus grypus,240.0,0.219,E018
 Handleyomys melanotis,28.2,0.117,measured
 Helarctos malayanus,248.0,0.094,literature
 Hemiechinus auritus,51.5,0.094,literature
-Hemitragus jemlahicus,285.9,0.157,body mass
+Hemitragus jemlahicus,286.0,0.157,body mass
 Herpailurus yagouaroundi,120.5,0.127,body mass
 Herpestes ichneumon,99.9,0.094,literature
 Herpestes pulverulentus,69.2,0.094,literature
@@ -258,39 +258,39 @@ Herpestes sanguineus,64.0,0.094,literature
 Heterogeomys hispidus,63.5,0.102,measured
 Heterohyrax brucei,76.5,0.094,literature
 Heteromys pictus,31.5,0.086,both
-Hippopotamus amphibius,657.0,0.167,body mass
+Hippopotamus amphibius,658.1,0.167,body mass
 Hipposideros ater,16.6,0.102,measured
-Hipposideros beatus,16.7,0.188,body mass
-Hipposideros bicolor,17.7,0.188,body mass
-Hipposideros caffer,18.3,0.188,body mass
-Hipposideros calcaratus,20.3,0.241,body mass
-Hipposideros cervinus,17.8,0.188,body mass
-Hipposideros cineraceus,14.3,0.188,body mass
-Hipposideros cyclops,25.7,0.188,body mass
-Hipposideros diadema,28.3,0.188,body mass
-Hipposideros fuliginosus,20.3,0.241,body mass
+Hipposideros beatus,16.7,0.174,body mass
+Hipposideros bicolor,17.7,0.174,body mass
+Hipposideros caffer,18.3,0.174,body mass
+Hipposideros calcaratus,20.3,0.23,body mass
+Hipposideros cervinus,17.8,0.174,body mass
+Hipposideros cineraceus,14.3,0.174,body mass
+Hipposideros cyclops,25.7,0.174,body mass
+Hipposideros diadema,28.3,0.174,body mass
+Hipposideros fuliginosus,20.3,0.23,body mass
 Hipposideros galeritus,17.1,0.117,measured
-Hipposideros gigas,36.1,0.188,body mass
+Hipposideros gigas,36.1,0.174,body mass
 Hipposideros larvatus,21.5,0.117,measured
-Hipposideros macrobullatus,20.3,0.241,body mass
-Hipposideros papua,20.3,0.241,body mass
-Hipposideros ruber,18.9,0.188,body mass
-Hipposideros vittatus,20.3,0.241,body mass
-Histiotus velatus,17.1,0.151,body mass
-Holochilus brasiliensis,41.6,0.127,body mass
-Holochilus chacarius,44.8,0.127,body mass
+Hipposideros macrobullatus,20.3,0.23,body mass
+Hipposideros papua,20.3,0.23,body mass
+Hipposideros ruber,18.9,0.174,body mass
+Hipposideros vittatus,20.3,0.23,body mass
+Histiotus velatus,17.1,0.124,body mass
+Holochilus brasiliensis,41.6,0.126,body mass
+Holochilus chacarius,44.8,0.126,body mass
 Hydrochoerus hydrochaeris,229.8,0.091,both
 Hydrochoerus isthmius,207.6,0.117,measured
 Hydromys chrysogaster,54.3,0.094,literature
-Hydropotes inermis,176.7,0.199,body mass
-Hydrurga leptonyx,361.7,0.145,body mass
-Hylochoerus meinertzhageni,376.6,0.167,body mass
-Hyperoodon ampullatus,814.9,0.167,body mass
-Hyperoodon planifrons,788.1,0.167,body mass
-Hypsugo imbricatus,14.6,0.151,body mass
+Hydropotes inermis,176.6,0.199,body mass
+Hydrurga leptonyx,361.9,0.145,body mass
+Hylochoerus meinertzhageni,376.9,0.167,body mass
+Hyperoodon ampullatus,1400.0,0.2,judged
+Hyperoodon planifrons,1300.0,0.2,judged
+Hypsugo imbricatus,14.5,0.124,body mass
 Hypsugo macrotis,12.5,0.117,measured
-Hypsugo savii,14.6,0.151,body mass
-Hystrix africaeaustralis,152.2,0.134,body mass
+Hypsugo savii,14.5,0.124,body mass
+Hystrix africaeaustralis,152.3,0.134,body mass
 Hystrix brachyura,128.5,0.134,body mass
 Hystrix cristata,135.4,0.094,literature
 Ictidomys mexicanus,49.0,0.094,literature
@@ -299,33 +299,33 @@ Ictonyx striatus,63.8,0.094,literature
 Isoodon fusciventer,74.7,0.188,body mass
 Isoodon macrourus,88.5,0.114,body mass
 Kerodon rupestris,68.9,0.094,literature
-Kobus ellipsiprymnus,384.6,0.157,body mass
+Kobus ellipsiprymnus,384.9,0.157,body mass
 Kobus kob,294.2,0.094,literature
-Lagenorhynchus albirostris,370.6,0.167,body mass
+Lagenorhynchus albirostris,370.9,0.167,body mass
 Lagidium viscacia,80.2,0.141,body mass
 Lagostomus maximus,111.0,0.091,both
 Lagothrix lagothricha,105.3,0.094,literature
-Lama glama,292.7,0.167,body mass
+Lama glama,292.8,0.167,body mass
 Lama guanicoe,298.0,0.094,literature
-Lama pacos,273.5,0.224,body mass
+Lama pacos,273.6,0.224,body mass
 Lama vicugna,228.2,0.094,literature
 Lasiorhinus latifrons,169.6,0.177,body mass
-Lasiurus borealis,17.5,0.151,body mass
-Lasiurus ega,17.5,0.151,body mass
-Lavia frons,18.2,0.117,measured
+Lasiurus borealis,17.5,0.124,body mass
+Lasiurus ega,17.4,0.124,body mass
+Lavia frons,23.5,0.174,body mass
 Lemmiscus curtatus,23.9,0.102,measured
-Lemmus sibiricus,31.2,0.127,body mass
-Lemmus trimucronatus,33.5,0.127,body mass
+Lemmus sibiricus,31.2,0.126,body mass
+Lemmus trimucronatus,33.5,0.126,body mass
 Leopardus geoffroyi,121.6,0.196,body mass
 Leopardus pardalis,130.3,0.094,literature
-Leopardus wiedii,98.5,0.127,body mass
+Leopardus wiedii,98.4,0.127,body mass
 Leopoldamys edwardsi,52.7,0.142,body mass
 Leptonycteris curasoae,26.6,0.117,measured
 Lepus alleni,114.1,0.117,measured
 Lepus americanus,79.2,0.087,both
 Lepus californicus,94.6,0.086,both
 Lepus capensis,93.8,0.117,measured
-Lepus corsicanus,92.2,0.183,body mass
+Lepus corsicanus,92.3,0.183,body mass
 Lepus europaeus,98.0,0.135,E018
 Lepus microtis,93.5,0.102,measured
 Lepus saxatilis,94.0,0.105,body mass
@@ -333,129 +333,129 @@ Lepus timidus,96.8,0.117,measured
 Lepus tolai,88.5,0.094,measured
 Lepus townsendii,93.4,0.091,both
 Lissonycteris angolensis,38.7,0.111,body mass
-Lonchophylla thomasi,18.2,0.163,body mass
-Lonchorhina aurita,22.5,0.163,body mass
+Lonchophylla thomasi,18.1,0.132,body mass
+Lonchorhina aurita,22.3,0.132,body mass
 Lontra canadensis,113.5,0.094,literature
 Lontra felina,136.6,0.149,body mass
 Lophostoma brasiliense,21.7,0.117,measured
-Lophostoma schulzi,23.5,0.163,body mass
-Lophostoma silvicolum,27.5,0.163,body mass
+Lophostoma schulzi,23.3,0.132,body mass
+Lophostoma silvicolum,27.3,0.132,body mass
 Loxodonta africana,1020.0,0.094,literature
 Lupulella adusta,154.8,0.135,body mass
-Lupulella mesomelas,145.4,0.135,body mass
+Lupulella mesomelas,145.3,0.135,body mass
 Lutra capensis,158.5,0.149,body mass
 Lutra lutra,112.0,0.135,E018
 Lycalopex culpaeus,147.1,0.135,body mass
 Lycalopex grisea,127.1,0.094,literature
-Lycalopex gymnocerca,123.7,0.135,body mass
-Lycalopex sechurae,121.3,0.135,body mass
+Lycalopex gymnocerca,123.6,0.135,body mass
+Lycalopex sechurae,121.2,0.135,body mass
 Lycaon pictus,188.0,0.094,literature
 Lynx canadensis,127.2,0.094,literature
 Lynx rufus,113.0,0.094,literature
 Macaca cyclopis,103.0,0.162,body mass
 Macaca fascicularis,108.5,0.094,literature
-Macroderma gigas,36.9,0.188,body mass
+Macroderma gigas,36.9,0.174,body mass
 Macroglossus minimus,26.2,0.111,body mass
-Macronycteris vittata,34.9,0.241,body mass
-Macrophyllum macrophyllum,18.8,0.163,body mass
-Macropus fuliginosus,174.6,0.137,body mass
-Macropus giganteus,187.8,0.137,body mass
-Macrotus californicus,20.9,0.163,body mass
+Macronycteris vittata,34.9,0.23,body mass
+Macrophyllum macrophyllum,18.7,0.132,body mass
+Macropus fuliginosus,174.7,0.137,body mass
+Macropus giganteus,187.9,0.137,body mass
+Macrotus californicus,20.8,0.132,body mass
 Macrotus waterhousii,24.8,0.097,measured
-Mallomys istapantap,87.4,0.142,body mass
-Marmota baibacina,104.0,0.2,body mass
+Mallomys istapantap,87.5,0.142,body mass
+Marmota baibacina,104.2,0.2,body mass
 Marmota broweri,92.5,0.094,literature
 Marmota caligata,98.0,0.094,literature
-Marmota caudata,105.8,0.132,body mass
+Marmota caudata,106.0,0.133,body mass
 Marmota flaviventris,85.3,0.091,both
-Marmota himalayana,104.0,0.2,body mass
-Marmota marmota,103.9,0.132,body mass
+Marmota himalayana,104.2,0.2,body mass
+Marmota marmota,104.0,0.133,body mass
 Marmota monax,97.8,0.094,literature
-Marmota sibirica,104.0,0.2,body mass
-Marmota vancouverensis,111.3,0.132,body mass
+Marmota sibirica,104.2,0.2,body mass
+Marmota vancouverensis,111.5,0.133,body mass
 Martes americana,76.4,0.094,literature
-Martes caurina,80.5,0.211,body mass
-Martes flavigula,91.0,0.149,body mass
+Martes caurina,80.5,0.212,body mass
+Martes flavigula,90.9,0.149,body mass
 Martes foina,78.6,0.127,E018
 Martes martes,82.2,0.127,E018
 Mazama americana,209.0,0.094,literature
-Mazama temama,192.8,0.249,body mass
+Mazama temama,192.7,0.249,body mass
 Megaderma spasma,25.7,0.093,measured
-Megaptera novaeangliae,1473.3,0.167,body mass
+Megaptera novaeangliae,3800.0,0.2,judged
 Megascapheus bottae,40.5,0.087,both
 Megascapheus bulbivorus,53.4,0.123,body mass
 Megascapheus fulvus,39.7,0.084,both
 Megascapheus laticeps,39.2,0.087,both
 Megascapheus townsendii,50.9,0.102,measured
 Megascapheus umbrinus,37.1,0.087,measured
-Meles anakuma,138.9,0.211,body mass
-Meles canescens,138.9,0.211,body mass
-Meles leucurus,138.9,0.211,body mass
+Meles anakuma,138.9,0.212,body mass
+Meles canescens,138.9,0.212,body mass
+Meles leucurus,138.9,0.212,body mass
 Meles meles,130.0,0.135,E018
 Mellivora capensis,133.5,0.094,literature
 Melogale personata,83.7,0.149,body mass
-Melogale subaurantiaca,76.4,0.211,body mass
+Melogale subaurantiaca,76.3,0.212,body mass
 Menetes berdmorei,51.6,0.117,measured
 Mephitis macroura,63.8,0.094,literature
 Mephitis mephitis,73.3,0.094,literature
-Mesoplodon grayi,780.9,0.167,body mass
+Mesoplodon grayi,782.3,0.167,body mass
 Microcavia australis,51.0,0.094,literature
-Microtus agrestis,27.9,0.127,body mass
-Microtus arvalis,25.8,0.127,body mass
+Microtus agrestis,27.9,0.126,body mass
+Microtus arvalis,25.8,0.126,body mass
 Microtus californicus,26.2,0.097,measured
 Microtus drummondii,27.2,0.091,both
 Microtus lavernedii,28.4,0.196,body mass
 Microtus lusitanicus,28.4,0.196,body mass
 Microtus montanus,25.5,0.117,measured
-Microtus oaxacensis,28.1,0.127,body mass
+Microtus oaxacensis,28.1,0.126,body mass
 Microtus ochrogaster,28.9,0.102,measured
 Microtus oeconomus,27.5,0.094,literature
 Microtus pennsylvanicus,28.2,0.087,both
 Microtus pinetorum,26.4,0.097,measured
-Microtus subterraneus,23.1,0.127,body mass
+Microtus subterraneus,23.1,0.126,body mass
 Microtus townsendii,29.4,0.117,measured
-Mimetillus moloneyi,16.0,0.151,body mass
-Mimon crenulatum,21.9,0.163,body mass
+Mimetillus moloneyi,16.0,0.124,body mass
+Mimon crenulatum,21.7,0.132,body mass
 Miopithecus talapoin,68.0,0.162,body mass
-Mirounga angustirostris,494.2,0.145,body mass
-Mirounga leonina,545.5,0.145,body mass
+Mirounga angustirostris,494.6,0.145,body mass
+Mirounga leonina,546.0,0.145,body mass
 Molossus molossus,15.6,0.097,measured
-Mops condylurus,20.5,0.175,body mass
+Mops condylurus,20.6,0.175,body mass
 Mops mops,21.4,0.175,body mass
-Mormoops blainvillei,17.9,0.188,body mass
-Mormoops megalophylla,21.2,0.188,body mass
+Mormoops blainvillei,17.9,0.174,body mass
+Mormoops megalophylla,21.1,0.174,body mass
 Mosia nigrescens,12.7,0.137,body mass
-Muntiacus reevesi,179.4,0.199,body mass
+Muntiacus reevesi,179.3,0.199,body mass
 Mus musculus,24.8,0.142,body mass
 Mustela erminea,41.9,0.127,E018
-Mustela eversmanni,81.7,0.149,body mass
+Mustela eversmanni,81.6,0.149,body mass
 Mustela lutreola,60.7,0.149,body mass
 Mustela nigripes,69.0,0.149,body mass
 Mustela nivalis,34.9,0.127,E018
 Mustela putorius,64.3,0.127,E018
 Myocastor coypus,126.7,0.117,measured
-Myonycteris torquata,34.6,0.111,body mass
+Myonycteris torquata,34.5,0.111,body mass
 Myospalax psilurus,49.4,0.141,body mass
 Myotis adversus,16.1,0.117,measured
-Myotis albescens,14.2,0.151,body mass
-Myotis bechsteinii,16.3,0.151,body mass
-Myotis blythii,21.0,0.151,body mass
-Myotis brandtii,13.9,0.151,body mass
-Myotis capaccinii,15.7,0.151,body mass
-Myotis chiloensis,15.6,0.213,body mass
-Myotis dasycneme,18.5,0.151,body mass
-Myotis daubentonii,15.4,0.151,body mass
+Myotis albescens,14.1,0.124,body mass
+Myotis bechsteinii,16.2,0.124,body mass
+Myotis blythii,20.9,0.124,body mass
+Myotis brandtii,13.9,0.124,body mass
+Myotis capaccinii,15.6,0.124,body mass
+Myotis chiloensis,15.5,0.194,body mass
+Myotis dasycneme,18.5,0.124,body mass
+Myotis daubentonii,15.3,0.124,body mass
 Myotis grisescens,16.0,0.117,measured
-Myotis horsfieldii,14.5,0.151,body mass
+Myotis horsfieldii,14.4,0.124,body mass
 Myotis lucifugus,15.4,0.097,measured
 Myotis muricola,13.1,0.117,measured
-Myotis myotis,21.4,0.151,body mass
+Myotis myotis,21.3,0.124,body mass
 Myotis mystacinus,14.0,0.127,E018
-Myotis nattereri,15.2,0.151,body mass
+Myotis nattereri,15.1,0.124,body mass
 Myotis septentrionalis,14.7,0.117,measured
-Myotis velifer,16.5,0.151,body mass
+Myotis velifer,16.4,0.124,body mass
 Myotis yumanensis,13.9,0.094,measured
-Mystacina tuberculata,20.0,0.188,body mass
+Mystacina tuberculata,20.0,0.174,body mass
 Naemorhedus griseus,224.6,0.217,body mass
 Nanonycteris veldkampii,28.4,0.111,body mass
 Nasua narica,126.4,0.094,literature
@@ -466,13 +466,13 @@ Neofiber alleni,48.1,0.097,measured
 Neogale frenata,45.2,0.094,literature
 Neogale vison,61.2,0.127,E018
 Neomys fodiens,21.8,0.117,measured
-Neophoca cinerea,305.4,0.145,body mass
+Neophoca cinerea,305.5,0.145,body mass
 Neophocaena phocaenoides,230.5,0.167,body mass
 Neophocaena sunameri,230.5,0.224,body mass
-Neoromicia capensis,14.4,0.151,body mass
-Neoromicia guineensis,13.6,0.213,body mass
+Neoromicia capensis,14.3,0.124,body mass
+Neoromicia guineensis,13.6,0.194,body mass
 Neoromicia nanus,11.0,0.117,measured
-Neoromicia rendalli,14.7,0.151,body mass
+Neoromicia rendalli,14.6,0.124,body mass
 Neoromicia somalicus,12.8,0.117,measured
 Neotamias townsendii,29.5,0.117,measured
 Neotoma albigula,43.4,0.087,both
@@ -483,46 +483,46 @@ Neotoma fuscipes,53.2,0.117,measured
 Neotoma lepida,39.7,0.088,both
 Neotoma macrotis,50.2,0.097,measured
 Neotoma mexicana,43.8,0.089,measured
-Nesotragus moschatus,145.0,0.157,body mass
+Nesotragus moschatus,144.9,0.157,body mass
 Neurotrichus gibbsii,22.5,0.091,both
 Ningaui yvonneae,22.2,0.123,body mass
-Noctilio albiventris,25.4,0.188,body mass
+Noctilio albiventris,25.4,0.174,body mass
 Noctilio leporinus,28.7,0.117,measured
 Notamacropus agilis,141.6,0.137,body mass
 Notamacropus eugenii,113.7,0.137,body mass
-Notamacropus irma,127.4,0.137,body mass
+Notamacropus irma,127.3,0.137,body mass
 Notamacropus rufogriseus,125.8,0.094,literature
 Notiosorex crawfordi,17.5,0.117,measured
-Notiosorex villai,16.9,0.197,body mass
+Notiosorex villai,16.9,0.19,body mass
 Notocitellus annulatus,54.1,0.117,measured
 Notopteris macdonaldi,38.7,0.111,body mass
-Nyctalus noctula,22.0,0.151,body mass
+Nyctalus noctula,21.9,0.124,body mass
 Nyctereutes procyonoides,120.0,0.135,E018
-Nyctereutes viverrinus,121.2,0.135,body mass
-Nycteris arge,19.0,0.188,body mass
-Nycteris grandis,25.0,0.188,body mass
-Nycteris hispida,17.5,0.188,body mass
-Nycteris javanica,21.7,0.188,body mass
-Nycteris macrotis,20.6,0.188,body mass
-Nycteris thebaica,18.2,0.188,body mass
+Nyctereutes viverrinus,121.1,0.135,body mass
+Nycteris arge,19.0,0.174,body mass
+Nycteris grandis,25.0,0.174,body mass
+Nycteris hispida,17.5,0.174,body mass
+Nycteris javanica,21.7,0.174,body mass
+Nycteris macrotis,20.5,0.174,body mass
+Nycteris thebaica,18.2,0.174,body mass
 Nyctimene aello,41.1,0.111,body mass
-Nyctimene albiventer,31.0,0.111,body mass
-Nyctimene cephalotes,34.6,0.111,body mass
+Nyctimene albiventer,30.9,0.111,body mass
+Nyctimene cephalotes,34.5,0.111,body mass
 Nyctimene vizcaccia,33.9,0.111,body mass
 Nyctinomops laticaudatus,17.1,0.102,measured
 Nyctinomops macrotis,22.4,0.117,measured
-Nyctophilus microtis,15.2,0.151,body mass
-Nyctophilus timoriensis,17.0,0.151,body mass
+Nyctophilus microtis,15.1,0.124,body mass
+Nyctophilus timoriensis,16.9,0.124,body mass
 Ochotona thomasi,46.8,0.177,body mass
 Octodon degus,46.2,0.141,body mass
-Odobenus rosmarus,485.6,0.145,body mass
+Odobenus rosmarus,486.0,0.145,body mass
 Odocoileus hemionus,270.1,0.094,literature
-Odocoileus pandora,291.0,0.249,body mass
+Odocoileus pandora,291.1,0.249,body mass
 Odocoileus virginianus,251.8,0.094,literature
 Ondatra zibethicus,65.0,0.135,E018
-Orcinus orca,935.0,0.167,body mass
+Orcinus orca,937.0,0.167,body mass
 Oreamnos americanus,293.5,0.094,literature
-Oreotragus oreotragus,183.8,0.157,body mass
+Oreotragus oreotragus,183.7,0.157,body mass
 Ornithorhynchus anatinus,92.8,0.094,literature
 Orthogeomys grandis,66.2,0.117,measured
 Orycteropus afer,251.3,0.094,literature
@@ -532,17 +532,17 @@ Oryx gazella,425.5,0.094,literature
 Oryx leucoryx,310.7,0.094,literature
 Oryzomys mexicanus,31.2,0.087,both
 Osphranter robustus,175.6,0.094,literature
-Osphranter rufus,195.8,0.137,body mass
-Otaria flavescens,307.3,0.145,body mass
+Osphranter rufus,195.9,0.137,body mass
+Otaria flavescens,307.4,0.145,body mass
 Otocolobus manul,96.6,0.127,body mass
 Otocyon megalotis,112.6,0.091,both
-Otolemur crassicaudatus,67.8,0.135,body mass
+Otolemur crassicaudatus,67.7,0.135,body mass
 Otomops martiensseni,22.1,0.175,body mass
 Otomys irroratus,40.2,0.142,body mass
 Otomys karoensis,41.6,0.206,body mass
 Otomys unisulcatus,39.0,0.142,body mass
 Otospermophilus beecheyi,55.3,0.102,measured
-Otospermophilus douglasii,60.4,0.132,body mass
+Otospermophilus douglasii,60.4,0.133,body mass
 Otospermophilus variegatus,61.2,0.088,both
 Ovibos moschatus,409.9,0.094,literature
 Ovis ammon,323.8,0.094,literature
@@ -556,13 +556,13 @@ Panthera leo,330.5,0.094,literature
 Panthera onca,218.2,0.094,literature
 Panthera pardus,196.2,0.094,literature
 Panthera uncia,168.5,0.094,literature
-Papio anubis,139.8,0.162,body mass
+Papio anubis,139.9,0.162,body mass
 Papio cynocephalus,181.8,0.094,literature
 Papio papio,140.5,0.162,body mass
 Papio ursinus,201.0,0.094,literature
 Paradoxurus hermaphroditus,104.1,0.108,body mass
-Parahyaena brunnea,204.2,0.145,body mass
-Paraxerus cepapi,47.2,0.132,body mass
+Parahyaena brunnea,204.1,0.145,body mass
+Paraxerus cepapi,47.2,0.133,body mass
 Pecari tajacu,200.9,0.094,literature
 Pedetes capensis,88.0,0.094,literature
 Pekania pennanti,107.1,0.094,literature
@@ -573,7 +573,7 @@ Perameles pallescens,66.4,0.188,body mass
 Perognathus inornatus,22.8,0.139,body mass
 Perognathus mollipilosus,27.4,0.091,measured
 Peromyscus aztecus,30.2,0.102,measured
-Peromyscus furvus,27.3,0.127,body mass
+Peromyscus furvus,27.3,0.126,body mass
 Peromyscus gossypinus,27.9,0.117,measured
 Peromyscus leucopus,27.5,0.085,both
 Peromyscus maniculatus,24.5,0.089,both
@@ -585,65 +585,65 @@ Peropteryx macrotis,14.7,0.137,body mass
 Peropteryx trinitatis,13.5,0.137,body mass
 Petauroides volans,51.9,0.094,literature
 Petaurus norfolcensis,46.8,0.177,body mass
-Petaurus notatus,46.8,0.232,body mass
+Petaurus notatus,46.7,0.232,body mass
 Petrogale assimilis,109.7,0.137,body mass
-Petrogale lateralis,109.4,0.137,body mass
+Petrogale lateralis,109.3,0.137,body mass
 Petrogale penicillata,122.5,0.137,body mass
 Petrogale rothschildi,109.2,0.137,body mass
 Petromus typicus,47.5,0.141,body mass
 Phacochoerus africanus,309.5,0.094,literature
-Phascogale calurus,33.6,0.123,body mass
+Phascogale calurus,33.7,0.123,body mass
 Phascogale tapoatafa,50.6,0.123,body mass
 Phascolarctos cinereus,140.7,0.094,literature
-Philantomba maxwellii,162.4,0.157,body mass
-Philantomba monticola,139.5,0.157,body mass
-Philetor brachypterus,17.4,0.151,body mass
+Philantomba maxwellii,162.3,0.157,body mass
+Philantomba monticola,139.4,0.157,body mass
+Philetor brachypterus,17.3,0.124,body mass
 Phoca largha,256.0,0.145,body mass
 Phoca vitulina,195.0,0.219,E018
-Phocarctos hookeri,337.6,0.145,body mass
-Phocoena phocoena,262.8,0.167,body mass
-Phocoena spinipinnis,272.2,0.167,body mass
+Phocarctos hookeri,337.7,0.145,body mass
+Phocoena phocoena,262.9,0.167,body mass
+Phocoena spinipinnis,272.4,0.167,body mass
 Phyllonycteris poeyi,24.4,0.117,measured
-Phyllostomus elongatus,29.5,0.163,body mass
-Phyllostomus hastatus,36.5,0.163,body mass
-Physeter macrocephalus,1210.1,0.167,body mass
-Pipistrellus ceylonicus,15.6,0.151,body mass
-Pipistrellus coromandra,13.4,0.151,body mass
+Phyllostomus elongatus,29.3,0.132,body mass
+Phyllostomus hastatus,36.2,0.132,body mass
+Physeter macrocephalus,4500.0,0.25,judged
+Pipistrellus ceylonicus,15.5,0.124,body mass
+Pipistrellus coromandra,13.3,0.124,body mass
 Pipistrellus pipistrellus,12.9,0.127,E018
-Pipistrellus rueppellii,15.1,0.151,body mass
-Pipistrellus stenopterus,18.7,0.151,body mass
+Pipistrellus rueppellii,15.0,0.124,body mass
+Pipistrellus stenopterus,18.6,0.124,body mass
 Platyrrhinus brachycephalus,21.8,0.102,measured
-Platyrrhinus helleri,21.7,0.163,body mass
+Platyrrhinus helleri,21.5,0.132,body mass
 Plecotus auritus,17.2,0.127,E018
-Plecotus austriacus,14.9,0.151,body mass
-Poecilogale albinucha,51.5,0.149,body mass
+Plecotus austriacus,14.8,0.124,body mass
+Poecilogale albinucha,51.4,0.149,body mass
 Pontoporia blainvillei,244.7,0.167,body mass
-Potamochoerus larvatus,282.8,0.167,body mass
+Potamochoerus larvatus,283.0,0.167,body mass
 Potos flavus,76.7,0.094,literature
-Priodontes maximus,187.4,0.128,body mass
+Priodontes maximus,187.6,0.128,body mass
 Procapra gutturosa,224.7,0.157,body mass
 Procavia capensis,97.5,0.094,literature
 Procyon cancrivorus,118.1,0.141,body mass
 Procyon lotor,106.3,0.094,literature
 Pronolagus randensis,91.8,0.105,body mass
-Pronolagus rupestris,90.4,0.105,body mass
+Pronolagus rupestris,90.5,0.105,body mass
 Proteles cristatus,134.5,0.094,literature
 Pseudocheirus occidentalis,59.3,0.094,literature
 Pseudocheirus peregrinus,59.3,0.094,literature
-Pseudois nayaur,265.6,0.157,body mass
-Pseudorca crassidens,635.6,0.167,body mass
-Pteronotus parnellii,22.3,0.188,body mass
+Pseudois nayaur,265.7,0.157,body mass
+Pseudorca crassidens,636.7,0.167,body mass
+Pteronotus parnellii,22.3,0.174,body mass
 Pteropus mariannus,65.0,0.111,body mass
 Pteropus poliocephalus,73.0,0.111,body mass
-Pteropus scapulatus,61.7,0.111,body mass
+Pteropus scapulatus,61.8,0.111,body mass
 Pudu puda,146.1,0.094,literature
 Puma concolor,199.0,0.094,literature
-Pusa caspica,225.9,0.145,body mass
-Pusa hispida,234.0,0.145,body mass
-Pygoderma bilabiatum,23.6,0.163,body mass
+Pusa caspica,225.8,0.145,body mass
+Pusa hispida,233.9,0.145,body mass
+Pygoderma bilabiatum,23.5,0.132,body mass
 Rangifer tarandus,359.5,0.094,literature
 Raphicerus campestris,128.3,0.094,literature
-Raphicerus melanotis,171.7,0.157,body mass
+Raphicerus melanotis,171.6,0.157,body mass
 Rattus fuscipes,41.2,0.142,body mass
 Rattus lutreolus,39.4,0.142,body mass
 Rattus norvegicus,45.0,0.175,E018
@@ -667,7 +667,7 @@ Rhinolophus euryotis,22.4,0.129,body mass
 Rhinolophus ferrumequinum,25.4,0.129,body mass
 Rhinolophus fumigatus,21.9,0.129,body mass
 Rhinolophus hildebrandtii,26.4,0.129,body mass
-Rhinolophus hipposideros,16.5,0.129,body mass
+Rhinolophus hipposideros,16.4,0.129,body mass
 Rhinolophus keyensis,17.9,0.129,body mass
 Rhinolophus landeri,20.0,0.129,body mass
 Rhinolophus luctus,28.4,0.129,body mass
@@ -680,19 +680,19 @@ Rhinolophus rouxii,21.5,0.129,body mass
 Rhinolophus sinicus,20.4,0.198,body mass
 Rhinolophus stheno,19.1,0.129,body mass
 Rhinolophus trifoliatus,22.2,0.102,measured
-Rhinophylla pumilio,19.8,0.163,body mass
+Rhinophylla pumilio,19.6,0.132,body mass
 Rhynchonycteris naso,13.5,0.137,body mass
 Rousettus aegyptiacus,46.5,0.111,body mass
-Rupicapra pyrenaica,228.4,0.157,body mass
+Rupicapra pyrenaica,228.3,0.157,body mass
 Rupicapra rupicapra,234.9,0.157,body mass
-Rusa timorensis,276.5,0.199,body mass
-Rusa unicolor,361.2,0.199,body mass
+Rusa timorensis,276.6,0.199,body mass
+Rusa unicolor,361.4,0.199,body mass
 Saccolaimus flaviventris,25.9,0.137,body mass
 Saccolaimus saccolaimus,25.5,0.102,measured
 Saccopteryx bilineata,16.2,0.137,body mass
 Saccopteryx canescens,12.8,0.137,body mass
 Saccopteryx leptura,14.4,0.203,body mass
-Saiga tatarica,243.0,0.157,body mass
+Saiga tatarica,243.1,0.157,body mass
 Saimiri macrodon,60.3,0.202,body mass
 Sapajus apella,87.8,0.094,literature
 Sarcophilus harrisii,134.1,0.094,literature
@@ -707,48 +707,48 @@ Sciurus carolinensis,54.8,0.127,E018
 Sciurus griseus,61.7,0.117,measured
 Sciurus nebouxii,55.8,0.2,body mass
 Sciurus niger,62.8,0.088,both
-Sciurus stramineus,56.6,0.132,body mass
+Sciurus stramineus,56.6,0.133,body mass
 Sciurus vulgaris,50.6,0.127,E018
-Scotoecus hindei,16.7,0.151,body mass
-Scotoecus hirundo,15.8,0.151,body mass
+Scotoecus hindei,16.7,0.124,body mass
+Scotoecus hirundo,15.8,0.124,body mass
 Scotonycteris ophiodon,38.9,0.111,body mass
 Scotonycteris zenkeri,28.2,0.111,body mass
-Scotophilus dinganii,21.3,0.151,body mass
-Scotophilus heathii,23.5,0.151,body mass
-Scotophilus kuhlii,20.1,0.151,body mass
-Scotophilus leucogaster,20.1,0.151,body mass
-Scotophilus viridis,19.9,0.151,body mass
+Scotophilus dinganii,21.2,0.124,body mass
+Scotophilus heathii,23.4,0.124,body mass
+Scotophilus kuhlii,20.0,0.124,body mass
+Scotophilus leucogaster,20.0,0.124,body mass
+Scotophilus viridis,19.9,0.124,body mass
 Semnopithecus schistaceus,119.5,0.221,body mass
-Setonix brachyurus,97.8,0.137,body mass
+Setonix brachyurus,97.7,0.137,body mass
 Sigmodon hispidus,35.1,0.086,both
 Sigmodon toltecus,33.6,0.102,measured
 Sorex alpinus,19.9,0.117,measured
 Sorex araneus,20.9,0.102,measured
 Sorex bendirii,23.6,0.097,measured
-Sorex minutus,16.2,0.128,body mass
+Sorex minutus,16.2,0.117,body mass
 Sorex ornatus,16.8,0.093,measured
-Sorex samniticus,19.3,0.128,body mass
+Sorex samniticus,19.3,0.117,body mass
 Sorex vagrans,16.7,0.091,measured
-Sousa chinensis,413.7,0.167,body mass
+Sousa chinensis,414.1,0.167,body mass
 Spalax giganteus,48.6,0.206,body mass
 Spalax microphthalmus,58.1,0.141,body mass
-Spermophilus citellus,55.2,0.132,body mass
-Spermophilus major,51.1,0.2,body mass
-Spermophilus pygmaeus,44.1,0.132,body mass
+Spermophilus citellus,55.2,0.133,body mass
+Spermophilus major,51.2,0.2,body mass
+Spermophilus pygmaeus,44.1,0.133,body mass
 Sphaerias blanfordi,30.6,0.111,body mass
-Sphaeronycteris toxophyllum,22.7,0.163,body mass
-Spilogale angustifrons,52.3,0.186,body mass
+Sphaeronycteris toxophyllum,22.6,0.132,body mass
+Spilogale angustifrons,52.3,0.187,body mass
 Spilogale gracilis,55.9,0.094,literature
-Spilogale leucoparia,52.3,0.186,body mass
-Sturnira koopmanhilli,24.4,0.222,body mass
-Sturnira lilium,24.2,0.163,body mass
-Sturnira perla,24.4,0.222,body mass
+Spilogale leucoparia,52.3,0.187,body mass
+Sturnira koopmanhilli,24.2,0.2,body mass
+Sturnira lilium,24.0,0.132,body mass
+Sturnira perla,24.2,0.2,body mass
 Styloctenium wallacei,49.8,0.111,body mass
-Subulo gouazoubira,189.9,0.199,body mass
-Suncus etruscus,13.6,0.128,body mass
+Subulo gouazoubira,189.8,0.199,body mass
+Suncus etruscus,13.6,0.117,body mass
 Sundasciurus tenuis,37.8,0.091,measured
 Suricata suricatta,64.2,0.094,literature
-Sus philippensis,372.8,0.167,body mass
+Sus philippensis,373.1,0.167,body mass
 Sus scrofa,340.0,0.219,E018
 Syconycteris australis,26.8,0.111,body mass
 Sylvicapra grimmia,191.3,0.157,body mass
@@ -761,7 +761,7 @@ Sylvilagus floridanus,76.7,0.086,both
 Sylvilagus nuttallii,68.3,0.105,body mass
 Sylvilagus palustris,66.9,0.091,both
 Sylvilagus transitionalis,68.6,0.105,body mass
-Syncerus caffer,513.6,0.157,body mass
+Syncerus caffer,514.2,0.157,body mass
 Tachyglossus aculeatus,107.5,0.094,literature
 Tadarida aegyptiaca,18.4,0.175,body mass
 Tadarida brasiliensis,16.0,0.097,measured
@@ -769,7 +769,7 @@ Talpa aquitania,33.7,0.19,body mass
 Talpa caeca,33.5,0.116,body mass
 Talpa europaea,36.5,0.127,E018
 Talpa occidentalis,30.3,0.116,body mass
-Tamandua mexicana,114.5,0.44,body mass
+Tamandua mexicana,114.5,0.439,body mass
 Tamias striatus,41.3,0.089,both
 Tamiasciurus hudsonicus,46.8,0.086,both
 Taphozous hildegardeae,23.0,0.137,body mass
@@ -784,55 +784,55 @@ Taxidea taxus,124.9,0.094,literature
 Tayassu pecari,243.6,0.094,literature
 Thomomys talpoides,37.1,0.087,measured
 Thoopterus nigrescens,38.4,0.111,body mass
-Thrichomys laurentius,54.7,0.203,body mass
-Thryonomys swinderianus,102.1,0.141,body mass
+Thrichomys laurentius,54.7,0.204,body mass
+Thryonomys swinderianus,102.2,0.141,body mass
 Thylogale billardierii,105.9,0.094,literature
 Thylogale stigmatica,109.0,0.137,body mass
-Thyroptera tricolor,15.0,0.188,body mass
-Tonatia bidens,26.4,0.163,body mass
-Tragelaphus oryx,506.4,0.157,body mass
-Tragelaphus strepsiceros,385.5,0.157,body mass
+Thyroptera tricolor,15.0,0.174,body mass
+Tonatia bidens,26.2,0.132,body mass
+Tragelaphus oryx,507.0,0.157,body mass
+Tragelaphus strepsiceros,385.7,0.157,body mass
 Tragelaphus sylvaticus,252.2,0.157,body mass
-Triaenops persicus,20.0,0.188,body mass
-Trichechus manatus,406.1,0.215,body mass
+Triaenops persicus,20.0,0.174,body mass
+Trichechus manatus,407.0,0.215,body mass
 Trichosurus vulpecula,86.8,0.094,literature
-Tursiops aduncus,414.1,0.224,body mass
-Tursiops truncatus,414.1,0.167,body mass
-Tylonycteris pachypus,13.0,0.151,body mass
-Tylonycteris robustula,15.6,0.151,body mass
+Tursiops aduncus,414.6,0.224,body mass
+Tursiops truncatus,414.6,0.167,body mass
+Tylonycteris pachypus,12.9,0.124,body mass
+Tylonycteris robustula,15.5,0.124,body mass
 Urocitellus beldingi,45.2,0.089,both
 Urocitellus columbianus,52.7,0.091,both
 Urocitellus elegans,43.2,0.088,both
 Urocitellus parryii,52.3,0.091,measured
-Urocitellus richardsonii,52.3,0.132,body mass
+Urocitellus richardsonii,52.3,0.133,body mass
 Urocyon cinereoargenteus,113.8,0.087,both
 Urocyon littoralis,99.3,0.087,both
-Uroderma bilobatum,22.8,0.163,body mass
+Uroderma bilobatum,22.7,0.132,body mass
 Ursus americanus,263.4,0.094,literature
 Ursus arctos,327.9,0.094,literature
 Ursus maritimus,355.0,0.094,literature
-Urva auropunctata,69.2,0.121,body mass
-Urva urva,94.7,0.121,body mass
-Vampyrodes caraccioli,28.3,0.163,body mass
+Urva auropunctata,69.2,0.12,body mass
+Urva urva,94.8,0.12,body mass
+Vampyrodes caraccioli,28.1,0.132,body mass
 Vampyrum spectrum,52.5,0.117,measured
-Vespadelus pumilus,14.0,0.151,body mass
+Vespadelus pumilus,13.9,0.124,body mass
 Vombatus ursinus,158.7,0.094,literature
 Vormela peregusna,61.5,0.149,body mass
-Vulpes chama,109.7,0.135,body mass
-Vulpes corsac,106.4,0.135,body mass
+Vulpes chama,109.6,0.135,body mass
+Vulpes corsac,106.3,0.135,body mass
 Vulpes lagopus,115.9,0.135,body mass
 Vulpes macrotis,112.4,0.087,both
-Vulpes rueppellii,112.9,0.135,body mass
+Vulpes rueppellii,112.8,0.135,body mass
 Vulpes velox,115.6,0.091,both
 Vulpes vulpes,140.8,0.127,E018
-Vulpes zerda,88.3,0.135,body mass
+Vulpes zerda,88.2,0.135,body mass
 Wallabia bicolor,118.5,0.094,literature
 Xerospermophilus tereticaudus,36.3,0.102,measured
 Zaedyus pichiy,65.5,0.094,literature
 Zalophus californianus,279.9,0.145,body mass
 Zalophus wollebaeki,279.9,0.209,body mass
 Zapus montanus,24.3,0.117,measured
-Ziphius cavirostris,894.2,0.167,body mass
+Ziphius cavirostris,896.0,0.167,body mass
 Bisbalus citus,247.4,0.3,relatives
 Hipposideridae caffer,19.9,0.3,relatives
 Hipposideridae cervinus,19.9,0.3,relatives

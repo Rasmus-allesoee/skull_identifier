@@ -97,6 +97,12 @@ def split(maps, whole, part):
         maps[whole] = (maps[whole] - maps[part]).clip(0)
 
 
+def together(some, pairs):
+    """some, and behind them all that share records with one of them. Then apart can work on a few maps at a time. pairs holds (whole, part)."""
+    whole = {w for w, p in pairs if p in set(some)}
+    return list(some) + sorted((whole | {p for w, p in pairs if w in {*some, *whole}}) - set(some))
+
+
 def apart(maps, at, known=None):
     """Take the maps of species that GBIF counts under another of our names out of that one. Copies go first, while the maps are whole.
 

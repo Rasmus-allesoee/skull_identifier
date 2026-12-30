@@ -45,13 +45,13 @@ def read(portion=60):
     down, across = place.kernels(75)
     seen, bones = (np.zeros((len(y), len(names)), np.float32) for _ in range(2))
     total, there = np.zeros(len(names)), lambda k: (HOME / "grids" / f"{k}.npz").exists()
+    pairs = [(v["part_of"], k) for k, v in known.items() if v["part_of"] in at]
     here = {}
     for i, w in enumerate(old["who"]):
         here.setdefault(str(w), []).append(i)
     for a in range(0, len(names), portion):
         some = names[a : a + portion]
-        whole = {known[k]["part_of"] for k in some} & set(names)
-        kin = some + sorted((whole | {k for k, v in known.items() if v["part_of"] in {*some, *whole}}) - set(some))
+        kin = place.together(some, pairs)
         maps = np.stack(
             [
                 place.grid(k) if there(k) else np.zeros((place.ROWS, place.COLUMNS), np.float32)

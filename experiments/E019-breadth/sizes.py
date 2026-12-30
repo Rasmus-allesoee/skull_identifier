@@ -17,8 +17,12 @@ TABLE, PLACE = Path("runs/E019/engelman.csv"), Path("runs/E019/place/names.json"
 READ = 0.05  # how far a length from the literature may lie from the mean of finds
 OWN = 0.08  # how much grown skulls of one species vary, the middle of the measured ones
 SCALE = 0.03  # how far the scale on a photograph may mislead
-# Rounded from general knowledge like TYPICAL in skullid.species, for farm animals whose mass says little about the skull.
-JUDGED = {"Capra hircus": (230, 0.15), "Equus asinus": (420, 0.12)}
+# Rounded from general knowledge like TYPICAL in skullid.species, for farm animals and great whales, whose mass says little about the skull.
+JUDGED = {
+    "Capra hircus": (230, 0.15), "Equus asinus": (420, 0.12), "Balaena mysticetus": (5500, 0.2), "Balaenoptera acutorostrata": (1800, 0.2), "Balaenoptera borealis": (3700, 0.2),
+    "Balaenoptera edeni": (3200, 0.2), "Balaenoptera musculus": (5500, 0.2), "Balaenoptera physalus": (4800, 0.2), "Berardius bairdii": (1400, 0.2), "Eubalaena australis": (4300, 0.2),
+    "Eubalaena glacialis": (4300, 0.2), "Hyperoodon ampullatus": (1400, 0.2), "Hyperoodon planifrons": (1300, 0.2), "Megaptera novaeangliae": (3800, 0.2), "Physeter macrocephalus": (4500, 0.25),
+}  # fmt: skip
 
 
 def literature():
