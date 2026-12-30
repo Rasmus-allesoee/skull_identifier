@@ -7296,7 +7296,14 @@
       "drawers"
      ]
     },
-    "drawers": {}
+    "drawers": {},
+    "base": {
+     "least": 1,
+     "without": [
+      "types",
+      "drawers"
+     ]
+    }
    }
   }
  },
@@ -7354,6 +7361,15 @@
      "as": {
       "scans": "museums"
      }
+    },
+    "base": {
+     "least": 1,
+     "without": [
+      "scans",
+      "renders",
+      "types",
+      "drawers"
+     ]
     }
    }
   }
@@ -7446,6 +7462,10 @@
     "rival": {
      "trust": 0.5,
      "scans": {}
+    },
+    "base": {
+     "trust": 0.5,
+     "least": 1
     }
    }
   }
@@ -7538,6 +7558,10 @@
     "rival": {
      "trust": 0.5,
      "scans": {}
+    },
+    "base": {
+     "trust": 0.5,
+     "least": 1
     }
    }
   }
