@@ -571,3 +571,20 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 - *core-grey* and *core-free-a* ask whether today's layer suffers in the same way from its own thin names. They learn only names with 1, 5 or 20 finds, and the others are added from *none* or *few*. **Rule, written before they ran:** such a layer replaces today's if it names at least 15 more of the 2,931 finds right with the place, half a point, and loses none in sum in either group.
 - The tool can hold the second layer since 30 December, 10:40. On 60 development finds it gives the scores of the experiment to a millionth. It only speaks when a place opens the whole list, so nothing changes without one.
 - **January is judged in the form that would ship, decided before any run of January exists.** Both sides keep a layer of names with a find, taught without scans, renderings, type skulls and drawers, and take all other names from the layer the rule named before: `base>all` for learn-wide, `base>one` for learn-scans, `base>rival` for the rival. The limits stay as they were, and the single layers are told beside.
+
+**A layer of the common names alone, 30 December, 16:45. It fails its rule, and January asks once more.** Finds right with the place, of 2,078 northern and 853 others. [All numbers](../../results/E019/core.csv)
+
+| Names with a layer of their own | Others from | Northern right | Others right |
+| --- | --- | ---: | ---: |
+| 733, today | | 1,780 | 441 |
+| 528 with a find | *none* | 1,785 | 439 |
+| 305 with 5 finds | *none* | 1,798 | 438 |
+| 131 with 20 finds | *none* | 1,813 | 435 |
+| Today's with a find | *few* | 1,778 | 445 |
+| 131 with 20 finds | *few* | 1,787 | 449 |
+| 131 with 20 finds | *none*, then *few* | 1,809 | 438 |
+
+- **By the rule as written no layer replaces today's.** The one with 20 finds gains 27 finds beside *none* but loses six of the others, and none was allowed. Beside *few* it stands exactly 15 above today's list, but 13 above the same list with today's layer, and drawing the finders again puts that between 8 fewer and 33 more. I count that as not passed.
+- **The effect itself looks real.** With all three steps the northern finds gain 31 on the same 1,835 names, between 17 and 44 when the finders are drawn again, and the others lose seven, between 14 and none. Beside *none*, five horses are no longer called donkeys and three cats no longer bobcats. The price is paid by thin relatives, such as fallow deer called red deer.
+- **January asks once more, rule written before any of its runs exists.** The four naming jobs also learn *common*, names with 20 finds, 100 seconds an eye. Once the encoder is chosen, `common>base>LATER` replaces `base>LATER` if it names at least 15 more of the 2,931 finds right with the place and neither group loses more than half a point, ten northern or four others. That limit is the one every other step had. It is looser than the one that failed here, and by today's numbers seven lost others would fail it too.
+

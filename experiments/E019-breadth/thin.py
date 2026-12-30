@@ -4,7 +4,7 @@ Reads what kaggle/refit.py stored for each arm and names the development finds w
 thin.py read              reads the maps of all names at every development find, a few names at a time
 thin.py FOLDER [ARM...]   scores the arms. ARM@20 lets the colour half speak about every name with 20 finds, where the pair of E018 asked for 60
                           ARM:EYE+EYE names the eyes, such as all:learn-scans.grey+learn-scans.colour. They count the same and speak about every name
-                          BASE>LATER keeps the layer of the first arm as it is and takes only the names without a find from the second one
+                          BASE>LATER keeps the layer of the first arm as it is and takes only the names without a find from the second one. More can follow
 Run with PYTHONPATH=src .local/museum/bin/python
 """
 
@@ -180,9 +180,10 @@ class Joined(Arm):
 
 
 def arm_of(folder, arm, seen, rows):
-    base, _, later = arm.partition(">")
-    base = Arm(folder, base, seen, rows)
-    return Joined(base, Arm(folder, later, seen, rows)) if later else base
+    first, *later = (Arm(folder, x, seen, rows) for x in arm.split(">"))
+    for x in later:
+        first = Joined(first, x)
+    return first
 
 
 def main(folder, *arms):

@@ -7303,6 +7303,13 @@
       "types",
       "drawers"
      ]
+    },
+    "common": {
+     "least": 20,
+     "without": [
+      "types",
+      "drawers"
+     ]
     }
    }
   }
@@ -7364,6 +7371,15 @@
     },
     "base": {
      "least": 1,
+     "without": [
+      "scans",
+      "renders",
+      "types",
+      "drawers"
+     ]
+    },
+    "common": {
+     "least": 20,
      "without": [
       "scans",
       "renders",
@@ -7466,6 +7482,10 @@
     "base": {
      "trust": 0.5,
      "least": 1
+    },
+    "common": {
+     "trust": 0.5,
+     "least": 20
     }
    }
   }
@@ -7562,6 +7582,10 @@
     "base": {
      "trust": 0.5,
      "least": 1
+    },
+    "common": {
+     "trust": 0.5,
+     "least": 20
     }
    }
   }
