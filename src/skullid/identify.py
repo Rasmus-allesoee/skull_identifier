@@ -12,6 +12,8 @@ Length is optional and only used when the file carries skull lengths.
 A file may hold two members, each with an encoder of its own. They look at the same photograph in their own way
 and answer together, but the first has no say about the few names that hardly any finder photographed.
 
+A file may hold a later layer that adds names to those of the first one. It only speaks when a place opens the whole list.
+
 A file may ask for a second opinion on where the skull is. If the two places differ, both are looked at and count as half a photograph each.
 """
 
@@ -25,7 +27,16 @@ from PIL import Image, ImageOps
 from skullid import worlds
 from skullid.crop import Masker, around, closeups, overlap, propose
 from skullid.encoders import SPECS, Encoder
-from skullid.evidence import OTHER, guarded, length_terms, level, posterior, telling, together
+from skullid.evidence import (
+    OTHER,
+    extended,
+    guarded,
+    length_terms,
+    level,
+    posterior,
+    telling,
+    together,
+)
 from skullid.looks import Look, outline, usable
 from skullid.species import common, family, world
 
@@ -35,13 +46,15 @@ ENCODER = "bioclip2"
 ARRAYS = ("centre", "matrix", "names", "directions")
 # From a trained layer, which side a direction describes, and a second layer for close relatives.
 OPTIONAL = ("offsets", "sides", "within", "within_offsets", "group", "blend")
+# A second layer on the same encoder that only adds names, see evidence.extended.
+LATER = tuple(f"later_{k}" for k in (*ARRAYS, "offsets", "sides", "blend"))
 
 
 def save(path, fitted, encoder=ENCODER, **settings):
     """One file with the arrays and a readable settings record, tied to one encoder."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    arrays = {k: np.asarray(fitted[k]) for k in ARRAYS + OPTIONAL if k in fitted}
-    for k in ("names", "sides"):
+    arrays = {k: np.asarray(fitted[k]) for k in ARRAYS + OPTIONAL + LATER if k in fitted}
+    for k in ("names", "sides", "later_names", "later_sides"):
         if k in arrays:
             arrays[k] = arrays[k].astype(str)
     settings = settings | dict(encoder=encoder, encoder_sha=SPECS[encoder].sha)
@@ -63,7 +76,7 @@ def load(path=MODEL):
     with np.load(path, allow_pickle=False) as stored:
         settings = json.loads(str(stored["settings"]))
         parts = [
-            {k: stored[start + k] for k in ARRAYS + OPTIONAL if start + k in stored}
+            {k: stored[start + k] for k in ARRAYS + OPTIONAL + LATER if start + k in stored}
             for start in (
                 [f"{i}." for i in range(len(settings["members"]))]
                 if "members" in settings
@@ -155,12 +168,22 @@ def by_name(fitted, settings, vector, wide=False):
     return {k: together(v, blend) for k, v in names.items()}, side
 
 
+def all_names(fitted, settings, vector, wide=False, kept=()):
+    """by_name, with the names that a later layer adds when every mammal may answer."""
+    names, side = by_name(fitted, settings, vector, wide)
+    if wide and "later_names" in fitted:
+        later = {k: fitted[f"later_{k}"] for k in (*ARRAYS, "offsets", "sides", "blend")}
+        names = extended(names, by_name(later, settings, vector, wide)[0], kept)
+    return names, side
+
+
 def seen(fitted, settings, vector, wide=False):
-    """by_name, for one model or for two that answer together. Then vector holds one row per member."""
+    """all_names, for one model or for two that answer together. Then vector holds one row per member."""
+    kept = settings["world"].get("kept", ()) if wide else ()
     if "members" not in fitted:
-        return by_name(fitted, settings, vector, wide)
+        return all_names(fitted, settings, vector, wide, kept)
     (first, _), (second, side) = (
-        by_name(f, s, v, wide)
+        all_names(f, s, v, wide, kept)
         for f, s, v in zip(fitted["members"], settings["members"], vector, strict=True)
     )
     few = settings["world"]["few"] if wide else settings["few"]

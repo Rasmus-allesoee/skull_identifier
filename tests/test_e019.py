@@ -133,6 +133,43 @@ def test_a_place_opens_the_world_list(table):
         identify.answer(fitted, plain, x, spot=places.find("Texas"))
 
 
+def test_a_later_layer_adds_names_and_leaves_the_old_ones_alone(table, tmp_path):
+    from skullid import identify
+    from skullid.place import Places
+
+    old = [COYOTE, FOX, MINK]
+    layer = lambda names, directions: dict(  # noqa: E731
+        centre=np.zeros(4), matrix=np.eye(4), names=np.array(names), directions=directions,
+        offsets=np.zeros(len(names)), sides=np.array(["side"] * len(names)), blend=16.0,
+    )  # fmt: skip
+    first = layer(old, np.eye(4)[:3])
+    # The later layer mixes the old names up and scores everything lower.
+    second = layer([*old, STOAT], np.eye(4)[[1, 0, 2, 3]] - 0.3)
+    centres = dict.fromkeys([*old, STOAT], 4.0)
+    world = dict(few=[], limits=(0.6, 0.9, 0.58), lengths=dict(centres=centres, spread=0.1))
+    how = dict(sharpness=16, threshold=-9, refusal="similarity", outside=[COYOTE], margin=-0.1)
+    both = first | {f"later_{k}": v for k, v in second.items()}
+    path = tmp_path / "later.npz"
+    identify.save(path, both, "bioclip2", **how, world=world | dict(kept=old))
+    fitted, settings = identify.load(path)
+    spot = Places(table).find("Denmark")
+
+    def scores(x, f=fitted):
+        return identify.seen(f, settings, np.array(x), wide=True)[0]
+
+    fox, stoat = [0.3, 0.9, 0, 0.3], [0.1, 0.3, 0, 0.9]
+    alone = scores(fox, first)
+    assert {k: scores(fox)[k] for k in old} == alone and STOAT not in alone
+    assert max(scores(fox), key=scores(fox).get) == FOX
+    assert max(scores(stoat), key=scores(stoat).get) == STOAT
+    # The stoat leads the best old name by as much as it does in the later layer.
+    lead = scores(stoat)[STOAT] - scores(stoat)[FOX]
+    assert lead == pytest.approx(0.6 / np.linalg.norm(stoat))
+    assert identify.answer(fitted, settings, stoat, spot=spot).species[0][0] == STOAT
+    without = identify.answer(fitted, settings, fox)
+    assert without.species == identify.answer(first, settings, fox).species
+
+
 def test_every_name_of_the_world_list_has_words_and_a_family():
     from skullid.species import SPECIES, common, family, world
 

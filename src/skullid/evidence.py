@@ -126,6 +126,19 @@ def together(scores, sharpness):
     return best + math.log(sum(math.exp(sharpness * (s - best)) for s in scores)) / sharpness
 
 
+def extended(names, later, kept):
+    """More names beside those of a finished layer, whose own scores stay as they are.
+
+    A layer that learns many names at once draws the lines between the common ones less carefully. So the kept names
+    speak with the first layer, and the later one only adds the others. It is moved so that the best kept name scores the same in both.
+    """
+    kept = set(kept)
+    shift = max(names[k] for k in kept) - max(later[k] for k in kept)
+    return {k: names[k] for k in names if k in kept} | {
+        k: v + shift for k, v in later.items() if k not in kept
+    }
+
+
 def fit_sharpness(scores, labels):
     """How strongly similarity differences count, by likelihood on skulls left out."""
 
