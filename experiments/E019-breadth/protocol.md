@@ -489,3 +489,16 @@ Of 64 outlines in the rehearsal 63 show the skull. One shows a folding rule and 
 | Northern without a place, 1,345 | 1,165 | 1,160 | -0.4 | 0.3 |
 
 Within the rule so far, but the rule is about both eyes, so *light-free-a* decides. The files on the Mac have one scale for each matrix and the test used one for each column, so *export-light-colour* and *export-light-grey* write the shipped encoders again if the rule holds.
+
+**Both light eyes, 30 December, 02:36. The rule holds.** *light-free-a* described 2,006 finds, and 1,897 of them have both eyes.
+
+| Finds | Full pair | Light pair | Points | Error |
+| --- | ---: | ---: | ---: | ---: |
+| All, with the place, 1,830 | 1,377 | 1,378 | +0.1 | 0.3 |
+| Northern, with the place, 1,308 | 1,110 | 1,111 | +0.1 | 0.3 |
+| Others, with the place, 522 | 267 | 267 | 0.0 | 0.5 |
+| Northern without a place, 1,345 | 1,165 | 1,166 | +0.1 | 0.3 |
+
+23 of the 1,830 finds get another verdict, 12 for the better and 11 for the worse. The light pair ships as soon as the final encoders are written again with a scale for every column. No layer, table or limit changes. A small model of its own is not needed for speed any more, only for processors that cannot count in eight bits.
+
+The limits for species, genus and family still fit. Above the shipped 0.603 the full pair names a species for 1,204 of the 1,830 finds and is right 91.6 percent of the time, the light one for 1,205 and 91.5 percent.

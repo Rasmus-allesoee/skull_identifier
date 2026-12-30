@@ -21,6 +21,7 @@ class Spec:
     size: int
     stats: tuple
     tokens: bool  # True when the model returns all tokens and the first is the summary
+    light: bool = False  # weights of eight bits, which many processors count with in hardware
 
 
 SPECS = {
@@ -67,6 +68,7 @@ class Encoder:
 
     lean keeps the weights in half precision as they lie in the file and widens them layer by layer. That takes 1.4 GB
     instead of 4.1 for the largest encoder, gives the same numbers and costs about a second per image.
+    Encoders with weights of eight bits are small as they are, so they always run at full speed.
     """
 
     def __init__(self, name, path, threads=2, lean=True):
@@ -79,7 +81,7 @@ class Encoder:
         options = ort.SessionOptions()
         options.intra_op_num_threads = threads
         options.inter_op_num_threads = 1
-        if lean:
+        if lean and not self.spec.light:
             options.graph_optimization_level = ort.GraphOptimizationLevel.ORT_DISABLE_ALL
             options.enable_cpu_mem_arena = options.enable_mem_pattern = False
         self.session = ort.InferenceSession(

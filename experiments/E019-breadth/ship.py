@@ -3,6 +3,7 @@
 ship.py pack [FOLDER ARM LIMITS LEAST MARGIN]   writes runs/models/world-pair.npz from the pair, the lengths of sizes.py and the limits of careful.py, and with the
                                    naming step of an arm of kaggle/refit.py instead of that of E018 when one is given
 ship.py lengths    puts the lengths of sizes.py into the shipped file and changes nothing else
+ship.py eyes light|full   ties the shipped file to the encoders with weights of eight bits, or back to those in half precision. Nothing else changes, see eight.py
 ship.py check      names the development finds with the shipped code and tables, to see that they do what the experiment did
 Run with PYTHONPATH=src .local/museum/bin/python
 """
@@ -17,6 +18,7 @@ from pathlib import Path
 import numpy as np
 from careful import MIX
 
+from skullid.encoders import SPECS
 from skullid.identify import load
 from skullid.species import SPECIES, world
 
@@ -47,6 +49,17 @@ def lengths():
     np.savez_compressed(NEW, settings=json.dumps(settings, sort_keys=True), **held)
     load(NEW)
     print(len(after), "species,", sum(abs(after[k] - before[k]) > 0.1 for k in after), "lengths moved by more than a tenth")
+
+
+def eyes(which):
+    with np.load(NEW, allow_pickle=False) as z:
+        held = {k: z[k] for k in z}
+    settings = json.loads(str(held.pop("settings")))
+    for how in settings["members"]:
+        name = how["encoder"].removesuffix("-light") + ("-light" if which == "light" else "")
+        how |= dict(encoder=name, encoder_sha=SPECS[name].sha)
+    np.savez_compressed(NEW, settings=json.dumps(settings, sort_keys=True), **held)
+    print([how["encoder"] for how in load(NEW)[1]["members"]])
 
 
 def pack(folder=None, arm=None, limits=None, least=FEW, margin=None):
@@ -93,4 +106,4 @@ def pack(folder=None, arm=None, limits=None, least=FEW, margin=None):
 
 
 if __name__ == "__main__":
-    dict(pack=pack, lengths=lengths)[sys.argv[1]](*sys.argv[2:])
+    dict(pack=pack, lengths=lengths, eyes=eyes)[sys.argv[1]](*sys.argv[2:])
