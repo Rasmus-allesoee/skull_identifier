@@ -41,6 +41,19 @@ PLAIN = {
     "Talpidae": "moles", "Tayassuidae": "peccaries", "Ursidae": "bears", "Vespertilionidae": "evening bats", "Viverridae": "civets and genets", "Vombatidae": "wombats", "Gliridae": "dormice",
     "Hominidae": "great apes", "Myocastoridae": "coypus", "Echimyidae": "spiny rats and coypu", "Ziphiidae": "beaked whales", "Herpestidae": "mongooses", "Hipposideridae": "roundleaf bats", "Phascolarctidae": "koalas", "Emballonuridae": "sheath-tailed bats", "Potoroidae": "bettongs and potoroos",
     "Bathyergidae": "mole-rats", "Atelidae": "howler and spider monkeys", "Rhinocerotidae": "rhinoceroses", "Procaviidae": "hyraxes", "Balaenopteridae": "rorquals",
+    "Abrocomidae": "chinchilla rats", "Acrobatidae": "feather-tailed possums", "Anomaluridae": "scaly-tailed squirrels", "Aotidae": "night monkeys", "Aplodontiidae": "mountain beaver", "Bradypodidae": "three-toed sloths",
+    "Burramyidae": "pygmy possums", "Caenolestidae": "shrew opossums", "Callitrichidae": "marmosets and tamarins", "Calomyscidae": "mouse-like hamsters", "Cebidae": "capuchins and squirrel monkeys", "Cetotheriidae": "pygmy right whale",
+    "Cheirogaleidae": "dwarf and mouse lemurs", "Chinchillidae": "chinchillas and viscachas", "Chlamyphoridae": "fairy armadillos", "Choloepodidae": "two-toed sloths", "Chrysochloridae": "golden moles", "Ctenodactylidae": "gundis",
+    "Ctenomyidae": "tuco-tucos", "Cuniculidae": "pacas", "Cyclopedidae": "silky anteaters", "Cynocephalidae": "colugos", "Dasyproctidae": "agoutis", "Daubentoniidae": "aye-aye", "Dipodidae": "jerboas", "Dugongidae": "dugong",
+    "Elephantidae": "elephants", "Euphractidae": "hairy armadillos", "Eupleridae": "Malagasy carnivores", "Galagidae": "galagos", "Giraffidae": "giraffes and okapi", "Heterocephalidae": "naked mole-rat", "Hippopotamidae": "hippopotamuses",
+    "Hylobatidae": "gibbons", "Hypsiprymnodontidae": "musky rat-kangaroo", "Indriidae": "indris and sifakas", "Iniidae": "Amazon river dolphins", "Kogiidae": "pygmy and dwarf sperm whales", "Lemuridae": "true lemurs", "Lepilemuridae": "sportive lemurs",
+    "Lorisidae": "lorises and pottos", "Macroscelididae": "elephant shrews", "Manidae": "pangolins", "Megadermatidae": "false vampire bats", "Microbiotheriidae": "colocolos", "Miniopteridae": "bent-winged bats", "Monodontidae": "narwhal and beluga",
+    "Mormoopidae": "mustached bats", "Moschidae": "musk deer", "Myrmecobiidae": "numbat", "Myrmecophagidae": "large anteaters", "Mystacinidae": "New Zealand short-tailed bats", "Nandiniidae": "African palm civet", "Natalidae": "funnel-eared bats",
+    "Nesomyidae": "pouched rats and climbing mice", "Noctilionidae": "bulldog bats", "Notoryctidae": "marsupial moles", "Nycteridae": "slit-faced bats", "Ochotonidae": "pikas", "Octodontidae": "degus and relatives", "Odobenidae": "walrus",
+    "Ornithorhynchidae": "platypus", "Orycteropodidae": "aardvark", "Pedetidae": "springhares", "Petauridae": "gliding possums", "Petromuridae": "dassie rat", "Physeteridae": "sperm whale", "Pitheciidae": "titis, sakis and uakaris",
+    "Pontoporiidae": "franciscana", "Potamogalidae": "otter shrews", "Rhinonycteridae": "trident bats", "Rhinopomatidae": "mouse-tailed bats", "Sminthidae": "birch mice", "Solenodontidae": "solenodons", "Spalacidae": "blind mole-rats, zokors and bamboo rats",
+    "Tachyglossidae": "echidnas", "Tapiridae": "tapirs", "Tarsiidae": "tarsiers", "Tarsipedidae": "honey possum", "Tenrecidae": "tenrecs", "Thryonomyidae": "cane rats", "Thylacomyidae": "bilbies", "Thyropteridae": "disk-winged bats",
+    "Tolypeutidae": "three-banded and naked-tailed armadillos", "Tragulidae": "chevrotains", "Trichechidae": "manatees", "Tupaiidae": "treeshrews", "Zapodidae": "jumping mice",
 }  # fmt: skip
 
 
@@ -49,7 +62,15 @@ PROPER = set(
     California Californian Canadian Cape Caspian Caucasian Central Chacma Chacoan Chilean Chinese Corsican Cuban Damara East Ecuadorian Egyptian England Ethiopian Etruscan Eurasian European Fijian
     Formosan Galapagos Gambian Guadalupe Guayaquil Guianan Guinea Himalayan Iberian Indian Indo Indochinese Ipanema Italian Jamaican Japanese Amur Choco Columbian Dinaric Dulzura Lusitanian Maule Neotropical Perla Queensland Wyoming Yuma Javan Joaquin Karoo Madagascan Madura Malayan Manchurian
     Marianas Mauritian Mediterranean Mexican Mongolian Natal Nepal Nepalese New Nigerian North Pacific Panamanian Papuan Paraguayan Persian Philippine San Sao São Lourenço Sechuran Siberian Somali Steller Sulawesi
-    Sumatran Sunda Sunda Suni Taiwanese Tasmanian Timor Toltec Trinidad Trinidadian Vancouver Virginia Yucatan Zealand Zhejiang""".split()
+    Sumatran Sunda Sunda Suni Taiwanese Tasmanian Timor Toltec Trinidad Trinidadian Vancouver Virginia Yucatan Zealand Zhejiang
+    Aba Abo Angel Apo Dorado Guarda Lyell Negro Pirre Vacas Abyssinian Alabama Albertine Aldabra Altai Amazon Anamban Andaman Angoni Ankarafantsika Appalachian Arata Arizona Assamese Atacama Atlantic Bahamian Baja Bangka Banka Barbary Basilan Beira Bengal
+    Beringian Bogotá Bolaños Bornean Boyaca Cambodian Caribbean Carmen Celebes Cerralvo Chiapan Chihuahuan Chuuk Coahuila Cofre Colombian Colorado Columbia Congo Cozumelan Curaçao Cyrenaica Darién Daurian Diego
+    Dolores Dominica Dominican El Eldorado Elgon Eritrean Esteban Everglades Felipe Florida Gansu Gargues Geata Gorongosa Grande Guaira Guatemalan Guerrero Guyanan Hawaiian Hindu Hispaniolan Honduran Idaho Ilin
+    Indomalayan Indonesian Inyo Isarog Jalisco Javanese Kalimantan Kashmir Kenya Kilimanjaro Kivu Korean Kush La Lagoa Lahontan Levantine Liberian Lindu Luzon Madagascar Madre Magdalena Maghreb Mahale Malagasy Malay
+    Malaysian Malindang Marías Mentawai Miahuatlan Michoacan Mindanao Mindoro Mohave Moluccan Mongalla Mozambique Murree Nairobi Namib Nearctic Nicobar Nile Nilgiri Nubian Nyika Oaxacan Okinawa Olympic Oregon Orizaba
+    Owyhee Pagai Palawan Panama Panamint Paraguana Patagonian Paulo Peleng Pemba Perote Peruvian Piute Popocatepetl Pribilof Puebla Puerto Punta Rican Rio Russian Ruwenzori Rwenzori Saharan Samoan Santa Santarém
+    Sardinian Selayar Serengeti Seychelles Siberut Sicilian Sierra Simalur Sinaloan Siskiyou Somalian Sonoma Sonoran Suriname Taita Talamancan Tamaulipas Tana Tanzania Tanzanian Tatra Tehuantepec Temboan Texas
+    Tibetan Torresian Totontepec Tres Tumbala Udzungwa Ugandan Uinta Umboi Unalaska Unduavi Usambara Valdivian Veracruz Victoria Voi Washington Yankari Yucatán Yungas Zacatecan Zacatecas Zamora Zempoaltepec""".split()
 ) - {"Aardvark", "Central", "Suni", "North"}
 
 
@@ -58,8 +79,8 @@ def worded(english):
     words = []
     for word in english.split():
         parts = [
-            x if x in PROPER or x.endswith("'s") or not x[:1].isupper() else x.lower()
-            for x in word.split("-")
+            x if x in PROPER or x.endswith(("'s", "'")) or not x[:1].isupper() else x.lower()
+            for x in word.replace("’", "'").split("-")
         ]
         words.append("-".join(parts))
     said = " ".join(words)
@@ -71,6 +92,7 @@ def worded(english):
         "central",
     ):  # the south of a continent, not a southern animal
         said = re.sub(rf"\b{half} (?=African|American|Asian)", half.capitalize() + " ", said)
+    said = re.sub(r"\b(mount|lord) (?=[A-Z])", lambda m: m[0].capitalize(), said)
     return said.replace("rocky mountain", "Rocky Mountain")
 
 

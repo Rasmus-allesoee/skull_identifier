@@ -1,5 +1,5 @@
 name,species,english,family
-Abrocoma bennettii,Abrocoma bennettii,Bennett's chinchilla rat,Abrocomidae
+Abrocoma bennettii,Abrocoma bennettii,Bennett's chinchilla rat,chinchilla rats
 Acinonyx jubatus,Acinonyx jubatus,cheetah,cats
 Aepyceros melampus,Aepyceros melampus,impala,"cattle, antelopes, sheep and goats"
 Aepyprymnus rufescens,Aepyprymnus rufescens,rufous bettong,bettongs and potoroos
@@ -22,7 +22,7 @@ Antechinus mimetes,Antechinus mimetes,mainland dusky antechinus,marsupial mice a
 Antechinus minimus,Antechinus minimus,swamp antechinus,marsupial mice and quolls
 Antidorcas marsupialis,Antidorcas marsupialis,springbok,"cattle, antelopes, sheep and goats"
 Antilocapra americana,Antilocapra americana,pronghorn,pronghorns
-Aplodontia rufa,Aplodontia rufa,mountain beaver,Aplodontiidae
+Aplodontia rufa,Aplodontia rufa,mountain beaver,mountain beaver
 Apodemus agrarius,Apodemus agrarius,striped field mouse,rats and mice
 Apodemus flavicollis,Apodemus flavicollis,yellow-necked field mouse,rats and mice
 Apodemus sylvaticus,Apodemus sylvaticus,long-tailed field mouse,rats and mice
@@ -63,11 +63,11 @@ Bos grunniens,Bos grunniens,domestic yak,"cattle, antelopes, sheep and goats"
 Bos taurus,Bos taurus,cattle,"cattle, antelopes, sheep and goats"
 Boselaphus tragocamelus,Boselaphus tragocamelus,nilgai,"cattle, antelopes, sheep and goats"
 Brachyphylla cavernarum,Brachyphylla cavernarum,eastern Antillean fruit-eating bat,leaf-nosed bats
-Bradypus variegatus,Bradypus variegatus,brown-throated three-toed sloth,Bradypodidae
+Bradypus variegatus,Bradypus variegatus,brown-throated three-toed sloth,three-toed sloths
 Bubalus bubalis,Bubalus bubalis,water buffalo,"cattle, antelopes, sheep and goats"
 Budorcas taxicolor,Budorcas taxicolor,Himalayan takin,"cattle, antelopes, sheep and goats"
-Cabassous centralis,Cabassous centralis,northern naked-tailed armadillo,Tolypeutidae
-Caenolestes condorensis,Caenolestes condorensis,condor shrew-opossum,Caenolestidae
+Cabassous centralis,Cabassous centralis,northern naked-tailed armadillo,three-banded and naked-tailed armadillos
+Caenolestes condorensis,Caenolestes condorensis,condor shrew-opossum,shrew opossums
 Callorhinus ursinus,Callorhinus ursinus,northern fur seal,sea lions and fur seals
 Callosciurus notatus,Callosciurus notatus,plantain squirrel,squirrels
 Callospermophilus lateralis,Callospermophilus lateralis,common golden-mantled ground squirrel,squirrels
@@ -96,13 +96,13 @@ Cavia aperea,Cavia aperea,Brazilian Guinea pig,cavies
 Cavia fulgida,Cavia fulgida,shiny Guinea pig,cavies
 Cavia porcellus,Cavia porcellus,domestic Guinea pig,cavies
 Cavia tschudii,Cavia tschudii,montane Guinea pig,cavies
-Cebus imitator,Cebus imitator,Panamanian white-faced capuchin,Cebidae
+Cebus imitator,Cebus imitator,Panamanian white-faced capuchin,capuchins and squirrel monkeys
 Centronycteris maximiliani,Centronycteris maximiliani,common shaggy bat,sheath-tailed bats
 Cephalophorus natalensis,Cephalophorus natalensis,Natal red duiker,"cattle, antelopes, sheep and goats"
 Cephalophus silvicultor,Cephalophus silvicultor,yellow-backed duiker,"cattle, antelopes, sheep and goats"
 Cephalorhynchus hectori,Cephalorhynchus hectori,Hector's dolphin,dolphins
 Ceratotherium simum,Ceratotherium simum,white rhinoceros,rhinoceroses
-Cercartetus nana,Cercartetus nana,eastern pygmy possum,Burramyidae
+Cercartetus nana,Cercartetus nana,eastern pygmy possum,pygmy possums
 Cercopithecus mitis,Cercopithecus mitis,blue monkey,Old World monkeys
 Cerdocyon thous,Cerdocyon thous,crab-eating fox,dogs
 Cervus canadensis,Cervus canadensis,wapiti,deer
@@ -113,12 +113,12 @@ Chaerephon major,Mops major,lappet-eared free-tailed bat,free-tailed bats
 Chaerephon nigeriae,Mops nigeriae,Nigerian free-tailed bat,free-tailed bats
 Chaerephon plicatus,Mops plicatus,wrinkle-lipped free-tailed bat,free-tailed bats
 Chaerephon pumilus,Mops pumilus,little free-tailed bat,free-tailed bats
-Chaetophractus villosus,Chaetophractus villosus,large hairy armadillo,Euphractidae
+Chaetophractus villosus,Chaetophractus villosus,large hairy armadillo,hairy armadillos
 Chionomys nivalis,Chionomys nivalis,European snow vole,"voles, lemmings and New World mice"
 Chiroderma villosum,Chiroderma villosum,hairy big-eyed bat,leaf-nosed bats
 Chlorocebus pygerythrus,Chlorocebus pygerythrus,vervet monkey,Old World monkeys
-Choloepus didactylus,Choloepus didactylus,Linnaeus's two-toed sloth,Choloepodidae
-Choloepus hoffmanni,Choloepus hoffmanni,Hoffmann's two-toed sloth,Choloepodidae
+Choloepus didactylus,Choloepus didactylus,Linnaeus's two-toed sloth,two-toed sloths
+Choloepus hoffmanni,Choloepus hoffmanni,Hoffmann's two-toed sloth,two-toed sloths
 Chrotopterus auritus,Chrotopterus auritus,woolly false vampire bat,leaf-nosed bats
 Civettictis civetta,Civettictis civetta,African civet,civets and genets
 Clethrionomys gapperi,Clethrionomys gapperi,southern red-backed vole,"voles, lemmings and New World mice"
@@ -141,18 +141,18 @@ Craseomys rufocanus,Craseomys rufocanus,gray red-backed vole,"voles, lemmings an
 Cratogeomys castanops,Cratogeomys castanops,yellow-faced pocket gopher,pocket gophers
 Cratogeomys fumosus,Cratogeomys fumosus,smoky pocket gopher,pocket gophers
 Cratogeomys merriami,Cratogeomys merriami,Merriam's pocket gopher,pocket gophers
-Cricetomys gambianus,Cricetomys gambianus,northern giant pouched rat,Nesomyidae
+Cricetomys gambianus,Cricetomys gambianus,northern giant pouched rat,pouched rats and climbing mice
 Cricetus cricetus,Cricetus cricetus,common hamster,"voles, lemmings and New World mice"
 Crocidura cyanea,Crocidura cyanea,reddish-gray white-toothed shrew,shrews
 Crocidura leucodon,Crocidura leucodon,bicolored white-toothed shrew,shrews
 Crocidura russula,Crocidura russula,greater white-toothed shrew,shrews
 Crocuta crocuta,Crocuta crocuta,spotted hyena,hyenas
 Cryptomys hottentotus,Cryptomys hottentotus,common mole-rat,mole-rats
-Ctenomys australis,Ctenomys australis,dune tuco-tuco,Ctenomyidae
-Ctenomys maulinus,Ctenomys maulinus,Maule tuco-tuco,Ctenomyidae
-Ctenomys minutus,Ctenomys minutus,tiny tuco-tuco,Ctenomyidae
-Cuniculus paca,Cuniculus paca,lowland paca,Cuniculidae
-Cuniculus taczanowskii,Cuniculus taczanowskii,mountain paca,Cuniculidae
+Ctenomys australis,Ctenomys australis,dune tuco-tuco,tuco-tucos
+Ctenomys maulinus,Ctenomys maulinus,Maule tuco-tuco,tuco-tucos
+Ctenomys minutus,Ctenomys minutus,tiny tuco-tuco,tuco-tucos
+Cuniculus paca,Cuniculus paca,lowland paca,pacas
+Cuniculus taczanowskii,Cuniculus taczanowskii,mountain paca,pacas
 Cynictis penicillata,Cynictis penicillata,yellow mongoose,mongooses
 Cynomops abrasus,Cynomops abrasus,cinnamon dog-faced bat,free-tailed bats
 Cynomops paranus,Cynomops planirostris,southern dog-faced bat,free-tailed bats
@@ -164,17 +164,17 @@ Cynopterus sphinx,Cynopterus sphinx,greater short-nosed fruit bat,fruit bats
 Dama dama,Dama dama,common fallow deer,deer
 Damaliscus lunatus,Damaliscus lunatus,tsessebe,"cattle, antelopes, sheep and goats"
 Damaliscus pygargus,Damaliscus pygargus,bontebok,"cattle, antelopes, sheep and goats"
-Dasyprocta fuliginosa,Dasyprocta fuliginosa,black agouti,Dasyproctidae
-Dasyprocta iacki,Dasyprocta iacki,Iack's red-rumped agouti,Dasyproctidae
-Dasyprocta leporina,Dasyprocta leporina,common red-rumped agouti,Dasyproctidae
-Dasyprocta variegata,Dasyprocta variegata,brown agouti,Dasyproctidae
+Dasyprocta fuliginosa,Dasyprocta fuliginosa,black agouti,agoutis
+Dasyprocta iacki,Dasyprocta iacki,Iack's red-rumped agouti,agoutis
+Dasyprocta leporina,Dasyprocta leporina,common red-rumped agouti,agoutis
+Dasyprocta variegata,Dasyprocta variegata,brown agouti,agoutis
 Dasypus fenestratus,Dasypus fenestratus,western Andean long-nosed armadillo,long-nosed armadillos
 Dasypus mexicanus,Dasypus mexicanus,Mexican long-nosed armadillo,long-nosed armadillos
 Dasypus novemcinctus,Dasypus novemcinctus,southern long-nosed armadillo,long-nosed armadillos
 Dasyurus geoffroii,Dasyurus geoffroii,western quoll,marsupial mice and quolls
 Dasyurus maculatus,Dasyurus maculatus,spotted-tailed quoll,marsupial mice and quolls
 Dasyurus viverrinus,Dasyurus viverrinus,eastern quoll,marsupial mice and quolls
-Delphinapterus leucas,Delphinapterus leucas,beluga,Monodontidae
+Delphinapterus leucas,Delphinapterus leucas,beluga,narwhal and beluga
 Delphinus delphis,Delphinus delphis,panglobal common dolphin,dolphins
 Dendrohyrax arboreus,Dendrohyrax arboreus,southern tree hyrax,hyraxes
 Desmodus rotundus,Desmodus rotundus,common vampire bat,leaf-nosed bats
@@ -189,11 +189,11 @@ Dinaromys bogdanovi,Dinaromys bogdanovi,Martino's Dinaric vole,"voles, lemmings 
 Dipodomys ordii,Dipodomys ordii,Ord's kangaroo rat,kangaroo rats
 Dipodomys simulans,Dipodomys simulans,Dulzura kangaroo rat,kangaroo rats
 Dolichotis salinicola,Dolichotis salinicola,Chacoan mara,cavies
-Dugong dugon,Dugong dugon,dugong,Dugongidae
+Dugong dugon,Dugong dugon,dugong,dugong
 Ectophylla macconelli,Mesophylla macconnelli,MacConnell's bat,leaf-nosed bats
 Eidolon dupreanum,Eidolon dupreanum,Madagascan straw-colored fruit bat,fruit bats
 Eidolon helvum,Eidolon helvum,African straw-colored fruit bat,fruit bats
-Elephas maximus,Elephas maximus,Asian elephant,Elephantidae
+Elephas maximus,Elephas maximus,Asian elephant,elephants
 Eliomys quercinus,Eliomys quercinus,European garden dormouse,dormice
 Ellobius talpinus,Ellobius talpinus,northern mole vole,"voles, lemmings and New World mice"
 Ellobius tancrei,Ellobius tancrei,eastern mole vole,"voles, lemmings and New World mice"
@@ -215,7 +215,7 @@ Eschrichtius robustus,Eschrichtius robustus,gray whale,rorquals
 Eubalaena australis,Eubalaena australis,southern right whale,right whales
 Eumetopias jubatus,Eumetopias jubatus,Steller sea lion,sea lions and fur seals
 Eumops trumbulli,Eumops trumbulli,Trumbull's bonneted bat,free-tailed bats
-Euphractus sexcinctus,Euphractus sexcinctus,six-banded armadillo,Euphractidae
+Euphractus sexcinctus,Euphractus sexcinctus,six-banded armadillo,hairy armadillos
 Falsistrellus mordax,Hypsugo mordax,pungent pipistrelle,evening bats
 Felis catus,Felis catus,cat,cats
 Felis lybica,Felis lybica,African wildcat,cats
@@ -223,9 +223,9 @@ Felis nigripes,Felis nigripes,black-footed cat,cats
 Felis silvestris,Felis silvestris,European wildcat,cats
 Feresa attenuata,Feresa attenuata,pygmy killer whale,dolphins
 Fukomys damarensis,Fukomys damarensis,Damara mole-rat,mole-rats
-Galago moholi,Galago moholi,southern lesser galago,Galagidae
+Galago moholi,Galago moholi,southern lesser galago,galagos
 Galictis cuja,Galictis cuja,lesser grison,mustelids
-Galidia elegans,Galidia elegans,ring-tailed vontsira,Eupleridae
+Galidia elegans,Galidia elegans,ring-tailed vontsira,Malagasy carnivores
 Genetta felina,Genetta felina,feline genet,civets and genets
 Genetta fieldiana,Genetta fieldiana,rusty-spotted genet,civets and genets
 Genetta genetta,Genetta genetta,common genet,civets and genets
@@ -235,7 +235,7 @@ Geomys pinetis,Geomys pinetis,southeastern pocket gopher,pocket gophers
 Georychus capensis,Georychus capensis,Cape mole-rat,mole-rats
 Geosciurus inauris,Geosciurus inauris,South African ground squirrel,squirrels
 Gerbilliscus afer,Gerbilliscus afer,Cape gerbil,rats and mice
-Giraffa giraffa,Giraffa giraffa,southern giraffe,Giraffidae
+Giraffa giraffa,Giraffa giraffa,southern giraffe,giraffes and okapi
 Glaucomys oregonensis,Glaucomys oregonensis,Humboldt's flying squirrel,squirrels
 Glaucomys volans,Glaucomys volans,southern flying squirrel,squirrels
 Glauconycteris argentata,Glauconycteris argentata,common butterfly bat,evening bats
@@ -259,7 +259,7 @@ Herpestes sanguineus,Herpestes sanguineus,common slender mongoose,mongooses
 Heterogeomys hispidus,Heterogeomys hispidus,hispid pocket gopher,pocket gophers
 Heterohyrax brucei,Heterohyrax brucei,bush hyrax,hyraxes
 Heteromys pictus,Heteromys pictus,painted spiny pocket mouse,kangaroo rats
-Hippopotamus amphibius,Hippopotamus amphibius,common hippopotamus,Hippopotamidae
+Hippopotamus amphibius,Hippopotamus amphibius,common hippopotamus,hippopotamuses
 Hipposideridae caffer,Hipposideros caffer,Sundevall's roundleaf bat,roundleaf bats
 Hipposideridae cervinus,Hipposideros cervinus,fawn-colored roundleaf bat,roundleaf bats
 Hipposideros ater,Hipposideros ater,common dusky roundleaf bat,roundleaf bats
@@ -305,8 +305,8 @@ Kerodon rupestris,Kerodon rupestris,rock cavy,cavies
 Kobus ellipsiprymnus,Kobus ellipsiprymnus,waterbuck,"cattle, antelopes, sheep and goats"
 Kobus kob,Kobus kob,kob,"cattle, antelopes, sheep and goats"
 Lagenorhynchus albirostris,Lagenorhynchus albirostris,white-beaked dolphin,dolphins
-Lagidium viscacia,Lagidium viscacia,common mountain viscacha,Chinchillidae
-Lagostomus maximus,Lagostomus maximus,common plains viscacha,Chinchillidae
+Lagidium viscacia,Lagidium viscacia,common mountain viscacha,chinchillas and viscachas
+Lagostomus maximus,Lagostomus maximus,common plains viscacha,chinchillas and viscachas
 Lagothrix lagothricha,Lagothrix lagothricha,common woolly monkey,howler and spider monkeys
 Lama glama,Lama glama,llama,camels and llamas
 Lama guanicoe,Lama guanicoe,guanaco,camels and llamas
@@ -315,10 +315,10 @@ Lama vicugna,Lama vicugna,vicuña,camels and llamas
 Lasiorhinus latifrons,Lasiorhinus latifrons,southern hairy-nosed wombat,wombats
 Lasiurus borealis,Lasiurus borealis,eastern red bat,evening bats
 Lasiurus ega,Lasiurus ega,southern yellow bat,evening bats
-Lavia frons,Lavia frons,yellow-winged false-vampire,Megadermatidae
+Lavia frons,Lavia frons,yellow-winged false-vampire,false vampire bats
 Lemmiscus curtatus,Lemmiscus curtatus,sagebrush vole,"voles, lemmings and New World mice"
 Lemmus sibiricus,Lemmus sibiricus,west Siberian brown lemming,"voles, lemmings and New World mice"
-Lemmus trimucronatus,Lemmus trimucronatus,nearctic brown lemming,"voles, lemmings and New World mice"
+Lemmus trimucronatus,Lemmus trimucronatus,Nearctic brown lemming,"voles, lemmings and New World mice"
 Leopardus geoffroyi,Leopardus geoffroyi,Geoffroy's cat,cats
 Leopardus pardalis,Leopardus pardalis,ocelot,cats
 Leopardus wiedii,Leopardus wiedii,margay,cats
@@ -343,7 +343,7 @@ Lontra felina,Lontra felina,marine otter,mustelids
 Lophostoma brasiliense,Lophostoma brasiliense,pygmy round-eared bat,leaf-nosed bats
 Lophostoma schulzi,Lophostoma schulzi,Schulz's round-eared bat,leaf-nosed bats
 Lophostoma silvicolum,Lophostoma silvicola,white-throated round-eared bat,leaf-nosed bats
-Loxodonta africana,Loxodonta africana,African savanna elephant,Elephantidae
+Loxodonta africana,Loxodonta africana,African savanna elephant,elephants
 Lupulella adusta,Lupulella adusta,side-striped jackal,dogs
 Lupulella mesomelas,Lupulella mesomelas,black-backed jackal,dogs
 Lutra capensis,Lutra capensis,African clawless otter,mustelids
@@ -357,7 +357,7 @@ Lynx canadensis,Lynx canadensis,Canadian lynx,cats
 Lynx rufus,Lynx rufus,bobcat,cats
 Macaca cyclopis,Macaca cyclopis,Taiwanese macaque,Old World monkeys
 Macaca fascicularis,Macaca fascicularis,long-tailed macaque,Old World monkeys
-Macroderma gigas,Macroderma gigas,ghost false-vampire,Megadermatidae
+Macroderma gigas,Macroderma gigas,ghost false-vampire,false vampire bats
 Macroglossus minimus,Macroglossus minimus,lesser long-tongued blossom bat,fruit bats
 Macronycteris vittata,Macronycteris vittata,striped roundleaf bat,roundleaf bats
 Macrophyllum macrophyllum,Macrophyllum macrophyllum,long-legged bat,leaf-nosed bats
@@ -383,7 +383,7 @@ Martes foina,Martes foina,stone marten,mustelids
 Martes martes,Martes martes,pine marten,mustelids
 Mazama americana,Mazama americana,northwestern red brocket,deer
 Mazama temama,Mazama temama,Mexican red brocket,deer
-Megaderma spasma,Megaderma spasma,lesser Asian false-vampire,Megadermatidae
+Megaderma spasma,Megaderma spasma,lesser Asian false-vampire,false vampire bats
 Megaptera novaeangliae,Megaptera novaeangliae,humpback whale,rorquals
 Megascapheus bottae,Megascapheus bottae,Botta's pocket gopher,pocket gophers
 Megascapheus bulbivorus,Megascapheus bulbivorus,camas pocket gopher,pocket gophers
@@ -425,8 +425,8 @@ Mirounga leonina,Mirounga leonina,southern elephant seal,seals
 Molossus molossus,Molossus molossus,Pallas's mastiff bat,free-tailed bats
 Mops condylurus,Mops condylurus,Angolan free-tailed bat,free-tailed bats
 Mops mops,Mops mops,Malayan free-tailed bat,free-tailed bats
-Mormoops blainvillei,Mormoops blainvillei,Antillean ghost-faced bat,Mormoopidae
-Mormoops megalophylla,Mormoops megalophylla,Peters's ghost-faced bat,Mormoopidae
+Mormoops blainvillei,Mormoops blainvillei,Antillean ghost-faced bat,mustached bats
+Mormoops megalophylla,Mormoops megalophylla,Peters's ghost-faced bat,mustached bats
 Mosia nigrescens,Mosia nigrescens,dark sheath-tailed bat,sheath-tailed bats
 Muntiacus reevesi,Muntiacus reevesi,Reeves's muntjac,deer
 Mus musculus,Mus musculus,house mouse,rats and mice
@@ -438,7 +438,7 @@ Mustela nivalis,Mustela nivalis,least weasel,mustelids
 Mustela putorius,Mustela putorius,polecat,mustelids
 Myocastor coypus,Myocastor coypus,coypu,spiny rats and coypu
 Myonycteris torquata,Myonycteris torquata,little collared fruit bat,fruit bats
-Myospalax psilurus,Myospalax psilurus,Manchurian zokor,Spalacidae
+Myospalax psilurus,Myospalax psilurus,Manchurian zokor,"blind mole-rats, zokors and bamboo rats"
 Myotis adversus,Myotis adversus,gray large-footed myotis,evening bats
 Myotis albescens,Myotis albescens,silver-tipped myotis,evening bats
 Myotis bechsteinii,Myotis bechsteinii,Bechstein's myotis,evening bats
@@ -458,13 +458,13 @@ Myotis nattereri,Myotis nattereri,Natterer's myotis,evening bats
 Myotis septentrionalis,Myotis septentrionalis,northern myotis,evening bats
 Myotis velifer,Myotis velifer,cave myotis,evening bats
 Myotis yumanensis,Myotis yumanensis,Yuma myotis,evening bats
-Mystacina tuberculata,Mystacina tuberculata,lesser New Zealand short-tailed bat,Mystacinidae
+Mystacina tuberculata,Mystacina tuberculata,lesser New Zealand short-tailed bat,New Zealand short-tailed bats
 Naemorhedus griseus,Naemorhedus griseus,Chinese goral,"cattle, antelopes, sheep and goats"
 Nanonycteris veldkampii,Nanonycteris veldkampii,Veldkamp's epauletted fruit bat,fruit bats
 Nasua narica,Nasua narica,white-nosed coati,raccoons and coatis
 Nasua nasua,Nasua nasua,South American coati,raccoons and coatis
 Nasua olivacea,Nasua olivacea,mountain coati,raccoons and coatis
-Natalus tumidirostris,Natalus tumidirostris,Trinidadian funnel-eared bat,Natalidae
+Natalus tumidirostris,Natalus tumidirostris,Trinidadian funnel-eared bat,funnel-eared bats
 Neofiber alleni,Neofiber alleni,round-tailed muskrat,"voles, lemmings and New World mice"
 Neogale frenata,Neogale frenata,long-tailed weasel,mustelids
 Neogale vison,Neogale vison,American mink,mustelids
@@ -490,8 +490,8 @@ Neotoma mexicana,Neotoma mexicana,Mexican woodrat,"voles, lemmings and New World
 Nesotragus moschatus,Nesotragus moschatus,suni,"cattle, antelopes, sheep and goats"
 Neurotrichus gibbsii,Neurotrichus gibbsii,American shrew mole,moles
 Ningaui yvonneae,Ningaui yvonneae,southern ningaui,marsupial mice and quolls
-Noctilio albiventris,Noctilio albiventris,lesser bulldog bat,Noctilionidae
-Noctilio leporinus,Noctilio leporinus,greater bulldog bat,Noctilionidae
+Noctilio albiventris,Noctilio albiventris,lesser bulldog bat,bulldog bats
+Noctilio leporinus,Noctilio leporinus,greater bulldog bat,bulldog bats
 Notamacropus agilis,Notamacropus agilis,agile wallaby,kangaroos and wallabies
 Notamacropus eugenii,Notamacropus eugenii,tammar wallaby,kangaroos and wallabies
 Notamacropus irma,Notamacropus irma,western brush wallaby,kangaroos and wallabies
@@ -503,23 +503,23 @@ Notopteris macdonaldi,Notopteris macdonaldii,Fijian long-tailed fruit bat,fruit 
 Nyctalus noctula,Nyctalus noctula,common noctule,evening bats
 Nyctereutes procyonoides,Nyctereutes procyonoides,raccoon dog,dogs
 Nyctereutes viverrinus,Nyctereutes viverrinus,Japanese raccoon dog,dogs
-Nycteris arge,Nycteris arge,Bates's slit-faced bat,Nycteridae
-Nycteris grandis,Nycteris grandis,large slit-faced bat,Nycteridae
-Nycteris hispida,Nycteris hispida,hairy slit-faced bat,Nycteridae
-Nycteris javanica,Nycteris javanica,Javan slit-faced bat,Nycteridae
-Nycteris macrotis,Nycteris macrotis,large-eared slit-faced bat,Nycteridae
-Nycteris thebaica,Nycteris thebaica,Egyptian slit-faced bat,Nycteridae
+Nycteris arge,Nycteris arge,Bates's slit-faced bat,slit-faced bats
+Nycteris grandis,Nycteris grandis,large slit-faced bat,slit-faced bats
+Nycteris hispida,Nycteris hispida,hairy slit-faced bat,slit-faced bats
+Nycteris javanica,Nycteris javanica,Javan slit-faced bat,slit-faced bats
+Nycteris macrotis,Nycteris macrotis,large-eared slit-faced bat,slit-faced bats
+Nycteris thebaica,Nycteris thebaica,Egyptian slit-faced bat,slit-faced bats
 Nyctimene aello,Nyctimene aello,broad-striped tube-nosed fruit bat,fruit bats
 Nyctimene albiventer,Nyctimene albiventer,common tube-nosed bat,fruit bats
 Nyctimene cephalotes,Nyctimene cephalotes,Pallas's tube-nosed fruit bat,fruit bats
-Nyctimene vizcaccia,Nyctimene vizcaccia,umboi tube-nosed fruit bat,fruit bats
+Nyctimene vizcaccia,Nyctimene vizcaccia,Umboi tube-nosed fruit bat,fruit bats
 Nyctinomops laticaudatus,Nyctinomops laticaudatus,broad-eared free-tailed bat,free-tailed bats
 Nyctinomops macrotis,Nyctinomops macrotis,big free-tailed bat,free-tailed bats
 Nyctophilus microtis,Nyctophilus microtis,Papuan long-eared bat,evening bats
 Nyctophilus timoriensis,Nyctophilus timoriensis,Timor long-eared bat,evening bats
-Ochotona thomasi,Ochotona thomasi,Thomas's pika,Ochotonidae
-Octodon degus,Octodon degus,common degu,Octodontidae
-Odobenus rosmarus,Odobenus rosmarus,walrus,Odobenidae
+Ochotona thomasi,Ochotona thomasi,Thomas's pika,pikas
+Octodon degus,Octodon degus,common degu,degus and relatives
+Odobenus rosmarus,Odobenus rosmarus,walrus,walrus
 Odocoileus hemionus,Odocoileus hemionus,mule deer,deer
 Odocoileus pandora,Odocoileus pandora,Yucatan brown brocket,deer
 Odocoileus virginianus,Odocoileus virginianus,white-tailed deer,deer
@@ -527,9 +527,9 @@ Ondatra zibethicus,Ondatra zibethicus,muskrat,"voles, lemmings and New World mic
 Orcinus orca,Orcinus orca,common killer whale,dolphins
 Oreamnos americanus,Oreamnos americanus,Rocky Mountain goat,"cattle, antelopes, sheep and goats"
 Oreotragus oreotragus,Oreotragus oreotragus,klipspringer,"cattle, antelopes, sheep and goats"
-Ornithorhynchus anatinus,Ornithorhynchus anatinus,platypus,Ornithorhynchidae
+Ornithorhynchus anatinus,Ornithorhynchus anatinus,platypus,platypus
 Orthogeomys grandis,Orthogeomys grandis,giant pocket gopher,pocket gophers
-Orycteropus afer,Orycteropus afer,aardvark,Orycteropodidae
+Orycteropus afer,Orycteropus afer,aardvark,aardvark
 Oryctolagus algirus,Oryctolagus algirus,Iberian rabbit,hares and rabbits
 Oryctolagus cuniculus,Oryctolagus cuniculus,rabbit,hares and rabbits
 Oryx gazella,Oryx gazella,gemsbok,"cattle, antelopes, sheep and goats"
@@ -540,7 +540,7 @@ Osphranter rufus,Osphranter rufus,red kangaroo,kangaroos and wallabies
 Otaria flavescens,Otaria flavescens,South American sea lion,sea lions and fur seals
 Otocolobus manul,Otocolobus manul,Pallas's cat,cats
 Otocyon megalotis,Otocyon megalotis,bat-eared fox,dogs
-Otolemur crassicaudatus,Otolemur crassicaudatus,thick-tailed greater galago,Galagidae
+Otolemur crassicaudatus,Otolemur crassicaudatus,thick-tailed greater galago,galagos
 Otomops martiensseni,Otomops martiensseni,large-eared giant mastiff bat,free-tailed bats
 Otomys irroratus,Otomys irroratus,southern African vlei rat,rats and mice
 Otomys karoensis,Otomys karoensis,fynbos vlei rat,rats and mice
@@ -568,7 +568,7 @@ Paradoxurus hermaphroditus,Paradoxurus hermaphroditus,northern palm civet,civets
 Parahyaena brunnea,Parahyaena brunnea,brown hyena,hyenas
 Paraxerus cepapi,Paraxerus cepapi,Smith's bush squirrel,squirrels
 Pecari tajacu,Dicotyles tajacu,collared peccary,peccaries
-Pedetes capensis,Pedetes capensis,southern African springhare,Pedetidae
+Pedetes capensis,Pedetes capensis,southern African springhare,springhares
 Pekania pennanti,Pekania pennanti,fisher,mustelids
 Penthetor lucasi,Penthetor lucasii,Lucas's short-nosed fruit bat,fruit bats
 Perameles gunnii,Perameles gunnii,eastern barred bandicoot,bandicoots
@@ -588,13 +588,13 @@ Peropteryx kappleri,Peropteryx kappleri,greater dog-like bat,sheath-tailed bats
 Peropteryx macrotis,Peropteryx macrotis,lesser dog-like bat,sheath-tailed bats
 Peropteryx trinitatis,Peropteryx trinitatis,Trinidad dog-like bat,sheath-tailed bats
 Petauroides volans,Petauroides volans,southern greater glider,ringtail possums
-Petaurus norfolcensis,Petaurus norfolcensis,squirrel glider,Petauridae
-Petaurus notatus,Petaurus notatus,Krefft's glider,Petauridae
+Petaurus norfolcensis,Petaurus norfolcensis,squirrel glider,gliding possums
+Petaurus notatus,Petaurus notatus,Krefft's glider,gliding possums
 Petrogale assimilis,Petrogale assimilis,allied rock wallaby,kangaroos and wallabies
 Petrogale lateralis,Petrogale lateralis,black-footed rock wallaby,kangaroos and wallabies
 Petrogale penicillata,Petrogale penicillata,brush-tailed rock wallaby,kangaroos and wallabies
 Petrogale rothschildi,Petrogale rothschildi,Rothschild's rock wallaby,kangaroos and wallabies
-Petromus typicus,Petromus typicus,noki,Petromuridae
+Petromus typicus,Petromus typicus,noki,dassie rat
 Phacochoerus africanus,Phacochoerus africanus,common warthog,pigs
 Phascogale calurus,Phascogale calurus,red-tailed phascogale,marsupial mice and quolls
 Phascogale tapoatafa,Phascogale tapoatafa,common brush-tailed phascogale,marsupial mice and quolls
@@ -610,7 +610,7 @@ Phocoena spinipinnis,Phocoena spinipinnis,Burmeister's porpoise,porpoises
 Phyllonycteris poeyi,Phyllonycteris poeyi,Cuban flower bat,leaf-nosed bats
 Phyllostomus elongatus,Phyllostomus elongatus,lesser spear-nosed bat,leaf-nosed bats
 Phyllostomus hastatus,Phyllostomus hastatus,greater spear-nosed bat,leaf-nosed bats
-Physeter macrocephalus,Physeter macrocephalus,sperm whale,Physeteridae
+Physeter macrocephalus,Physeter macrocephalus,sperm whale,sperm whale
 Pipistrellus ceylonicus,Pipistrellus ceylonicus,Kelaart's pipistrelle,evening bats
 Pipistrellus coromandra,Alionoctula coromandra,Indian pipistrelle,evening bats
 Pipistrellus pipistrellus,Pipistrellus pipistrellus,common pipistrelle,evening bats
@@ -621,10 +621,10 @@ Platyrrhinus helleri,Platyrrhinus helleri,Heller's broad-nosed bat,leaf-nosed ba
 Plecotus auritus,Plecotus auritus,brown long-eared bat,evening bats
 Plecotus austriacus,Plecotus austriacus,gray long-eared bat,evening bats
 Poecilogale albinucha,Poecilogale albinucha,African striped weasel,mustelids
-Pontoporia blainvillei,Pontoporia blainvillei,franciscana,Pontoporiidae
+Pontoporia blainvillei,Pontoporia blainvillei,franciscana,franciscana
 Potamochoerus larvatus,Potamochoerus larvatus,bushpig,pigs
 Potos flavus,Potos flavus,kinkajou,raccoons and coatis
-Priodontes maximus,Priodontes maximus,giant armadillo,Tolypeutidae
+Priodontes maximus,Priodontes maximus,giant armadillo,three-banded and naked-tailed armadillos
 Procapra gutturosa,Procapra gutturosa,Mongolian gazelle,"cattle, antelopes, sheep and goats"
 Procavia capensis,Procavia capensis,rock hyrax,hyraxes
 Procyon cancrivorus,Procyon cancrivorus,crab-eating raccoon,raccoons and coatis
@@ -636,7 +636,7 @@ Pseudocheirus occidentalis,Pseudocheirus occidentalis,western ring-tailed possum
 Pseudocheirus peregrinus,Pseudocheirus peregrinus,eastern ring-tailed possum,ringtail possums
 Pseudois nayaur,Pseudois nayaur,blue sheep,"cattle, antelopes, sheep and goats"
 Pseudorca crassidens,Pseudorca crassidens,false killer whale,dolphins
-Pteronotus parnellii,Pteronotus parnellii,Parnell's common mustached bat,Mormoopidae
+Pteronotus parnellii,Pteronotus parnellii,Parnell's common mustached bat,mustached bats
 Pteropus mariannus,Pteropus mariannus,Marianas flying fox,fruit bats
 Pteropus poliocephalus,Pteropus poliocephalus,gray-headed flying fox,fruit bats
 Pteropus scapulatus,Pteropus scapulatus,little red flying fox,fruit bats
@@ -697,8 +697,8 @@ Saccopteryx bilineata,Saccopteryx bilineata,greater sac-winged bat,sheath-tailed
 Saccopteryx canescens,Saccopteryx canescens,frosted sac-winged bat,sheath-tailed bats
 Saccopteryx leptura,Saccopteryx leptura,lesser sac-winged bat,sheath-tailed bats
 Saiga tatarica,Saiga tatarica,saiga,"cattle, antelopes, sheep and goats"
-Saimiri macrodon,Saimiri macrodon,Ecuadorian squirrel monkey,Cebidae
-Sapajus apella,Sapajus apella,brown capuchin,Cebidae
+Saimiri macrodon,Saimiri macrodon,Ecuadorian squirrel monkey,capuchins and squirrel monkeys
+Sapajus apella,Sapajus apella,brown capuchin,capuchins and squirrel monkeys
 Sarcophilus harrisii,Sarcophilus harrisii,Tasmanian devil,marsupial mice and quolls
 Sauromys petrophilus,Sauromys petrophilus,Roberts's flat-headed bat,free-tailed bats
 Scalopus aquaticus,Scalopus aquaticus,eastern mole,moles
@@ -734,8 +734,8 @@ Sorex ornatus,Sorex ornatus,ornate shrew,shrews
 Sorex samniticus,Sorex samniticus,Apennine shrew,shrews
 Sorex vagrans,Sorex vagrans,vagrant shrew,shrews
 Sousa chinensis,Sousa chinensis,Indo-Pacific humpback dolphin,dolphins
-Spalax giganteus,Spalax giganteus,giant blind mole-rat,Spalacidae
-Spalax microphthalmus,Spalax microphthalmus,greater blind mole-rat,Spalacidae
+Spalax giganteus,Spalax giganteus,giant blind mole-rat,"blind mole-rats, zokors and bamboo rats"
+Spalax microphthalmus,Spalax microphthalmus,greater blind mole-rat,"blind mole-rats, zokors and bamboo rats"
 Spermophilus citellus,Spermophilus citellus,European ground squirrel,squirrels
 Spermophilus major,Spermophilus major,russet ground squirrel,squirrels
 Spermophilus pygmaeus,Spermophilus pygmaeus,little ground squirrel,squirrels
@@ -766,14 +766,14 @@ Sylvilagus nuttallii,Sylvilagus nuttallii,mountain cottontail,hares and rabbits
 Sylvilagus palustris,Sylvilagus palustris,marsh rabbit,hares and rabbits
 Sylvilagus transitionalis,Sylvilagus transitionalis,New England cottontail,hares and rabbits
 Syncerus caffer,Syncerus caffer,Cape buffalo,"cattle, antelopes, sheep and goats"
-Tachyglossus aculeatus,Tachyglossus aculeatus,short-beaked echidna,Tachyglossidae
+Tachyglossus aculeatus,Tachyglossus aculeatus,short-beaked echidna,echidnas
 Tadarida aegyptiaca,Tadarida aegyptiaca,Egyptian free-tailed bat,free-tailed bats
 Tadarida brasiliensis,Tadarida brasiliensis,Brazilian free-tailed bat,free-tailed bats
 Talpa aquitania,Talpa aquitania,Aquitanian mole,moles
 Talpa caeca,Talpa caeca,blind mole,moles
 Talpa europaea,Talpa europaea,mole,moles
 Talpa occidentalis,Talpa occidentalis,Iberian mole,moles
-Tamandua mexicana,Tamandua mexicana,northern tamandua,Myrmecophagidae
+Tamandua mexicana,Tamandua mexicana,northern tamandua,large anteaters
 Tamias striatus,Tamias striatus,eastern chipmunk,squirrels
 Tamiasciurus hudsonicus,Tamiasciurus hudsonicus,North American red squirrel,squirrels
 Taphozous hildegardeae,Taphozous hildegardeae,Hildegarde's tomb bat,sheath-tailed bats
@@ -782,23 +782,23 @@ Taphozous mauritianus,Taphozous mauritianus,Mauritian tomb bat,sheath-tailed bat
 Taphozous melanopogon,Taphozous melanopogon,black-bearded tomb bat,sheath-tailed bats
 Taphozous nudiventris,Taphozous nudiventris,naked-rumped tomb bat,sheath-tailed bats
 Taphozous perforatus,Taphozous perforatus,Egyptian tomb bat,sheath-tailed bats
-Tapirus bairdii,Tapirus bairdii,Central American tapir,Tapiridae
-Tapirus terrestris,Tapirus terrestris,lowland tapir,Tapiridae
+Tapirus bairdii,Tapirus bairdii,Central American tapir,tapirs
+Tapirus terrestris,Tapirus terrestris,lowland tapir,tapirs
 Taxidea taxus,Taxidea taxus,American badger,mustelids
 Tayassu pecari,Tayassu pecari,white-lipped peccary,peccaries
 Thomomys talpoides,Thomomys talpoides,northern pocket gopher,pocket gophers
 Thoopterus nigrescens,Thoopterus nigrescens,common swift fruit bat,fruit bats
 Thrichomys laurentius,Thrichomys laurentius,Sao Lourenço punare,spiny rats and coypu
-Thryonomys swinderianus,Thryonomys swinderianus,greater cane rat,Thryonomyidae
+Thryonomys swinderianus,Thryonomys swinderianus,greater cane rat,cane rats
 Thylogale billardierii,Thylogale billardierii,rufous-bellied pademelon,kangaroos and wallabies
 Thylogale stigmatica,Thylogale stigmatica,red-legged pademelon,kangaroos and wallabies
-Thyroptera tricolor,Thyroptera tricolor,Spix's disk-winged bat,Thyropteridae
+Thyroptera tricolor,Thyroptera tricolor,Spix's disk-winged bat,disk-winged bats
 Tonatia bidens,Tonatia bidens,greater round-eared bat,leaf-nosed bats
 Tragelaphus oryx,Tragelaphus oryx,common eland,"cattle, antelopes, sheep and goats"
 Tragelaphus strepsiceros,Tragelaphus strepsiceros,greater kudu,"cattle, antelopes, sheep and goats"
 Tragelaphus sylvaticus,Tragelaphus sylvaticus,southern bushbuck,"cattle, antelopes, sheep and goats"
-Triaenops persicus,Triaenops persicus,Persian trident bat,Rhinonycteridae
-Trichechus manatus,Trichechus manatus,west Indian manatee,Trichechidae
+Triaenops persicus,Triaenops persicus,Persian trident bat,trident bats
+Trichechus manatus,Trichechus manatus,west Indian manatee,manatees
 Trichosurus vulpecula,Trichosurus vulpecula,common brush-tailed possum,brushtail possums
 Tursiops aduncus,Tursiops aduncus,Indo-Pacific bottlenose dolphin,dolphins
 Tursiops truncatus,Tursiops truncatus,common bottlenose dolphin,dolphins
@@ -832,8 +832,8 @@ Vulpes vulpes,Vulpes vulpes,red fox,dogs
 Vulpes zerda,Vulpes zerda,fennec fox,dogs
 Wallabia bicolor,Wallabia bicolor,swamp wallaby,kangaroos and wallabies
 Xerospermophilus tereticaudus,Xerospermophilus tereticaudus,round-tailed ground squirrel,squirrels
-Zaedyus pichiy,Zaedyus pichiy,pichi,Euphractidae
+Zaedyus pichiy,Zaedyus pichiy,pichi,hairy armadillos
 Zalophus californianus,Zalophus californianus,California sea lion,sea lions and fur seals
 Zalophus wollebaeki,Zalophus wollebaeki,Galapagos sea lion,sea lions and fur seals
-Zapus montanus,Zapus montanus,central Pacific jumping mouse,Zapodidae
+Zapus montanus,Zapus montanus,central Pacific jumping mouse,jumping mice
 Ziphius cavirostris,Ziphius cavirostris,Cuvier's beaked whale,beaked whales
