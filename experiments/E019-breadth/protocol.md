@@ -555,19 +555,19 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 
 | New names from | Names | Northern right | Others right | Same names, old layer kept: northern | Others |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Nothing | 733 | 1,780 | 441 | | |
-| Scans | 1,020 | 1,744 | 446 | 1,779 | 444 |
-| Type skulls | 1,596 | 1,762 | 444 | 1,775 | 443 |
-| Both | 1,835 | 1,741 | 449 | 1,773 | 443 |
-| Both, and scans for names with fewer than 20 finds | 1,835 | 1,717 | 456 | 1,778 | 445 |
+| Nothing | 733 | 1,780 | 440 | | |
+| Scans | 1,020 | 1,744 | 446 | 1,778 | 443 |
+| Type skulls | 1,596 | 1,762 | 444 | 1,775 | 442 |
+| Both | 1,835 | 1,741 | 448 | 1,773 | 443 |
+| Both, and scans for names with fewer than 20 finds | 1,835 | 1,717 | 457 | 1,778 | 445 |
 
 - **By the rule as written no way passes.** Learned as one layer, scans cost the northern finds 1.7 points, type skulls 0.9 and both 1.9, where half a point was allowed.
 - **The new names hardly take a find.** Of 51 northern finds that were lost to both ways together, five went to a new name. The others went to a name the tool has today, brown rat to black rat seven times, cat to bobcat four times. 1,102 more names share the same training, and it draws the lines between fox, dog and rat less carefully.
-- **So the names of today keep their layer, and a second one only adds names.** For every picture the second layer is moved so that the best name with finds scores the same in both. `BASE>LATER` in thin.py does this. Both ways together then cost the northern finds 0.3 points and the others gain 0.2. The last row costs 0.1 and gains 0.5. In all of them the 204 names of today that never had a find come from the second layer too.
+- **So the names of today keep their layer, and a second one only adds names.** For every picture the second layer is moved so that the best name with finds scores the same in both. `BASE>LATER` in thin.py does this. Both ways together then cost the northern finds 0.3 points and the others gain 0.4. The last row costs 0.1 and gains 0.6. In all of them the 204 names of today that never had a find come from the second layer too.
 - **Hidden names answer as well as before.** With the old layer kept, 64% of the hidden finds come back from scans, 66% from type skulls and 68% from both, as against 64, 66 and 69.
 - This was thought of after the scores were seen, on the same development finds. It has one free choice, which names are kept, and I took the plainest one, those with a find. Taking names with fewer than 3, 5, 10 or 20 finds from the second layer gave 1,774, 1,769, 1,768 and 1,761 northern finds and 450, 449, 451 and 457 others. The locked records of new names and world-finds-v2 judge it once, with the models of January.
 - With 1,835 names the tool is a little less sure of itself. It names a species for 69% of the finds instead of 72%, and is right in 90% of what it says, as before.
-- **How much a single skull teaches.** Hidden animals with one scanned skull are right for 20 finds, where the pair of today names 150. With two or three skulls it is 34 against 42, with four or more 721 against 1,140. Most new names have one or two skulls, so the tool will often only reach their genus or family.
+- **How much a single skull teaches.** Hidden animals with one scanned skull are right for 21 finds, where the pair of today names 152. With two or three skulls it is 34 against 42, with four or more 721 against 1,140. Most new names have one or two skulls, so the tool will often only reach their genus or family.
 - *core-grey* and *core-free-a* ask whether today's layer suffers in the same way from its own thin names. They learn only names with 1, 5 or 20 finds, and the others are added from *none* or *few*. **Rule, written before they ran:** such a layer replaces today's if it names at least 15 more of the 2,931 finds right with the place, half a point, and loses none in sum in either group.
 - The tool can hold the second layer since 30 December, 10:40. On 60 development finds it gives the scores of the experiment to a millionth. It only speaks when a place opens the whole list, so nothing changes without one.
 - **January is judged in the form that would ship, decided before any run of January exists.** Both sides keep a layer of names with a find, taught without scans, renderings, type skulls and drawers, and take all other names from the layer the rule named before: `base>all` for learn-wide, `base>one` for learn-scans, `base>rival` for the rival. The limits stay as they were, and the single layers are told beside.
@@ -576,15 +576,20 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 
 | Names with a layer of their own | Others from | Northern right | Others right |
 | --- | --- | ---: | ---: |
-| 733, today | | 1,780 | 441 |
-| 528 with a find | *none* | 1,785 | 439 |
-| 305 with 5 finds | *none* | 1,798 | 438 |
-| 131 with 20 finds | *none* | 1,813 | 435 |
+| 733, today | | 1,780 | 440 |
+| 528 with a find | *none* | 1,785 | 438 |
+| 305 with 5 finds | *none* | 1,798 | 437 |
+| 131 with 20 finds | *none* | 1,813 | 434 |
 | Today's with a find | *few* | 1,778 | 445 |
-| 131 with 20 finds | *few* | 1,787 | 449 |
-| 131 with 20 finds | *none*, then *few* | 1,809 | 438 |
+| 131 with 20 finds | *few* | 1,787 | 450 |
+| 131 with 20 finds | *none*, then *few* | 1,809 | 437 |
 
-- **By the rule as written no layer replaces today's.** The one with 20 finds gains 27 finds beside *none* but loses six of the others, and none was allowed. Beside *few* it stands exactly 15 above today's list, but 13 above the same list with today's layer, and drawing the finders again puts that between 8 fewer and 33 more. I count that as not passed.
-- **The effect itself looks real.** With all three steps the northern finds gain 31 on the same 1,835 names, between 17 and 44 when the finders are drawn again, and the others lose seven, between 14 and none. Beside *none*, five horses are no longer called donkeys and three cats no longer bobcats. The price is paid by thin relatives, such as fallow deer called red deer.
-- **January asks once more, rule written before any of its runs exists.** The four naming jobs also learn *common*, names with 20 finds, 100 seconds an eye. Once the encoder is chosen, `common>base>LATER` replaces `base>LATER` if it names at least 15 more of the 2,931 finds right with the place and neither group loses more than half a point, ten northern or four others. That limit is the one every other step had. It is looser than the one that failed here, and by today's numbers seven lost others would fail it too.
+- **By the rule as written no layer replaces today's.** The one with 20 finds gains 27 finds beside *none* but loses six of the others, and none was allowed. Beside *few* it stands 17 above today's list, but 14 above the same list with today's layer, and drawing the finders again puts that between 7 fewer and 34 more. I count that as not passed.
+- **The effect itself looks real.** With all three steps the northern finds gain 31 on the same 1,835 names, between 17 and 44 when the finders are drawn again, and the others lose eight, between 15 and one. Beside *none*, five horses are no longer called donkeys and three cats no longer bobcats. The price is paid by thin relatives, such as fallow deer called red deer.
+- **January asks once more, rule written before any of its runs exists.** The four naming jobs also learn *common*, names with 20 finds, 100 seconds an eye. Once the encoder is chosen, `common>base>LATER` replaces `base>LATER` if it names at least 15 more of the 2,931 finds right with the place and neither group loses more than half a point, ten northern or four others. That limit is the one every other step had. It is looser than the one that failed here, and by today's numbers eight lost others would fail it too.
 
+**A gap in the maps, found and closed on 30 December, 17:30.** 24 of our names are species that were split off lately, and GBIF files them under the old one, such as a cottontail of Arizona under the eastern cottontail. Their maps were copies, and taking the part out of the whole left the common animal without a single record. It then counted as unknown.
+
+- It touched 23 animals, among them the eastern cottontail, the black-tailed jackrabbit and the big brown bat, in every score with a place since the museum names joined on 29 December. That is the hidden names, the added names and the common names above. 16 of the 2,931 development finds show such an animal. All three were scored again, the tables here show the new numbers, no sum moved by more than two finds among the added and common names, and no decision changes. Scores before that day used a table without the copies.
+- **The tool had it for one animal, the European wildcat.** GBIF has a map of the African wildcat, but the one stored here was of both together. It is fetched again and holds 2,270 records instead of 87,944. The tool now expects the European one in Scotland and Germany and not the African one. Packing the table again also brought in the maps that five species got on 29 December under their older names, such as the side-striped jackal, which counted as unknown until now. The other 827 species answer as before, apart from single squares.
+- A split species without records of its own now counts as unknown, and the old one keeps the map (`apart` in place.py, with a test).

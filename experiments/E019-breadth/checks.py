@@ -69,7 +69,7 @@ def leak():
             for k in names
         ]
     )
-    place.apart(old, names)
+    place.apart(old, {k: i for i, k in enumerate(names)})
     y, x = cell(seen["lat"], seen["lon"])
     before = dict(seen) | {
         "bent-75": smooth(BEND["bent"](old), 75)[:, y, x].T,
@@ -100,7 +100,7 @@ def country():
             for k in names
         ]
     )
-    place.apart(maps, names)
+    place.apart(maps, {k: i for i, k in enumerate(names)})
     bent = BEND["bent"](maps)
     # The country of a square is that of most bone records in it.
     votes = {}

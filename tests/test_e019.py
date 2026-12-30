@@ -380,3 +380,26 @@ def test_the_model_file_chooses_how_skulls_are_cut_out():
     some.cut(im)
     some.cut(im, whole=True)
     assert asked[2:] == [("small", (1024, 512), 512), ("large", (1024, 512), 768)]
+
+
+def test_a_species_split_off_under_the_same_records_does_not_empty_the_map_of_the_other(
+    monkeypatch,
+):
+    pytest.importorskip("scipy")
+    monkeypatch.syspath_prepend("experiments/E019-breadth")
+    from place import apart
+
+    maps = np.zeros((5, 4, 4), np.float32)
+    maps[0], maps[1] = 9, 9  # GBIF files the cottontail of Arizona under the common one
+    maps[2], maps[3, 0] = 5, 5  # but it knows which wildcats are African
+    known = {
+        "Sylvilagus floridanus": {"part_of": None},
+        "Sylvilagus holzneri": {"part_of": "Sylvilagus floridanus"},
+        "Felis silvestris": {"part_of": None},
+        "Felis lybica": {"part_of": "Felis silvestris"},
+        "Felis cafra": {"part_of": "Felis silvestris"},
+    }
+    maps[4] = 5
+    apart(maps, {k: i for i, k in enumerate(known)}, known)
+    assert maps[0].sum() == 144 and maps[1].sum() == 0
+    assert maps[2].sum() == 60 and maps[3].sum() == 20 and maps[4].sum() == 0

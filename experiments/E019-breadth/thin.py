@@ -50,16 +50,16 @@ def read(portion=60):
         here.setdefault(str(w), []).append(i)
     for a in range(0, len(names), portion):
         some = names[a : a + portion]
+        whole = {known[k]["part_of"] for k in some} & set(names)
+        kin = some + sorted((whole | {k for k, v in known.items() if v["part_of"] in {*some, *whole}}) - set(some))
         maps = np.stack(
             [
                 place.grid(k) if there(k) else np.zeros((place.ROWS, place.COLUMNS), np.float32)
-                for k in some
+                for k in kin
             ]
         )
-        for k, v in known.items():  # GBIF counts it under another of our names too
-            if v["part_of"] in some and there(k):
-                i = some.index(v["part_of"])
-                maps[i] = (maps[i] - place.grid(k)).clip(0)
+        place.apart(maps, {k: i for i, k in enumerate(kin)}, known)  # GBIF counts some under another of our names too
+        maps = maps[: len(some)]
         bent = np.log1p(maps)
         total[a : a + len(some)] = bent.sum((1, 2))
         seen[:, a : a + len(some)] = place.smooth(bent, 75)[:, y, x].T

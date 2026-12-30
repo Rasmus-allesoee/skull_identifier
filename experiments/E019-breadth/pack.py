@@ -12,7 +12,7 @@ from pathlib import Path
 import numpy as np
 from length import PLACE
 from PIL import Image, ImageDraw
-from place import BEND, COLUMNS, EVERYWHERE, HOME, ROWS, cell, grid, mixed, smooth
+from place import BEND, COLUMNS, EVERYWHERE, HOME, ROWS, apart, cell, grid, mixed, smooth
 
 from skullid.place import TABLE, packed
 
@@ -72,10 +72,7 @@ def main(table=TABLE, without=()):
         label[r["name"]] = at[r["species"]]
         if (HOME / "grids" / f"{r['name']}.npz").exists():
             maps[at[r["species"]]] = np.maximum(maps[at[r["species"]]], grid(r["name"]))
-    for k, v in gbif.items():  # GBIF counts it under another of our names too
-        if k in label and v["part_of"] in label and label[k] != label[v["part_of"]]:
-            i = label[v["part_of"]]
-            maps[i] = (maps[i] - maps[label[k]]).clip(0)
+    apart(maps, label, gbif)  # GBIF counts some under another of our names too
     ours = {v["species"]: k for k, v in gbif.items() if v["species"] and not v["part_of"]} | {
         k: k for k in gbif
     }

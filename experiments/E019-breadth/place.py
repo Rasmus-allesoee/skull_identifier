@@ -86,12 +86,27 @@ def finds(b):
     return leads, points
 
 
-def apart(maps, names):
-    """Take the maps of species that GBIF counts under another of our names out of that one."""
-    for k, v in json.loads((HOME / "names.json").read_text()).items():
-        if v["part_of"] in names and k in names:
-            i, j = names.index(v["part_of"]), names.index(k)
-            maps[i] = (maps[i] - maps[j]).clip(0)
+def split(maps, whole, part):
+    """Tell two species apart that GBIF counts under one name. The records of the part come out of the whole.
+
+    Where GBIF does not know the part at all, its map is only a copy. Then the whole keeps everything and the place of the part counts as unknown.
+    """
+    if np.array_equal(maps[whole], maps[part]):
+        maps[part] = 0
+    else:
+        maps[whole] = (maps[whole] - maps[part]).clip(0)
+
+
+def apart(maps, at, known=None):
+    """Take the maps of species that GBIF counts under another of our names out of that one. Copies go first, while the maps are whole.
+
+    at says which map belongs to a name. Several names can share one.
+    """
+    known = known or json.loads((HOME / "names.json").read_text())
+    pairs = {(at[v["part_of"]], at[k]) for k, v in known.items() if v["part_of"] in at and k in at}
+    pairs = sorted((not np.array_equal(maps[i], maps[j]), i, j) for i, j in pairs if i != j)
+    for _, whole, part in pairs:
+        split(maps, whole, part)
 
 
 def prepare():
@@ -105,7 +120,7 @@ def prepare():
             for k in names
         ]
     )
-    apart(maps, names)
+    apart(maps, {k: i for i, k in enumerate(names)})
     leads, points = finds(b)
     record = records(b)
     here = [i for i, f in enumerate(b.files) if record.get(f) in leads]
