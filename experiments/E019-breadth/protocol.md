@@ -594,7 +594,7 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 - **The tool had it for one animal, the European wildcat.** GBIF has a map of the African wildcat, but the one stored here was of both together. It is fetched again and holds 2,270 records instead of 87,944. The tool now expects the European one in Scotland and Germany and not the African one. Packing the table again also brought in the maps that five species got on 29 December under their older names, such as the side-striped jackal, which counted as unknown until now. The other 827 species answer as before, apart from single squares.
 - A split species without records of its own now counts as unknown, and the old one keeps the map (`apart` in place.py, with a test).
 
-**The road for the new names is tried end to end, 30 December, 17:20.** Nothing of it is in the tool yet, since the list of names is final only after the museum search.
+**The road for the new names is tried end to end, 30 December, 17:15.** Nothing of it is in the tool yet, since the list of names is final only after the museum search.
 
 - **Names.** The 2,314 names in sight (those of today, of scans, type skulls and the first third of the museums) are 2,300 species of today, all with an English name and a family in plain words. None of the 1,466 new ones is shown under another name than the one it was learned by.
 - **Places.** pack.py works on 60 species at a time and gives today's table bit by bit. 2,300 species take two minutes, 10 MB and 0.4 seconds to open.

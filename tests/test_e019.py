@@ -293,7 +293,9 @@ def test_the_scale_beside_a_skull_is_read_from_a_line_or_a_ruler(monkeypatch):
     assert abs(found - 17.4) < 0.2 and way == "flat"
     assert drawn(ruler) is None
     assert millimetres(dict(long="640", line="320", tick="", lines="")) == 20
-    assert millimetres(dict(record="USNM 361882", long="640", line="320", tick="", lines="")) == 10
+    assert (
+        millimetres(dict(record="USNM 361882", long="640", line="320", tick="", lines="")) == 10
+    )
     assert millimetres(dict(long="640", line="", tick="16", lines="3")) is None
     assert agreed(dict(above=20.0, below=20.4, side=17)) == pytest.approx(20.2)
     assert agreed(dict(above=20.0, below=41.0)) == "sides differ"
