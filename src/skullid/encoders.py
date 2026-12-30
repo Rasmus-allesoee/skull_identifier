@@ -48,6 +48,21 @@ SPECS = {
     "bioclip25-grey": Spec(
         "596243c934ab9c74335a3c334d67ead7fd596e0dbd885ec79099e7d009324ac6", 1024, CLIP, False
     ),
+    # The same two with weights of eight bits, one scale for each column. As right in E019 and several times faster.
+    "bioclip25-colour-light": Spec(
+        "ebbe1e9c1108c4da8d8e2f031ac656d8f6b260acacd88b608ad915e72832063a",
+        1024,
+        CLIP,
+        False,
+        True,
+    ),
+    "bioclip25-grey-light": Spec(
+        "e5d84680a9ee18b7fd80fc7c13f378b4d23b085b28be6567b5d3295a2d740606",
+        1024,
+        CLIP,
+        False,
+        True,
+    ),
 }
 
 

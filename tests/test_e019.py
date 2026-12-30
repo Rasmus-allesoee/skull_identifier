@@ -259,3 +259,42 @@ def test_the_scale_beside_a_skull_is_read_from_a_line_or_a_ruler(monkeypatch):
     assert millimetres(dict(long="640", line="", tick="16", lines="3")) is None
     assert agreed(dict(above=20.0, below=20.4, side=17)) == pytest.approx(20.2)
     assert agreed(dict(above=20.0, below=41.0)) == "sides differ"
+
+
+def test_light_encoders_run_at_full_speed_and_match_their_twins(tmp_path, monkeypatch):
+    import hashlib
+    import sys
+    from types import SimpleNamespace
+
+    from skullid import encoders
+
+    for name, spec in encoders.SPECS.items():
+        assert spec.light == name.endswith("-light")
+        if spec.light:
+            twin = encoders.SPECS[name.removesuffix("-light")]
+            assert (spec.size, spec.stats, spec.tokens) == (twin.size, twin.stats, twin.tokens)
+            assert spec.sha != twin.sha
+    given = []
+
+    class Session:
+        def __init__(self, path, options, providers):
+            given.append(getattr(options, "graph_optimization_level", "full speed"))
+
+        def get_inputs(self):
+            return [SimpleNamespace(name="image")]
+
+    runtime = SimpleNamespace(
+        SessionOptions=SimpleNamespace,
+        InferenceSession=Session,
+        GraphOptimizationLevel=SimpleNamespace(ORT_DISABLE_ALL="lean"),
+    )
+    monkeypatch.setitem(sys.modules, "onnxruntime", runtime)
+    path = tmp_path / "weights.onnx"
+    path.write_bytes(b"made up")
+    sha = hashlib.sha256(b"made up").hexdigest()
+    for light in (False, True):
+        monkeypatch.setitem(
+            encoders.SPECS, "made-up", encoders.Spec(sha, 8, encoders.CLIP, False, light)
+        )
+        encoders.Encoder("made-up", path)
+    assert given == ["lean", "full speed"]

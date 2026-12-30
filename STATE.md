@@ -30,18 +30,18 @@ suggestions and a calibrated higher-taxon fallback.
   [protocol](experiments/E018-scarce/protocol.md).
 
 - **iNaturalist could not name the owner's skulls.** The owner tried it by hand on 28 December. It suggested fungi, insects and wrong mammals. No counts were kept.
-- **Speed.** Loading takes 38 seconds on this Mac, two outlines 8 to 20 each per photograph and the two encoders with six looks each 27.
+- **Speed.** Since 30 December the encoders have weights of eight bits, as right as before on 1,830 finds (1,378 against 1,377) and on the owner's skulls. Loading takes 7 seconds on this Mac and the twelve looks 7. The outline is now the slow part, 16 to 28 seconds a pass and two or three passes, so a photograph still takes 45 to 100 seconds and 5.7 GB when the Mac is busy.
 
 ## Setup and data
 
-- No spend. Kaggle has 1.3 of 30 GPU hours and 17.6 TPU hours until 2 January 2027 01:00. About 13 GiB free on the Mac.
+- No spend. Kaggle has about 0.3 of 30 GPU hours and 17.6 TPU hours until 2 January 2027 01:00. About 8 GB free on the Mac.
 - `python -m skullid PHOTO [PHOTO...] [--place Denmark] [--length MM] [--rough] [--box L,T,R,B]` names one skull, about two minutes for two photographs with loading. `--place photo` reads the place from a phone picture. The default is
-  runs/models/world-pair.npz and the table runs/models/places.npz with bioclip25-colour.onnx and bioclip25-grey.onnx in runs/weights, 1.3 GB each. `--model runs/models/north-33-tuned.npz` runs E017 in 23 seconds.
+  runs/models/world-pair.npz and the table runs/models/places.npz with bioclip25-colour-light.onnx and bioclip25-grey-light.onnx in runs/weights, 640 MB each. `ship.py eyes full` goes back to the encoders of 1.3 GB. `--model runs/models/north-33-tuned.npz` runs E017 in 23 seconds.
 - Run it with .local/torch and PYTHONPATH=src, since the outline needs torch. Use .venv for make check and .local/museum for scoring stored vectors.
 - src/skullid/ has the recipe, the command and the pinned encoders. src/skullbench/ has locked sets, scoring (wide.py), museum crops without
   cards (cards.py), new grounds (ground.py), sheets for judging crops (look.py), the owner's test (own.py), words for a table (tell.py) and Kaggle (cloud.py).
 - `.local/cloud18 run|status|log|get|quota` controls the jobs in experiments/E018-scarce/kaggle, `.local/push18 JOB...` starts them in turn and `.local/wait18 JOB N` waits and fetches. Run heavy work there.
-- **Jobs of E019** use `.local/cloud19`, `.local/push19` and `.local/wait19` and lie in experiments/E019-breadth/kaggle. At most five processor jobs run at once. Live on 29 December, 18:00: see-scans on the graphics cards and search-museums-0 to 2 until about 04:00. `.local/chain19 "NEEDED" JOB...` starts the eight hidden-* jobs, world-grey and world-free-a after see-scans, and sort-museums-0 to 2 after the search. On the Mac fetch3d.py waits for the next day's share of about 300 downloads, and `.local/sketch19 N` starts shoot-sketch-N as soon as portion N is on Kaggle.
+- **Jobs of E019** use `.local/cloud19`, `.local/push19` and `.local/wait19` and lie in experiments/E019-breadth/kaggle. At most five processor jobs run at once. Live on 30 December, 04:45: the eight hidden-* jobs, world-grey and world-free-a until about 09:00, fetched to runs/E019/hidden and runs/E019/world as they finish, sort-museums-0 to 2, and then `.local/more19` starts search-more-0 to 5 and sort-more-0 to 5, the 12,214 museum pictures that the first search did not reach. On the Mac fetch3d.py waits for the next day's share of about 300 downloads, and `.local/sketch19 N` starts shoot-sketch-N as soon as portion N is on Kaggle.
 - The private Kaggle datasets hold every crop, outline, empty ground and teaching table. Keep them, storage is free.
 - Cards with confounds: [references](datasets/naturalis-palatal.md) ·
   [panel](datasets/independent-palatal.md) · [confirmation](datasets/confirm-fox-squirrel.md) ·

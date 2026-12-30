@@ -6238,6 +6238,378 @@
    "from": "skull-search-museums-2"
   }
  },
+ "search-more-0": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "drawer.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-museums"
+  ],
+  "after": [
+   "fetch-museums",
+   "presort-museums"
+  ],
+  "settings": {
+   "mode": "search",
+   "table": "museums.csv",
+   "presort": 0.05,
+   "always": [
+    "Collezione"
+   ],
+   "part": 0,
+   "parts": 6,
+   "at_once": 2,
+   "threads": 2,
+   "seconds": 38000,
+   "done": [
+    2117,
+    2265,
+    2205
+   ]
+  }
+ },
+ "search-more-1": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "drawer.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-museums"
+  ],
+  "after": [
+   "fetch-museums",
+   "presort-museums"
+  ],
+  "settings": {
+   "mode": "search",
+   "table": "museums.csv",
+   "presort": 0.05,
+   "always": [
+    "Collezione"
+   ],
+   "part": 1,
+   "parts": 6,
+   "at_once": 2,
+   "threads": 2,
+   "seconds": 38000,
+   "done": [
+    2117,
+    2265,
+    2205
+   ]
+  }
+ },
+ "search-more-2": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "drawer.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-museums"
+  ],
+  "after": [
+   "fetch-museums",
+   "presort-museums"
+  ],
+  "settings": {
+   "mode": "search",
+   "table": "museums.csv",
+   "presort": 0.05,
+   "always": [
+    "Collezione"
+   ],
+   "part": 2,
+   "parts": 6,
+   "at_once": 2,
+   "threads": 2,
+   "seconds": 38000,
+   "done": [
+    2117,
+    2265,
+    2205
+   ]
+  }
+ },
+ "search-more-3": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "drawer.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-museums"
+  ],
+  "after": [
+   "fetch-museums",
+   "presort-museums"
+  ],
+  "settings": {
+   "mode": "search",
+   "table": "museums.csv",
+   "presort": 0.05,
+   "always": [
+    "Collezione"
+   ],
+   "part": 3,
+   "parts": 6,
+   "at_once": 2,
+   "threads": 2,
+   "seconds": 38000,
+   "done": [
+    2117,
+    2265,
+    2205
+   ]
+  }
+ },
+ "search-more-4": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "drawer.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-museums"
+  ],
+  "after": [
+   "fetch-museums",
+   "presort-museums"
+  ],
+  "settings": {
+   "mode": "search",
+   "table": "museums.csv",
+   "presort": 0.05,
+   "always": [
+    "Collezione"
+   ],
+   "part": 4,
+   "parts": 6,
+   "at_once": 2,
+   "threads": 2,
+   "seconds": 38000,
+   "done": [
+    2117,
+    2265,
+    2205
+   ]
+  }
+ },
+ "search-more-5": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "drawer.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-museums"
+  ],
+  "after": [
+   "fetch-museums",
+   "presort-museums"
+  ],
+  "settings": {
+   "mode": "search",
+   "table": "museums.csv",
+   "presort": 0.05,
+   "always": [
+    "Collezione"
+   ],
+   "part": 5,
+   "parts": 6,
+   "at_once": 2,
+   "threads": 2,
+   "seconds": 38000,
+   "done": [
+    2117,
+    2265,
+    2205
+   ]
+  }
+ },
+ "sort-more-0": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "sort.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/gpu.py",
+   "skullid"
+  ],
+  "datasets": [
+   "leads"
+  ],
+  "after": [
+   "search-more-0",
+   "views-all"
+  ],
+  "settings": {
+   "encoders": [
+    "bioclip2",
+    "dinov2-b"
+   ],
+   "amount": 0.001,
+   "part": 0,
+   "parts": 1,
+   "from": "skull-search-more-0"
+  }
+ },
+ "sort-more-1": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "sort.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/gpu.py",
+   "skullid"
+  ],
+  "datasets": [
+   "leads"
+  ],
+  "after": [
+   "search-more-1",
+   "views-all"
+  ],
+  "settings": {
+   "encoders": [
+    "bioclip2",
+    "dinov2-b"
+   ],
+   "amount": 0.001,
+   "part": 0,
+   "parts": 1,
+   "from": "skull-search-more-1"
+  }
+ },
+ "sort-more-2": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "sort.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/gpu.py",
+   "skullid"
+  ],
+  "datasets": [
+   "leads"
+  ],
+  "after": [
+   "search-more-2",
+   "views-all"
+  ],
+  "settings": {
+   "encoders": [
+    "bioclip2",
+    "dinov2-b"
+   ],
+   "amount": 0.001,
+   "part": 0,
+   "parts": 1,
+   "from": "skull-search-more-2"
+  }
+ },
+ "sort-more-3": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "sort.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/gpu.py",
+   "skullid"
+  ],
+  "datasets": [
+   "leads"
+  ],
+  "after": [
+   "search-more-3",
+   "views-all"
+  ],
+  "settings": {
+   "encoders": [
+    "bioclip2",
+    "dinov2-b"
+   ],
+   "amount": 0.001,
+   "part": 0,
+   "parts": 1,
+   "from": "skull-search-more-3"
+  }
+ },
+ "sort-more-4": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "sort.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/gpu.py",
+   "skullid"
+  ],
+  "datasets": [
+   "leads"
+  ],
+  "after": [
+   "search-more-4",
+   "views-all"
+  ],
+  "settings": {
+   "encoders": [
+    "bioclip2",
+    "dinov2-b"
+   ],
+   "amount": 0.001,
+   "part": 0,
+   "parts": 1,
+   "from": "skull-search-more-4"
+  }
+ },
+ "sort-more-5": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "sort.py",
+  "modules": [
+   "skullbench/__init__.py",
+   "skullbench/photos.py",
+   "skullbench/gpu.py",
+   "skullid"
+  ],
+  "datasets": [
+   "leads"
+  ],
+  "after": [
+   "search-more-5",
+   "views-all"
+  ],
+  "settings": {
+   "encoders": [
+    "bioclip2",
+    "dinov2-b"
+   ],
+   "amount": 0.001,
+   "part": 0,
+   "parts": 1,
+   "from": "skull-search-more-5"
+  }
+ },
  "world-grey": {
   "machine": "cpu",
   "hours": 11,
