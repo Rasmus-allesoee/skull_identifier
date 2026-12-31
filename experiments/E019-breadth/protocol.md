@@ -616,3 +616,11 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 
 **Jobs of Kaggle run on this Mac too, 31 December.** `python -m skullbench.cloud here JOBS NAME` runs the unchanged script on copies of its inputs in runs/kaggle. The chip trains the last twelve blocks of the encoder at 12.5 pictures a second and describes 26, where the two cards of Kaggle together train about 27. So the outlines for January, the sorting and the lifting are done here before the graphics hours come back, and all 30 of them are left for training.
 
+**The second third of the other collections passed the look, 31 December, 16:52.** *search-more-0* to *2* gave 16,310 crops, and this Mac sorted them in two minutes a part where Kaggle needs two and a half hours. 4,781 had a chance of more than 0.3. All were looked at on fourteen sheets.
+
+- 3,433 are good, 2,607 skulls of 583 species, 288 of them not in the first third. 752 have a tag, ruler, colour chart or loose jaw beside them and 596 are no skull. Most of the skulls with something beside them are there a second time in a closer crop, only 218 are not.
+- Nearly all belong to names that the tool has already. The list was sorted with the new names first, so the first third brought 607 new ones and this one 27.
+- `museums.py drawers` lets at most 60 pictures of a species teach, and every skull gives one before any gives a second.
+
+**A practice run of the January training on this Mac, planned 31 December, 17:00, before it ran.** *learn-here* is *learn-scans* without the drawers, on the public weights, with the same steps and pictures. It takes about ten hours at night, where the two cards of Kaggle take four and a half. It cannot decide anything by itself. It shows a day earlier whether one encoder for colour and grey comes near the pair, and it is the spare second voice that rule 3 of January asks for. Whatever it says, the two runs on Kaggle start as planned.
+

@@ -348,14 +348,17 @@ def main(settings):
     from torch.utils.data import DataLoader
 
     rank, cards = int(os.environ["LOCAL_RANK"]), int(os.environ["WORLD_SIZE"])
-    fast = (
-        torch.cuda.is_available()
-    )  # without a card only a rehearsal with a toy encoder makes sense
+    fast = torch.cuda.is_available()
+    # An Apple chip trains alone, at about half the speed of two T4. A processor is only good for a rehearsal with a toy.
+    apple = not fast and torch.backends.mps.is_available() and settings["encoder"] != "toy"
     if fast:
         torch.cuda.set_device(rank)
-    here = torch.device("cuda", rank) if fast else torch.device("cpu")
-    half = lambda: torch.autocast(here.type, torch.float16 if fast else torch.bfloat16, fast)  # noqa: E731
-    dist.init_process_group("nccl" if fast else "gloo")
+    here = torch.device("cuda", rank) if fast else torch.device("mps" if apple else "cpu")
+    half = lambda: torch.autocast(  # noqa: E731
+        here.type, torch.float16 if fast else torch.bfloat16, fast or apple
+    )
+    if not apple:
+        dist.init_process_group("nccl" if fast else "gloo")
     start, out = time.time(), Path(settings["out"])
     say = lambda *a: rank == 0 and print(round(time.time() - start), "s", *a, flush=True)  # noqa: E731
 
@@ -372,16 +375,18 @@ def main(settings):
         model, settings["blocks"], settings["rate"], settings["decay"], settings["heads"]
     )
     best = torch.optim.AdamW(parts, betas=(0.9, 0.98))
-    many = torch.nn.parallel.DistributedDataParallel(
-        model, device_ids=[rank] if fast else None, gradient_as_bucket_view=True
-    )
+    many = model
+    if not apple:
+        many = torch.nn.parallel.DistributedDataParallel(
+            model, device_ids=[rank] if fast else None, gradient_as_bucket_view=True
+        )
     scaler = torch.cuda.amp.GradScaler(init_scale=2.0**12, enabled=fast)
     prior = ready.shares and [
         torch.tensor(s, dtype=torch.float32, device=here) for s in ready.shares
     ]
     draws = drawn(ready, settings, rank + 1 + 100 * settings.get("seed", 0))
     data = DataLoader(
-        draws, settings["batch"], num_workers=max((os.cpu_count() or 2) // cards, 1), pin_memory=True,
+        draws, settings["batch"], num_workers=6 if apple else max((os.cpu_count() or 2) // cards, 1), pin_memory=fast,
         sampler=iter_forever(), persistent_workers=True, prefetch_factor=4,
     )  # fmt: skip
     steps, warm = settings["steps"], max(settings["steps"] // 20, 1)
@@ -448,17 +453,20 @@ def main(settings):
                 round(seen[1] / settings["say"], 3), "images/s", round(speed))  # fmt: skip
             seen = [0.0, 0.0]
         late = torch.tensor(float(time.time() - start > settings["seconds"]), device=here)
-        dist.broadcast(late, 0)
+        if not apple:
+            dist.broadcast(late, 0)
         if done % settings["check"] == 0 or done == steps or late:
             if rank == 0:
                 history.append(dict(step=done, **progress()))
                 say("CHECK", json.dumps({k: round(v, 4) for k, v in history[-1].items()}))
                 save()
-            dist.barrier()
+            if not apple:
+                dist.barrier()
             if done == steps or late:
                 break
     say("finished", round(torch.cuda.max_memory_allocated() / 1e9, 1) if fast else 0, "GB")
-    dist.destroy_process_group()
+    if not apple:
+        dist.destroy_process_group()
 
 
 def iter_forever():

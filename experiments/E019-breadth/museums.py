@@ -5,6 +5,7 @@ museums.py gbif         lists the photographs of every mammal in the other museu
 museums.py table        writes the small pictures of the second list for kaggle/web.py of E018, which obeys every server's rules and waiting times
 museums.py types        writes the skulls of the Smithsonian's type specimens for the same job, with the species of today
 museums.py skulls       writes which crops of those are skulls and which side they show, after every crop was looked at
+museums.py drawers      chooses which looked-at pictures of the second list teach, at most 60 of a species with its skulls in turn
 museums.py names        what the tool calls the animals of the second list, results/E019/museum-names.csv
 Writes runs/E019/museums/NAME.jsonl, one row a specimen. Only metadata, one file at a time, nothing kept on disk but the rows.
 The pictures lie beside the register in the same store, https://registry.opendata.aws/smithsonian-open-access, and are free of copyright. Its web server
@@ -176,6 +177,44 @@ def skulls():
     print(len(rows), "pictures of", len({r["record"] for r in rows}), "skulls,", len({r["label"] for r in rows}), "species", Counter(r["side"] for r in rows))
 
 
+def in_turn(rows, most):
+    """At most so many pictures of a species. Every skull gives one before any gives a second, and then a side that is not there yet."""
+    chosen, skulls = [], {}
+    for r in sorted(rows, key=lambda r: r["name"]):
+        skulls.setdefault((r["label"], r["record"]), []).append(r)
+    turns = []
+    for (label, record), some in skulls.items():
+        shown = Counter()
+        for r in some:
+            shown[r["side"]] += 1
+            r["turn"] = shown[r["side"]]
+        some.sort(key=lambda r: r.pop("turn"))
+        turns += [(label, n, record, r) for n, r in enumerate(some)]
+    many = Counter()
+    for label, _, _, r in sorted(turns, key=lambda x: x[:3]):
+        many[label] += 1
+        if many[label] <= most:
+            chosen.append(r)
+    return chosen
+
+
+def drawers(most=60):
+    """The pictures of the other collections that passed the look, for kaggle/lift.py. Fossils and names that no database knows have no label and stay out."""
+    from figshare3d import read
+
+    rows = [
+        {k: r[k] for k in ("name", "label", "record", "side")} for r in read("runs/E019/museum-crops/verdicts.csv") if r["verdict"] == "good" and r["label"]
+    ]
+    some = in_turn(rows, int(most))
+    folder = Path("runs/E019/upload/drawers")
+    folder.mkdir(parents=True, exist_ok=True)
+    with open(folder / "skulls.csv", "w", newline="") as f:
+        w = csv.DictWriter(f, list(some[0]), lineterminator="\n")
+        w.writeheader()
+        w.writerows(some)
+    print(len(some), "of", len(rows), "pictures,", len({r["record"] for r in some}), "skulls,", len({r["label"] for r in some}), "species", Counter(r["side"] for r in some))
+
+
 def types():
     """The database states the number of nearly every type specimen, which settles its species. Titles in GBIF name the side, but only the store has
     names for its files. Numbered files of one animal begin with the three pictures of the skull, so of those only the first three are asked for."""
@@ -228,4 +267,4 @@ def names():
 
 
 if __name__ == "__main__":
-    dict(smithsonian=smithsonian, gbif=gbif, table=table, types=types, skulls=skulls, names=names)[sys.argv[1]]()
+    dict(smithsonian=smithsonian, gbif=gbif, table=table, types=types, skulls=skulls, names=names, drawers=drawers)[sys.argv[1]]()

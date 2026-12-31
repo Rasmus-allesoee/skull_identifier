@@ -443,3 +443,14 @@ def test_threads_give_the_same_batches_in_the_same_order():
     found = list(threaded(pictures, 3, threads=2))
     assert [len(b) for b in found] == [3] * 7 + [2]
     assert (np.concatenate(found)[:, 0, 0] == np.arange(23)).all()
+
+
+def test_a_species_with_many_museum_pictures_gives_every_skull_a_turn(monkeypatch):
+    monkeypatch.syspath_prepend("experiments/E019-breadth")
+    from museums import in_turn
+
+    row = lambda name, record, side: dict(name=name, label="Mus", record=record, side=side)  # noqa: E731
+    many = [row(f"a{i}", "1", "above") for i in range(5)] + [row("a9", "1", "below")]
+    some = in_turn([*many, row("b0", "2", "side"), row("c0", "3", "side")], 4)
+    assert [r["name"] for r in some] == ["a0", "b0", "c0", "a9"]
+    assert set(some[0]) == {"name", "label", "record", "side"}
