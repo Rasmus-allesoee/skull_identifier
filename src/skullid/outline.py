@@ -41,8 +41,8 @@ def bent(input, offset, weight, bias=None, stride=1, padding=0, mask=None):
         (v, v) if isinstance(v, int) else tuple(v) for v in (stride, padding)
     )
     (h, w), (kh, kw), (rows, columns) = input.shape[-2:], weight.shape[-2:], offset.shape[-2:]
-    y0 = (torch.arange(rows) * down - top).view(1, rows, 1)
-    x0 = (torch.arange(columns) * across - left).view(1, 1, columns)
+    y0 = (torch.arange(rows, device=input.device) * down - top).view(1, rows, 1)
+    x0 = (torch.arange(columns, device=input.device) * across - left).view(1, 1, columns)
     out = 0
     for k in range(kh * kw):
         i, j = divmod(k, kw)
@@ -83,7 +83,7 @@ class Outliner:
         from transformers import AutoModelForImageSegmentation
 
         self.device, self.square = torch.device(device), name != "BiRefNet_dynamic"
-        self.kind = torch.float16 if self.device.type == "cuda" else torch.float32
+        self.kind = torch.float32 if self.device.type == "cpu" else torch.float16
         model = AutoModelForImageSegmentation.from_pretrained(
             f"ZhengPeng7/{name}", revision=VERSIONS[name], trust_remote_code=True
         )

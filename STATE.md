@@ -1,4 +1,4 @@
-# State · 30 December 2026
+# State · 31 December 2026
 
 **E018 is done and its pair of models is the default. E019 is running on exp/E019-breadth, and its research audit is done.**
 The goal is reliable identification of unfamiliar skulls in user photographs, ranked species
@@ -31,18 +31,19 @@ suggestions and a calibrated higher-taxon fallback.
   [protocol](experiments/E018-scarce/protocol.md).
 
 - **iNaturalist could not name the owner's skulls.** The owner tried it by hand on 28 December. It suggested fungi, insects and wrong mammals. No counts were kept.
-- **Speed.** Since 30 December the encoders have weights of eight bits, as right as before on 1,830 finds (1,378 against 1,377) and on the owner's skulls. Loading takes 7 seconds on this Mac and the twelve looks 7. The outline is now the slow part, 16 to 28 seconds a pass and two or three passes, so a photograph still takes 45 to 100 seconds and 5.7 GB when the Mac is busy.
+- **Speed.** A photograph takes 5 seconds on the M5 Pro, 45 to 100 on the old Intel Mac. The encoders have weights of eight bits, as right as before on 1,830 finds (1,378 against 1,377). A graphics chip draws the outline at full size in 0.35 seconds. A computer without one draws it at 512 pixels, which costs at most half a point a pass. [Table](results/E019/cuts.csv)
 
 ## Setup and data
 
-- No spend. Kaggle has about 0.3 of 30 GPU hours and 17.6 TPU hours until 2 January 2027 01:00. About 8 GB free on the Mac.
-- `python -m skullid PHOTO [PHOTO...] [--place Denmark] [--length MM] [--rough] [--box L,T,R,B]` names one skull, about two minutes for two photographs with loading. `--place photo` reads the place from a phone picture. The default is
+- No spend. Kaggle has 0.6 of 30 GPU hours and 17.6 TPU hours until 2 January 2027 01:00. 700 GB free on the Mac.
+- `python -m skullid PHOTO [PHOTO...] [--place Denmark] [--length MM] [--rough] [--box L,T,R,B]` names one skull, about ten seconds with loading. `--place photo` reads the place from a phone picture. The default is
   runs/models/world-pair.npz and the table runs/models/places.npz with bioclip25-colour-light.onnx and bioclip25-grey-light.onnx in runs/weights, 640 MB each. `ship.py eyes full` goes back to the encoders of 1.3 GB. `--model runs/models/north-33-tuned.npz` runs E017 in 23 seconds.
-- Run it with .local/torch and PYTHONPATH=src, since the outline needs torch. Use .venv for make check and .local/museum for scoring stored vectors.
+- **The work lives on the new Mac since 31 December,** an M5 Pro with 48 GB. The old one is retired. Four environments, all Python 3.12 from Homebrew: .local/torch runs the tool, the encoders and jobs of Kaggle (requirements-tool.txt), .local/museum scores stored vectors, .venv is for make check, .local/kaggle holds the Kaggle command. Their exact packages are listed in .local/packages. Scratch scripts are kept in .local/scratch.
 - src/skullid/ has the recipe, the command and the pinned encoders. src/skullbench/ has locked sets, scoring (wide.py), museum crops without
   cards (cards.py), new grounds (ground.py), sheets for judging crops (look.py), the owner's test (own.py), words for a table (tell.py) and Kaggle (cloud.py).
 - `.local/cloud18 run|status|log|get|quota` controls the jobs in experiments/E018-scarce/kaggle, `.local/push18 JOB...` starts them in turn and `.local/wait18 JOB N` waits and fetches. Run heavy work there.
-- **Jobs of E019** use `.local/cloud19`, `.local/push19` and `.local/wait19` and lie in experiments/E019-breadth/kaggle. At most five processor jobs run at once. **One helper does the waiting since 30 December, 19:00:** `.local/resume19`, started in the background with its output in `.local/resume19.log`. It starts what Kaggle has not had yet, fetches what is finished and can be stopped and started again at any time, on one Mac only. `.local/resume19 look` tells what is left without doing anything. It replaces more19, fetchcuts19 and museumall19, which must not run beside it. When the app was closed at 19:15, cut-full-0 and 1, whole-512 and search-more-1 and 2 were running, search-more-0 was complete, and whole-768, search-more-3 to 5 and all of sort-more had not started. cut-512, cut-lite and cut-768 are in runs/E019/cuts.
+- **Jobs of E019** lie in experiments/E019-breadth/kaggle. `.local/cloud19 run|status|log|get|quota JOB` controls them on Kaggle, at most five processor jobs at once. `python -m skullbench.cloud here experiments/E019-breadth/kaggle JOB` runs the same job on this Mac. Its inputs are the copies in runs/kaggle that `.local/mirror19 JOB... data:NAME...` fetches once, and its output lands there too. The chip trains at half the speed of Kaggle's two cards and describes 26 pictures a second.
+- **Live on 31 December, 17:10.** On Kaggle search-more-3 to 5, the last third of the museum pictures, done about 02:00. `.local/museums19 3 4 5` fetches and sorts them here. On this Mac outline-january, done about 18:45, and then the practice run learn-here through the night.
 - The private Kaggle datasets hold every crop, outline, empty ground and teaching table. Keep them, storage is free.
 - Cards with confounds: [references](datasets/naturalis-palatal.md) ·
   [panel](datasets/independent-palatal.md) · [confirmation](datasets/confirm-fox-squirrel.md) ·
@@ -54,7 +55,7 @@ suggestions and a calibrated higher-taxon fallback.
 - **Reserve.** world-finds-v2 is locked and unopened, 761 finds of 200 species from 761 people who may never teach. runs/E019/upload/away/away.json names them, and the copy on Kaggle (skull-e19-away) was renewed on 29 December. The shipped pair has learned from many of them, so it is no rival there. Compare it on the development finds. **unseen-names-v1 to v3** are locked too, 188 finds of 119 species that no photograph ever taught, for the test of names that only scans and museums teach. All older sets are spent and may teach. 6,274 likely skulls from the sources reserved for the test of E018 were never judged and may teach once they are.
 - iNaturalist, Observation.org, Artportalen's site, Paris, Berkeley, Chicago, London, MorphoSource and Naturalis's own server refuse automated access. Naturalis photographs come from Wikimedia
   Commons, with the project link as contact address, two at a time.
-- **No Google Cloud.** Ask before using any future credit. The owner has been setting up the new Mac with an M5 Pro since 30 December. Work stays on the old one until they say otherwise, and only one of the two may start jobs. Everything outside Git has to be copied by hand (runs, .local, agent_context, data, ~/.kaggle, ~/.skull), and the Python environments must be built anew there, since they are made for an Intel chip. Scratch scripts are kept in .local/scratch. D017.
+- **No Google Cloud.** Ask before using any future credit. D017.
 
 ## Next prompt
 
@@ -66,17 +67,17 @@ Place, length and careful answers are done and shipped, see the [protocol](exper
 1. The left-out finds have taught the naming step and the pair with 834 mammals is the default. The version before is kept as runs/models/world-pair-e18.npz.
 2. A better eye is settled. DINOv3 as a third voice gains 0.7 points and close windows on teeth nothing, so neither joins. DINOv3-L is the first choice for the small fast model.
 3. 12,178 skulls among 36,165 new photographs are cropped and passed the look, nearly all white-tailed deer, raccoon, opossum and mule deer. They may teach in January and still need outlines.
-4. **Museum pictures of the whole world.** The type skulls are laid, 6,882 pictures of 1,037 species. The first third of 23 other collections passed the look with 3,440 pictures of 633 species. The other two thirds are being searched. Look at them on sheets in the same way, then lift.py on the graphics cards and lay.py on processors. With the scans they reach about 1,480 names that the tool lacks. [Card](datasets/world-teachers.md)
+4. **Museum pictures of the whole world.** The type skulls are laid, 6,882 pictures of 1,037 species. Two thirds of the other collections passed the look with 6,873 pictures of 920 species. When the last third is sorted, lay it out with .local/scratch/judge/sheets.py, judge every picture, add the verdicts with verdict.py, run `museums.py drawers`, and lift and lay them here. [Card](datasets/world-teachers.md)
 5. **3D skulls.** 1,054 scans of 519 species are photographed, looked at and laid, Blair's renderings beside them. Blair's pictures get an arm of their own in the next training in any case. D023.
 6. **New names join as a second layer**, `none@20>few@20` in thin.py. The locked finds of new names are opened once, for the models of January. A layer of the common names alone in front of both, `core20@20>none@20>few@20`, gains 31 northern finds and loses eight others, so it [failed its rule](results/E019/core.csv). January asks once more with the arm *common*. The rule is at the end of the protocol. Once the list is final, `names.py ARM.npz`, `sizes.py` and `pack.py` write names, lengths and places for all of it. That was tried for 2,300 species on 30 December. What is missing is the step in ship.py that puts the second layer into the model file.
-7. **A faster outline.** `cuts.py crops` and `cuts.py whole` apply the rule. The size that holds goes into the settings of the model.
-8. **From 2 January, 01:00:** outline-january and the lifting side by side, then learn-wide and learn-scans, see-january, and the naming steps. Rules and arms in the [protocol](experiments/E019-breadth/protocol.md).
+7. The faster outline is decided and in the tool.
+8. **From 2 January, 01:00:** learn-wide and learn-scans side by side on Kaggle. Their outlines and laid skulls are made on this Mac before that and go up as private datasets, so jobs.json must name them under datasets instead of after. Then see-january and the naming steps. Rules and arms in the [protocol](experiments/E019-breadth/protocol.md).
 
 The owner has accepted the licence of DINOv3, and timm/vit_large_patch16_dinov3.lvd1689m needs no form.
 
 Never let the owner's own models teach, since they show skulls of the private test. They may serve as a further test from all angles.
 
 Then the training of January, from 2 January 01:00. It is written, tested and rehearsed from start to end on Kaggle with a toy encoder, and its rule stands in the [protocol](experiments/E019-breadth/protocol.md). january.py made the table, 31,762 photographs of 809 names with at most 500 finds of any name outside the north, with 438 records of AnimalClue set aside for the published comparison.
-First outline-january, and look at its outlined.jpg. Then learn-wide and learn-scans, about 4.5 GPU hours each, and see-january, a quarter of an hour. name-wide, name-scans, rival-grey and rival-free-a name them on processors, and thin.py scores them, for example `thin.py FOLDER one:learn-scans.grey+learn-scans.colour`. **Speed.** Weights of eight bits make an encoder six times as fast on the Mac, 0.45 seconds a picture. light-grey and then light-free-a test on processors whether that costs names, by the rule in the protocol. If they pass, a small model taught by the winner is hardly needed. The 6,274 unjudged likely skulls are mostly fox, dog and roe deer and can wait.
+First outline-january, and look at its outlined.jpg. Then learn-wide and learn-scans, about 4.5 GPU hours each on Kaggle, and see-january, a quarter of an hour. name-wide, name-scans, rival-grey and rival-free-a name them on processors, and thin.py scores them, for example `thin.py FOLDER one:learn-scans.grey+learn-scans.colour`. **Speed.** Weights of eight bits make an encoder six times as fast on the Mac, 0.45 seconds a picture. light-grey and then light-free-a test on processors whether that costs names, by the rule in the protocol. If they pass, a small model taught by the winner is hardly needed. The 6,274 unjudged likely skulls are mostly fox, dog and roe deer and can wait.
 
 Freeze one setting, open world-finds-v2 once and report every species and view, old and new names apart, two photographs, strangers and my own skulls against E018 and against a general AI that names them blind, with and without place and length.
