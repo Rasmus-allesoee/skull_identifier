@@ -271,10 +271,12 @@ class Identifier:
         weights = (
             weights if isinstance(weights, (list, tuple)) else [weights] * len(self.members)
         )
-        self.encoders = [
-            Encoder(how["encoder"], w or weights_of(how), threads)
-            for how, w in zip(self.members, weights, strict=True)
-        ]
+        self.encoders, held = [], {}
+        for how, w in zip(self.members, weights, strict=True):
+            path = Path(w or weights_of(how))
+            if path not in held:  # two members may look in their own way through one encoder
+                held[path] = Encoder(how["encoder"], path, threads)
+            self.encoders.append(held[path])
         self.masker, self.cutters = None, {}
 
     def places(self, im):
