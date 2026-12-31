@@ -125,6 +125,10 @@ def here(folder, name, settings, copies=COPIES, python=PYTHON):
     text = script(folder, name, settings)
     for theirs, ours in (("/kaggle/", f"{place}/"), ("/tmp/photos", f"{place}/photos")):
         text = text.replace(theirs, ours)
+    if (
+        sys.platform == "darwin"
+    ):  # helpers begin where the script stands, as on Linux, and not with the whole script again
+        text = 'import multiprocessing\nmultiprocessing.set_start_method("fork")\n' + text
     (place / "job.py").write_text(text)
     python = Path(python).absolute()
     ours = dict(PATH=f"{python.parent}:{os.environ['PATH']}", PYTHONUNBUFFERED="1")

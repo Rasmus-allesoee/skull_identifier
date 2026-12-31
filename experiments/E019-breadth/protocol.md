@@ -622,7 +622,10 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 - Nearly all belong to names that the tool has already. The list was sorted with the new names first, so the first third brought 607 new ones and this one 27.
 - `museums.py drawers` lets at most 60 pictures of a species teach, and every skull gives one before any gives a second.
 
-**A practice run of the January training on this Mac, planned 31 December, 16:53, before it ran.** *learn-here* is *learn-scans* without the drawers, on the public weights, with the same steps and pictures. It takes about ten hours at night, where the two cards of Kaggle take four and a half. It cannot decide anything by itself. It shows a day earlier whether one encoder for colour and grey comes near the pair, and it is the spare second voice that rule 3 of January asks for. Whatever it says, the two runs on Kaggle start as planned.
+**January begins on this Mac tonight, decided 31 December, 17:30, before any of its runs exists.** The chip trains 16 pictures a second, so *learn-scans* takes some nine hours here and two more to describe. *learn-wide* follows on 1 January. Both can be judged before the graphics hours of Kaggle come back, and all 30 of them are left for the winner and for what the first two teach.
+
+- Recipe, steps, pictures and rules stay as written. The only change is the drawers. They are the first two thirds of the other collections, 5,364 pictures of 920 names, since the last third is still being searched. The second third brought 27 new names after the 607 of the first, so the last one will hardly bring more. It joins the final training. Both runs learn from the same drawers, and the rule of January leaves them out of the naming step anyway.
+- Two differences from Kaggle have to be named. The chip counts in bfloat16 where the T4 counts in float16, and one device sees whole batches of 64 where two cards see 32 each. Both runs share them.
 
 **The encoders run on the graphics chip too, 31 December, 17:25. A photograph takes 1.4 to 1.9 seconds.** The first one takes 1.5 seconds more, and loading two. Twelve looks take 0.5 seconds instead of three, measured while the chip was cutting out skulls for January as well.
 
