@@ -26,6 +26,7 @@ import numpy as np
 from PIL import Image, ImageOps
 
 from skullid import worlds
+from skullid.chip import ChipEncoder, files
 from skullid.crop import Masker, around, closeups, overlap, propose
 from skullid.encoders import SPECS, Encoder
 from skullid.evidence import (
@@ -39,6 +40,7 @@ from skullid.evidence import (
     together,
 )
 from skullid.looks import Look, outline, usable
+from skullid.outline import quickest
 from skullid.species import common, family, world
 
 MODEL = Path("runs/models/world-pair.npz")
@@ -260,12 +262,13 @@ def looked(encode, settings, crop, alpha=None):
 class Identifier:
     """Load once, then name as many skulls as needed."""
 
-    device = None
-
     def __init__(self, model=MODEL, weights=None, threads=None, device=None):
-        """device is where the outline is drawn, by default the quickest this computer has."""
+        """device is where the outline is drawn and the encoders run, by default the quickest this computer has.
+
+        The encoders need their files for a graphics chip there, see chip.py. Without them, or with weights named, they stay on the processor.
+        """
         threads = threads or (3 if (os.cpu_count() or 1) <= 8 else 10)
-        self.device = device
+        self.device = device or quickest()
         self.fitted, self.settings = load(model)
         self.members = self.settings.get("members", [self.settings])
         weights = (
@@ -274,6 +277,13 @@ class Identifier:
         self.encoders, held = [], {}
         for how, w in zip(self.members, weights, strict=True):
             path = Path(w or weights_of(how))
+            if (
+                self.device != "cpu"
+                and path == weights_of(how)
+                and files(how["encoder"], WEIGHTS)
+            ):
+                self.encoders.append(ChipEncoder(how["encoder"], WEIGHTS, self.device))
+                continue
             if path not in held:  # two members may look in their own way through one encoder
                 held[path] = Encoder(how["encoder"], path, threads)
             self.encoders.append(held[path])
@@ -306,9 +316,8 @@ class Identifier:
         A graphics chip draws it at full size in less than a second. For a processor the model file may name another
         outline model and size, one for whole photographs and one for crops of the skull.
         """
-        from skullid.outline import LONG, Outliner, quickest
+        from skullid.outline import LONG, Outliner
 
-        self.device = self.device or quickest()
         some = self.settings.get("outlines", {}).get("whole" if whole else "skull")
         if some is None or self.device != "cpu":
             some = self.members[0]["cutter"], LONG

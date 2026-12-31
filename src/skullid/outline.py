@@ -15,8 +15,10 @@ LONG = 1024  # pixels on the long side, which is what the models were trained at
 
 def quickest():
     """The graphics chip of an Nvidia card or of an Apple computer, or else the processor."""
-    import torch
-
+    try:
+        import torch
+    except ImportError:  # models without an outline need no torch
+        return "cpu"
     if torch.cuda.is_available():
         return "cuda"
     return "mps" if torch.backends.mps.is_available() else "cpu"

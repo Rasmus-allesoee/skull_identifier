@@ -31,7 +31,7 @@ suggestions and a calibrated higher-taxon fallback.
   [protocol](experiments/E018-scarce/protocol.md).
 
 - **iNaturalist could not name the owner's skulls.** The owner tried it by hand on 28 December. It suggested fungi, insects and wrong mammals. No counts were kept.
-- **Speed.** A photograph takes 5 seconds on the M5 Pro, 45 to 100 on the old Intel Mac. The encoders have weights of eight bits, as right as before on 1,830 finds (1,378 against 1,377). A graphics chip draws the outline at full size in 0.35 seconds. A computer without one draws it at 512 pixels, which costs at most half a point a pass. [Table](results/E019/cuts.csv)
+- **Speed.** A photograph takes 1.4 to 1.9 seconds on the M5 Pro, 45 to 100 on the old Intel Mac. A graphics chip runs the full encoders (src/skullid/chip.py) and draws the outline at full size. A computer without one uses encoders of eight bits, as right as the full ones on 1,830 finds, and draws outlines at 512 pixels, which costs at most half a point a pass. [Table](results/E019/cuts.csv)
 
 ## Setup and data
 
@@ -42,7 +42,7 @@ suggestions and a calibrated higher-taxon fallback.
 - src/skullid/ has the recipe, the command and the pinned encoders. src/skullbench/ has locked sets, scoring (wide.py), museum crops without
   cards (cards.py), new grounds (ground.py), sheets for judging crops (look.py), the owner's test (own.py), words for a table (tell.py) and Kaggle (cloud.py).
 - `.local/cloud18 run|status|log|get|quota` controls the jobs in experiments/E018-scarce/kaggle, `.local/push18 JOB...` starts them in turn and `.local/wait18 JOB N` waits and fetches. Run heavy work there.
-- **Jobs of E019** lie in experiments/E019-breadth/kaggle. `.local/cloud19 run|status|log|get|quota JOB` controls them on Kaggle, at most five processor jobs at once. `python -m skullbench.cloud here experiments/E019-breadth/kaggle JOB` runs the same job on this Mac. Its inputs are the copies in runs/kaggle that `.local/mirror19 JOB... data:NAME...` fetches once, and its output lands there too. The chip trains at half the speed of Kaggle's two cards and describes 26 pictures a second.
+- **Jobs of E019** lie in experiments/E019-breadth/kaggle. `.local/cloud19 run|status|log|get|quota JOB` controls them on Kaggle, at most five processor jobs at once. `python -m skullbench.cloud here experiments/E019-breadth/kaggle JOB` runs the same job on this Mac. Its inputs are the copies in runs/kaggle that `.local/mirror19 JOB... data:NAME...` fetches once, and its output lands there too. The chip trains 16 pictures a second, Kaggle's two cards 27, and describes 40.
 - **Live on 31 December, 17:10.** On Kaggle search-more-3 to 5, the last third of the museum pictures, done about 02:00. `.local/museums19 3 4 5` fetches and sorts them here. On this Mac outline-january, done about 18:45, and then the practice run learn-here through the night.
 - The private Kaggle datasets hold every crop, outline, empty ground and teaching table. Keep them, storage is free.
 - Cards with confounds: [references](datasets/naturalis-palatal.md) ·

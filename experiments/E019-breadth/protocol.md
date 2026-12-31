@@ -612,7 +612,7 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 - All three hold the rule. So does dynamic at 512 pixels for the pass that looks for the skull in the whole photograph, 0.3 points fewer among all names and 0.2 among the northern ones. *whole-768* could no longer change anything and was stopped.
 - **Dynamic at 512 pixels draws both outlines on a computer without a graphics chip.** Lite is the fastest for the skull alone, 2.8 seconds against 4.1 on the old Mac. But the tool would have to load a second model for it, which costs more than it saves on a photograph, and it misses the skull five times as often. Each pass was judged on its own, so together they may cost up to 0.7 points.
 - **A graphics chip draws the full outline in 0.65 seconds, so there nothing is made smaller.** On ten of the owner's cut-outs it is the outline of the old Mac to the last digit shown, 1.000.
-- **A photograph takes 5 seconds on the M5 Pro,** 45 to 100 on the old Mac. With the processor alone and the small outlines it is 5 seconds as well. The first photograph takes 3 seconds more. The 60 private photographs keep their first name, all without a place and 59 with Denmark, and both light encoders are as near to the full ones as on the old Mac (0.995). Apple's CoreML crashes on the full encoder and is out.
+- **A photograph took 5 seconds on the M5 Pro that afternoon,** 45 to 100 on the old Mac, and takes less than two since the evening, see below. With the processor alone and the small outlines it is 5 seconds as well. The first photograph takes 3 seconds more. The 60 private photographs keep their first name, all without a place and 59 with Denmark, and both light encoders are as near to the full ones as on the old Mac (0.995). Apple's CoreML crashes on the full encoder and is out.
 
 **Jobs of Kaggle run on this Mac too, 31 December.** `python -m skullbench.cloud here JOBS NAME` runs the unchanged script on copies of its inputs in runs/kaggle. The chip trains the last twelve blocks of the encoder at 12.5 pictures a second and describes 26, where the two cards of Kaggle together train about 27. So the outlines for January, the sorting and the lifting are done here before the graphics hours come back, and all 30 of them are left for training.
 
@@ -623,4 +623,11 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 - `museums.py drawers` lets at most 60 pictures of a species teach, and every skull gives one before any gives a second.
 
 **A practice run of the January training on this Mac, planned 31 December, 16:53, before it ran.** *learn-here* is *learn-scans* without the drawers, on the public weights, with the same steps and pictures. It takes about ten hours at night, where the two cards of Kaggle take four and a half. It cannot decide anything by itself. It shows a day earlier whether one encoder for colour and grey comes near the pair, and it is the spare second voice that rule 3 of January asks for. Whatever it says, the two runs on Kaggle start as planned.
+
+**The encoders run on the graphics chip too, 31 December, 17:25. A photograph takes 1.4 to 1.9 seconds.** The first one takes 1.5 seconds more, and loading two. Twelve looks take 0.5 seconds instead of three, measured while the chip was cutting out skulls for January as well.
+
+- chip.py counts with the full weights in half precision. The first 20 of the 32 blocks were never trained and are the same in both encoders, so they are stored once, 0.8 GB and twice 0.5. `chips.py write` makes the files from the public encoder and the stored trainings.
+- On the 60 private photographs both encoders see what the full ones saw on the old Mac (1.0000), and every first name is the same with and without a place. The layers were learned from the full encoders, so nothing has to be tested again.
+- A computer without a graphics chip keeps the encoders of eight bits.
+- Apple's own library MLX trains and describes no faster than PyTorch on this chip, 16 pictures a second, and is not used.
 

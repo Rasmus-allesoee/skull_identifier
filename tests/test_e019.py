@@ -454,3 +454,30 @@ def test_a_species_with_many_museum_pictures_gives_every_skull_a_turn(monkeypatc
     some = in_turn([*many, row("b0", "2", "side"), row("c0", "3", "side")], 4)
     assert [r["name"] for r in some] == ["a0", "b0", "c0", "a9"]
     assert set(some[0]) == {"name", "label", "record", "side"}
+
+
+def test_an_encoder_runs_on_a_chip_only_when_both_of_its_files_are_there(tmp_path):
+    from skullid.chip import files
+    from skullid.encoders import SPECS
+
+    trunk, top = (file for file, _ in SPECS["bioclip25-grey-light"].chip)
+    assert SPECS["bioclip25-grey"].chip == SPECS["bioclip25-grey-light"].chip
+    assert SPECS["bioclip25-colour"].chip[0] == SPECS["bioclip25-grey"].chip[0]
+    (tmp_path / f"{trunk}.safetensors").touch()
+    assert files("bioclip25-grey-light", tmp_path) is None
+    (tmp_path / f"{top}.safetensors").touch()
+    assert [p.stem for p in files("bioclip25-grey-light", tmp_path)] == [trunk, top]
+    assert files("bioclip2", tmp_path) is None
+
+
+def test_the_image_half_of_a_clip_is_counted_as_its_authors_do():
+    torch = pytest.importorskip("torch")
+    open_clip = pytest.importorskip("open_clip")
+    from skullid.chip import sight
+
+    torch.manual_seed(0)
+    cfg = dict(image_size=28, patch_size=14, width=64, layers=2, heads=2, mlp_ratio=4.0)
+    model = open_clip.transformer.VisionTransformer(output_dim=16, **cfg).eval()
+    x = torch.randn(3, 3, 28, 28)
+    with torch.no_grad():
+        assert torch.allclose(sight(model.state_dict(), x, heads=2), model(x), atol=1e-5)

@@ -109,8 +109,10 @@ if SETTINGS.get("tuned"):  # only described
 else:
     settings = SETTINGS | dict(table=str(work / "teach.csv"), images=images, outlines=str(work), out=str(work), batch=SETTINGS["batch"] // max(cards, 1))
     (work / "settings.json").write_text(json.dumps(settings))
-    command = [*(["torchrun", f"--nproc_per_node={cards}"] if cards else ["torchrun", "--nproc_per_node=1"]), "-m", "skullbench.tune", str(work / "settings.json")]
+    command = [*(["torchrun", f"--nproc_per_node={cards}"] if cards else [sys.executable]), "-m", "skullbench.tune", str(work / "settings.json")]
     here = os.environ | dict(PYTHONPATH=str(work / "code"), OMP_NUM_THREADS="1")
+    if not cards:  # torchrun waits for ever for its own name on a Mac
+        here |= dict(LOCAL_RANK="0", RANK="0", WORLD_SIZE="1", MASTER_ADDR="127.0.0.1", MASTER_PORT="29511", GLOO_SOCKET_IFNAME="lo0" if sys.platform == "darwin" else "lo")
     with subprocess.Popen(command, env=here, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True) as run:
         for line in run.stdout:
             print(line[:600], end="", flush=True)

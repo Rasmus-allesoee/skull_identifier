@@ -22,7 +22,21 @@ class Spec:
     stats: tuple
     tokens: bool  # True when the model returns all tokens and the first is the summary
     light: bool = False  # weights of eight bits, which many processors count with in hardware
+    chip: tuple = ()  # (file, sha) of the same encoder for a graphics chip, see chip.py
 
+
+TRUNK = "bioclip25-trunk", "e37b993afc020676ad626b6ea9621c75a21ded72cb40b681db3b981e293ae1bf"
+COLOUR = (
+    TRUNK,
+    (
+        "bioclip25-colour-top",
+        "9853215dd66924e84079676ef01e07bd468e9170e65bbd718e160790c14f199b",
+    ),
+)
+GREY = (
+    TRUNK,
+    ("bioclip25-grey-top", "ef98db36ad27a81d98b53343b70fe80c4dfc19bf29057e76fe947aac8266f300"),
+)
 
 SPECS = {
     "dinov2-s": Spec(
@@ -43,10 +57,18 @@ SPECS = {
     ),
     # The two that answer together since E018. Both learned to look past the ground, the second without colour.
     "bioclip25-colour": Spec(
-        "2f6c09d61a263e2430e5c00f75a1ecabf4321df4b789a6725a13c20414df4f56", 1024, CLIP, False
+        "2f6c09d61a263e2430e5c00f75a1ecabf4321df4b789a6725a13c20414df4f56",
+        1024,
+        CLIP,
+        False,
+        chip=COLOUR,
     ),
     "bioclip25-grey": Spec(
-        "596243c934ab9c74335a3c334d67ead7fd596e0dbd885ec79099e7d009324ac6", 1024, CLIP, False
+        "596243c934ab9c74335a3c334d67ead7fd596e0dbd885ec79099e7d009324ac6",
+        1024,
+        CLIP,
+        False,
+        chip=GREY,
     ),
     # The same two with weights of eight bits, one scale for each column. As right in E019 and several times faster.
     "bioclip25-colour-light": Spec(
@@ -55,6 +77,7 @@ SPECS = {
         CLIP,
         False,
         True,
+        COLOUR,
     ),
     "bioclip25-grey-light": Spec(
         "e5d84680a9ee18b7fd80fc7c13f378b4d23b085b28be6567b5d3295a2d740606",
@@ -62,6 +85,7 @@ SPECS = {
         CLIP,
         False,
         True,
+        GREY,
     ),
 }
 
@@ -76,6 +100,16 @@ def tensor(im, stats=IMAGENET):
     pixels -= np.array(stats[0], dtype=np.float32)
     pixels /= np.array(stats[1], dtype=np.float32)
     return np.ascontiguousarray(pixels.transpose(2, 0, 1)[None])
+
+
+def checked(out, spec):
+    """The one vector that says what the picture shows, as a list."""
+    import numpy as np
+
+    shape = (1, 257, spec.size) if spec.tokens else (1, spec.size)
+    if out.shape != shape or not np.isfinite(out).all():
+        raise ValueError("Invalid image features")
+    return (out[0, 0] if spec.tokens else out[0]).tolist()
 
 
 class Encoder:
@@ -105,10 +139,7 @@ class Encoder:
         self.input = self.session.get_inputs()[0].name
 
     def __call__(self, im):
-        import numpy as np
 
-        out = self.session.run(None, {self.input: tensor(im, self.spec.stats)})[0]
-        shape = (1, 257, self.spec.size) if self.spec.tokens else (1, self.spec.size)
-        if out.shape != shape or not np.isfinite(out).all():
-            raise ValueError("Invalid image features")
-        return (out[0, 0] if self.spec.tokens else out[0]).tolist()
+        return checked(
+            self.session.run(None, {self.input: tensor(im, self.spec.stats)})[0], self.spec
+        )
