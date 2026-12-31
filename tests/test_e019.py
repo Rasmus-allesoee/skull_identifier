@@ -495,3 +495,16 @@ def test_training_on_a_laptop_rests_before_the_battery_is_empty():
     assert len(waited) == 2 and len(said) == 2
     rest(lambda *a: said.append(a), ask=lambda: 30)
     assert len(said) == 2
+
+
+def test_an_archive_is_read_under_the_name_that_kaggle_leaves_alone(tmp_path):
+    from skullbench.photos import Shards, index, nearby, read
+
+    shards = Shards(tmp_path / "in" / "outline")
+    (tmp_path / "in").mkdir(exist_ok=True)
+    shards.add("outline/a.png", b"skull")
+    shards.close()
+    path = next((tmp_path / "in").glob("*.tar"))
+    path.rename(path.with_suffix(".pack"))
+    where = index(nearby(tmp_path / "in", tmp_path / "out"))
+    assert read(where["outline/a.png"]) == b"skull"

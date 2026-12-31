@@ -642,4 +642,5 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 - *see-january* used nine minutes of last week's graphics hours. *rival-grey* and *rival-free-a* name on Kaggle's processors since 18:10.
 - **learn-wide goes to Kaggle on 2 January, 01:00.** The owner wants the heavy training there and the Mac free by day. Its outlines and drawers lie there as the private datasets skull-outline-january and skull-lay-drawers.
 - The charger gives 57 watts and the work takes 63, so the training rests when the battery falls below 30 percent.
+- **A trap found before it cost anything.** Kaggle unpacks every .tar of a dataset, and our code finds loose photographs but not loose outlines. *learn-wide* would have trained with a third of its skulls stuck to their own ground, without an error. The archives go up as .pack now, which Kaggle leaves alone and photos.py reads. *learn-check* rehearses learn-wide with a toy encoder on a free processor before the graphics hours start, and its first lines must count as many outlines as here.
 

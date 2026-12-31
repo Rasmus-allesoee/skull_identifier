@@ -133,10 +133,14 @@ class Shards:
             self.tar = None
 
 
+# Kaggle unpacks every .tar of a dataset, and loose outlines are not found again. The same archive called .pack is left alone.
+PACKED = (".tar", ".pack")
+
+
 def index(root):
     """{file name: (path, offset, size)} for photographs in archives or unpacked below root."""
     found = {}
-    for path in sorted(Path(root).rglob("*.tar")):
+    for path in sorted(p for p in Path(root).rglob("*") if p.suffix in PACKED):
         with tarfile.open(path) as tar:
             found |= {m.name: (str(path), m.offset_data, m.size) for m in tar if m.isfile()}
     for path in Path(root).rglob("*.jpg"):
@@ -159,7 +163,7 @@ def nearby(root, place, threads=24):
     import shutil
 
     place = Path(place)
-    paths = [p for p in Path(root).rglob("*") if p.suffix in (".tar", ".jpg")]
+    paths = [p for p in Path(root).rglob("*") if p.suffix in (*PACKED, ".jpg")]
 
     def copy(path):
         target = place / path.relative_to(root)
