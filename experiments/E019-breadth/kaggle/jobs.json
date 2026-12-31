@@ -7224,7 +7224,7 @@
  },
  "see-january": {
   "machine": "gpu",
-  "hours": 0.7,
+  "hours": 0.5,
   "script": "more.py",
   "modules": [
    "skullbench",

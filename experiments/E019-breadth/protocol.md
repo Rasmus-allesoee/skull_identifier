@@ -634,3 +634,12 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 - A computer without a graphics chip keeps the encoders of eight bits.
 - Apple's own library MLX trains and describes no faster than PyTorch on this chip, 16 pictures a second, and is not used.
 
+**The last teachers are ready and the first run of January has begun, 31 December, 18:12.** Everything below was made on this Mac.
+
+- *outline-january* cut out 15,462 photographs in 68 minutes. Of 13,542 crops 12,417 are believed, and all 1,920 studio pictures. 192 random ones were looked at. The skulls are clean, and the 19 that show a hand, a tape, two skulls or nothing are among those not believed.
+- *lift-drawers* and *lay-drawers* put 5,362 pictures of 920 species on natural ground. 96 of 96 look right. A dolphin and a mink in pieces are left out.
+- *learn-scans* learns from 69,405 pictures of 2,305 names, 25,393 of them finds. It trains 24 pictures a second here, nearly what the two cards of Kaggle do together, so it ends about midnight and describes until about three.
+- *see-january* used nine minutes of last week's graphics hours. *rival-grey* and *rival-free-a* name on Kaggle's processors since 18:10.
+- **learn-wide goes to Kaggle on 2 January, 01:00.** The owner wants the heavy training there and the Mac free by day. Its outlines and drawers lie there as the private datasets skull-outline-january and skull-lay-drawers.
+- The charger gives 57 watts and the work takes 63, so the training rests when the battery falls below 30 percent.
+
