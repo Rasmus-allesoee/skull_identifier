@@ -481,3 +481,17 @@ def test_the_image_half_of_a_clip_is_counted_as_its_authors_do():
     x = torch.randn(3, 3, 28, 28)
     with torch.no_grad():
         assert torch.allclose(sight(model.state_dict(), x, heads=2), model(x), atol=1e-5)
+
+
+def test_training_on_a_laptop_rests_before_the_battery_is_empty():
+    from skullbench.tune import charge, rest
+
+    assert (
+        charge(" -InternalBattery-0 (id=1)\t88%; charging; (no estimate) present: true") == 88
+    )
+    assert charge("Now drawing from 'AC Power'") is None
+    said, waited, left = [], [], iter([29, 29, 45, 61])
+    rest(lambda *a: said.append(a), ask=lambda: next(left), wait=waited.append)
+    assert len(waited) == 2 and len(said) == 2
+    rest(lambda *a: said.append(a), ask=lambda: 30)
+    assert len(said) == 2

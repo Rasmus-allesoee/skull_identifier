@@ -12,6 +12,7 @@ import io
 import json
 import math
 import os
+import re
 import sys
 import time
 from pathlib import Path
@@ -337,6 +338,30 @@ def drawn(ready, settings, seed):
     )  # fmt: skip
 
 
+def charge(said):
+    """Percent left in the battery, from what `pmset -g batt` says. None for a computer without one."""
+    found = re.search(r"(\d+)%", said)
+    return int(found[1]) if found else None
+
+
+def rest(say, least=30, enough=60, ask=None, wait=time.sleep):
+    """Pause while a laptop runs low. A weak charger gives less than training takes, and an empty battery would lose the run."""
+    import subprocess
+
+    ask = ask or (
+        lambda: charge(
+            subprocess.run(["pmset", "-g", "batt"], capture_output=True, text=True).stdout
+        )
+    )
+    left = ask()
+    if left is None or left >= least:
+        return
+    say("resting, the battery is at", left, "percent")
+    while (ask() or 100) < enough:
+        wait(120)
+    say("going on")
+
+
 def pace(step, steps, warm):
     """Share of the top learning rate. Rises over the first steps, then falls like half a cosine."""
     return min((step + 1) / warm, 1) * 0.5 * (1 + math.cos(math.pi * min(step / steps, 1)))
@@ -428,6 +453,8 @@ def main(settings):
 
     model.train()
     for step, (x, y) in enumerate(data):
+        if apple and step % 25 == 0:
+            rest(say)
         slow = pace(step, steps, warm)
         for g in best.param_groups:
             g["lr"] = g["top"] * slow
