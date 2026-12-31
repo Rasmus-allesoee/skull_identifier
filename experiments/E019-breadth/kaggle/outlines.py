@@ -22,7 +22,7 @@ from PIL import Image, ImageDraw  # noqa: E402
 
 from skullbench import ground  # noqa: E402
 from skullbench.photos import Shards, index, nearby, read  # noqa: E402
-from skullid.outline import Outliner  # noqa: E402
+from skullid.outline import Outliner, quickest  # noqa: E402
 
 SETTINGS = json.loads(os.environ["JOB"])
 start, work = time.time(), Path("/kaggle/working")
@@ -80,7 +80,7 @@ def one(model, job, im):
     return kind, row, [(stem + ".jpg", packed(im, "JPEG")), (stem + ".png", packed(alpha, "PNG"))]
 
 
-models = [Outliner("BiRefNet_dynamic", f"cuda:{i}" if cards else "cpu") for i in range(max(cards, 1))]
+models = [Outliner("BiRefNet_dynamic", f"cuda:{i}" if cards else quickest()) for i in range(max(cards, 1))]
 
 
 def part(i):

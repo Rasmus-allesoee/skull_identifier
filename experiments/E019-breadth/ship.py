@@ -4,6 +4,7 @@ ship.py pack [FOLDER ARM LIMITS LEAST MARGIN]   writes runs/models/world-pair.np
                                    naming step of an arm of kaggle/refit.py instead of that of E018 when one is given
 ship.py lengths    puts the lengths of sizes.py into the shipped file and changes nothing else
 ship.py eyes light|full   ties the shipped file to the encoders with weights of eight bits, or back to those in half precision. Nothing else changes, see eight.py
+ship.py outlines   lets a computer without a graphics chip draw its outlines at the size that cuts.py allowed. Nothing else changes
 ship.py check      names the development finds with the shipped code and tables, to see that they do what the experiment did
 Run with PYTHONPATH=src .local/museum/bin/python
 """
@@ -28,6 +29,7 @@ LIMITS = (0.603, 0.911, 0.58)  # set by careful.py on the first half of the find
 FEW = 60
 
 SECOND = 0.65  # overlap of two boxes below which both places are looked at, see boxes.py
+OUTLINES = {k: ["BiRefNet_dynamic", 512] for k in ("whole", "skull")}  # on a computer without a graphics chip, see cuts.py
 
 def sized(species, today):
     """Typical length of every species and how much it varies, as the file holds them."""
@@ -62,6 +64,15 @@ def eyes(which):
     print([how["encoder"] for how in load(NEW)[1]["members"]])
 
 
+def outlines():
+    with np.load(NEW, allow_pickle=False) as z:
+        held = {k: z[k] for k in z}
+    settings = json.loads(str(held.pop("settings")))
+    settings["outlines"] = OUTLINES
+    np.savez_compressed(NEW, settings=json.dumps(settings, sort_keys=True), **held)
+    print(load(NEW)[1]["outlines"])
+
+
 def pack(folder=None, arm=None, limits=None, least=FEW, margin=None):
     today = {k: v[0] for k, v in world().items()}
     if folder:
@@ -80,7 +91,7 @@ def pack(folder=None, arm=None, limits=None, least=FEW, margin=None):
     )
     with np.load(OLD, allow_pickle=False) as z:
         held = {k: z[k] for k in z}
-    settings = json.loads(str(held.pop("settings"))) | dict(world=more, second_box=SECOND)
+    settings = json.loads(str(held.pop("settings"))) | dict(world=more, second_box=SECOND, outlines=OUTLINES)
     for i, run in enumerate(("colour-final", "grey-final")) if folder else ():
         with np.load(Path(folder) / f"{arm}-{run}.npz", allow_pickle=False) as z:
             if {f"{i}.{k}" for k in z} != {k for k in held if k.startswith(f"{i}.")}:
@@ -106,4 +117,4 @@ def pack(folder=None, arm=None, limits=None, least=FEW, margin=None):
 
 
 if __name__ == "__main__":
-    dict(pack=pack, lengths=lengths, eyes=eyes)[sys.argv[1]](*sys.argv[2:])
+    dict(pack=pack, lengths=lengths, eyes=eyes, outlines=outlines)[sys.argv[1]](*sys.argv[2:])

@@ -18,6 +18,7 @@ A file may ask for a second opinion on where the skull is. If the two places dif
 """
 
 import json
+import os
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -259,7 +260,12 @@ def looked(encode, settings, crop, alpha=None):
 class Identifier:
     """Load once, then name as many skulls as needed."""
 
-    def __init__(self, model=MODEL, weights=None, threads=3):
+    device = None
+
+    def __init__(self, model=MODEL, weights=None, threads=None, device=None):
+        """device is where the outline is drawn, by default the quickest this computer has."""
+        threads = threads or (3 if (os.cpu_count() or 1) <= 8 else 10)
+        self.device = device
         self.fitted, self.settings = load(model)
         self.members = self.settings.get("members", [self.settings])
         weights = (
@@ -295,14 +301,18 @@ class Identifier:
     def cut(self, crop, whole=False):
         """Outline of the main object at no more than 640 pixels, as the teachers have it.
 
-        The model file may name another outline model and size for whole photographs and for crops of the skull.
+        A graphics chip draws it at full size in less than a second. For a processor the model file may name another
+        outline model and size, one for whole photographs and one for crops of the skull.
         """
-        from skullid.outline import LONG, Outliner
+        from skullid.outline import LONG, Outliner, quickest
 
+        self.device = self.device or quickest()
         some = self.settings.get("outlines", {}).get("whole" if whole else "skull")
-        name, long = some or (self.members[0]["cutter"], LONG)
+        if some is None or self.device != "cpu":
+            some = self.members[0]["cutter"], LONG
+        name, long = some
         if name not in self.cutters:
-            self.cutters[name] = Outliner(name, light=True)
+            self.cutters[name] = Outliner(name, self.device, light=True)
         small = crop.copy()
         small.thumbnail((1024, 1024))
         alpha = self.cutters[name](small, long)

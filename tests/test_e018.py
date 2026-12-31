@@ -73,6 +73,7 @@ def test_the_identifier_looks_at_the_photograph_and_at_the_skull_alone():
         some = Identifier.__new__(Identifier)
         some.settings = dict(ways=ways, grey=True, cutter="x")
         some.members, some.encoders, some.cutters = [some.settings], [encode], dict(x=cutter)
+        some.device = "cpu"
         return some.vector(im)
 
     def one(look):

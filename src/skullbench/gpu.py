@@ -1,4 +1,4 @@
-"""Encoders and photographs on a machine with graphics cards. Needs torch and open_clip.
+"""Encoders and photographs on a machine with graphics cards or an Apple chip. Needs torch and open_clip.
 
 Crops pass the same steps as in skullid. The whole crop and its two close-ups are letterboxed on black, so
 vectors made here match those of the shipped ONNX file.
@@ -132,8 +132,37 @@ def scaled(x, name, device):
     return (x - mean) / deviation
 
 
+def stacks(pictures, batch, workers, kind):
+    """Batches of pictures, opened ahead. A Mac starts every worker process with the whole script again, so there threads do it."""
+    import torch
+    from torch.utils.data import DataLoader
+
+    if kind == "mps":
+        return threaded(pictures, batch, torch.from_numpy)
+    return DataLoader(pictures, batch, num_workers=workers, pin_memory=True)
+
+
+def threaded(pictures, batch, made=np.asarray, threads=8):
+    """The same batches in the same order from threads, never more than four batches ahead."""
+    from collections import deque
+    from concurrent.futures import ThreadPoolExecutor
+
+    starts = range(0, len(pictures), batch)
+    with ThreadPoolExecutor(threads) as pool:
+        open_now = lambda a: [  # noqa: E731
+            pool.submit(pictures.__getitem__, i)
+            for i in range(a, min(a + batch, len(pictures)))
+        ]
+        ahead = deque(open_now(a) for a in starts[:4])
+        for n in range(len(starts)):
+            some = ahead.popleft()
+            if n + 4 < len(starts):
+                ahead.append(open_now(starts[n + 4]))
+            yield made(np.stack([f.result() for f in some]))
+
+
 def embed(name, model, places, size=224, make=whole, batch=64, workers=4, say=20):
-    """Vectors of shape photographs x images x features on every card there is, or on the processor.
+    """Vectors of shape photographs x images x features on every card there is, on an Apple chip, or on the processor.
 
     Each card keeps its own copy and gets its own part of every batch. torch's DataParallel copies the model
     again for each batch, which made two cards slower than one.
@@ -142,17 +171,16 @@ def embed(name, model, places, size=224, make=whole, batch=64, workers=4, say=20
     from concurrent.futures import ThreadPoolExecutor
 
     import torch
-    from torch.utils.data import DataLoader
 
     cards = [torch.device("cuda", i) for i in range(torch.cuda.device_count())]
+    if not cards and torch.backends.mps.is_available():
+        cards = [torch.device("mps")]
     # Processors are slow in half precision, and DINOv3 overflows in it and gives nothing but NaN.
     kind = torch.float16 if cards and not name.startswith("dinov3") else torch.float32
     cards = cards or [torch.device("cpu")]
     model = model.to(kind).eval()
     copies = [copy.deepcopy(model).to(c) for c in cards]
-    data = DataLoader(
-        Pictures(places, size, make), batch * len(cards), num_workers=workers, pin_memory=True
-    )
+    data = stacks(Pictures(places, size, make), batch * len(cards), workers, cards[0].type)
 
     def run(i, x):
         with torch.inference_mode():

@@ -2,9 +2,13 @@
 
 python -m skullbench.cloud run JOBS NAME [KEY=VALUE...] | status JOBS NAME | log JOBS NAME
 python -m skullbench.cloud get JOBS NAME FOLDER [PATTERN] | quota
+python -m skullbench.cloud here JOBS NAME [KEY=VALUE...]   the same job on this computer
 JOBS is a folder with one script per job and a jobs.json that says what each one needs. A run gets
 the script, the modules it lists from src and its settings, all inside one file. Everything is private. The
 token stays in ~/.kaggle and the account name never enters this repository.
+
+here runs the unchanged script on this computer. Its inputs are the copies in runs/kaggle, one folder for every job or
+dataset, and what it writes lands in runs/kaggle under its own name, as if it had been fetched. It needs the Python of .local/torch.
 """
 
 import base64
@@ -12,6 +16,7 @@ import io
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tarfile
@@ -22,6 +27,8 @@ KAGGLE = Path(os.environ.get("KAGGLE_CLI", ".local/kaggle/bin/kaggle"))
 MACHINES = dict(gpu="NvidiaTeslaT4", tpu="TpuV5E8", cpu="")
 PREFIX = "skull-"
 SOURCE = Path("src")
+COPIES = Path("runs/kaggle")
+PYTHON = Path(".local/torch/bin/python")
 HEAD = '''import base64, io, os, pathlib, sys, tarfile
 HOME = pathlib.Path("/kaggle/working/code")
 HOME.mkdir(parents=True, exist_ok=True)
@@ -98,6 +105,38 @@ def run(folder, name, settings):
         return call("kernels", "push", "-p", str(place), "-t", str(int(hours * 3600)))
 
 
+def here(folder, name, settings, copies=COPIES, python=PYTHON):
+    """Run a job on this computer, in a folder that looks like a machine of Kaggle. A failed run leaves its folder to look at."""
+    asked, copies = job(folder, name), Path(copies).resolve()
+    place, out = copies / ".here" / name, copies / name
+    sources = [*asked.get("datasets", []), *asked.get("after", [])]
+    missing = [k for k in sources if not (copies / k).is_dir()]
+    if missing or out.exists():
+        raise SystemExit(f"{out} exists" if out.exists() else f"Not copied yet: {missing}")
+    if place.exists():
+        shutil.rmtree(place)
+    (place / "input").mkdir(parents=True)
+    (place / "working").mkdir()
+    for (
+        k
+    ) in sources:  # a copy that shares its blocks on a Mac, so it takes neither time nor room
+        flags = "-Rc" if sys.platform == "darwin" else "-R"
+        subprocess.run(["cp", flags, copies / k, place / "input" / f"{PREFIX}{k}"], check=True)
+    text = script(folder, name, settings)
+    for theirs, ours in (("/kaggle/", f"{place}/"), ("/tmp/photos", f"{place}/photos")):
+        text = text.replace(theirs, ours)
+    (place / "job.py").write_text(text)
+    python = Path(python).absolute()
+    ours = dict(PATH=f"{python.parent}:{os.environ['PATH']}", PYTHONUNBUFFERED="1")
+    done = subprocess.run([python, place / "job.py"], cwd=place, env=os.environ | ours)
+    if done.returncode:
+        raise SystemExit(f"{name} failed, see {place}")
+    shutil.rmtree(place / "working" / "code", ignore_errors=True)
+    (place / "working").rename(out)
+    shutil.rmtree(place)
+    return f"{name} is done, see {out}"
+
+
 def values(words):
     """KEY=VALUE pairs, where a value is read as JSON when it can be."""
     out = {}
@@ -116,6 +155,8 @@ if __name__ == "__main__":
         print(call("quota"))
     elif mode == "run":
         print(run(rest[0], rest[1], values(rest[2:])))
+    elif mode == "here":
+        print(here(rest[0], rest[1], values(rest[2:])))
     else:
         name = f"{user()}/{PREFIX}{rest[1]}"
         if mode == "status":

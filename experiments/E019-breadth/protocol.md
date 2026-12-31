@@ -601,3 +601,18 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 - **Lengths.** All have one, 838 of the 2,304 from a scale beside a type skull alone. Every measured length was held against the weight of the animal and its kin, and 58 stood out. Most are bats, whose weight misleads. On the photographs, the drawn line of seven skulls is half a centimetre and not a whole one, so yellow-shouldered bats came out twice as long as they are, and four skulls lack the nose or the back or are young. Both are listed in ruler.py now.
 - Great whales followed their weight and came out three times too short, a sperm whale at 1.2 metres. Their lengths are judged by hand now. The tool has the ten corrected lengths.
 
+**The faster outline is decided, and the new Mac makes it matter less, 31 December, 16:30.** The light pair names the same finds with every outline, once with the full one of 1,024 pixels and once with the faster one. [Skulls](../../results/E019/cuts.csv), [whole photographs](../../results/E019/cuts-whole.csv)
+
+| Outline of the skull | Finds in both | Overlap | Below 0.8 | All names with the place, points | Northern without it, points |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| BiRefNet dynamic, 768 pixels | 1,462 | 0.980 | 19 | -0.2 | -0.2 |
+| BiRefNet dynamic, 512 pixels | 1,602 | 0.973 | 27 | -0.4 | -0.1 |
+| BiRefNet lite, 512 pixels | 1,897 | 0.930 | 134 | -0.1 | +0.2 |
+
+- All three hold the rule. So does dynamic at 512 pixels for the pass that looks for the skull in the whole photograph, 0.3 points fewer among all names and 0.2 among the northern ones. *whole-768* could no longer change anything and was stopped.
+- **Dynamic at 512 pixels draws both outlines on a computer without a graphics chip.** Lite is the fastest for the skull alone, 2.8 seconds against 4.1 on the old Mac. But the tool would have to load a second model for it, which costs more than it saves on a photograph, and it misses the skull five times as often. Each pass was judged on its own, so together they may cost up to 0.7 points.
+- **A graphics chip draws the full outline in 0.65 seconds, so there nothing is made smaller.** On ten of the owner's cut-outs it is the outline of the old Mac to the last digit shown, 1.000.
+- **A photograph takes 5 seconds on the M5 Pro,** 45 to 100 on the old Mac. With the processor alone and the small outlines it is 5 seconds as well. The first photograph takes 3 seconds more. The 60 private photographs keep their first name, all without a place and 59 with Denmark, and both light encoders are as near to the full ones as on the old Mac (0.995). Apple's CoreML crashes on the full encoder and is out.
+
+**Jobs of Kaggle run on this Mac too, 31 December.** `python -m skullbench.cloud here JOBS NAME` runs the unchanged script on copies of its inputs in runs/kaggle. The chip trains the last twelve blocks of the encoder at 12.5 pictures a second and describes 26, where the two cards of Kaggle together train about 27. So the outlines for January, the sorting and the lifting are done here before the graphics hours come back, and all 30 of them are left for training.
+

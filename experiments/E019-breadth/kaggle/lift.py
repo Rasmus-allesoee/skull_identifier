@@ -23,7 +23,7 @@ from PIL import Image, ImageDraw  # noqa: E402
 
 from skullbench import ground  # noqa: E402
 from skullbench.photos import Shards, index, nearby, read  # noqa: E402
-from skullid.outline import Outliner  # noqa: E402
+from skullid.outline import Outliner, quickest  # noqa: E402
 
 start = time.time()
 cards = torch.cuda.device_count()
@@ -42,7 +42,7 @@ say = lambda *a: print(f"[{card}]", round(time.time() - start), "s", *a, flush=T
 where = index(nearby("/kaggle/input", "/tmp/photos"))
 table = next(Path("/kaggle/input").rglob("skulls.csv"))
 rows = [r for r in csv.DictReader(open(table)) if r["name"] in where][card::many][: SETTINGS.get("first")]
-model = Outliner("BiRefNet_dynamic", "cuda" if cards else "cpu")
+model = Outliner("BiRefNet_dynamic", "cuda" if cards else quickest())
 say(len(rows), "skulls, model ready")
 
 

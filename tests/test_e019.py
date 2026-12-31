@@ -371,7 +371,7 @@ def test_the_model_file_chooses_how_skulls_are_cut_out():
 
     asked, im = [], Image.new("RGB", (2000, 1000))
     some = Identifier.__new__(Identifier)
-    some.members = [dict(cutter="large")]
+    some.members, some.device = [dict(cutter="large")], "cpu"
     some.cutters = {
         k: lambda x, long, k=k: asked.append((k, x.size, long)) or Image.new("L", x.size)
         for k in ("large", "small")
@@ -383,6 +383,9 @@ def test_the_model_file_chooses_how_skulls_are_cut_out():
     some.cut(im)
     some.cut(im, whole=True)
     assert asked[2:] == [("small", (1024, 512), 512), ("large", (1024, 512), 768)]
+    some.device = "mps"  # a graphics chip is quick enough for the full outline
+    some.cut(im)
+    assert asked[4:] == [("large", (1024, 512), 1024)]
 
 
 def test_a_species_split_off_under_the_same_records_does_not_empty_the_map_of_the_other(
@@ -406,3 +409,37 @@ def test_a_species_split_off_under_the_same_records_does_not_empty_the_map_of_th
     apart(maps, {k: i for i, k in enumerate(known)}, known)
     assert maps[0].sum() == 144 and maps[1].sum() == 0
     assert maps[2].sum() == 60 and maps[3].sum() == 20 and maps[4].sum() == 0
+
+
+def test_a_job_of_kaggle_runs_here_and_leaves_what_it_wrote(tmp_path, monkeypatch):
+    import json
+    import sys
+
+    from skullbench import cloud
+
+    jobs, copies = tmp_path / "jobs", tmp_path / "copies"
+    (copies / "crops").mkdir(parents=True)
+    (copies / "crops" / "a.txt").write_text("skull")
+    jobs.mkdir()
+    (jobs / "jobs.json").write_text(
+        json.dumps(dict(look=dict(after=["crops"], modules=["skullid/species.py"])))
+    )
+    (jobs / "look.py").write_text(
+        "from pathlib import Path\n"
+        'said = next(Path("/kaggle/input/skull-crops").rglob("a.txt")).read_text()\n'
+        'Path("/kaggle/working/said.txt").write_text(said + os.environ["JOB"])\n'
+    )
+    cloud.here(jobs, "look", dict(least=3), copies, sys.executable)
+    assert (copies / "look" / "said.txt").read_text() == 'skull{"least": 3}'
+    assert not (copies / ".here" / "look").exists()
+    with pytest.raises(SystemExit, match="exists"):
+        cloud.here(jobs, "look", {}, copies, sys.executable)
+
+
+def test_threads_give_the_same_batches_in_the_same_order():
+    from skullbench.gpu import threaded
+
+    pictures = [np.full((1, 2), i) for i in range(23)]
+    found = list(threaded(pictures, 3, threads=2))
+    assert [len(b) for b in found] == [3] * 7 + [2]
+    assert (np.concatenate(found)[:, 0, 0] == np.arange(23)).all()

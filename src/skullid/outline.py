@@ -13,6 +13,15 @@ VERSIONS = {
 LONG = 1024  # pixels on the long side, which is what the models were trained at
 
 
+def quickest():
+    """The graphics chip of an Nvidia card or of an Apple computer, or else the processor."""
+    import torch
+
+    if torch.cuda.is_available():
+        return "cuda"
+    return "mps" if torch.backends.mps.is_available() else "cpu"
+
+
 def shape(size, square, long=LONG):
     """The size a model sees. Dynamic keeps the shape of the picture in steps of 32 pixels."""
     if square:
