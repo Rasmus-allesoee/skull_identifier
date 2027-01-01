@@ -150,7 +150,14 @@ for r in rows:  # a find that both measures and teaches is described once
 rows = list(once.values())
 # Pictures of scans have no side yet, so they are counted by name alone
 rows = [r for r, k in zip(rows, wide.share(rows, SETTINGS["most"]), strict=True) if k]
-json.dump(dict(names=[r["name"] for r in rows], rows=[{k: r.get(k, "") for k in FIELDS} for r in rows]), open(folder / "names.json", "w"))
+before, known = {}, set()
+if SETTINGS.get("known"):  # a run that the same encoder described in part. Only the rest is looked at, and everything is stored together
+    at = os.path.dirname(next(p for p in find("names.json") if f"/skull-{SETTINGS['known']}/all/" in p))
+    old = json.load(open(f"{at}/names.json"))
+    before, known = {p.stem: np.load(p) for p in Path(at).glob("*.npy")}, set(old["names"])
+    rows = [r for r in rows if r["name"] not in known]
+about = (old["rows"] if known else []) + [{k: r.get(k, "") for k in FIELDS} for r in rows]
+json.dump(dict(names=[r["name"] for r in about], rows=about), open(folder / "names.json", "w"))
 say(len(rows), "photographs to describe")
 visual = tuned(gpu.visual(SETTINGS["encoder"], SETTINGS["size"]), tuned_at, 1.0)
 for look in SETTINGS["looks"]:
@@ -160,7 +167,8 @@ for look in SETTINGS["looks"]:
         x = unit(x[:, 0] + 0.5 * x[:, 1:].sum(1))
         if not np.isfinite(x).all():
             sys.exit("Broken numbers")
-        np.save(folder / f"{look}-{way}.npy", x.astype(np.float16))
+        x = x.astype(np.float16)
+        np.save(folder / f"{look}-{way}.npy", np.concatenate([before[f"{look}-{way}"], x]) if known else x)
         say("described", look, way)
 shutil.rmtree(work / "code")
 say("done")

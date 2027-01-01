@@ -6988,7 +6988,7 @@
  },
  "learn-wide": {
   "machine": "gpu",
-  "hours": 6,
+  "hours": 10,
   "script": "learn.py",
   "modules": [
    "skullbench",
@@ -7059,8 +7059,8 @@
    "steps": 6800,
    "say": 300,
    "check": 3400,
-   "seconds": 15000,
-   "most": 60,
+   "seconds": 28000,
+   "most": 200,
    "prior": 1,
    "mix": {
     "finds": [
@@ -8491,7 +8491,7 @@
  },
  "learn-dino": {
   "machine": "gpu",
-  "hours": 6,
+  "hours": 10,
   "script": "learn.py",
   "modules": [
    "skullbench",
@@ -8568,8 +8568,8 @@
    "steps": 8000,
    "say": 300,
    "check": 4000,
-   "seconds": 15000,
-   "most": 60,
+   "seconds": 28000,
+   "most": 200,
    "prior": 1,
    "mix": {
     "finds": [
@@ -8779,6 +8779,183 @@
    "runs": [
     "learn-dino:grey",
     "learn-dino:colour"
+   ],
+   "arms": {
+    "one": {
+     "as": {
+      "scans": "museums"
+     },
+     "without": [
+      "drawers"
+     ]
+    },
+    "all": {
+     "without": [
+      "drawers"
+     ]
+    },
+    "photos": {
+     "without": [
+      "scans",
+      "renders",
+      "drawers"
+     ]
+    },
+    "drawers": {
+     "as": {
+      "scans": "museums"
+     }
+    },
+    "base": {
+     "least": 1,
+     "without": [
+      "scans",
+      "renders",
+      "types",
+      "drawers"
+     ]
+    },
+    "common": {
+     "least": 20,
+     "without": [
+      "scans",
+      "renders",
+      "types",
+      "drawers"
+     ]
+    }
+   }
+  }
+ },
+ "scans-200": {
+  "machine": "gpu",
+  "hours": 2,
+  "script": "learn.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2",
+   "e19-january",
+   "outline-january"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1",
+   "cutter",
+   "crops-new",
+   "crops-rest",
+   "learn-scans"
+  ],
+  "settings": {
+   "encoder": "bioclip25",
+   "size": 224,
+   "blocks": 12,
+   "rate": 2e-05,
+   "decay": 0.8,
+   "heads": 0.001,
+   "scale": 20.0,
+   "weights": [
+    1.0,
+    0.5,
+    0.25
+   ],
+   "power": 0.5,
+   "finds": {
+    "finds": 0.6,
+    "museum": 0.25,
+    "scans": 0.15
+   },
+   "overall": {
+    "finds": 0.6,
+    "museum": 0.25,
+    "scans": 0.15
+   },
+   "listed": 2.0,
+   "batch": 64,
+   "steps": 8000,
+   "say": 300,
+   "check": 4000,
+   "seconds": 15000,
+   "most": 200,
+   "prior": 1,
+   "mix": {
+    "finds": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "museum": [
+     0.2,
+     0.4,
+     0.4
+    ]
+   },
+   "grey": 0.5,
+   "cut": "dynamic",
+   "looks": [
+    "grey",
+    "colour"
+   ],
+   "kinds": {},
+   "tuned": [
+    "learn-scans"
+   ],
+   "known": "learn-scans"
+  }
+ },
+ "name-scans-200": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-away"
+  ],
+  "after": [
+   "lay-types",
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "lay-fig",
+   "lay-blair",
+   "lay-drawers",
+   "scans-200"
+  ],
+  "settings": {
+   "rows": [
+    "laid.csv"
+   ],
+   "runs": [
+    "scans-200:grey",
+    "scans-200:colour"
    ],
    "arms": {
     "one": {

@@ -687,3 +687,28 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 **The last drawers passed the look, 1 January, 04:40.** 1,889 pictures of 588 species. 96 random ones were looked at, all show a skull on a natural ground. Three carry a paper tag as well. A mole-rat and an opossum in pieces are left out.
 
 **Averaged weights, asked 1 January, 04:50, before it ran.** *learn-scans* and both halves of today began from the same public encoder and changed the same twelve blocks. The mean of their weights may be as good as asking both, at the price of one. *mean-a* describes 16,848 photographs in colour with the mean of *learn-scans* and the colour half of today. It is compared with *learn-scans* alone, learned from the same photographs. If it names at least 15 finds more, the final training becomes two runs whose weights are averaged.
+
+**A second encoder of another kind, planned 1 January, 05:05, before it ran.** Every mix of what we have levels off near 2,290, and all of it is BioCLIP 2.5 tuned on much the same photographs. Untuned DINOv3 was no weaker than untuned BioCLIP 2.5 here and brought 0.3 to 0.6 points as a third voice. Tuned, it may bring more, since it errs elsewhere. It was left out on 28 December because three encoders took too long on the old Mac. Here it could take the place of one.
+
+- *learn-dino* is DINOv3 large, 303 million weights, tuned on exactly what taught *learn-scans*, its last 12 of 24 blocks. It first tries two learning rates for 1,500 steps each and goes on with the one that names more of the check finds.
+- **Rule.** *learn-wide*, *learn-dino* and the averaged weights are each put beside *learn-scans* with equal voices. The best pair replaces today's if it meets rule 1, 2,297 finds with the place and at most half a point lost on the northern names without one. If two pairs are within 15 finds, the lighter one wins. If none reaches 2,297, the best three together are tried once, and after that the bar is missed and said so.
+- DINOv3 carries one number of 156,000 from block to block, more than 16 bits hold, so in half precision it gave nothing but broken numbers on 28 December. With that sum kept whole, as training does anyway, half precision agrees with full to 0.999998.
+- *learn-dino-try* rehearsed it on Kaggle's cards with the last graphics minutes of the week. Nothing broke, and it trains some 70 pictures a second where the large encoder manages 27. About four hours with both short trainings and the describing.
+- **The graphics hours from 2 January.** *learn-wide* 5.5 and *learn-dino* 4, side by side from 01:01. That leaves about 20 for the final training, 6 for a large encoder and 3.5 for DINOv3.
+
+**Averaged weights, scored 1 January, 05:20.** Colour alone, both encoders learned from the same 9,365 photographs, with the place, of 2,931 finds.
+
+| | Northern | Others | Together | Against *learn-scans*, finders drawn again |
+| --- | ---: | ---: | ---: | --- |
+| *learn-scans* | 1,729 | 492 | 2,221 | |
+| The mean of its weights and those of today's colour half | 1,747 | 493 | 2,240 | 4 fewer to 42 more |
+| Both asked, today's with all its teachers | 1,782 | 487 | 2,269 | 24 to 73 more |
+
+- It gains 19, which meets the 15 that were written before, though luck alone could do that too. Asking both is still better, but most of what separates them may be the teachers of today's half, see below.
+- The first score was 2,268, because the averaged encoder had been shown 1,124 photographs more. Those alone are worth 28 finds.
+
+**The new encoder was scored with too few teachers, found 1 January, 05:25.** To save time the January runs described at most 60 photographs per species and side. Today's pair learned its naming step from up to 200, 24,129 photographs in *base* against 17,164. The difference sits in the common northern names.
+
+- *scans-200* describes the 8,969 photographs that are missing, and *name-scans-200* learns every arm again. This replaces the scores of 04:14 for the rule, whichever way it goes, since both sides then have the same cap. Nothing else changes.
+- *learn-wide* and *learn-dino* describe up to 200 from the start.
+
