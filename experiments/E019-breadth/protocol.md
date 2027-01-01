@@ -712,3 +712,23 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 - *scans-200* describes the 8,969 photographs that are missing, and *name-scans-200* learns every arm again. This replaces the scores of 04:14 for the rule, whichever way it goes, since both sides then have the same cap. Nothing else changes.
 - *learn-wide* and *learn-dino* describe up to 200 from the start.
 
+**Scored again with as many teachers, 1 January, 06:30. The cap was not what held it back.** [Scores](../../results/E019/january.csv)
+
+| *learn-scans*, with the place, of 2,931 finds | 60 photographs a side | 200 photographs a side |
+| --- | ---: | ---: |
+| `base>one` | 2,271 | 2,268 |
+| *one* as one layer | 2,286 | 2,286 |
+| `common>base>one` | 2,285 | 2,285 |
+| *one*, with today's colour half beside it | 2,294 | 2,296 |
+| *all*, scans as a kind of their own | 2,274 | 2,274 |
+| *drawers*, 2,305 names | 2,283 | 2,282 |
+
+- 8,400 more teachers in the basic layer move nothing by more than three finds. The 28 finds that 1,124 photographs were worth at 05:20 belong to a test with at most 25 a side and do not carry over.
+- **Rule 1 stays unmet and the bar stays where it is,** also for the 2,296 that are one short of it. *learn-scans* waits for a second encoder, as rule 3 says.
+
+**Two jobs for the night on this Mac, written 1 January, 06:40, before they ran.** They start at 01:15 on 2 January, take some two and a half hours and rest below 15 percent of battery.
+
+- *mean-three* asks the averaging again with both looks and the three encoders of BioCLIP there are, *learn-scans* and both halves of today. On equal teachers it has to name at least 15 finds more than *learn-scans* alone, with a lower end above zero when the finders are drawn again. If it does, the large encoder of the
+  final training is averaged with the two that ship today, which have learned from everyone, and the tool carries one encoder in the place of two.
+- *outline-rest* cuts out the 16,000 photographs that teach in the final training alone, those of people who measure progress and the further finds of plentiful names.
+
