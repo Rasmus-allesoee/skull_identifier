@@ -662,3 +662,28 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 **The last third of the other collections, 1 January.** 4,632 more crops, every one looked at. 3,637 are good, 2,720 skulls of 599 species, 45 of them not in the first two thirds and 22 new to the tool, such as Asian black bear, Iberian ibex and six langurs. 240 random ones were drawn again and all show a skull. 1,891 fill the species up to 60 pictures each. They are *lift-drawers-last* and *lay-drawers-last*, apart from the first ones, so that both runs of January keep the same teachers. They join the final training.
 
 **learn-check passed on Kaggle.** It counts 56,145 outlines. Here there were 79,670, and 23,525 of those belong to scans and renderings, which learn-wide does not read. Not one is missing. learn-wide starts on 2 January at 01:01.
+
+**The first encoder of January is scored, 1 January, 04:14. It is better than today's pair, but does not reach the bar.** One encoder that reads colour and grey, against two. [Scores](../../results/E019/january.csv)
+
+| With the place, of 2,931 finds | Northern, of 2,078 | Others, of 853 | Together | Northern without a place |
+| --- | ---: | ---: | ---: | ---: |
+| Today's pair, `base>rival` | 1,780 | 473 | 2,253 | 87.3% |
+| *learn-scans*, `base>one` | 1,780 | 491 | 2,271 | 87.5% |
+| *learn-scans*, `common>base>one` | 1,796 | 489 | 2,285 | 87.7% |
+| *learn-scans*, *one* as one layer | 1,778 | 508 | 2,286 | 86.4% |
+| The same with the colour half of today beside it | 1,788 | 506 | 2,294 | 87.6% |
+| The same with both halves of today | 1,793 | 498 | 2,291 | 87.0% |
+
+- **Rule 1 is not met,** 2,271 against the 2,297 that were asked for. By rule 3 it is tested with a second encoder before anything is given up. Those of today bring it to 2,294 at most, and the next one is *learn-wide*.
+- As one layer it gains 33 on today's pair, between 2 and 63 when the finders are drawn again. So the gain is probably real, and smaller than hoped.
+- The same encoder names 2,261 when its naming step learns neither scans nor renderings, and 2,286 with them. Of the 25 finds, 14 are northern.
+- **What is left is not the naming step.** A pull 2.5 times as loose gives 2,288, and 1,000 rounds instead of 300 give 2,274. In nine of ten finds the right name is among the first three. Of the 640 that all four eyes together get wrong, 299 are of names with more than 100 finds, mostly look-alikes such as goat and sheep, and 148 are of names with fewer than five.
+
+**A fault in the naming step, found and mended, 1 January, 04:10.** A layer stops learning when a round hardly changes it. With 5,600 classes the very first round is that small, so *all* and *drawers* stopped after one and stayed what they were at the start. They took 8 seconds where *one* took 228, and named 88 finds fewer, which gave it away.
+
+- No layer may stop before round 50 now, in both copies of the code, with a test. Every layer stored on this Mac was checked by its offsets, which begin at zero. All others had learned, those of the tool and of every earlier decision among them.
+- Learned again, *all* names 2,274 and *drawers* 2,283. **The museum skulls of the other collections bring 433 more names and cost three finds.**
+
+**The last drawers passed the look, 1 January, 04:40.** 1,889 pictures of 588 species. 96 random ones were looked at, all show a skull on a natural ground. Three carry a paper tag as well. A mole-rat and an opossum in pieces are left out.
+
+**Averaged weights, asked 1 January, 04:50, before it ran.** *learn-scans* and both halves of today began from the same public encoder and changed the same twelve blocks. The mean of their weights may be as good as asking both, at the price of one. *mean-a* describes 16,848 photographs in colour with the mean of *learn-scans* and the colour half of today. It is compared with *learn-scans* alone, learned from the same photographs. If it names at least 15 finds more, the final training becomes two runs whose weights are averaged.

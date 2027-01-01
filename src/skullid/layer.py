@@ -6,6 +6,8 @@ strong penalty therefore gives the averages themselves and a weak one trusts the
 
 import numpy as np
 
+LEAST = 50  # rounds before a layer may stop. Among thousands of classes the first steps are so small that they look like the end
+
 
 def softmax(a):
     a = np.exp(a - a.max(1, keepdims=True))
@@ -32,7 +34,7 @@ def train(z, target, weight, start, amount, rounds=300, tolerance=1e-5):
     rate = 1 / (0.5 * (size + 1) + float(amount.max()))
     w, b = start.copy(), np.zeros(len(start), np.float32)
     ahead, above, speed = w, b, 1.0
-    for _ in range(rounds):
+    for done in range(rounds):
         gap = weight * (softmax(z @ ahead.T + above) - truth)
         new = ahead - rate * (gap.T @ z + amount * (ahead - start))
         low = above - rate * gap.sum(0)
@@ -41,7 +43,7 @@ def train(z, target, weight, start, amount, rounds=300, tolerance=1e-5):
         moved = float(np.abs(new - w).max())
         ahead, above = new + push * (new - w), low + push * (low - b)
         w, b, speed = new, low, faster
-        if moved < tolerance * max(float(np.abs(w).max()), 1e-9):
+        if done >= LEAST and moved < tolerance * max(float(np.abs(w).max()), 1e-9):
             break
     return w, b
 

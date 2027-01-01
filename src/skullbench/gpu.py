@@ -63,6 +63,7 @@ def plain(name, size, pretrained=True):
             self.inner = timm.create_model(
                 name, pretrained=pretrained, img_size=size, num_classes=0
             )
+            self.output_dim = 2 * self.inner.num_features
 
         def forward(self, x):
             tokens = self.inner.forward_features(x).float()
@@ -175,15 +176,17 @@ def embed(name, model, places, size=224, make=whole, batch=64, workers=4, say=20
     cards = [torch.device("cuda", i) for i in range(torch.cuda.device_count())]
     if not cards and torch.backends.mps.is_available():
         cards = [torch.device("mps")]
-    # Processors are slow in half precision, and DINOv3 overflows in it and gives nothing but NaN.
-    kind = torch.float16 if cards and not name.startswith("dinov3") else torch.float32
+    # Processors are slow in half precision. DINOv3 carries a number of 156,000 from block to block, so its weights and that sum
+    # stay whole and only what happens inside a block is done in half.
+    half = bool(cards) and name.startswith("dinov3")
+    kind = torch.float16 if cards and not half else torch.float32
     cards = cards or [torch.device("cpu")]
     model = model.to(kind).eval()
     copies = [copy.deepcopy(model).to(c) for c in cards]
     data = stacks(Pictures(places, size, make), batch * len(cards), workers, cards[0].type)
 
     def run(i, x):
-        with torch.inference_mode():
+        with torch.inference_mode(), torch.autocast(cards[i].type, torch.float16, half):
             return copies[i](scaled(x, name, cards[i]).to(kind)).float().cpu().numpy()
 
     out, start = [], time.time()

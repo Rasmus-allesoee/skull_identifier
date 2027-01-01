@@ -18,10 +18,12 @@ from collections import Counter
 from pathlib import Path
 
 import numpy as np
+import torch
 
-subprocess.run("pip install -q open_clip_torch 2>&1 | tail -1", shell=True)
+subprocess.run(f"pip install -q {'-U timm ' * ('dinov3' in os.environ['JOB'])}open_clip_torch 2>&1 | tail -1", shell=True)
 from skullbench import ground, wide  # noqa: E402
 from skullbench.photos import index, nearby  # noqa: E402
+from skullbench.tune import averaged, tuned  # noqa: E402
 
 SETTINGS = json.loads(os.environ["JOB"])
 start, work = time.time(), Path("/kaggle/working")
@@ -44,6 +46,8 @@ def table(path, rows, fields=None):
 photos = [r | dict(kind="photo") for r in csv.DictReader(open(find("january.csv")[0])) if r["name"] in where]
 for r in photos:
     if r["role"] in ("spare", "clue") and SETTINGS.get("everyone"):
+        r["role"] = "teach"
+    if r["role"] == "plenty" and SETTINGS.get("enough"):  # further finds of names that have hundreds, drawn no more often for it
         r["role"] = "teach"
 photos = [r for r in photos if r["role"] not in ("spare", "plenty")]
 family = {r["label"]: r["family"] for p in find("families.csv") for r in csv.DictReader(open(p))}
@@ -103,13 +107,14 @@ table(work / "grounds.csv", grounds)
 masks = {r["name"]: where[r["file"]] for r in outlines if ground.usable(r)}
 say(len(outlines), "outlines,", len(grounds), "empty grounds,", len({r["label"] for r in rows}), "names,", sum(r["name"] in masks for r in rows), "rows with an outline")
 
-cards = len(subprocess.run("nvidia-smi -L", shell=True, capture_output=True, text=True).stdout.splitlines())
-if SETTINGS.get("tuned"):  # only described
-    tuned_at = next(p for p in find("tuned.pt") if f"/skull-{SETTINGS['tuned']}/" in p)
-else:
-    settings = SETTINGS | dict(table=str(work / "teach.csv"), images=images, outlines=str(work), out=str(work), batch=SETTINGS["batch"] // max(cards, 1))
-    (work / "settings.json").write_text(json.dumps(settings))
-    command = [*(["torchrun", f"--nproc_per_node={cards}"] if cards else [sys.executable]), "-m", "skullbench.tune", str(work / "settings.json")]
+
+def trained(name, **other):
+    """Train in a folder of its own and give back the last check."""
+    out = work / name
+    out.mkdir(exist_ok=True)
+    settings = SETTINGS | dict(table=str(work / "teach.csv"), images=images, outlines=str(work), out=str(out), batch=SETTINGS["batch"] // max(cards, 1)) | other
+    (out / "settings.json").write_text(json.dumps(settings))
+    command = [*(["torchrun", f"--nproc_per_node={cards}"] if cards else [sys.executable]), "-m", "skullbench.tune", str(out / "settings.json")]
     here = os.environ | dict(PYTHONPATH=str(work / "code"), OMP_NUM_THREADS="1")
     if not cards:  # torchrun waits for ever for its own name on a Mac
         here |= dict(LOCAL_RANK="0", RANK="0", WORLD_SIZE="1", MASTER_ADDR="127.0.0.1", MASTER_PORT="29511", GLOO_SOCKET_IFNAME="lo0" if sys.platform == "darwin" else "lo")
@@ -118,10 +123,25 @@ else:
             print(line[:600], end="", flush=True)
     if run.returncode:
         sys.exit("The training failed")
+    last = json.loads((out / "history.json").read_text())["history"][-1]
+    if out != work:
+        shutil.rmtree(out)
+    return last
+
+
+cards = len(subprocess.run("nvidia-smi -L", shell=True, capture_output=True, text=True).stdout.splitlines())
+if SETTINGS.get("tuned"):  # only described, by the mean of the weights if several runs are named
+    tuned_at = work / "tuned.pt"
+    torch.save({k: v.half() for k, v in averaged([next(p for p in find("tuned.pt") if f"/skull-{run}/" in p) for run in SETTINGS["tuned"]]).items()}, tuned_at)
+else:
+    if SETTINGS.get("rates"):  # a new kind of encoder first shows in short trainings how fast it should learn
+        found = {rate: trained(f"rate-{rate}", rate=rate, steps=SETTINGS["rates_steps"], check=SETTINGS["rates_steps"])["right"] for rate in SETTINGS["rates"]}
+        SETTINGS["rate"] = max(found, key=found.get)
+        say("SAID rates", found, "the best is", SETTINGS["rate"])
+    trained(".")
     tuned_at = work / "tuned.pt"
 
 from skullbench import gpu  # noqa: E402
-from skullbench.tune import tuned  # noqa: E402
 from skullid.looks import Look  # noqa: E402
 
 once = {}

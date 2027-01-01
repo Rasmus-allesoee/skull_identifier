@@ -10,6 +10,7 @@ import numpy as np
 
 from skullbench import sides
 from skullid import worlds
+from skullid.layer import LEAST
 
 FINDS, PULL, COMMON, MOST = 0.5, 0.0001, 100, 0.003
 
@@ -114,7 +115,7 @@ def train(z, target, weight, start, amount, rounds=300, tolerance=1e-5, prior=No
     rate = 1 / (0.5 * (size + 1) + float(amount.max()))
     w, b = start.clone(), torch.zeros(len(start), device=z.device)
     ahead, above, speed, line = w, b, 1.0, torch.arange(len(z), device=z.device)
-    for _ in range(rounds):
+    for done in range(rounds):
         gap = z @ ahead.T + above
         if prior is not None:
             gap += known[1][known[0]]
@@ -128,7 +129,7 @@ def train(z, target, weight, start, amount, rounds=300, tolerance=1e-5, prior=No
         moved = float((new - w).abs().max())
         ahead, above = new + push * (new - w), low + push * (low - b)
         w, b, speed = new, low, faster
-        if moved < tolerance * max(float(w.abs().max()), 1e-9):
+        if done >= LEAST and moved < tolerance * max(float(w.abs().max()), 1e-9):
             break
     return w, b
 

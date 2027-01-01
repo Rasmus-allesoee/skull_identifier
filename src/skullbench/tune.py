@@ -67,11 +67,13 @@ def kind(row):
     return row["world"] if row["world"] in ("finds", "scans") else "museum"
 
 
-def chances(rows, power, finds, listed, overall=None):
+def chances(rows, power, finds, listed, overall=None, enough=None):
     """How often each photograph is drawn. Common species count more, but less than their number.
 
     finds is the share of finds where a species has museum photographs too, or a share for each of finds, museum and scans.
     overall holds how much of everything each of them gets. Without it a thousand names from museums would push the finds aside.
+    enough is the number of photographs after which a species outside the northern list is not drawn more often for having more. Seven thousand raccoons then show
+    more raccoons, but not more often.
     """
     parts = finds if isinstance(finds, dict) else dict(finds=finds, museum=1 - finds)
     labels = np.array([r["label"] for r in rows])
@@ -87,7 +89,8 @@ def chances(rows, power, finds, listed, overall=None):
         for p in here:
             m = mine & (places == p)
             out[m] = parts[p] / whole * trust[m] / trust[m].sum()
-        out[mine] *= trust[mine].sum() ** power * (listed if k in SPECIES else 1)
+        much = min(trust[mine].sum(), enough if enough and k not in SPECIES else np.inf)
+        out[mine] *= much**power * (listed if k in SPECIES else 1)
     for p, share in (overall or {}).items():
         out[places == p] *= share / max(out[places == p].sum(), 1e-12)
     return out / out.sum()
@@ -215,16 +218,23 @@ class Draws:
                 continue
 
 
+def parts_of(visual):
+    """The blocks of an encoder and the weights that come after them, for open_clip and for timm."""
+    if hasattr(visual, "inner"):
+        return list(visual.inner.blocks), list(visual.inner.norm.parameters())
+    end = [*visual.ln_post.parameters(), *([visual.proj] if visual.proj is not None else [])]
+    return list(visual.transformer.resblocks), end
+
+
 def groups(model, last, rate, decay, heads):
     """Later blocks learn faster than earlier ones. Everything before the first tuned block is still."""
     v = model.visual
-    blocks = list(v.transformer.resblocks)
+    blocks, end = parts_of(v)
     for p in v.parameters():
         p.requires_grad = False
     found = []
     for i, b in enumerate(blocks[len(blocks) - last :]):
         found.append((list(b.parameters()), rate * decay ** (last - 1 - i)))
-    end = [*v.ln_post.parameters(), *([v.proj] if v.proj is not None else [])]
     found += [(end, rate), (list(model.heads.parameters()), heads)]
     out = []
     for some, r in found:
@@ -267,6 +277,16 @@ def tuned(visual, path, amount=1.0):
     return visual
 
 
+def averaged(paths):
+    """The mean of the weights of several trainings that began from the same encoder. It can be as good as asking all of them, at the price of one."""
+    import torch
+
+    states = [torch.load(p, map_location="cpu", weights_only=True) for p in paths]
+    if any(set(s) != set(states[0]) for s in states):
+        raise ValueError("These trainings changed different blocks")
+    return {k: sum(s[k].float() for s in states) / len(states) for k in states[0]}
+
+
 def begun(model, folder, names):
     """Go on from an earlier run, at any picture size. Classes are matched by name, so some may be new."""
     import torch
@@ -296,7 +316,12 @@ def prepare(settings, say=print):
     targets = np.array([[c[r[k]] for k, c in zip(RANKS, codes, strict=True)] for r in teach])
     say(len(teach), "teach", len(check), "check", "classes", [len(n) for n in names])
     chance = chances(
-        teach, settings["power"], settings["finds"], settings["listed"], settings.get("overall")
+        teach,
+        settings["power"],
+        settings["finds"],
+        settings["listed"],
+        settings.get("overall"),
+        settings.get("enough"),
     )
     looks = [kind(r) for r in teach]
     grounds = laid = found = None

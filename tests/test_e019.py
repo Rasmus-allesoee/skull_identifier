@@ -511,3 +511,66 @@ def test_an_archive_is_read_under_the_name_that_kaggle_leaves_alone(tmp_path):
     path.rename(path.with_suffix(".pack"))
     where = index(nearby(tmp_path / "in", tmp_path / "out"))
     assert read(where["outline/a.png"]) == b"skull"
+
+
+def test_a_layer_does_not_stop_before_it_has_learned():
+    """With 5,616 classes the first step was below the tolerance, and two layers stayed what they were at the start."""
+    from skullid import layer
+
+    rng = np.random.default_rng(0)
+    target = np.arange(60) % 3
+    z = np.eye(3)[target] + rng.normal(0, 0.1, (60, 3))
+    how = z, target, np.full(60, 1 / 60), np.zeros((3, 3)), 1e-4
+    eager, full = layer.train(*how, tolerance=1e9), layer.train(*how, rounds=layer.LEAST + 1)
+    assert np.allclose(eager[0], full[0]) and np.abs(eager[0]).max() > 2
+
+
+def test_both_copies_of_the_training_step_stop_alike():
+    torch = pytest.importorskip("torch")
+    from skullbench import wide
+    from skullid import layer
+
+    rng = np.random.default_rng(1)
+    target = np.arange(60) % 3
+    z, start = np.eye(3)[target] + rng.normal(0, 0.1, (60, 3)), np.zeros((3, 3))
+    weight, amount = np.full(60, 1 / 60), np.full(3, 1e-4)
+    w, _ = wide.train(
+        torch.tensor(z, dtype=torch.float32),
+        target,
+        weight,
+        torch.zeros(3, 3),
+        amount,
+        tolerance=1e9,
+    )
+    assert np.allclose(
+        w.numpy(), layer.train(z, target, weight, start, amount, tolerance=1e9)[0], atol=1e-3
+    )
+
+
+def test_trainings_of_one_encoder_are_averaged(tmp_path):
+    torch = pytest.importorskip("torch")
+    from skullbench.tune import averaged
+
+    for i, v in enumerate((1.0, 2.0, 6.0)):
+        torch.save({"a": torch.full((2,), v).half()}, tmp_path / f"{i}.pt")
+    assert averaged([tmp_path / f"{i}.pt" for i in range(3)])["a"].tolist() == [3.0, 3.0]
+    torch.save({"b": torch.zeros(2)}, tmp_path / "other.pt")
+    with pytest.raises(ValueError):
+        averaged([tmp_path / "0.pt", tmp_path / "other.pt"])
+
+
+def test_more_raccoons_are_not_drawn_more_often():
+    from skullbench.tune import chances
+
+    def rows(n):
+        return [
+            dict(label=k, world="finds", trust=1)
+            for k in ["Procyon lotor"] * n + ["Nasua nasua"] * 100
+        ]
+
+    few, many = (
+        chances(rows(500), 0.5, 0.6, 2.0, enough=500),
+        chances(rows(7000), 0.5, 0.6, 2.0, enough=500),
+    )
+    assert few[:500].sum() == pytest.approx(many[:7000].sum())
+    assert chances(rows(7000), 0.5, 0.6, 2.0)[:7000].sum() > many[:7000].sum() * 1.1
