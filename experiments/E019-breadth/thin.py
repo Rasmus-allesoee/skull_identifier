@@ -2,7 +2,7 @@
 
 Reads what kaggle/refit.py stored for each arm and names the development finds with it, alone and with the place. Places, limits and halves are those of careful.py.
 thin.py read              reads the maps of all names at every development find, a few names at a time
-thin.py FOLDER [ARM...]   scores the arms. ARM@20 lets the colour half speak about every name with 20 finds, where the pair of E018 asked for 60
+thin.py FOLDER [ARM...] [out=NAME]   scores the arms and writes results/E019/NAME.csv, thin.csv if none is named. ARM@20 lets the colour half speak about every name with 20 finds, where the pair of E018 asked for 60
                           ARM:EYE+EYE names the eyes, such as all:learn-scans.grey+learn-scans.colour. They count the same and speak about every name
                           BASE>LATER keeps the layer of the first arm as it is and takes only the names without a find from the second one. More can follow
 Run with PYTHONPATH=src .local/museum/bin/python
@@ -187,6 +187,8 @@ def arm_of(folder, arm, seen, rows):
 
 
 def main(folder, *arms):
+    name = next((a[4:] for a in arms if a.startswith("out=")), "thin")
+    arms = [a for a in arms if not a.startswith("out=")]
     b = Bench()
     with np.load(HOME / "seen-every.npz") as z:
         seen = {k: z[k] for k in z}
@@ -263,7 +265,7 @@ def main(folder, *arms):
         )
         out.append(row)
         print(*(f"{x}={v}" for x, v in row.items()), flush=True)
-    with open(OUT / "thin.csv", "w", newline="") as f:
+    with open(OUT / f"{name}.csv", "w", newline="") as f:
         w = csv.DictWriter(f, list(out[0]), lineterminator="\n")
         w.writeheader()
         w.writerows(out)

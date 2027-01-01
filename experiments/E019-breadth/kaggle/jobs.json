@@ -8137,6 +8137,56 @@
    "trust": 1.0
   }
  },
+ "lift-drawers-last": {
+  "machine": "gpu",
+  "hours": 1,
+  "script": "lift.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-drawers-last"
+  ],
+  "after": [
+   "search-more-3",
+   "search-more-4",
+   "search-more-5"
+  ],
+  "settings": {
+   "kind": "drawers",
+   "trust": 1.0
+  }
+ },
+ "lay-drawers-last": {
+  "machine": "cpu",
+  "hours": 3,
+  "script": "lay.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [],
+  "after": [
+   "lift-drawers-last",
+   "free-gap",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1"
+  ],
+  "settings": {
+   "trust": 1.0
+  }
+ },
  "core-grey": {
   "machine": "cpu",
   "hours": 4,

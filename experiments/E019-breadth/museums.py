@@ -177,20 +177,23 @@ def skulls():
     print(len(rows), "pictures of", len({r["record"] for r in rows}), "skulls,", len({r["label"] for r in rows}), "species", Counter(r["side"] for r in rows))
 
 
-def in_turn(rows, most):
-    """At most so many pictures of a species. Every skull gives one before any gives a second, and then a side that is not there yet."""
+def in_turn(rows, most, there=()):
+    """At most so many pictures of a species. Every skull gives one before any gives a second, and then a side that is not there yet.
+    Pictures that are there already count, and none of them comes again."""
+    rows = [r for r in rows if r["name"] not in {x["name"] for x in there}] if there else rows
     chosen, skulls = [], {}
     for r in sorted(rows, key=lambda r: r["name"]):
         skulls.setdefault((r["label"], r["record"]), []).append(r)
     turns = []
     for (label, record), some in skulls.items():
-        shown = Counter()
+        before = [x["side"] for x in there if (x["label"], x["record"]) == (label, record)]
+        shown = Counter(before)
         for r in some:
             shown[r["side"]] += 1
             r["turn"] = shown[r["side"]]
         some.sort(key=lambda r: r.pop("turn"))
-        turns += [(label, n, record, r) for n, r in enumerate(some)]
-    many = Counter()
+        turns += [(label, n, record, r) for n, r in enumerate(some, len(before))]
+    many = Counter(x["label"] for x in there)
     for label, _, _, r in sorted(turns, key=lambda x: x[:3]):
         many[label] += 1
         if many[label] <= most:
@@ -198,15 +201,16 @@ def in_turn(rows, most):
     return chosen
 
 
-def drawers(most=60):
-    """The pictures of the other collections that passed the look, for kaggle/lift.py. Fossils and names that no database knows have no label and stay out."""
+def drawers(folder="drawers", before="", most=60):
+    """The pictures of the other collections that passed the look, for kaggle/lift.py. Fossils and names that no database knows have no label and stay out.
+    Pictures judged later go to a folder of their own beside the list before, so that the first ones need not be cut out again."""
     from figshare3d import read
 
     rows = [
         {k: r[k] for k in ("name", "label", "record", "side")} for r in read("runs/E019/museum-crops/verdicts.csv") if r["verdict"] == "good" and r["label"]
     ]
-    some = in_turn(rows, int(most))
-    folder = Path("runs/E019/upload/drawers")
+    some = in_turn(rows, int(most), read(before) if before else ())
+    folder = Path("runs/E019/upload") / folder
     folder.mkdir(parents=True, exist_ok=True)
     with open(folder / "skulls.csv", "w", newline="") as f:
         w = csv.DictWriter(f, list(some[0]), lineterminator="\n")
@@ -267,4 +271,4 @@ def names():
 
 
 if __name__ == "__main__":
-    dict(smithsonian=smithsonian, gbif=gbif, table=table, types=types, skulls=skulls, names=names, drawers=drawers)[sys.argv[1]]()
+    dict(smithsonian=smithsonian, gbif=gbif, table=table, types=types, skulls=skulls, names=names, drawers=drawers)[sys.argv[1]](*sys.argv[2:])

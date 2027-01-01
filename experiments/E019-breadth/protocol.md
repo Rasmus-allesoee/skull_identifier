@@ -644,3 +644,21 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 - The charger gives 57 watts and the work takes 63, so the training rests when the battery falls below 30 percent.
 - **A trap found before it cost anything.** Kaggle unpacks every .tar of a dataset, and our code finds loose photographs but not loose outlines. *learn-wide* would have trained with a third of its skulls stuck to their own ground, without an error. The archives go up as .pack now, which Kaggle leaves alone and photos.py reads. *learn-check* rehearses learn-wide with a toy encoder on a free processor before the graphics hours start, and its first lines must count as many outlines as here.
 
+**The first run of January is trained, 1 January, 00:11.** 8,000 steps in six hours on this Mac, without a pause. In its own check it names 83% of 2,284 finds and collection pictures right without a place, and the last thousand steps changed nothing. That check says nothing against today's pair. It describes 56,301 pictures until about 04:00, later than I had reckoned. Describing has no brake of its own, so a guard holds every job here below 15 percent of battery and lets it go on at 30.
+
+**What the new encoders have to beat, 1 January, 01:22.** Today's pair learned the same teachers in its naming step, the arm *rival*. [Scores](../../results/E019/january.csv)
+
+| With the place, of 2,931 finds | Northern, of 2,078 | Others, of 853 | Together |
+| --- | ---: | ---: | ---: |
+| The tool today | 1,780 | 440 | 2,220 |
+| `base>rival` | 1,780 | 473 | 2,253 |
+| `common>base>rival` | 1,803 | 470 | 2,273 |
+| *rival* as one layer | 1,761 | 472 | 2,233 |
+
+- The teachers of January alone bring 33 more of the other finds, without a new encoder.
+- **The bar.** 1.5 points are 44 finds, so `base>one` needs 2,297. Without a place the northern names stand at 87.3% and may lose half a point.
+- *common* gains 20 and the other names lose 3, which would hold its rule. It is asked again with the encoder that wins, as written before.
+
+**The last third of the other collections, 1 January.** 4,632 more crops, every one looked at. 3,637 are good, 2,720 skulls of 599 species, 45 of them not in the first two thirds and 22 new to the tool, such as Asian black bear, Iberian ibex and six langurs. 240 random ones were drawn again and all show a skull. 1,891 fill the species up to 60 pictures each. They are *lift-drawers-last* and *lay-drawers-last*, apart from the first ones, so that both runs of January keep the same teachers. They join the final training.
+
+**learn-check passed on Kaggle.** It counts 56,145 outlines. Here there were 79,670, and 23,525 of those belong to scans and renderings, which learn-wide does not read. Not one is missing. learn-wide starts on 2 January at 01:01.

@@ -454,6 +454,9 @@ def test_a_species_with_many_museum_pictures_gives_every_skull_a_turn(monkeypatc
     some = in_turn([*many, row("b0", "2", "side"), row("c0", "3", "side")], 4)
     assert [r["name"] for r in some] == ["a0", "b0", "c0", "a9"]
     assert set(some[0]) == {"name", "label", "record", "side"}
+    # Pictures judged later fill what is left, and none comes twice
+    later = in_turn([*many, row("d0", "4", "side")], 5, some)
+    assert [r["name"] for r in later] == ["d0"]
 
 
 def test_an_encoder_runs_on_a_chip_only_when_both_of_its_files_are_there(tmp_path):
