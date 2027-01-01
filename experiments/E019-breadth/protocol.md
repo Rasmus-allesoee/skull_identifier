@@ -732,3 +732,9 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
   final training is averaged with the two that ship today, which have learned from everyone, and the tool carries one encoder in the place of two.
 - *outline-rest* cuts out the 16,000 photographs that teach in the final training alone, those of people who measure progress and the further finds of plentiful names.
 
+**New names do not wait for a new encoder, written 1 January, 11:50, before learn-wide and learn-dino ran.** The owner counts hundreds of new species as a gain of their own, and the rules did not say what happens to them if no encoder of January reaches 2,297. Now they do.
+
+- If an encoder wins, the new names come with it, as planned.
+- If none wins, today's pair stays and gets the new names as a second layer, `base>LATER`, learned from everything that passed the look. On the development finds `base>rival` with 1,855 names already stands at 1,780 northern and 473 other finds, where the tool has 1,780 and 440.
+- The test is the same in both cases and is opened once, for the version that is to ship. At least 38 of the 188 locked records of new names are right with the country, and neither the northern nor the other finds lose more than half a point.
+- world-finds-v2 cannot judge today's pair, which has learned from many of its people. In the second case it stays closed.
