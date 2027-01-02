@@ -853,6 +853,12 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 
 ***both* goes on, read 2 January, 11:50.** Sharper pictures (320 pixels) at 1.5e-4 name 2,017 northern finds and 1,928 among all names, together 3,945. That is 176 more than *fast*, 201 more than *sharp* and 50 more than *faster*, so the two gains add up. *both-huge* and *sharper* need 4,000 to pass it.
 
+***both-huge* wins, read 2 January, 14:20.** The larger eye (841 million weights) at 320 pixels and 1.5e-4 names 2,071 northern finds and 2,096 among all names, together 4,167. It needed 4,000. *sharper* (448 pixels) reaches 4,017, passes too, and is 150 behind, so the rule of the better one decides.
+- Against *both*, over all names, it gains 393 finds and loses 225 (z 6.8), and among the northern names 104 against 50 (z 4.4). The gains are spread over roe deer, cattle, red deer, beaver, cat and grey squirrel. Horse loses most, 9 finds.
+- **Cost** 1,500 steps took 1.6 hours and 12.6 GB on two T4. In the tool this one eye at 320 pixels asks about as much arithmetic as today's two at 224, since it looks at 400 patches once where they look at 256 twice.
+- **The last short trial decides only the rate**, because *both-huge* already beats *faster* by 272. *huge-faster* is the same eye at 3e-4. It is taken if it reaches 4,192, which is 25 more, else 1.5e-4 stays. Written before it ran.
+- Then 5,000 steps on the development teachers, about 5 hours of the 14.3 left until 9 January.
+
 **A second road, the TPU. Planned 2 January, 12:00, before it ran.** Kaggle gives 20 hours a week on eight TPU chips, apart from the 30 on graphics cards, and none were used in January. The run of December reached 245 pictures a second with BioCLIP 2.5, where two T4 reach 27, but 34 on average, and it was taken away after 2.4 hours with one training done.
 - **What its log shows.** The slow stretches are whole multiples of about 175 seconds, the time of the first steps, when the chips compile the step. So the step was probably compiled again and again. After the line that says the training had finished nothing more was said for 80 minutes, so whoever started it waited for an end that never came.
 - **What is changed.** The learning rate goes in as a number on the chips. Every report says how often was compiled and how long the chips waited for pictures. Photographs are read from memory. The last line of a run ends it for both sides, and whatever stays behind is stopped.
