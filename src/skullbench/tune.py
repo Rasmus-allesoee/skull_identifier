@@ -7,6 +7,7 @@ name species, genus and family on the same normalised vector that the identifier
 sits in the encoder and the heads can be thrown away.
 """
 
+import contextlib
 import csv
 import io
 import json
@@ -499,21 +500,26 @@ def main(settings):
         slow = pace(step, steps, warm)
         for g in best.param_groups:
             g["lr"] = g["top"] * slow
-        y = y.to(here, non_blocking=True)
-        with half():
-            found = many(gpu.scaled(x, settings["encoder"], here))
-        losses = [
-            w * named_loss(f.float(), y[:, i], y[:, -1], prior[i] if prior else None)
-            for i, (f, w) in enumerate(zip(found, settings["weights"], strict=True))
-        ]
-        scaler.scale(sum(losses)).backward()
+        y, pieces = y.to(here, non_blocking=True), settings.get("pieces", 1)
+        # A batch too large for the memory goes through in equal pieces. The step stays the same, since their losses are averaged.
+        for n, (few, aim) in enumerate(zip(x.chunk(pieces), y.chunk(pieces), strict=True), 1):
+            more = not apple and n < pieces
+            with many.no_sync() if more else contextlib.nullcontext():
+                with half():
+                    found = many(gpu.scaled(few, settings["encoder"], here))
+                losses = [
+                    w
+                    * named_loss(f.float(), aim[:, i], aim[:, -1], prior[i] if prior else None)
+                    for i, (f, w) in enumerate(zip(found, settings["weights"], strict=True))
+                ]
+                scaler.scale(sum(losses) / pieces).backward()
+            seen[0] += float(losses[0].detach()) / pieces
+            seen[1] += float((found[0].argmax(1) == aim[:, 0]).float().mean()) / pieces
         scaler.unscale_(best)
         torch.nn.utils.clip_grad_norm_([p for g in best.param_groups for p in g["params"]], 1.0)
         scaler.step(best)
         scaler.update()
         best.zero_grad(set_to_none=True)
-        seen[0] += float(losses[0].detach())
-        seen[1] += float((found[0].argmax(1) == y[:, 0]).float().mean())
         done = step + 1
         if done % settings["say"] == 0:
             speed = done * settings["batch"] * cards / (time.time() - start)

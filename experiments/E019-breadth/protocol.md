@@ -824,3 +824,25 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 - Rule 2 asked for no loss in sum and a gain on thin names. They gain 27 finds, 0 to 56 when finders are drawn again, and four of the 271. **The scans stay in the final training,** and Blair's renderings with them. Most of the gain falls on names that have many finds.
 
 **The nine knobs change nothing, 2 January, 06:55.** With the place, of 2,931 development finds and 611 names, they name between 2,379 and 2,413 where the settings in use name 2,398. The best, a sharper layer (24 instead of 16), adds 15 and the rule asked for 20. The naming step stays as it is.
+
+**The short trials, read 2 January, 09:20.** 1,500 steps each, check finds right among the northern names (of 2,284) and among all names (of 3,203), the encoder's own species head, no naming step.
+
+[Scores](../../results/E019/trials.csv)
+
+| Change to DINOv3-L, 224 pixels, rate 6e-5, 12 blocks | Northern | All names | Sum | Against *again* |
+| --- | ---: | ---: | ---: | ---: |
+| *again*, nothing changed (Kaggle, this Mac) | 1,897, 1,879 | 1,663, 1,665 | 3,560, 3,544 | |
+| *fast*, rate 1.5e-4 | 1,960 | 1,809 | **3,769** | +209 |
+| *sharp*, 320 pixels (Kaggle, this Mac) | 1,940, 1,952 | 1,788, 1,792 | **3,728, 3,744** | +168, +200 |
+| *huge*, the encoder with 841 million weights | 1,968 | 1,763 | **3,731** | +171 |
+| *deep*, all 24 blocks | 1,904 | 1,668 | 3,572 | +12 |
+| *bioclip*, BioCLIP 2.5 at the rate of DINOv3 | 1,770 | 1,266 | 3,036 | -524 |
+
+- **It was the encoder, not the learning rate.** BioCLIP 2.5 at the same rate stays 524 behind.
+- **By the rule** *fast*, *sharp* and *huge* go in and *deep* is out. The same training on two machines differs by 16, so these gains are no luck.
+
+**Do they add up, and is there more in the same direction? Planned 2 January, 09:21, before it ran.** A high rate looks better in a short training than in a long one, and sharp and huge may mend the same finds. Each is 1,500 steps, the same photographs in the same order.
+- On this Mac, two hours: *faster* (rate 3e-4, 224 pixels) and *both* (320 pixels, 1.5e-4).
+- On Kaggle, some three graphics hours: *both-huge* (huge, 320 pixels, 1.5e-4) and *sharper* (448 pixels, 1.5e-4). Half of the stored finds are 672 pixels or longer and nine in ten longer than 436, so 448 is still real detail. The batch goes through in pieces to fit the memory, which leaves the step as it was.
+- **Rule** *faster* replaces *fast* if it adds 25 to it. *both-huge* and *sharper* each cost about twice as much as *both*, in training and in the tool, and need 55 more than *both*. If both reach that, the better one wins, and within 25 of each other *sharper* does, since its encoder is a third as large. If *both* does not beat the better of *fast* and *sharp* by 25, that one alone stays.
+- The winner is trained in full on the development teachers, for 5,000 steps if it needs twice the time of *both* and else for 8,000. Halfway through 8,000 steps *learn-dino* had 2,045 of its final 2,059, so the second half is worth little.
