@@ -1,0 +1,9 @@
+arm,names,northern_33,northern_place,others_place,thin_place,all_place,northern_right,others_right,northern_second,others_second,says_species,says_genus,says_family,says_nothing,right_when_it_speaks,limits
+one:learn-scans.grey+learn-scans.colour,1872,86.4,85.6,59.6,44.5,78.0,1778,508,86.1,60.4,75.5,2.6,12.5,9.4,88.8,"[0.483, 0.702, 0.545]"
+all:learn-wide.grey+learn-wide.colour,1650,87.3,84.8,58.1,41.4,77.1,1763,496,85.4,59.2,72.7,2.3,13.7,11.2,89.3,"[0.511, 0.715, 0.591]"
+base:learn-scans.grey+learn-scans.colour,611,87.5,85.8,57.3,39.7,77.5,1782,489,85.6,57.4,75.8,2.1,12.4,9.8,88.2,"[0.524, 0.831, 0.616]"
+base:learn-wide.grey+learn-wide.colour,611,87.4,84.9,56.0,37.6,76.5,1765,478,85.3,56.5,75.4,0.0,15.3,9.4,89.0,"[0.53, 1.01, 0.596]"
+drawers:learn-scans.grey+learn-scans.colour,2305,87.2,85.0,59.6,44.3,77.6,1767,508,85.8,58.8,73.5,3.1,11.9,11.5,89.0,"[0.446, 0.669, 0.55]"
+drawers:learn-wide.grey+learn-wide.colour,2156,87.1,84.6,59.8,43.9,77.3,1757,510,85.1,59.0,73.1,2.0,13.6,11.3,89.7,"[0.483, 0.71, 0.555]"
+base:learn-wide.grey+learn-wide.colour>all:learn-wide.grey+learn-wide.colour,1650,87.4,85.0,56.0,37.6,76.6,1766,478,85.3,56.5,75.2,1.6,12.8,10.4,88.4,"[0.501, 0.793, 0.583]"
+base:learn-scans.grey+learn-scans.colour>one:learn-scans.grey+learn-scans.colour,1872,87.5,85.7,57.6,40.1,77.5,1780,491,85.6,57.7,76.3,0.0,12.8,10.9,88.6,"[0.49, 1.01, 0.598]"

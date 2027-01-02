@@ -811,3 +811,14 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 - **With DINOv3 the long list pays in sum.** Against 611 names, 2,305 in one layer win 40 finds of other species and lose 14 northern ones, 0.7 points of those. The second and third layers that the older encoder needed bring six finds more at best, where the rule asks for 15. One layer with everything it is, which is also the simplest.
 - **3D scans help the naming step,** 538 against 525 other finds, and cost the northern ones nothing.
 - **Nine knobs, asked before they ran.** The naming step was tuned for the 1,024 numbers of BioCLIP, and DINOv3 gives 2,048. *name-dino-knobs* changes one knob at a time on the short list. A change goes in if it adds 20 finds and holds on the long list.
+
+**3D skulls keep teaching, 2 January, 06:45.** *learn-wide* learned from everything but the 3D skulls, *learn-scans* from everything. Each with its own naming step, grey and colour, with the place, of 2,931 development finds.
+
+| | Northern | Others | Together | Names with under ten finds, of 271 |
+| --- | ---: | ---: | ---: | ---: |
+| With 3D skulls, all names | 1,778 | 508 | **2,286** | 89 |
+| Without, all names | 1,763 | 496 | 2,259 | 85 |
+| With, names with a find | 1,782 | 489 | 2,271 | 77 |
+| Without, names with a find | 1,765 | 478 | 2,243 | 73 |
+
+- Rule 2 asked for no loss in sum and a gain on thin names. They gain 27 finds, 0 to 56 when finders are drawn again, and four of the 271. **The scans stay in the final training,** and Blair's renderings with them. Most of the gain falls on names that have many finds.
