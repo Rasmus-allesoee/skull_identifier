@@ -112,11 +112,13 @@ class Look:
     """One way of looking. Gives the whole skull and both ends.
 
     alone cuts the skull out when its outline is known, and grey takes the colour out and lets the outline set the tones.
+    Without ends only the whole skull is given, which takes a third of the time.
     """
 
-    def __init__(self, alone=False, grey=False):
-        self.alone, self.grey = alone, grey
+    def __init__(self, alone=False, grey=False, ends=True):
+        self.alone, self.grey, self.ends = alone, grey, ends
 
     def __call__(self, im, alpha=None):
         im = levelled(im, alpha) if self.grey else im
-        return views(im, alpha) if self.alone and alpha is not None else [im, *closeups(im)]
+        found = views(im, alpha) if self.alone and alpha is not None else [im, *closeups(im)]
+        return found if self.ends else found[:1]

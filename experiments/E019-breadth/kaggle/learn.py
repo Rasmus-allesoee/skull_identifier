@@ -5,6 +5,8 @@ pictures of one skull count together. Nothing is named here. refit.py does that 
 and all/LOOK-WAY.npy their vectors, for the looks colour and grey and the ways photo and alone. With everyone, those whose finds measure progress teach too.
 With a toy encoder and no graphics card it is a rehearsal.
 trials are short trainings that each change something. With then, the best of them goes on to a full training, after needs is taken off the scores of the costly ones.
+begin names a run whose weights and heads are where the training starts.
+once lets every teacher be seen whole and without its ends when it is described. A TPU is quick enough to look at all.
 chips names a TPU, or CPU to rehearse for it. There every training and every description is a process of its own.
 """
 
@@ -36,6 +38,14 @@ start, work = time.time(), Path("/kaggle/working")
 say = lambda *a: print(round(time.time() - start), "s", *a, flush=True)  # noqa: E731
 unit = lambda x: x / np.linalg.norm(x, axis=-1, keepdims=True).clip(1e-6)  # noqa: E731
 find = lambda name: sorted(glob.glob(f"/kaggle/input/**/{name}", recursive=True))  # noqa: E731
+
+
+def summed(x):
+    """One vector from the looks at a picture, the whole skull and half of each end."""
+    x = unit(x.astype(np.float32))
+    return unit(x[:, 0] + 0.5 * x[:, 1:].sum(1))
+
+
 CHIPS = SETTINGS.get("chips")
 # The machine of a TPU has 400 GB of memory and a slow disk, and its chips train faster than photographs come from there
 images, folder = str(nearby("/kaggle/input", "/dev/shm/photos" if CHIPS == "TPU" else "/tmp/photos")), work / "all"
@@ -189,6 +199,8 @@ else:
         found = {rate: trained(f"rate-{rate}", rate=rate, steps=SETTINGS["rates_steps"], check=SETTINGS["rates_steps"])["right"] for rate in SETTINGS["rates"]}
         SETTINGS["rate"] = max(found, key=found.get)
         say("SAID rates", found, "the best is", SETTINGS["rate"])
+    if SETTINGS.get("begin"):  # the name of an earlier run
+        SETTINGS["begin"] = os.path.dirname(next(p for p in find("heads.pt") if f"/skull-{SETTINGS['begin']}/" in p))
     trained(".")
     tuned_at = work / "tuned.pt"
 
@@ -221,17 +233,22 @@ if CHIPS:
     (work / "describe.json").write_text(json.dumps(dict(lists=lists, encoder=SETTINGS["encoder"], size=SETTINGS["size"], tuned=str(tuned_at), batch=64)))
     followed(*chips("describe", work / "describe.json"), "The description")
     (work / "describe.json").unlink()
+# The ends of a skull are only looked at where it has to be named. once says that teachers are seen whole and no more, in a third of the time
+groups = [([i for i, r in enumerate(rows) if (r["role"] == "teach") == t], not t) for t in (False, True)] if SETTINGS.get("once") else [(list(range(len(rows))), True)]
+groups = [(some, ends) for some, ends in groups if some]
 visual = None if CHIPS else tuned(gpu.visual(SETTINGS["encoder"], SETTINGS["size"]), tuned_at, 1.0)
 for look in SETTINGS["looks"]:
     for way in ("photo", "alone"):
         places = [(where[r["name"]], masks.get(r["name"]) if way == "alone" or look == "grey" else None) for r in rows]
         if CHIPS:
-            x = np.load(folder / f"{look}-{way}-all.npy")
+            x = summed(np.load(folder / f"{look}-{way}-all.npy"))
             (folder / f"{look}-{way}-all.npy").unlink()
         else:
-            x = gpu.embed(SETTINGS["encoder"], visual, places, SETTINGS["size"], Look(way == "alone", look == "grey"), 48, say=100)
-        x = unit(x.astype(np.float32))
-        x = unit(x[:, 0] + 0.5 * x[:, 1:].sum(1))
+            x = np.zeros((len(rows), visual.output_dim), np.float32)
+            for some, ends in groups:
+                seen = Look(way == "alone", look == "grey", ends)
+                y = gpu.embed(SETTINGS["encoder"], visual, [places[i] for i in some], SETTINGS["size"], seen, 48 if ends else 144, say=100)
+                x[some] = summed(y)
         if not np.isfinite(x).all():
             sys.exit("Broken numbers")
         x = x.astype(np.float16)

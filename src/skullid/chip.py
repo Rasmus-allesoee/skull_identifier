@@ -91,8 +91,14 @@ def gaze(w, x, apart=64):
         z = F.scaled_dot_product_attention(turned(q), turned(k), v)
         z = line(z.transpose(1, 2).reshape(n, -1, width), at + "attn.proj")
         x = x + z.float() * w[at + "gamma_1"].float()
-        z = line(F.gelu(line(norm(x, at + "norm2").to(kind), at + "mlp.fc1")), at + "mlp.fc2")
-        x = x + z.float() * w[at + "gamma_2"].float()
+        z = norm(x, at + "norm2").to(kind)
+        if (
+            at + "mlp.fc1_g.weight" in w
+        ):  # the larger ones let one half open and close the other
+            z = F.silu(line(z, at + "mlp.fc1_g")) * line(z, at + "mlp.fc1_x")
+        else:
+            z = F.gelu(line(z, at + "mlp.fc1"))
+        x = x + line(z, at + "mlp.fc2").float() * w[at + "gamma_2"].float()
     x = norm(x, "norm")
     return torch.cat([F.normalize(z, dim=-1) for z in (x[:, 0], x[:, extra:].mean(1))], 1)
 

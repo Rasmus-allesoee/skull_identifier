@@ -489,14 +489,15 @@ def test_the_image_half_of_a_clip_is_counted_as_its_authors_do():
         assert torch.allclose(sight(model.state_dict(), x, heads=2), model(x), atol=1e-5)
 
 
-def test_dinov3_is_counted_as_its_authors_do():
+@pytest.mark.parametrize("name", ["vit_small_patch16_dinov3", "vit_huge_plus_patch16_dinov3"])
+def test_dinov3_is_counted_as_its_authors_do(name):
     torch = pytest.importorskip("torch")
     timm = pytest.importorskip("timm")
     from skullid.chip import gaze
 
     torch.manual_seed(0)
     how = dict(pretrained=False, depth=2, img_size=48, num_classes=0)
-    model = timm.create_model("vit_small_patch16_dinov3", **how).eval()
+    model = timm.create_model(name, **how).eval()
     x = torch.randn(3, 3, 48, 48)
     with torch.no_grad():
         seen = model.forward_features(x)
