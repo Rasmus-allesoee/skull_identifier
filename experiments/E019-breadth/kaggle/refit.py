@@ -7,6 +7,7 @@ An arm may also hide species, "finds" or "all" of their photographs, so that onl
 "few" keeps them to names with fewer finds than that, and "kinds" says whether they show 3D scans, museum skulls off their ground (types) or both. Pictures of scans come without a side. All pictures of a skull vote on which way is up.
 A run of learn.py is named with its look, such as learn-scans:grey. It brings all its teachers along, so such an arm only says which kinds stay away ("without": ["scans"]) and which
 world a kind counts as ("as": {"scans": "museums"}). The finds of AnimalClue are scored beside the development finds and teach nothing.
+"everyone" lets the finds that measured progress teach too, for the layer that is shipped.
 "least" keeps only names with so many finds in the layer. The others can be added from a second layer, see Joined in thin.py.
 """
 
@@ -48,7 +49,10 @@ def held(run):
     job, _, look = run.partition(":")
     path = of_run("names.json", job)
     if look:
-        return json.load(open(path))["rows"], both(os.path.dirname(path), f"{look}-")
+        rows = json.load(open(path))["rows"]
+        if SETTINGS.get("everyone"):  # the layer that is shipped, where nothing is left to measure with
+            rows = [dict(r, role="teach", reviewed="1") if r["role"] == "check" else r for r in rows]
+        return rows, both(os.path.dirname(path), f"{look}-")
     rows, x = json.load(open(path))["rows"], both(os.path.dirname(path), "tuned-")
     keep = [i for i, r in enumerate(rows) if r["role"] in ("teach", "check")]
     rows = [

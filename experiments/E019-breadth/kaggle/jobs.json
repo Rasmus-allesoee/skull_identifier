@@ -11112,7 +11112,7 @@
    "encoder": "dinov3-huge",
    "size": 320,
    "blocks": 12,
-   "rate": 0.00015,
+   "rate": 0.0003,
    "decay": 0.8,
    "heads": 0.001,
    "scale": 20.0,
@@ -11450,6 +11450,256 @@
    "once": 1,
    "broad": true,
    "begin": "huge-check"
+  }
+ },
+ "name-huge": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-away",
+   "lay-drawers-last"
+  ],
+  "after": [
+   "learn-huge",
+   "lay-types",
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "lay-fig",
+   "lay-blair",
+   "lay-drawers"
+  ],
+  "settings": {
+   "rows": [
+    "laid.csv"
+   ],
+   "runs": [
+    "learn-huge:colour"
+   ],
+   "arms": {
+    "drawers": {
+     "as": {
+      "scans": "museums"
+     }
+    }
+   }
+  }
+ },
+ "learn-last": {
+  "machine": "gpu",
+  "hours": 6,
+  "script": "learn.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2",
+   "e19-final",
+   "outline-january",
+   "lay-drawers",
+   "lay-drawers-last",
+   "outline-rest"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1",
+   "cutter",
+   "crops-new",
+   "crops-rest",
+   "lay-types",
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "lay-fig",
+   "lay-blair",
+   "learn-huge"
+  ],
+  "settings": {
+   "encoder": "dinov3-huge",
+   "size": 320,
+   "blocks": 12,
+   "rate": 0.00015,
+   "decay": 0.8,
+   "heads": 0.001,
+   "scale": 20.0,
+   "weights": [
+    1.0,
+    0.5,
+    0.25
+   ],
+   "power": 0.5,
+   "finds": {
+    "finds": 0.6,
+    "museum": 0.25,
+    "scans": 0.15
+   },
+   "overall": {
+    "finds": 0.6,
+    "museum": 0.25,
+    "scans": 0.15
+   },
+   "listed": 2.0,
+   "batch": 64,
+   "steps": 2000,
+   "say": 300,
+   "check": 2000,
+   "seconds": 10000,
+   "most": 200,
+   "prior": 1,
+   "mix": {
+    "finds": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "museum": [
+     0.2,
+     0.4,
+     0.4
+    ]
+   },
+   "grey": 0.5,
+   "cut": "dynamic",
+   "looks": [
+    "colour"
+   ],
+   "kinds": {
+    "types": {
+     "world": "museums"
+    },
+    "photos": {
+     "world": "museums",
+     "most": 12,
+     "total": 4
+    },
+    "scans": {
+     "world": "scans",
+     "most": 24,
+     "total": 4
+    },
+    "renders": {
+     "world": "scans",
+     "most": 24,
+     "total": 4
+    },
+    "drawers": {
+     "world": "museums",
+     "most": 6
+    }
+   },
+   "broad": true,
+   "pieces": 4,
+   "once": 1,
+   "enough": 500,
+   "everyone": 1,
+   "begin": "learn-huge"
+  }
+ },
+ "name-last": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-away",
+   "lay-drawers-last"
+  ],
+  "after": [
+   "learn-last",
+   "lay-types",
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "lay-fig",
+   "lay-blair",
+   "lay-drawers"
+  ],
+  "settings": {
+   "rows": [
+    "laid.csv"
+   ],
+   "runs": [
+    "learn-last:colour"
+   ],
+   "arms": {
+    "drawers": {
+     "as": {
+      "scans": "museums"
+     }
+    }
+   },
+   "everyone": 1
+  }
+ },
+ "name-check": {
+  "machine": "cpu",
+  "hours": 1,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-away",
+   "lay-drawers-last"
+  ],
+  "after": [
+   "huge-check2",
+   "lay-types",
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "lay-fig",
+   "lay-blair",
+   "lay-drawers"
+  ],
+  "settings": {
+   "rows": [
+    "laid.csv"
+   ],
+   "runs": [
+    "huge-check2:colour"
+   ],
+   "arms": {
+    "drawers": {
+     "as": {
+      "scans": "museums"
+     }
+    }
+   },
+   "everyone": 1
   }
  }
 }
