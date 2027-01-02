@@ -40,6 +40,8 @@ OLDER = {
     "Lupulella mesomelas": "Canis mesomelas", "Subulo gouazoubira": "Mazama gouazoubira", "Nyctereutes viverrinus": "Nyctereutes procyonoides",
     "Glaucomys oregonensis": "Glaucomys sabrinus", "Hylomys macarong": "Hylomys suillus", "Hylomys maxi": "Hylomys suillus", "Hylomys vorax": "Hylomys suillus",
     "Tlacuatzin insularis": "Tlacuatzin canescens", "Myotis moratellii": "Myotis nigricans", "Rhinolophus hirsutus": "Rhinolophus macrotis",
+    "Antechinus mimetes": "Antechinus swainsonii", "Eothenomys colurnus": "Eothenomys melanogaster", "Mazama rufa": "Mazama americana", "Melogale subaurantiaca": "Melogale moschata",
+    "Odocoileus pandora": "Mazama pandora", "Scapanus occultus": "Scapanus latimanus", "Sciurus nebouxii": "Sciurus stramineus",
 }  # fmt: skip
 gate = Gate(0.12)
 
@@ -163,15 +165,21 @@ def matched(*names):
 def more():
     out = json.loads((OUT / "names.json").read_text())
     given = {}
-    for path in ("results/E019/scan-names.csv", "results/E019/museum-names.csv", "runs/E019/upload/types/types.csv"):
+    # families.csv holds every name that the final training may teach, under the name that twins.csv settled
+    for path in ("results/E019/scan-names.csv", "results/E019/museum-names.csv", "runs/E019/upload/types/types.csv", "runs/E019/upload/final/families.csv"):
         for r in csv.DictReader(open(path)):
             if r["label"] and not (out.get(r["label"]) or {}).get("key"):
-                given.setdefault(r["label"], Counter())[" ".join(r["given"].split()[:2])] += 1
+                given.setdefault(r["label"], Counter())[" ".join(r.get("given", r["label"]).split()[:2])] += 1
+    today = {r["name"]: r["label"] for r in csv.DictReader(open("runs/E019/upload/final/twins.csv"))}
+    for old, label in today.items():
+        if label in given:
+            given[label][old] += 1
     with ThreadPoolExecutor(4) as pool:
         new = dict(zip(given, pool.map(lambda k: matched(k, *(g for g, _ in given[k].most_common(4) if g != k), *([OLDER[k]] if k in OLDER else [])), given), strict=True))
     accepted = {v["species"] for v in (*out.values(), *new.values())} & {*out, *new}
     for k, v in new.items():
-        part = v["speciesKey"] and v["species"] in accepted and v["species"] != k
+        same = today.get(v["species"]) == k  # GBIF still files this animal under the name it had before
+        part = v["speciesKey"] and v["species"] in accepted and v["species"] != k and not same
         own = v["acceptedUsageKey"] if v["acceptedUsageKey"] and v["acceptedUsageKey"] != v["speciesKey"] else v["usageKey"]
         v["key"], v["part_of"] = own if part else v["speciesKey"], v["species"] if part else None
     (OUT / "names.json").write_text(json.dumps(out | new, indent=1))
