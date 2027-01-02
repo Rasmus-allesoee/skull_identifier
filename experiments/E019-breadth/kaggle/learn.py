@@ -124,12 +124,25 @@ def trained(name, **other):
     if run.returncode:
         sys.exit("The training failed")
     last = json.loads((out / "history.json").read_text())["history"][-1]
+    if (out / "guesses.json").exists() and out != work:
+        shutil.copy(out / "guesses.json", work / f"guesses-{name}.json")
     if out != work:
         shutil.rmtree(out)
     return last
 
 
 cards = len(subprocess.run("nvidia-smi -L", shell=True, capture_output=True, text=True).stdout.splitlines())
+if SETTINGS.get("trials"):  # short trainings that each change something, and nothing more. One that does not fit into memory does not stop the rest
+    found = {}
+    for name, other in SETTINGS["trials"].items():
+        try:
+            found[name] = trained(name, **(dict(steps=SETTINGS["trial"], check=SETTINGS["trial"], broad=True) | other))
+        except SystemExit as error:
+            found[name] = dict(failed=str(error))
+        (work / "trials.json").write_text(json.dumps(found, indent=1))
+        say("SAID", name, {k: found[name].get(k) for k in ("right", "every", "mean", "failed")})
+    shutil.rmtree(work / "code")
+    sys.exit()
 if SETTINGS.get("tuned"):  # only described, by the mean of the weights if several runs are named
     tuned_at = work / "tuned.pt"
     torch.save({k: v.half() for k, v in averaged([next(p for p in find("tuned.pt") if f"/skull-{run}/" in p) for run in SETTINGS["tuned"]]).items()}, tuned_at)

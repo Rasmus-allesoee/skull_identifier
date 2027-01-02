@@ -311,6 +311,7 @@ def prepare(settings, say=print):
     rows = [r for r in rows if r["name"] in where]
     teach = [r for r in rows if r["role"] == "teach"]
     check = [r for r in rows if r["role"] == "check" and r["label"] in SPECIES]
+    others = [r for r in rows if r["role"] == "check" and r["label"] not in SPECIES]
     names = [sorted({r[k] for r in teach}) for k in RANKS]
     codes = [{n: i for i, n in enumerate(some)} for some in names]
     targets = np.array([[c[r[k]] for k, c in zip(RANKS, codes, strict=True)] for r in teach])
@@ -350,7 +351,7 @@ def prepare(settings, say=print):
         say("kinds", {k: int((s > 0).sum()) for k, s in zip(kinds, found[0], strict=False)})
     targets = np.column_stack([targets, np.unique(looks, return_inverse=True)[1]])
     return SimpleNamespace(
-        rows=rows, where=where, teach=teach, check=check, names=names, targets=targets,
+        rows=rows, where=where, teach=teach, check=check, others=others, names=names, targets=targets,
         chance=np.cumsum(chance), shares=found, laid=laid, grounds=grounds,
     )  # fmt: skip
 
@@ -443,23 +444,38 @@ def main(settings):
     seen, history = [0.0, 0.0], []
 
     def progress():
-        """Names by the species head alone, on whole crops. Quicker and lower than the full recipe."""
+        """Names by the species head alone, on whole crops. Quicker and lower than the full recipe.
+
+        With broad it also counts all check photographs among all names, and keeps every guess, so that two runs can be compared find by find.
+        """
         listed = [i for i, n in enumerate(names[0]) if n in SPECIES]
         model.eval()
         look, guess = gpu.grey if settings.get("grey") == 1 else gpu.whole, []
+        some, free = check + (ready.others if settings.get("broad") else []), []
         for x in DataLoader(
-            gpu.Pictures([where[r["name"]] for r in check], settings["size"], look),
+            gpu.Pictures([where[r["name"]] for r in some], settings["size"], look),
             64,
             num_workers=2,
         ):
             with torch.inference_mode(), half():
                 found = model(gpu.scaled(x[:, 0], settings["encoder"], here))[0]
             guess += [names[0][listed[i]] for i in found[:, listed].argmax(1).tolist()]
+            free += [names[0][i] for i in found.argmax(1).tolist()]
         model.train()
         families = {r["label"]: r["family"] for r in ready.rows}
-        return wide.tally(
-            [r["label"] for r in check], [r["view"] for r in check], guess, families
+        told = wide.tally(
+            [r["label"] for r in check],
+            [r["view"] for r in check],
+            guess[: len(check)],
+            families,
         )
+        if settings.get("broad"):
+            kept = [
+                [r["name"], r["label"], g, f] for r, g, f in zip(some, guess, free, strict=True)
+            ]
+            (out / "guesses.json").write_text(json.dumps(kept))
+            told["every"] = sum(label == f for _, label, _, f in kept)
+        return told
 
     def save():
         still = {

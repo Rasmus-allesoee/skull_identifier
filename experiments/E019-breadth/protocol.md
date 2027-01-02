@@ -765,3 +765,32 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 - **The final training reads a clean table.** `january.py final` gives every person one code and leaves out all photographs of world-finds-v2's people, the 13 records of unseen-names and further photographs of the same person and genus, 330 rows in all, of which 311 taught. `sets.apart` stops the table if a person or a record of world-finds-v2 comes back, and a test guards the codes.
 - **If today's pair stays,** it has met the 13 records, as teachers of its naming step or under another name. They then leave the test, which keeps 175 records, and the bar is a fifth of them, 35.
 - *learn-final-check* rehearsed the final training here with the clean table, lay-drawers-last and outline-rest: 91,348 rows teach, 45,320 of them finds.
+
+**DINOv3 is far ahead, 2 January, 05:57.** *learn-dino* and *learn-wide* are done. DINOv3 chose the higher of its two learning rates, 6e-5 (1,898 check finds right after 1,500 steps, 1,806 at 2e-5). At the end it names 2,059 of 2,284 check finds with the species head alone, *learn-wide* 1,920 and *learn-scans* 1,902. With the naming step *one*, learned the same way for both encoders:
+
+| With the place, of 2,931 development finds | Northern, of 2,078 | Others, of 853 | Together | Northern without a place |
+| --- | ---: | ---: | ---: | ---: |
+| The tool in use | 1,780 | 440 | 2,220 | |
+| *learn-scans*, grey and colour | 1,778 | 508 | 2,286 | 86.4% |
+| **DINOv3, grey and colour** | 1,880 | 530 | **2,410** | 91.6% |
+| DINOv3, colour alone | 1,881 | 538 | 2,419 | 91.5% |
+| DINOv3 and *learn-scans*, four voices | 1,859 | 530 | 2,389 | 90.7% |
+
+- The bar was 2,297. DINOv3 alone passes it by more than a hundred, and the older encoder beside it only takes away. Grey gains nothing either, so one encoder that looks once in colour may be all the tool needs.
+- **Looked at with suspicion, since nothing ever gained four points.** Both learned from the same table. Their lists differ only in which 6,816 pictures of the same 3D skulls and drawers were drawn. No record of a development find teaches. The nearest teacher of a development find is never by the same person. Three development finds have the very same photograph among the teachers under another name, and both encoders had them. Without them nothing changes.
+- **Why is open.** Two things differ from before, the encoder and the learning rate. All BioCLIP runs since E017 learned at 2e-5, and nobody ever tried faster.
+
+**Short trials before the long training, planned 2 January, 06:02, before they ran.** The final training was to start now. A find of this size is worth half a day of asking how far it goes. Six trainings of 1,500 steps, a fifth of the whole, from the same photographs drawn in the same order. Counted are the 2,284 northern check finds among the northern names and all 3,203 check photographs among all 2,305 names, by the species head alone.
+
+| Trial | What is changed | Costs more in the tool |
+| --- | --- | --- |
+| again | nothing, DINOv3 large, 224 pixels, 12 of 24 blocks, 6e-5 | |
+| fast | learning rate 1.5e-4 | no |
+| deep | all 24 blocks learn | no |
+| sharp | 320 pixels | twice the time |
+| huge | DINOv3 huge, 841 million weights instead of 303 | nearly three times the time and room |
+| bioclip | BioCLIP 2.5 at 6e-5 | twice the time and room |
+
+- **Rule.** Both counts are added up, 5,487 in all. *fast* and *deep* go in if they add 25 or more to *again*. *sharp* and *huge* cost the user time and need 55, a whole point. If *bioclip* comes within 55 of *again*, the learning rate was most of it, and a pair of both is asked again. What goes in is trained once in full on the development teachers, scored on the 2,931 finds, and only then trained with everyone.
+- **Budget** 4.5 graphics hours for the trials, of the 21 that are left. The huge encoder is a download of 3.4 GB to Kaggle under the DINOv3 licence, which the owner has accepted. If memory does not hold it, it is out.
+- world-finds-v2 and unseen-names stay closed.
