@@ -489,6 +489,22 @@ def test_the_image_half_of_a_clip_is_counted_as_its_authors_do():
         assert torch.allclose(sight(model.state_dict(), x, heads=2), model(x), atol=1e-5)
 
 
+def test_dinov3_is_counted_as_its_authors_do():
+    torch = pytest.importorskip("torch")
+    timm = pytest.importorskip("timm")
+    from skullid.chip import gaze
+
+    torch.manual_seed(0)
+    how = dict(pretrained=False, depth=2, img_size=48, num_classes=0)
+    model = timm.create_model("vit_small_patch16_dinov3", **how).eval()
+    x = torch.randn(3, 3, 48, 48)
+    with torch.no_grad():
+        seen = model.forward_features(x)
+        parts = seen[:, 0], seen[:, 5:].mean(1)
+        want = torch.cat([torch.nn.functional.normalize(v, dim=-1) for v in parts], 1)
+        assert torch.allclose(gaze(model.state_dict(), x), want, atol=1e-5)
+
+
 def test_training_on_a_laptop_rests_before_the_battery_is_empty():
     from skullbench.tune import charge, rest
 

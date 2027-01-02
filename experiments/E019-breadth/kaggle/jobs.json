@@ -9761,5 +9761,145 @@
    },
    "rows_most": 60
   }
+ },
+ "name-dino-knobs": {
+  "machine": "cpu",
+  "hours": 11,
+  "script": "refit.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "e19-away"
+  ],
+  "after": [
+   "learn-dino",
+   "lay-types",
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "lay-fig",
+   "lay-blair",
+   "lay-drawers"
+  ],
+  "settings": {
+   "rows": [
+    "laid.csv"
+   ],
+   "runs": [
+    "learn-dino:colour"
+   ],
+   "arms": {
+    "even30": {
+     "least": 1,
+     "without": [
+      "scans",
+      "renders",
+      "types",
+      "drawers"
+     ],
+     "fit": {
+      "shrinkage": 0.3
+     }
+    },
+    "even80": {
+     "least": 1,
+     "without": [
+      "scans",
+      "renders",
+      "types",
+      "drawers"
+     ],
+     "fit": {
+      "shrinkage": 0.8
+     }
+    },
+    "even95": {
+     "least": 1,
+     "without": [
+      "scans",
+      "renders",
+      "types",
+      "drawers"
+     ],
+     "fit": {
+      "shrinkage": 0.95
+     }
+    },
+    "free": {
+     "least": 1,
+     "without": [
+      "scans",
+      "renders",
+      "types",
+      "drawers"
+     ],
+     "fit": {
+      "pull": 3e-05
+     }
+    },
+    "tight": {
+     "least": 1,
+     "without": [
+      "scans",
+      "renders",
+      "types",
+      "drawers"
+     ],
+     "fit": {
+      "pull": 0.0003
+     }
+    },
+    "tighter": {
+     "least": 1,
+     "without": [
+      "scans",
+      "renders",
+      "types",
+      "drawers"
+     ],
+     "fit": {
+      "pull": 0.001
+     }
+    },
+    "soft": {
+     "least": 1,
+     "without": [
+      "scans",
+      "renders",
+      "types",
+      "drawers"
+     ],
+     "fit": {
+      "sharp": 10.0
+     }
+    },
+    "hard": {
+     "least": 1,
+     "without": [
+      "scans",
+      "renders",
+      "types",
+      "drawers"
+     ],
+     "fit": {
+      "sharp": 24.0
+     }
+    },
+    "finder": {
+     "least": 1,
+     "without": [
+      "scans",
+      "renders",
+      "types",
+      "drawers"
+     ],
+     "fit": {
+      "finds": 0.7
+     }
+    }
+   }
+  }
  }
 }

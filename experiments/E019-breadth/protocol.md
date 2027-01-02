@@ -796,3 +796,18 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 - **Rule.** Both counts are added up, 5,487 in all. *fast* and *deep* go in if they add 25 or more to *again*. *sharp* and *huge* cost the user time and need 55, a whole point. If *bioclip* comes within 55 of *again*, the learning rate was most of it, and a pair of both is asked again. What goes in is trained once in full on the development teachers, scored on the 2,931 finds, and only then trained with everyone.
 - **Budget** 4.5 graphics hours for the trials, of the 21 that are left. The huge encoder is a download of 3.4 GB to Kaggle under the DINOv3 licence, which the owner has accepted. If memory does not hold it, it is out.
 - world-finds-v2 and unseen-names stay closed.
+
+**The naming step of DINOv3, 2 January, 06:35.** One look in colour, with the place, of 2,931 development finds.
+
+| Naming step | Names | Northern | Others | Together | Northern without a place |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Names with a find only | 611 | 1,892 | 506 | 2,398 | 92.1% |
+| With type skulls and 3D scans, *one* | 1,872 | 1,881 | 538 | 2,419 | 91.5% |
+| The same with the last museum drawers, *drawers* | 2,305 | 1,878 | 546 | **2,424** | 91.5% |
+| Without 3D scans, *photos* | 1,650 | 1,879 | 525 | 2,404 | 91.4% |
+| Names with 20 finds first, then *one* | 1,872 | 1,899 | 531 | 2,430 | 92.5% |
+| Names with 20 finds, with a find, then *drawers* | 2,305 | 1,902 | 505 | 2,407 | 92.4% |
+
+- **With DINOv3 the long list costs nothing.** 2,305 names in one layer are as right as 611, and the museum skulls and scans even win 40 finds of other species. The second and third layers that the older encoder needed bring six finds more at best, where the rule asks for 15. One layer with everything it is, which is also the simplest.
+- **3D scans help the naming step,** 538 against 525 other finds, and cost the northern ones nothing.
+- **Nine knobs, asked before they ran.** The naming step was tuned for the 1,024 numbers of BioCLIP, and DINOv3 gives 2,048. *name-dino-knobs* changes one knob at a time on the short list. A change goes in if it adds 20 finds and holds on the long list.

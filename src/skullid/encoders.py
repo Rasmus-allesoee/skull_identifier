@@ -23,6 +23,7 @@ class Spec:
     tokens: bool  # True when the model returns all tokens and the first is the summary
     light: bool = False  # weights of eight bits, which many processors count with in hardware
     chip: tuple = ()  # (file, sha) of the same encoder for a graphics chip, see chip.py
+    pixels: int = 224  # length of the sides of the square that it looks at
 
 
 TRUNK = "bioclip25-trunk", "e37b993afc020676ad626b6ea9621c75a21ded72cb40b681db3b981e293ae1bf"
@@ -90,11 +91,11 @@ SPECS = {
 }
 
 
-def tensor(im, stats=IMAGENET):
+def tensor(im, stats=IMAGENET, pixels=224):
     import numpy as np
 
     square = ImageOps.pad(
-        im.convert("RGB"), (224, 224), method=Image.Resampling.BICUBIC, color="black"
+        im.convert("RGB"), (pixels, pixels), method=Image.Resampling.BICUBIC, color="black"
     )
     pixels = np.array(square, dtype=np.float32) / 255
     pixels -= np.array(stats[0], dtype=np.float32)
@@ -141,5 +142,8 @@ class Encoder:
     def __call__(self, im):
 
         return checked(
-            self.session.run(None, {self.input: tensor(im, self.spec.stats)})[0], self.spec
+            self.session.run(None, {self.input: tensor(im, self.spec.stats, self.spec.pixels)})[
+                0
+            ],
+            self.spec,
         )

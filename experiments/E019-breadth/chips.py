@@ -1,6 +1,6 @@
 """Write the encoders of the tool for a graphics chip, and check them against their ONNX files.
 
-chips.py write NAME TUNED [NAME TUNED ...]   the trunk of the public encoder and one top for every training, into runs/weights. Prints the pins for encoders.py
+chips.py write ENCODER NAME TUNED [NAME TUNED ...]   the trunk of the public encoder and one top for every training, into runs/weights. Prints the pins for encoders.py
 chips.py check NAME ONNX PICTURE...          how alike both forms of an encoder see the same pictures, and how long they take
 Run with PYTHONPATH=src .local/torch/bin/python
 """
@@ -16,19 +16,20 @@ import torch
 from PIL import Image
 from safetensors.torch import save_file
 
-OUT, TRUNK = Path("runs/weights"), "bioclip25-trunk"
+OUT = Path("runs/weights")
 
 
-def write(*said):
+def write(encoder, *said):
     from skullbench import gpu
 
-    base = {k: v.half().contiguous() for k, v in gpu.visual("bioclip25").state_dict().items()}
-    tops = {name: torch.load(path, map_location="cpu", weights_only=True) for name, path in zip(said[::2], said[1::2], strict=True)}
+    bare = lambda some: {k.removeprefix("inner."): v.half().contiguous() for k, v in some.items()}  # noqa: E731
+    base = bare(gpu.visual(encoder).state_dict())
+    tops = {name: bare(torch.load(path, map_location="cpu", weights_only=True)) for name, path in zip(said[::2], said[1::2], strict=True)}
     learned = set().union(*tops.values())
-    first = min(int(re.search(r"resblocks\.(\d+)", k)[1]) for k in learned if "resblocks" in k)
+    first = min(int(m[1]) for m in (re.search(r"blocks\.(\d+)", k) for k in learned) if m)
     if any(set(t) != learned for t in tops.values()) or learned - set(base):
         raise SystemExit("The trainings changed different parts")
-    files = {TRUNK: {k: v for k, v in base.items() if k not in learned}} | {f"{n}-top": {k: v.half().contiguous() for k, v in t.items()} for n, t in tops.items()}
+    files = {f"{encoder}-trunk": {k: v for k, v in base.items() if k not in learned}} | {f"{n}-top": t for n, t in tops.items()}
     print("blocks from", first, "on learned")
     for name, some in files.items():
         path = OUT / f"{name}.safetensors"
