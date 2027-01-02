@@ -822,3 +822,5 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 | Without, names with a find | 1,765 | 478 | 2,243 | 73 |
 
 - Rule 2 asked for no loss in sum and a gain on thin names. They gain 27 finds, 0 to 56 when finders are drawn again, and four of the 271. **The scans stay in the final training,** and Blair's renderings with them. Most of the gain falls on names that have many finds.
+
+**The nine knobs change nothing, 2 January, 06:55.** With the place, of 2,931 development finds and 611 names, they name between 2,379 and 2,413 where the settings in use name 2,398. The best, a sharper layer (24 instead of 16), adds 15 and the rule asked for 20. The naming step stays as it is.
