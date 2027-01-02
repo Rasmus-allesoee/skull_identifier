@@ -751,7 +751,7 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 - *outline-rest* cut out 16,161 photographs, 15,788 are usable and 14,872 believed. Of 192 looked at, 12 were refused, rightly so or for a second bone in the picture. Of the 180 believed, one shows a gloved hand with a small skull in it and one a stick across the bone. **It passes and may teach in the final training.**
 - learn-wide and learn-dino got their graphics cards within minutes of 01:02 and were learning at 38 and 70 pictures a second at 01:31.
 
-**A leak found before the locked sets were opened, 2 January, 04:00.** The sets up to E016 hold a finder as the code of "observer 123", all later tables as the code of "123". It was seen on 28 December for the left-out finds, but january.py and the choice of world-finds-v2 still compared the codes as they stood.
+**A leak found before the locked sets were opened, 2 January, 03:50.** The sets up to E016 hold a finder as the code of "observer 123", all later tables as the code of "123". It was seen on 28 December for the left-out finds, but january.py and the choice of world-finds-v2 still compared the codes as they stood.
 
 | Locked or measuring set | Finds | By people who also taught | Same record taught |
 | --- | ---: | ---: | ---: |
