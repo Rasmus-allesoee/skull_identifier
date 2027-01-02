@@ -732,9 +732,21 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
   final training is averaged with the two that ship today, which have learned from everyone, and the tool carries one encoder in the place of two.
 - *outline-rest* cuts out the 16,000 photographs that teach in the final training alone, those of people who measure progress and the further finds of plentiful names.
 
-**New names do not wait for a new encoder, written 1 January, 11:50, before learn-wide and learn-dino ran.** The owner counts hundreds of new species as a gain of their own, and the rules did not say what happens to them if no encoder of January reaches 2,297. Now they do.
+**New names do not wait for a new encoder, written 1 January, 11:47, before learn-wide and learn-dino ran.** The owner counts hundreds of new species as a gain of their own, and the rules did not say what happens to them if no encoder of January reaches 2,297. Now they do.
 
 - If an encoder wins, the new names come with it, as planned.
 - If none wins, today's pair stays and gets the new names as a second layer, `base>LATER`, learned from everything that passed the look. On the development finds `base>rival` with 1,855 names already stands at 1,780 northern and 473 other finds, where the tool has 1,780 and 440.
 - The test is the same in both cases and is opened once, for the version that is to ship. At least 38 of the 188 locked records of new names are right with the country, and neither the northern nor the other finds lose more than half a point.
 - world-finds-v2 cannot judge today's pair, which has learned from many of its people. In the second case it stays closed.
+
+**What the night on this Mac gave, 2 January, 03:45.**
+
+| Same 12,458 teachers, 611 names, 2,931 development finds, place known | Colour | Greyscale |
+| --- | ---: | ---: |
+| *learn-scans* alone | 2,264 | 2,219 |
+| *mean-three*, three encoders averaged into one | 2,253 | 2,206 |
+| 95 percent of the difference when finders are drawn again | -35 to 13 | -36 to 12 |
+
+- **The averaging is out.** It needed 15 finds more and has 11 and 13 fewer. The final training is not averaged with today's encoders.
+- *outline-rest* cut out 16,161 photographs, 15,788 are usable and 14,872 believed. Of 192 looked at, 12 were refused, rightly so or for a second bone in the picture. Of the 180 believed, one shows a gloved hand with a small skull in it and one a stick across the bone. **It passes and may teach in the final training.**
+- learn-wide and learn-dino got their graphics cards within minutes of 01:02 and were learning at 38 and 70 pictures a second at 01:31.
