@@ -6,6 +6,9 @@ import math
 import numpy as np
 import pytest
 
+from skullbench import sets
+from skullbench.common import digest
+
 FOX, COYOTE, STOAT, MINK = "Vulpes vulpes", "Canis latrans", "Mustela erminea", "Neogale vison"
 NAMES = [COYOTE, STOAT, MINK, FOX]
 
@@ -574,3 +577,26 @@ def test_more_raccoons_are_not_drawn_more_often():
     )
     assert few[:500].sum() == pytest.approx(many[:7000].sum())
     assert chances(rows(7000), 0.5, 0.6, 2.0)[:7000].sum() > many[:7000].sum() * 1.1
+
+
+def test_one_person_has_one_code_in_every_set(tmp_path):
+    """Two codes for one person let 152 people of a locked test teach with their older photographs."""
+    (tmp_path / "old").mkdir()
+    old = dict(key="a", record="5", catalog="observer 77")
+    (tmp_path / "old" / "records.json").write_text(
+        json.dumps([old, dict(key="b", record="6", catalog="RMNH.1")])
+    )
+    same, before, now = sets.codes(tmp_path), digest("observer 77")[:12], digest("77")[:12]
+    assert same == {before: now} and sets.person(old) == now == sets.person(dict(finder=now))
+    locked = [dict(finder=now, record="9")]
+    sets.apart(
+        [dict(name="x", who="other", record=""), dict(name="y", who="third", record="8")],
+        locked,
+        same,
+    )
+    for teacher in (
+        dict(name="x", who=before, record="5"),
+        dict(name="y", who="other", record="9"),
+    ):
+        with pytest.raises(ValueError, match="1 teachers"):
+            sets.apart([teacher], locked, same)

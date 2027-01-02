@@ -750,3 +750,18 @@ The limits for species, genus and family still fit. Above the shipped 0.603 the 
 - **The averaging is out.** It needed 15 finds more and has 11 and 13 fewer. The final training is not averaged with today's encoders.
 - *outline-rest* cut out 16,161 photographs, 15,788 are usable and 14,872 believed. Of 192 looked at, 12 were refused, rightly so or for a second bone in the picture. Of the 180 believed, one shows a gloved hand with a small skull in it and one a stick across the bone. **It passes and may teach in the final training.**
 - learn-wide and learn-dino got their graphics cards within minutes of 01:02 and were learning at 38 and 70 pictures a second at 01:31.
+
+**A leak found before the locked sets were opened, 2 January, 04:00.** The sets up to E016 hold a finder as the code of "observer 123", all later tables as the code of "123". It was seen on 28 December for the left-out finds, but january.py and the choice of world-finds-v2 still compared the codes as they stood.
+
+| Locked or measuring set | Finds | By people who also taught | Same record taught |
+| --- | ---: | ---: | ---: |
+| world-finds-v2, unopened | 761 | 152 | 118 |
+| unseen-names v1 to v3, unopened, records | 188 | not counted | 13 |
+| world-finds-v1, scarce-finds, scarce-collections, scarce-strangers, all spent | 1,493 | 0 | 0 |
+| Development finds | 3,035 | 41 | 0 |
+
+- **Every number reported so far stands.** The spent tests share nobody with the teachers. The 41 development finds are 1.4 percent, show no skull that teaches and weigh the same for every version, so the set stays as it is.
+- The three encoders of January have learned from 269 photographs of world-finds-v2's people. They are only compared on the development finds. None of them may be scored on world-finds-v2.
+- **The final training reads a clean table.** `january.py final` gives every person one code and leaves out all photographs of world-finds-v2's people, the 13 records of unseen-names and further photographs of the same person and genus, 330 rows in all, of which 311 taught. `sets.apart` stops the table if a person or a record of world-finds-v2 comes back, and a test guards the codes.
+- **If today's pair stays,** it has met the 13 records, as teachers of its naming step or under another name. They then leave the test, which keeps 175 records, and the bar is a fifth of them, 35.
+- *learn-final-check* rehearsed the final training here with the clean table, lay-drawers-last and outline-rest: 91,348 rows teach, 45,320 of them finds.

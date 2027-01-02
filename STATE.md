@@ -76,7 +76,7 @@ Place, length and careful answers are done and shipped, see the [protocol](exper
 7. The faster outline is decided and in the tool.
 8. **January.** learn-scans is trained and scored, see above. On 2 January fetch learn-wide and learn-dino from Kaggle with `.local/mirror19`, run name-wide and name-dino here with `.local/here19` (40 minutes each), link their files into runs/E019/january
    beside the others, and score each encoder beside learn-scans. The rule for the pair stands in the protocol under *A second encoder of another kind*. The averaging (mean-three) is out.
-9. **The final training.** learn.py with `everyone`, `enough=500` for the further finds of plentiful names, lay-drawers-last and outline-rest. About 20 graphics hours are left for it. Then world-finds-v2 and unseen-names are opened, once.
+9. **The final training.** learn.py with `everyone`, `enough=500` for the further finds of plentiful names, lay-drawers-last, outline-rest and the table *e19-final*, never e19-january, which lets 152 people of world-finds-v2 teach. The settings are those of *learn-final-check* with the encoder of the winner. All of it is on Kaggle. About 20 graphics hours are left for it. Then world-finds-v2 and unseen-names are opened, once.
 
 The owner has accepted the licence of DINOv3, and timm/vit_large_patch16_dinov3.lvd1689m needs no form.
 

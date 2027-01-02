@@ -5,6 +5,8 @@ Rows with the role spare belong to people whose finds measure progress, and thos
 the public found. Both teach only in the final run. Rows with the role plenty never teach. Every teacher needs an outline, or a raccoon would be known by never lying on a
 strange ground, and seven thousand of them would cost hours of graphics time that the names of the north and the thin ones need more.
 Run with PYTHONPATH=src .venv/bin/python experiments/E019-breadth/january.py
+january.py final writes the table of the last training to upload/final. Until 2 January the older sets held their finders under a second code, so 152 people of
+world-finds-v2 taught with older photographs, and the left-out finds held 13 records of unseen-names. The table of January stays as the encoders of January read it, and this one leaves both out.
 january.py rival makes the list of teachers that the pair of E018 has never described, so that both sides of the comparison learn from the same skulls.
 """
 
@@ -63,8 +65,8 @@ def others(known):
     return {k: known(k)[1] or v for k, v in families.items()}, twins
 
 
-def write(name, fields, rows):
-    with open(OUT / name, "w", newline="") as f:
+def write(path, fields, rows):
+    with open(path, "w", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerows([fields, *rows])
 
@@ -108,22 +110,38 @@ def recorded():
     return record
 
 
-def main():
+def unseen():
+    """Record numbers of the locked finds of new names, and the person and genus of each. A second record of the same person and genus may show the same skull."""
+    from more import finders
+
+    about = {r["catalogNumber"]: r for r in map(json.loads, open("runs/E019/place/bones.jsonl"))}
+    found, codes = [r for p in sorted(Path("runs/E019/upload/unseen").glob("*.csv")) for r in table(p)], finders()
+    people = lambda r: codes.get(about[r["record"]]["rightsHolder"]) or {digest("name " + str(about[r["record"]]["rightsHolder"]))[:12]}  # noqa: E731
+    return {r["record"] for r in found}, {(w, r["label"].split()[0]) for r in found for w in people(r)}
+
+
+def main(final=False):
+    to = OUT.with_name("final") if final else OUT
     v2 = sets.records_of("world-finds-v2")
     never = {r["finder"] for r in v2}
     away = json.loads(Path("runs/E019/upload/away/away.json").read_text())
     assert never <= set(away["locked"]), "The list of people who may never teach is old"
     measured, known = set(away["check"]), ranks()
     clue, record = set(json.loads(CLUE.read_text())), recorded()
+    same = sets.codes() if final else {}
+    new, pairs = unseen() if final else (set(), set())
     rows, count = {}, Counter()
 
     def add(r, source, role=None):
         label = SAME.get(r["label"], r["label"])
-        role = role or r["role"]
+        role, r = role or r["role"], r | dict(who=same.get(r["who"], r["who"]))
         if r["who"] in never:
             count["never", source] += 1
             return
         number = record(r) or r.get("record", "")
+        if number in new or (r["who"], label.split()[0]) in pairs:
+            count["a locked new name", source] += 1
+            return
         if role == "teach" and record(r) in clue:
             role = "clue"
         if role == "teach" and r["who"] in measured and source != "full":
@@ -162,13 +180,15 @@ def main():
     assert not lost, f"No family for {lost}"
     plenty(out)
     # A name with a single photograph has nothing to be compared with, but it may gain skulls from museums later
-    OUT.mkdir(parents=True, exist_ok=True)
-    with open(OUT / "january.csv", "w", newline="") as f:
+    if final:
+        sets.apart(out, v2, same)
+    to.mkdir(parents=True, exist_ok=True)
+    with open(to / "january.csv", "w", newline="") as f:
         w = csv.DictWriter(f, [*FIELDS, "source"], lineterminator="\n")
         w.writeheader()
         w.writerows(out)
-    write("families.csv", ("label", "family"), sorted(families.items()))
-    write("twins.csv", ("name", "label"), sorted(twins.items()))
+    write(to / "families.csv", ("label", "family"), sorted(families.items()))
+    write(to / "twins.csv", ("name", "label"), sorted(twins.items()))
     print(len(families), "names with a family,", len(twins), "twins")
     for k, n in sorted(count.items(), key=str):
         print(n, *k)
@@ -212,4 +232,4 @@ def rival(enough=100):
 
 
 if __name__ == "__main__":
-    rival() if sys.argv[1:] == ["rival"] else main()
+    rival() if sys.argv[1:] == ["rival"] else main("final" in sys.argv[1:])

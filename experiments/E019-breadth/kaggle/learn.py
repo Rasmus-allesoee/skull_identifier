@@ -85,6 +85,7 @@ for r in some:
 rows = photos + some
 if SETTINGS.get("everyone"):
     rows += [r | dict(role="teach") for r in photos if r["role"] == "check"]
+say(len(where), "files,", len(rows), "rows", Counter((r["role"], r["kind"], r["world"]) for r in rows))
 if SETTINGS.get("rows_most"):  # a rehearsal
     count, few = Counter(), []
     for i in np.random.default_rng(0).permutation(len(rows)):
@@ -92,7 +93,6 @@ if SETTINGS.get("rows_most"):  # a rehearsal
         count[r["kind"], r["world"], r["role"]] += 1
         few += [r] * (count[r["kind"], r["world"], r["role"]] <= SETTINGS["rows_most"])
     rows = few
-say(len(where), "files,", len(rows), "rows", Counter((r["role"], r["kind"], r["world"]) for r in rows))
 if not all(any(r["kind"] == k for r in rows) for k in SETTINGS["kinds"]):
     sys.exit("A kind of picture is missing")
 # Outlines of crops come from their own jobs, those of laid pictures lie beside them

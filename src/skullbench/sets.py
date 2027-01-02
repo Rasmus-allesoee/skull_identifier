@@ -89,6 +89,36 @@ def records_of(name, root=ROOT):
     return json.loads((root / name / "records.json").read_text())
 
 
+def person(r):
+    """The code of whoever took a photograph. Sets up to E016 name an observer by number, later ones hold the code already."""
+    return r.get("finder") or digest(str(r.get("catalog", "")).removeprefix("observer "))[:12]
+
+
+def codes(root=ROOT):
+    """Tables since E017 hold a code of the whole text "observer 123" for the older sets. This gives the code that the same person has everywhere else."""
+    found = [
+        r["catalog"]
+        for p in sorted(root.glob("*/records.json"))
+        for r in json.loads(p.read_text())
+        if str(r.get("catalog", "")).startswith("observer ")
+    ]
+    return {digest(c)[:12]: person(dict(catalog=c)) for c in found}
+
+
+def apart(teachers, locked, same):
+    """Fail if a locked record shares its person or its observation with a teacher. Teachers hold who and record, same comes from codes()."""
+    people, records = {person(r) for r in locked}, {str(r["record"]) for r in locked}
+    met = [
+        r
+        for r in teachers
+        if same.get(r["who"], r["who"]) in people or r["record"] and str(r["record"]) in records
+    ]
+    if met:
+        raise ValueError(
+            f"{len(met)} teachers belong to a locked set, the first is {met[0]['name']}"
+        )
+
+
 def bytes_of(paths):
     """Fingerprint of the files as they lie on disk, without decoding them."""
     return lock({str(p): digest(p.read_bytes()) for p in paths})
