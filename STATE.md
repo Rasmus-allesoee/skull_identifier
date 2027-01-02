@@ -38,7 +38,7 @@ suggestions and a calibrated higher-taxon fallback.
 
 ## Setup and data
 
-- No spend. Kaggle had 21 of 30 GPU hours and all 20 TPU hours left at 06:00 on 2 January, renewed on 9 January 01:00. 559 GB free on the Mac.
+- No spend. Kaggle had 17.1 of 30 GPU hours and all 20 TPU hours left at 11:26 on 2 January, renewed on 9 January 01:00. 559 GB free on the Mac.
 - `python -m skullid PHOTO [PHOTO...] [--place Denmark] [--length MM] [--rough] [--box L,T,R,B]` names one skull, about ten seconds with loading. `--place photo` reads the place from a phone picture. The default is
   runs/models/world-pair.npz and the table runs/models/places.npz with bioclip25-colour-light.onnx and bioclip25-grey-light.onnx in runs/weights, 640 MB each. `ship.py eyes full` goes back to the encoders of 1.3 GB. `--model runs/models/north-33-tuned.npz` runs E017 in 23 seconds.
 - **The work lives on the new Mac since 31 December,** an M5 Pro with 48 GB. The old one is retired. Four environments, all Python 3.12 from Homebrew: .local/torch runs the tool, the encoders and jobs of Kaggle (requirements-tool.txt), .local/museum scores stored vectors, .venv is for make check, .local/kaggle holds the Kaggle command. Their exact packages are listed in .local/packages. Scratch scripts are kept in .local/scratch.
@@ -46,7 +46,7 @@ suggestions and a calibrated higher-taxon fallback.
   cards (cards.py), new grounds (ground.py), sheets for judging crops (look.py), the owner's test (own.py), words for a table (tell.py) and Kaggle (cloud.py).
 - `.local/cloud18 run|status|log|get|quota` controls the jobs in experiments/E018-scarce/kaggle, `.local/push18 JOB...` starts them in turn and `.local/wait18 JOB N` waits and fetches. Run heavy work there.
 - **Jobs of E019** lie in experiments/E019-breadth/kaggle. `.local/cloud19 run|status|log|get|quota JOB` controls them on Kaggle, at most five processor jobs at once. `python -m skullbench.cloud here experiments/E019-breadth/kaggle JOB` runs the same job on this Mac. Its inputs are the copies in runs/kaggle that `.local/mirror19 JOB... data:NAME...` fetches once, and its output lands there too. The chip trains 24 pictures a second, Kaggle's two cards 27, and describes 40.
-- **Live on 2 January, 06:10.** *trial-large* and *trial-others*, six short trainings, wait for graphics cards on Kaggle, about two hours once they start, followed by `.local/watch19`. name-dino and then name-wide learn naming steps on this Mac until about 07:15. The rule for the trials is at the end of the protocol. Then comes one full training of the winner on the development teachers, and the final one with everyone.
+- **Live on 2 January, 11:30.** The first six short trainings and *faster* are read, see the end of the protocol and [trials.csv](results/E019/trials.csv). *trial-mac2* has only *both* left, 50 steps and the check, and rests until the battery is at 60 percent. *trial-up* (*both-huge*, *sharper*) runs on Kaggle until about 14:30, followed by `.local/watch19`. Then one full training of the winner on the development teachers and the final one with everyone, both on Kaggle.
 - The private Kaggle datasets hold every crop, outline, empty ground and teaching table. Keep them, storage is free.
 - Cards with confounds: [references](datasets/naturalis-palatal.md) ·
   [panel](datasets/independent-palatal.md) · [confirmation](datasets/confirm-fox-squirrel.md) ·
