@@ -10446,5 +10446,312 @@
     }
    }
   }
+ },
+ "learn-chips": {
+  "machine": "tpu",
+  "hours": 8.5,
+  "script": "learn.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2",
+   "e19-january",
+   "outline-january",
+   "lay-drawers"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1",
+   "cutter",
+   "crops-new",
+   "crops-rest",
+   "lay-types",
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "lay-fig",
+   "lay-blair"
+  ],
+  "settings": {
+   "encoder": "dinov3-large",
+   "size": 224,
+   "blocks": 12,
+   "rate": 6e-05,
+   "decay": 0.8,
+   "heads": 0.001,
+   "scale": 20.0,
+   "weights": [
+    1.0,
+    0.5,
+    0.25
+   ],
+   "power": 0.5,
+   "finds": {
+    "finds": 0.6,
+    "museum": 0.25,
+    "scans": 0.15
+   },
+   "overall": {
+    "finds": 0.6,
+    "museum": 0.25,
+    "scans": 0.15
+   },
+   "listed": 2.0,
+   "batch": 64,
+   "steps": 8000,
+   "say": 300,
+   "check": 4000,
+   "seconds": 9000,
+   "most": 200,
+   "prior": 1,
+   "mix": {
+    "finds": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "museum": [
+     0.2,
+     0.4,
+     0.4
+    ]
+   },
+   "grey": 0.5,
+   "cut": "dynamic",
+   "looks": [
+    "colour"
+   ],
+   "kinds": {
+    "types": {
+     "world": "museums"
+    },
+    "photos": {
+     "world": "museums",
+     "most": 12,
+     "total": 4
+    },
+    "scans": {
+     "world": "scans",
+     "most": 24,
+     "total": 4
+    },
+    "renders": {
+     "world": "scans",
+     "most": 24,
+     "total": 4
+    },
+    "drawers": {
+     "world": "museums",
+     "most": 6
+    }
+   },
+   "trial": 1500,
+   "trials": {
+    "both": {
+     "size": 320,
+     "rate": 0.00015
+    },
+    "both-faster": {
+     "size": 320,
+     "rate": 0.0003
+    },
+    "huge-faster": {
+     "encoder": "dinov3-huge",
+     "size": 320,
+     "rate": 0.0003
+    },
+    "sharper-faster": {
+     "size": 448,
+     "rate": 0.0003
+    },
+    "huge-sharper": {
+     "encoder": "dinov3-huge",
+     "size": 448,
+     "rate": 0.0003
+    },
+    "fastest": {
+     "size": 320,
+     "rate": 0.0006
+    }
+   },
+   "chips": "TPU",
+   "stop": 15000,
+   "needs": {
+    "huge-faster": 55,
+    "sharper-faster": 55,
+    "huge-sharper": 110
+   },
+   "then": {
+    "steps": 8000,
+    "check": 4000,
+    "broad": true
+   }
+  }
+ },
+ "chips-check": {
+  "machine": "cpu",
+  "hours": 1.5,
+  "script": "learn.py",
+  "modules": [
+   "skullbench",
+   "skullid"
+  ],
+  "datasets": [
+   "bank",
+   "full",
+   "unseen",
+   "fresh",
+   "fresh2",
+   "e19-january",
+   "outline-january",
+   "lay-drawers"
+  ],
+  "after": [
+   "crops-a",
+   "crops-b0",
+   "crops-b1",
+   "crops-b2",
+   "crops-b3",
+   "museum-0",
+   "museum-1",
+   "museum-2",
+   "museum-3",
+   "outline-0",
+   "outline-1",
+   "outline-2",
+   "outline-3",
+   "outline-4",
+   "outline-5",
+   "outline-6",
+   "outline-7",
+   "outline-8",
+   "outline-9",
+   "outline-gpu0",
+   "outline-gpu1",
+   "cutter",
+   "crops-new",
+   "crops-rest",
+   "lay-types",
+   "lay-smith",
+   "lay-again",
+   "lay-sketch",
+   "lay-fig",
+   "lay-blair"
+  ],
+  "settings": {
+   "encoder": "dinov3-small",
+   "size": 64,
+   "blocks": 12,
+   "rate": 6e-05,
+   "decay": 0.8,
+   "heads": 0.001,
+   "scale": 20.0,
+   "weights": [
+    1.0,
+    0.5,
+    0.25
+   ],
+   "power": 0.5,
+   "finds": {
+    "finds": 0.6,
+    "museum": 0.25,
+    "scans": 0.15
+   },
+   "overall": {
+    "finds": 0.6,
+    "museum": 0.25,
+    "scans": 0.15
+   },
+   "listed": 2.0,
+   "batch": 32,
+   "steps": 8000,
+   "say": 4,
+   "check": 4000,
+   "seconds": 1500,
+   "most": 200,
+   "prior": 1,
+   "mix": {
+    "finds": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "museum": [
+     0.2,
+     0.4,
+     0.4
+    ]
+   },
+   "grey": 0.5,
+   "cut": "dynamic",
+   "looks": [
+    "colour"
+   ],
+   "kinds": {
+    "types": {
+     "world": "museums"
+    },
+    "photos": {
+     "world": "museums",
+     "most": 12,
+     "total": 4
+    },
+    "scans": {
+     "world": "scans",
+     "most": 24,
+     "total": 4
+    },
+    "renders": {
+     "world": "scans",
+     "most": 24,
+     "total": 4
+    },
+    "drawers": {
+     "world": "museums",
+     "most": 6
+    }
+   },
+   "trial": 12,
+   "trials": {
+    "one": {
+     "size": 64
+    }
+   },
+   "chips": "CPU",
+   "stop": 3000,
+   "needs": {},
+   "then": {
+    "steps": 16,
+    "check": 8,
+    "broad": true
+   },
+   "install": "torch==2.8.0 torchvision==0.23.0 torch_xla==2.8.0",
+   "rows_most": 25
+  }
  }
 }

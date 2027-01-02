@@ -5,6 +5,10 @@ python -m skullbench.chips describe WORK.json
 One process drives all chips, since Kaggle's machine refuses one process per chip. The batch is the number of photographs
 in one step on all chips together. Workers that read photographs start before the chips do, because a process
 that already uses them cannot be copied safely. So every training and every description is a run of its own.
+
+The chips compile every new kind of step for minutes. Two things keep the kinds few. All batches have the same shape, and the learning
+rate goes in as a number on the chips. Equal plain numbers are sent once, so the step itself changed whenever two blocks happened to round to the
+same rate, 20 times in 60 steps of a test.
 """
 
 import json
@@ -17,6 +21,8 @@ import numpy as np
 
 from skullbench import gpu, tune
 from skullid.looks import Look
+
+LAST = "the chips are done"  # the last line of every run
 
 
 class Chips:
@@ -37,8 +43,24 @@ class Chips:
         self.xs.mark_sharding(x, self.mesh, ("data", *[None] * (x.ndim - 1)))
         return x
 
+    def number(self, value):
+        """A number that lives on the chips and is never taken for an equal one in the step, such as a loss weight of 0.5.
+
+        Single numbers are, even as tensors, so it travels in a list.
+        """
+        import torch
+
+        return torch.tensor([value], dtype=torch.float32).to(self.here)[0]
+
     def step(self, wait=False):
         self.xm.mark_step(wait=wait)
+
+    def compiled(self):
+        """How many kinds of steps were compiled so far, and the seconds that took."""
+        import torch_xla.debug.metrics as met
+
+        found = met.metric_data("CompileTime")
+        return (found[0], round(found[1] / 1e9)) if found else (0, 0)
 
 
 def workers(most):
@@ -46,11 +68,32 @@ def workers(most):
     return min(max((os.cpu_count() or 2) - 1, 1), most)
 
 
+def leave(*opened):
+    """End this process and the workers of its loaders, and say so.
+
+    The first long run on a TPU said that it had finished, and then whoever had started it waited for the end of its output until the machine
+    was taken away. A worker that outlives us holds that output open, so none may, and the last line tells the other side to stop reading.
+    """
+    for data in opened:
+        for worker in getattr(data, "_workers", []):
+            worker.kill()
+    print(LAST, flush=True)
+    os._exit(0)
+
+
+def filled(x, size):
+    """A last batch with fewer pictures gets copies of its first one, since a new shape would be compiled anew."""
+    import torch
+
+    x = torch.as_tensor(x)
+    return torch.cat([x, x[:1].expand(size - len(x), *x.shape[1:])]) if len(x) < size else x
+
+
 def train(settings):
     import torch
     from torch.utils.data import DataLoader
 
-    start, out = time.time(), Path(settings["out"])
+    start = time.time()
     say = lambda *a: print(round(time.time() - start), "s", *a, flush=True)  # noqa: E731
     ready = tune.prepare(settings, say)
     names, seed = ready.names, settings.get("seed", 0)
@@ -72,19 +115,35 @@ def train(settings):
     parts = tune.groups(
         model, settings["blocks"], settings["rate"], settings["decay"], settings["heads"]
     )
-    best = torch.optim.AdamW(parts, betas=(0.9, 0.98), foreach=False)
+    best = torch.optim.AdamW(parts, betas=(0.9, 0.98), foreach=False, capturable=True)
     prior = ready.shares and [
         torch.tensor(s, dtype=torch.float32, device=chips.here) for s in ready.shares
     ]
+    half = lambda: torch.autocast("xla", dtype=torch.bfloat16)  # noqa: E731
+
+    def batches(places):
+        look = gpu.grey if settings.get("grey") == 1 else gpu.whole
+        return gpu.threaded(gpu.Pictures(places, settings["size"], look), 64, threads=32)
+
+    def named(x):
+        with torch.no_grad(), half():
+            some = chips.shared(filled(x[:, 0], 64))
+            found = model(gpu.scaled(some, settings["encoder"], chips.here))[0]
+        chips.step()
+        return found.float().cpu().numpy()[: len(x)]
+
     steps, warm, history = settings["steps"], max(settings["steps"] // 20, 1), []
-    seen, since, late = [], time.time(), False
+    seen, since, waited, late = [], time.time(), 0.0, False
     model.train()
     for step in range(steps):
+        asked = time.time()
         x, y = next(data)
+        waited += time.time() - asked
         x, y = chips.shared(x), chips.shared(y)
+        slow = chips.number(tune.pace(step, steps, warm))
         for g in best.param_groups:
-            g["lr"] = g["top"] * tune.pace(step, steps, warm)
-        with torch.autocast("xla", dtype=torch.bfloat16):
+            g["lr"] = g["top"] * slow
+        with half():
             found = model(gpu.scaled(x, settings["encoder"], chips.here))
         losses = [
             w * tune.named_loss(f.float(), y[:, i], y[:, -1], prior[i] if prior else None)
@@ -100,40 +159,29 @@ def train(settings):
         chips.step()
         done = step + 1
         if done % settings["say"] == 0 or done == steps or done == 3:
-            loss, right = torch.stack(seen).mean(0).tolist()
+            loss, right = np.mean([v.cpu().numpy() for v in seen], 0)
             speed = len(seen) * settings["batch"] / (time.time() - since)
-            history.append(dict(step=done, loss=loss, right=right, speed=speed))
             say(
-                done,
-                "of",
-                steps,
-                "loss",
-                round(loss, 3),
-                "right",
-                round(right, 3),
-                "images/s",
-                round(speed),
-            )
-            seen, since = [], time.time()
+                done, "of", steps, "loss", round(float(loss), 3), "right", round(float(right), 3), "images/s", round(speed),
+                "waited", round(waited), "s for pictures, compiled", *chips.compiled(),
+            )  # fmt: skip
+            seen, since, waited = [], time.time(), 0.0
             if not np.isfinite(loss):
                 raise SystemExit("The loss is no number")
             late = time.time() - start > settings["seconds"]
+        if done % settings["check"] == 0 or done == steps or late:
+            model.eval()
+            told, kept = tune.measured(ready, settings, batches, named)
+            model.train()
+            history.append(dict(step=done, **told))
+            say("CHECK", json.dumps({k: round(float(v), 4) for k, v in history[-1].items()}))
+            many = tune.saved(model, names, settings, history, kept)
+            since = time.time()
         if late:
             say("out of time")
             break
-    kept = {
-        k: p.detach().cpu().half()
-        for k, p in model.visual.named_parameters()
-        if p.requires_grad
-    }
-    torch.save(kept, out / "tuned.pt")
-    heads = [h.detach().cpu().half() for h in model.heads]
-    torch.save(dict(names=names, heads=heads), out / "heads.pt")
-    (out / "history.json").write_text(
-        json.dumps(dict(settings=settings, history=history), indent=1)
-    )
-    say("finished", len(kept), "tensors")
-    os._exit(0)  # the workers never end by themselves
+    say("finished", many, "tensors")
+    leave(data)
 
 
 def describe(work):
@@ -144,11 +192,13 @@ def describe(work):
     start = time.time()
     say = lambda *a: print(round(time.time() - start), "s", *a, flush=True)  # noqa: E731
     batch, size, lists = work["batch"], work["size"], []
+    each = workers(96) // len(work["lists"]) or 1
     for w in work["lists"]:
         places = [(tuple(p), m and tuple(m)) for p, m in w["places"]]
+        look = Look(w["alone"], w.get("grey", work.get("grey", False)))
         data = DataLoader(
-            gpu.Pictures(places, size, Look(w["alone"], work.get("grey", False))), batch, num_workers=workers(24), prefetch_factor=2
-        )  # fmt: skip
+            gpu.Pictures(places, size, look), batch, num_workers=each, prefetch_factor=2
+        )
         lists.append((w["file"], len(places), iter(data)))
     chips = Chips()
     visual = tune.tuned(gpu.visual(work["encoder"], size), work["tuned"], 1.0)
@@ -156,23 +206,21 @@ def describe(work):
     say(chips.many, "chips")
     for file, many, data in lists:
         found = []
-        for x in data:
-            n, looks = x.shape[:2]
-            if n < batch:  # every step has the same shape, or the chips prepare anew
-                x = torch.cat([x, x[:1].expand(batch - n, *x.shape[1:])])
+        for n, x in enumerate(data):
+            looks = x.shape[1]
             with torch.no_grad():
-                z = visual(
-                    gpu.scaled(chips.shared(x.flatten(0, 1)), work["encoder"], chips.here)
-                )
+                some = chips.shared(filled(x, batch).flatten(0, 1))
+                z = visual(gpu.scaled(some, work["encoder"], chips.here))
             chips.step()
-            found.append(
-                z.float().cpu().numpy().reshape(batch, looks, -1)[:n].astype(np.float16)
-            )
+            z = z.float().cpu().numpy().reshape(batch, looks, -1)[: len(x)]
+            found.append(z.astype(np.float16))
+            if n % work.get("say", 100) == 0:
+                say(sum(map(len, found)), "of", many, "compiled", *chips.compiled())
         found = np.concatenate(found)
         assert len(found) == many
         np.save(file, found)
         say("described", many, "for", Path(file).name)
-    os._exit(0)
+    leave(*[data for *_, data in lists])
 
 
 if __name__ == "__main__":

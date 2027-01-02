@@ -4,6 +4,8 @@ january.csv holds the photographs, laid.csv of any job those that lie on a new g
 pictures of one skull count together. Nothing is named here. refit.py does that on a processor, so the graphics cards only train and describe. all/names.json lists the photographs,
 and all/LOOK-WAY.npy their vectors, for the looks colour and grey and the ways photo and alone. With everyone, those whose finds measure progress teach too.
 With a toy encoder and no graphics card it is a rehearsal.
+trials are short trainings that each change something. With then, the best of them goes on to a full training, after needs is taken off the scores of the costly ones.
+chips names a TPU, or CPU to rehearse for it. There every training and every description is a process of its own.
 """
 
 import csv
@@ -11,6 +13,7 @@ import glob
 import json
 import os
 import shutil
+import signal
 import subprocess
 import sys
 import time
@@ -20,8 +23,11 @@ from pathlib import Path
 import numpy as np
 import torch
 
-subprocess.run(f"pip install -q {'-U timm ' * ('dinov3' in os.environ['JOB'])}open_clip_torch 2>&1 | tail -1", shell=True)
+for some in (json.loads(os.environ["JOB"]).get("install", ""), "-U timm" * ("dinov3" in os.environ["JOB"]), "open_clip_torch"):
+    if some:
+        subprocess.run(f"pip install -q {some} 2>&1 | tail -1", shell=True)
 from skullbench import ground, wide  # noqa: E402
+from skullbench.chips import LAST  # noqa: E402
 from skullbench.photos import index, nearby  # noqa: E402
 from skullbench.tune import averaged, tuned  # noqa: E402
 
@@ -30,7 +36,9 @@ start, work = time.time(), Path("/kaggle/working")
 say = lambda *a: print(round(time.time() - start), "s", *a, flush=True)  # noqa: E731
 unit = lambda x: x / np.linalg.norm(x, axis=-1, keepdims=True).clip(1e-6)  # noqa: E731
 find = lambda name: sorted(glob.glob(f"/kaggle/input/**/{name}", recursive=True))  # noqa: E731
-images, folder = str(nearby("/kaggle/input", "/tmp/photos")), work / "all"
+CHIPS = SETTINGS.get("chips")
+# The machine of a TPU has 400 GB of memory and a slow disk, and its chips train faster than photographs come from there
+images, folder = str(nearby("/kaggle/input", "/dev/shm/photos" if CHIPS == "TPU" else "/tmp/photos")), work / "all"
 where = index(images)
 folder.mkdir()
 FIELDS = ["name", "label", "genus", "family", "view", "world", "who", "trust", "role", "reviewed", "record", "kind", "uid"]
@@ -108,6 +116,31 @@ masks = {r["name"]: where[r["file"]] for r in outlines if ground.usable(r)}
 say(len(outlines), "outlines,", len(grounds), "empty grounds,", len({r["label"] for r in rows}), "names,", sum(r["name"] in masks for r in rows), "rows with an outline")
 
 
+def chips(what, path):
+    """One step on a TPU, in a process that ends with it."""
+    here = os.environ | dict(PYTHONPATH=str(work / "code"), OMP_NUM_THREADS="1", TF_CPP_MIN_LOG_LEVEL="3", PJRT_DEVICE=CHIPS, CPU_NUM_DEVICES="8")
+    return [sys.executable, "-W", "ignore", "-m", "skullbench.chips", what, str(path)], here
+
+
+def followed(command, here, what):
+    """Show what a step says until it ends, or until it says that it is done and something of it stays behind."""
+    run = subprocess.Popen(command, env=here, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, start_new_session=True)
+    done = False
+    for line in run.stdout:
+        print(line[:600], end="", flush=True)
+        if line.strip() == LAST:
+            done = True
+            break
+    try:
+        run.wait(120 if done else None)
+    except subprocess.TimeoutExpired:
+        say("still there after its last line, so it is stopped")
+        os.killpg(run.pid, signal.SIGKILL)
+        run.wait(60)
+    if run.returncode and not done:
+        sys.exit(f"{what} failed")
+
+
 def trained(name, **other):
     """Train in a folder of its own and give back the last check."""
     out = work / name
@@ -118,11 +151,9 @@ def trained(name, **other):
     here = os.environ | dict(PYTHONPATH=str(work / "code"), OMP_NUM_THREADS="1")
     if not cards:  # torchrun waits for ever for its own name on a Mac
         here |= dict(LOCAL_RANK="0", RANK="0", WORLD_SIZE="1", MASTER_ADDR="127.0.0.1", MASTER_PORT="29511", GLOO_SOCKET_IFNAME="lo0" if sys.platform == "darwin" else "lo")
-    with subprocess.Popen(command, env=here, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True) as run:
-        for line in run.stdout:
-            print(line[:600], end="", flush=True)
-    if run.returncode:
-        sys.exit("The training failed")
+    if CHIPS:
+        command, here = chips("train", out / "settings.json")
+    followed(command, here, "The training")
     last = json.loads((out / "history.json").read_text())["history"][-1]
     if (out / "guesses.json").exists() and out != work:
         shutil.copy(out / "guesses.json", work / f"guesses-{name}.json")
@@ -135,14 +166,21 @@ cards = len(subprocess.run("nvidia-smi -L", shell=True, capture_output=True, tex
 if SETTINGS.get("trials"):  # short trainings that each change something, and nothing more. One that does not fit into memory does not stop the rest
     found = {}
     for name, other in SETTINGS["trials"].items():
+        if time.time() - start > SETTINGS.get("stop", 10**9):
+            say("no time left for", name)
+            continue
         try:
             found[name] = trained(name, **(dict(steps=SETTINGS["trial"], check=SETTINGS["trial"], broad=True) | other))
         except SystemExit as error:
             found[name] = dict(failed=str(error))
         (work / "trials.json").write_text(json.dumps(found, indent=1))
         say("SAID", name, {k: found[name].get(k) for k in ("right", "every", "mean", "failed")})
-    shutil.rmtree(work / "code")
-    sys.exit()
+    score = {k: v["right"] + v["every"] - SETTINGS.get("needs", {}).get(k, 0) for k, v in found.items() if "right" in v}
+    if not SETTINGS.get("then") or not score:
+        shutil.rmtree(work / "code")
+        sys.exit()
+    SETTINGS |= SETTINGS["trials"][max(score, key=score.get)] | SETTINGS["then"]
+    say("SAID the best is", max(score, key=score.get), score)
 if SETTINGS.get("tuned"):  # only described, by the mean of the weights if several runs are named
     tuned_at = work / "tuned.pt"
     torch.save({k: v.half() for k, v in averaged([next(p for p in find("tuned.pt") if f"/skull-{run}/" in p) for run in SETTINGS["tuned"]]).items()}, tuned_at)
@@ -172,11 +210,27 @@ if SETTINGS.get("known"):  # a run that the same encoder described in part. Only
 about = (old["rows"] if known else []) + [{k: r.get(k, "") for k in FIELDS} for r in rows]
 json.dump(dict(names=[r["name"] for r in about], rows=about), open(folder / "names.json", "w"))
 say(len(rows), "photographs to describe")
-visual = tuned(gpu.visual(SETTINGS["encoder"], SETTINGS["size"]), tuned_at, 1.0)
+if CHIPS:
+    lists = [
+        dict(
+            file=str(folder / f"{look}-{way}-all.npy"), alone=way == "alone", grey=look == "grey",
+            places=[(where[r["name"]], masks.get(r["name"]) if way == "alone" or look == "grey" else None) for r in rows],
+        )
+        for look in SETTINGS["looks"] for way in ("photo", "alone")
+    ]  # fmt: skip
+    (work / "describe.json").write_text(json.dumps(dict(lists=lists, encoder=SETTINGS["encoder"], size=SETTINGS["size"], tuned=str(tuned_at), batch=64)))
+    followed(*chips("describe", work / "describe.json"), "The description")
+    (work / "describe.json").unlink()
+visual = None if CHIPS else tuned(gpu.visual(SETTINGS["encoder"], SETTINGS["size"]), tuned_at, 1.0)
 for look in SETTINGS["looks"]:
     for way in ("photo", "alone"):
         places = [(where[r["name"]], masks.get(r["name"]) if way == "alone" or look == "grey" else None) for r in rows]
-        x = unit(gpu.embed(SETTINGS["encoder"], visual, places, SETTINGS["size"], Look(way == "alone", look == "grey"), 48, say=100).astype(np.float32))
+        if CHIPS:
+            x = np.load(folder / f"{look}-{way}-all.npy")
+            (folder / f"{look}-{way}-all.npy").unlink()
+        else:
+            x = gpu.embed(SETTINGS["encoder"], visual, places, SETTINGS["size"], Look(way == "alone", look == "grey"), 48, say=100)
+        x = unit(x.astype(np.float32))
         x = unit(x[:, 0] + 0.5 * x[:, 1:].sum(1))
         if not np.isfinite(x).all():
             sys.exit("Broken numbers")

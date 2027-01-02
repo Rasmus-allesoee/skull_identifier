@@ -4,6 +4,7 @@ ship.py pack [FOLDER ARM LIMITS LEAST MARGIN]   writes runs/models/world-pair.np
                                    naming step of an arm of kaggle/refit.py instead of that of E018 when one is given
 ship.py join FOLDER BASE LATER RUN,RUN LIMITS LEAST MARGIN [FILE]   the form of January. Names with a find keep the layer BASE, and LATER adds all other names beside it. RUN is how
                                    the files of the first and the second look are called, and an encoder may follow after a colon
+ship.py solo FOLDER ARM RUN ENCODER LIMITS THRESHOLD MARGIN [FILE]   one encoder with one layer that holds every name
 ship.py lengths    puts the lengths of sizes.py into the shipped file and changes nothing else
 ship.py eyes light|full   ties the shipped file to the encoders with weights of eight bits, or back to those in half precision. Nothing else changes, see eight.py
 ship.py outlines   lets a computer without a graphics chip draw its outlines at the size that cuts.py allowed. Nothing else changes
@@ -163,5 +164,30 @@ def join(folder, base, later, runs, limits, least=FEW, margin=0.0, to=NEW):
     print("learned but never named, since world.csv lacks them:", sorted(silent))
 
 
+def solo(folder, arm, run, encoder, limits, threshold, margin, to=NEW):
+    today = {k: v[0] for k, v in world().items()}
+    layer, finds = layer_of(folder, arm, run), finds_of(folder, arm, run, today)
+    with np.load(OLD, allow_pickle=False) as z:
+        settings = json.loads(str(z["settings"]))
+    first = settings.pop("members")[0]
+    settings.pop("few", None)
+    learned = {str(k) for k in layer["names"]}
+    species = sorted({today[k] for k in learned & set(today)})
+    settings |= first | dict(
+        encoder=encoder,
+        encoder_sha=SPECS[encoder].sha,
+        outside=sorted(learned - set(SPECIES)),
+        threshold=float(threshold),
+        margin=float(margin),
+        second_box=SECOND,
+        outlines=OUTLINES,
+        world=dict(few=[], kept=[], limits=json.loads(limits), lengths=sized(species, today)),
+    )
+    np.savez_compressed(to, settings=json.dumps(settings, sort_keys=True), **layer)
+    load(to)
+    print(to, Path(to).stat().st_size // 10**6, "MB,", len(species), "species,", sum(finds[k] > 0 for k in species), "of them with a find")
+    print("learned but never named, since world.csv lacks them:", sorted(learned - set(today)))
+
+
 if __name__ == "__main__":
-    dict(pack=pack, lengths=lengths, eyes=eyes, outlines=outlines, join=join)[sys.argv[1]](*sys.argv[2:])
+    dict(solo=solo, pack=pack, lengths=lengths, eyes=eyes, outlines=outlines, join=join)[sys.argv[1]](*sys.argv[2:])

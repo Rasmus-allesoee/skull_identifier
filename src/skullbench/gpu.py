@@ -24,6 +24,7 @@ NAMES = {
 }
 # Untrained encoders of the timm library, described by the first token and the mean of the picture side by side.
 PLAIN = {
+    "dinov3-small": "vit_small_patch16_dinov3.lvd1689m",  # for rehearsals
     "dinov2-large": "vit_large_patch14_reg4_dinov2.lvd142m",
     "dinov3-large": "vit_large_patch16_dinov3.lvd1689m",
     "dinov3-huge": "vit_huge_plus_patch16_dinov3.lvd1689m",

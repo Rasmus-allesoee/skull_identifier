@@ -616,3 +616,54 @@ def test_one_person_has_one_code_in_every_set(tmp_path):
     ):
         with pytest.raises(ValueError, match="1 teachers"):
             sets.apart([teacher], locked, same)
+
+
+def test_every_machine_measures_a_training_alike():
+    from types import SimpleNamespace
+
+    from skullbench.tune import measured
+
+    row = lambda n, k, f: dict(name=n, label=k, family=f, view="below", role="check")  # noqa: E731
+    fox, badger = row("a", "Vulpes vulpes", "Canidae"), row("b", "Meles meles", "Mustelidae")
+    lion = row("c", "Panthera leo", "Felidae")
+    ready = SimpleNamespace(
+        rows=[fox, badger, lion], check=[fox, badger], others=[lion], where=dict(a=0, b=1, c=2),
+        names=[["Meles meles", "Panthera leo", "Vulpes vulpes"]],
+    )  # fmt: skip
+    # The badger looks most like a lion, which is not among the northern names
+    heads = np.array([[0.1, 0.2, 0.9], [0.5, 0.8, 0.1], [0.0, 0.9, 0.3]])
+    batches = lambda places: [np.array(places[:2]), np.array(places[2:])]  # noqa: E731
+    named = lambda x: heads[x]  # noqa: E731
+    told, kept = measured(
+        ready, dict(broad=True), lambda p: [x for x in batches(p) if len(x)], named
+    )
+    assert told["right"] == 2 and told["every"] == 2
+    assert kept[1] == ["b", "Meles meles", "Meles meles", "Panthera leo"]
+    told, kept = measured(ready, {}, lambda p: [x for x in batches(p) if len(x)], named)
+    assert told["right"] == 2 and "every" not in told and kept == []
+
+
+def test_no_reader_of_pictures_outlives_the_training():
+    """One that did held the output open, and the job on the TPU waited for it until its time was up."""
+    import subprocess
+    import sys
+
+    pytest.importorskip("torch")
+    code = (
+        "import time; from torch.utils.data import DataLoader; from skullbench.chips import leave\n"
+        "class Slow:\n"
+        "    __len__ = lambda s: 10**6\n"
+        "    def __getitem__(s, i): time.sleep(0.01 if i < 4 else 30); return i\n"
+        "data = iter(DataLoader(Slow(), 2, num_workers=2, multiprocessing_context='fork')); next(data); leave(data)"
+    )
+    done = subprocess.run([sys.executable, "-c", code], capture_output=True, timeout=25)
+    assert done.returncode == 0
+
+
+def test_a_short_batch_keeps_the_shape_of_the_others():
+    torch = pytest.importorskip("torch")
+    from skullbench.chips import filled
+
+    x = np.arange(12).reshape(3, 4)
+    assert filled(x, 5).shape == (5, 4) and torch.equal(filled(x, 5)[3], torch.as_tensor(x[0]))
+    assert filled(x, 3).shape == (3, 4)

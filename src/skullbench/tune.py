@@ -394,6 +394,50 @@ def pace(step, steps, warm):
     return min((step + 1) / warm, 1) * 0.5 * (1 + math.cos(math.pi * min(step / steps, 1)))
 
 
+def measured(ready, settings, batches, named):
+    """Names the check photographs by the species head alone, on whole crops. Quicker and lower than the full recipe.
+
+    batches() opens stacks of pictures for a list of places and named() gives what the head says to a stack. With broad all
+    check photographs are also counted among all names, and every guess comes back too, so that two runs can be compared find by find.
+    """
+    names, check, broad = ready.names[0], ready.check, settings.get("broad")
+    listed = [i for i, n in enumerate(names) if n in SPECIES]
+    some, guess, free = check + (ready.others if broad else []), [], []
+    for x in batches([ready.where[r["name"]] for r in some]):
+        found = named(x)
+        guess += [names[listed[i]] for i in found[:, listed].argmax(1)]
+        free += [names[i] for i in found.argmax(1)]
+    families = {r["label"]: r["family"] for r in ready.rows}
+    told = wide.tally(
+        [r["label"] for r in check], [r["view"] for r in check], guess[: len(check)], families
+    )
+    kept = [[r["name"], r["label"], g, f] for r, g, f in zip(some, guess, free, strict=True)]
+    if broad:
+        told["every"] = sum(label == f for _, label, _, f in kept)
+    return told, kept if broad else []
+
+
+def saved(model, names, settings, history, kept=()):
+    """Write the tuned weights, the heads, the scores so far and the guesses of the last check."""
+    import torch
+
+    out = Path(settings["out"])
+    still = {
+        k: p.detach().cpu().half()
+        for k, p in model.visual.named_parameters()
+        if p.requires_grad
+    }
+    torch.save(still, out / "tuned.pt")
+    heads = [h.detach().cpu().half() for h in model.heads]
+    torch.save(dict(names=names, heads=heads), out / "heads.pt")
+    (out / "history.json").write_text(
+        json.dumps(dict(settings=settings, history=history), indent=1)
+    )
+    if kept:
+        (out / "guesses.json").write_text(json.dumps(kept))
+    return len(still)
+
+
 def main(settings):
     import torch
     import torch.distributed as dist
@@ -411,11 +455,11 @@ def main(settings):
     )
     if not apple:
         dist.init_process_group("nccl" if fast else "gloo")
-    start, out = time.time(), Path(settings["out"])
+    start = time.time()
     say = lambda *a: rank == 0 and print(round(time.time() - start), "s", *a, flush=True)  # noqa: E731
 
     ready = prepare(settings, say)
-    check, names, where = ready.check, ready.names, ready.where
+    names = ready.names
     torch.manual_seed(settings.get("seed", 0))
     model = build(settings, [len(n) for n in names])
     if settings.get("begin"):
@@ -444,54 +488,15 @@ def main(settings):
     steps, warm = settings["steps"], max(settings["steps"] // 20, 1)
     seen, history = [0.0, 0.0], []
 
-    def progress():
-        """Names by the species head alone, on whole crops. Quicker and lower than the full recipe.
+    def batches(places):
+        look = gpu.grey if settings.get("grey") == 1 else gpu.whole
+        return DataLoader(gpu.Pictures(places, settings["size"], look), 64, num_workers=2)
 
-        With broad it also counts all check photographs among all names, and keeps every guess, so that two runs can be compared find by find.
-        """
-        listed = [i for i, n in enumerate(names[0]) if n in SPECIES]
-        model.eval()
-        look, guess = gpu.grey if settings.get("grey") == 1 else gpu.whole, []
-        some, free = check + (ready.others if settings.get("broad") else []), []
-        for x in DataLoader(
-            gpu.Pictures([where[r["name"]] for r in some], settings["size"], look),
-            64,
-            num_workers=2,
-        ):
-            with torch.inference_mode(), half():
-                found = model(gpu.scaled(x[:, 0], settings["encoder"], here))[0]
-            guess += [names[0][listed[i]] for i in found[:, listed].argmax(1).tolist()]
-            free += [names[0][i] for i in found.argmax(1).tolist()]
-        model.train()
-        families = {r["label"]: r["family"] for r in ready.rows}
-        told = wide.tally(
-            [r["label"] for r in check],
-            [r["view"] for r in check],
-            guess[: len(check)],
-            families,
-        )
-        if settings.get("broad"):
-            kept = [
-                [r["name"], r["label"], g, f] for r, g, f in zip(some, guess, free, strict=True)
-            ]
-            (out / "guesses.json").write_text(json.dumps(kept))
-            told["every"] = sum(label == f for _, label, _, f in kept)
-        return told
-
-    def save():
-        still = {
-            k: p.detach().half().cpu()
-            for k, p in model.visual.named_parameters()
-            if p.requires_grad
-        }
-        torch.save(still, out / "tuned.pt")
-        torch.save(
-            dict(names=names, heads=[h.detach().half().cpu() for h in model.heads]),
-            out / "heads.pt",
-        )
-        (out / "history.json").write_text(
-            json.dumps(dict(settings=settings, history=history), indent=1)
-        )
+    def named(x):
+        with torch.inference_mode(), half():
+            return (
+                model(gpu.scaled(x[:, 0], settings["encoder"], here))[0].float().cpu().numpy()
+            )
 
     model.train()
     for step, (x, y) in enumerate(data):
@@ -531,9 +536,12 @@ def main(settings):
             dist.broadcast(late, 0)
         if done % settings["check"] == 0 or done == steps or late:
             if rank == 0:
-                history.append(dict(step=done, **progress()))
+                model.eval()
+                told, kept = measured(ready, settings, batches, named)
+                model.train()
+                history.append(dict(step=done, **told))
                 say("CHECK", json.dumps({k: round(v, 4) for k, v in history[-1].items()}))
-                save()
+                saved(model, names, settings, history, kept)
             if not apple:
                 dist.barrier()
             if done == steps or late:
