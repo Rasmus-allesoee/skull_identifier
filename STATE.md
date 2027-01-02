@@ -1,4 +1,4 @@
-# State · 1 January 2027
+# State · 2 January 2027
 
 **E018 is done and its pair of models is the default. E019 is running on exp/E019-breadth, and its research audit is done.**
 The goal is reliable identification of unfamiliar skulls in user photographs, ranked species
@@ -16,8 +16,8 @@ suggestions and a calibrated higher-taxon fallback.
 - **Renderings of 3D skulls stand in for missing finds.** With every photograph of an animal hidden, scans alone bring back 64% of the finds that the pair names today, type skulls 66%, today's museum photographs 54%, scans and museum photographs together 78%. For names with plenty of finds they cost a little, so there they stay out of the naming step.
 - **1,102 more names cost nothing when the old names keep their layer.** Learned as one layer they cost the northern finds 1.9 points, and only 5 of 51 lost finds went to a new name. From a second layer beside the old one, the pair names 1,778 northern and 445 other development finds, 1,780 and 440 before, and hidden names come back as well as ever. The locked sets have not judged it yet.
 - **The bar for January.** Today's pair with the teachers of January in its naming step gets 2,253 of 2,931 development finds right with the place, 1,780 northern and 473 others, where the tool has 1,780 and 440. A new encoder has to reach 2,297. [Scores](results/E019/january.csv)
-- **The first encoder of January, *learn-scans*, is ahead of today's pair but below the bar.** 2,268 in the joined form and 2,286 as one layer, 2,296 with today's colour half beside it, which is one short. More teachers in its naming step changed nothing.
-  *learn-wide* and *learn-dino*, a DINOv3, have been training on Kaggle since 2 January, 01:02. Their rules are in the protocol. Averaging its weights with today's pair gave 11 finds fewer, not 15 more, and is out.
+- **DINOv3 is the strongest encoder so far, by far.** Tuned on the same photographs as *learn-scans*, it names 2,419 of 2,931 development finds with the place, one look in colour, where *learn-scans* has 2,286. Without a place it is right for 91.5% of the northern finds, *learn-scans* 86.4%. It has 303 million weights instead of 632. AnimalClue's test part says the same, 777 against 684 of 1,061. Averaging weights is out.
+  Whether the encoder or its higher learning rate did it is being asked.
 - **Lengths are measured now for 972 species.** The Smithsonian's photographs of type skulls show a scale. The shipped file had small bats a quarter too long, and 205 of its 834 lengths moved by more than a tenth.
 - **Real measurements keep most of the gain.** 175 lengths that people wrote beside their record lie within 12% of the typical one when measured, 17% when guessed. A ruler still gives 3.9 of the 4.7 points that made-up lengths promised.
 - [E018](experiments/E018-scarce/README.md) · On 396 photographs from new collections the pair names 86% of species on average, E017 77%. On 275 new finds it is level, 215 against 218 right. D019.
@@ -38,7 +38,7 @@ suggestions and a calibrated higher-taxon fallback.
 
 ## Setup and data
 
-- No spend. Kaggle has 0.6 of 30 GPU hours and 17.6 TPU hours until 2 January 2027 01:00. 700 GB free on the Mac.
+- No spend. Kaggle had 21 of 30 GPU hours and all 20 TPU hours left at 06:00 on 2 January, renewed on 9 January 01:00. 559 GB free on the Mac.
 - `python -m skullid PHOTO [PHOTO...] [--place Denmark] [--length MM] [--rough] [--box L,T,R,B]` names one skull, about ten seconds with loading. `--place photo` reads the place from a phone picture. The default is
   runs/models/world-pair.npz and the table runs/models/places.npz with bioclip25-colour-light.onnx and bioclip25-grey-light.onnx in runs/weights, 640 MB each. `ship.py eyes full` goes back to the encoders of 1.3 GB. `--model runs/models/north-33-tuned.npz` runs E017 in 23 seconds.
 - **The work lives on the new Mac since 31 December,** an M5 Pro with 48 GB. The old one is retired. Four environments, all Python 3.12 from Homebrew: .local/torch runs the tool, the encoders and jobs of Kaggle (requirements-tool.txt), .local/museum scores stored vectors, .venv is for make check, .local/kaggle holds the Kaggle command. Their exact packages are listed in .local/packages. Scratch scripts are kept in .local/scratch.
@@ -46,7 +46,7 @@ suggestions and a calibrated higher-taxon fallback.
   cards (cards.py), new grounds (ground.py), sheets for judging crops (look.py), the owner's test (own.py), words for a table (tell.py) and Kaggle (cloud.py).
 - `.local/cloud18 run|status|log|get|quota` controls the jobs in experiments/E018-scarce/kaggle, `.local/push18 JOB...` starts them in turn and `.local/wait18 JOB N` waits and fetches. Run heavy work there.
 - **Jobs of E019** lie in experiments/E019-breadth/kaggle. `.local/cloud19 run|status|log|get|quota JOB` controls them on Kaggle, at most five processor jobs at once. `python -m skullbench.cloud here experiments/E019-breadth/kaggle JOB` runs the same job on this Mac. Its inputs are the copies in runs/kaggle that `.local/mirror19 JOB... data:NAME...` fetches once, and its output lands there too. The chip trains 24 pictures a second, Kaggle's two cards 27, and describes 40.
-- **Live on 2 January, 03:45.** learn-wide and learn-dino run on Kaggle until about 06:00, followed by `.local/watch19`. Nothing runs on this Mac. mean-three failed its rule and is out, outline-rest is done and passed the look.
+- **Live on 2 January, 06:10.** *trial-large* and *trial-others*, six short trainings, wait for graphics cards on Kaggle, about two hours once they start, followed by `.local/watch19`. name-dino and then name-wide learn naming steps on this Mac until about 07:15. The rule for the trials is at the end of the protocol. Then comes one full training of the winner on the development teachers, and the final one with everyone.
 - The private Kaggle datasets hold every crop, outline, empty ground and teaching table. Keep them, storage is free.
 - Cards with confounds: [references](datasets/naturalis-palatal.md) ·
   [panel](datasets/independent-palatal.md) · [confirmation](datasets/confirm-fox-squirrel.md) ·
@@ -68,7 +68,7 @@ Make the identifier broad as well as accurate, see D020. The tool names 834 mamm
 Place, length and careful answers are done and shipped, see the [protocol](experiments/E019-breadth/protocol.md). What they lack is depth for thin names. The next steps, in this order.
 
 1. The left-out finds have taught the naming step and the pair with 834 mammals is the default. The version before is kept as runs/models/world-pair-e18.npz.
-2. Untuned DINOv3 as a third voice gains 0.7 points and close windows on teeth nothing, so neither joined. Tuned DINOv3 is asked as the second encoder, *learn-dino*.
+2. Untuned DINOv3 as a third voice gains 0.7 points and close windows on teeth nothing, so neither joined. Tuned it is far ahead, and how to take it further is asked now.
 3. 12,178 skulls among 36,165 new photographs are cropped and passed the look, nearly all white-tailed deer, raccoon, opossum and mule deer. They may teach in January and still need outlines.
 4. **Museum pictures of the whole world.** The type skulls are laid, 6,882 pictures of 1,037 species. The other collections passed the look with 10,510 pictures of 965 species. Both runs of January learn from the first two thirds, and the last third, lay-drawers-last, passed the look and joins the final training. [Card](datasets/world-teachers.md)
 5. **3D skulls.** 1,054 scans of 519 species are photographed, looked at and laid, Blair's renderings beside them. Blair's pictures get an arm of their own in the next training in any case. D023.
